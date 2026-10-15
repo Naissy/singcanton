@@ -7,9 +7,9 @@
   const tones = {'1':'高平','2':'高升','3':'中平','4':'低降','5':'低升','6':'低平'};
   const edgeVoice = song.ttsVoice === 'WanLung' ? 'WanLung' : 'HiuGaai';
   const edgeRoot = edgeVoice === 'WanLung' ? '../../tts-samples/edge/wan-lung/' : '../../tts-samples/edge/';
-  let source = 'local'; let songUrl = null;
+  let source = 'local';
   const status = message => { $('status').textContent = message; };
-  function stop() { clip.pause(); clip.currentTime=0; clip.playbackRate=1; $('song-audio').pause(); if ('speechSynthesis' in window) speechSynthesis.cancel(); }
+  function stop() { clip.pause(); clip.currentTime=0; clip.playbackRate=1; if ('speechSynthesis' in window) speechSynthesis.cancel(); }
   function playSyllable(unit, reading) {
     stop();
     if (!reading) { status('这处粤拼缺少声调，待校订。'); return; }
@@ -92,9 +92,8 @@
   const microsoft=$('source-microsoft');if(song.audioReady){microsoft.disabled=false;microsoft.textContent='微软版';}
   $('source-local').addEventListener('click',()=>setSource('local'));microsoft.addEventListener('click',()=>setSource('microsoft'));
   $('toggle-jp').addEventListener('click',()=>{const on=$('toggle-jp').getAttribute('aria-pressed')!=='true';$('toggle-jp').setAttribute('aria-pressed',String(on));$('toggle-jp').textContent='粤拼 '+(on?'ON':'OFF');document.body.classList.toggle('hide-jp',!on);});
-  const themeButtons=[...document.querySelectorAll('[data-theme-option]')];function setTheme(theme){if(!themeButtons.some(b=>b.dataset.themeOption===theme))return;document.body.dataset.theme=theme;themeButtons.forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.themeOption===theme)));try{localStorage.setItem('song-theme',theme);}catch(_){}}
-  themeButtons.forEach(b=>b.addEventListener('click',()=>setTheme(b.dataset.themeOption)));try{setTheme(localStorage.getItem('song-theme')||'forest');}catch(_){setTheme('forest');}
-  $('stop').addEventListener('click',()=>{stop();status('已停止播放。');});$('dialog-close').addEventListener('click',()=>$('word-dialog').close());$('word-dialog').addEventListener('click',e=>{if(e.target===$('word-dialog'))$('word-dialog').close();});
-  $('song-file').addEventListener('change',e=>{if(songUrl)URL.revokeObjectURL(songUrl);const file=e.target.files[0];songUrl=file?URL.createObjectURL(file):null;$('song-audio').src=songUrl||'';$('song-audio').hidden=!file;status(file?'已选择本机原曲：'+file.name:'未选择原曲。');});
+  const themeButtons=[...document.querySelectorAll('[data-theme-option]')];function setTheme(theme){if(!themeButtons.some(b=>b.dataset.themeOption===theme))return;document.body.dataset.theme=theme;themeButtons.forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.themeOption===theme)));}
+  themeButtons.forEach(b=>b.addEventListener('click',()=>setTheme(b.dataset.themeOption)));setTheme('forest');
+  $('dialog-close').addEventListener('click',()=>$('word-dialog').close());$('word-dialog').addEventListener('click',e=>{if(e.target===$('word-dialog'))$('word-dialog').close();});
   render();setSource('local');
 })();
