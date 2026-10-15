@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>找歌学粤拼 · 唱懂粤语</title>
+  <style>
+    :root{font-family:ui-sans-serif,-apple-system,BlinkMacSystemFont,"PingFang SC",sans-serif;color:#18372f;background:#f3f4ec}*{box-sizing:border-box}body{margin:0}a{color:#087462}.wrap{max-width:1020px;margin:auto;padding:24px}.top{display:flex;justify-content:space-between;align-items:center;gap:16px}.top a{font-weight:700;text-decoration:none}.hero{padding:48px 0 24px}.hero h1{font-size:clamp(34px,5vw,56px);margin:0 0 12px}.hero p,.help{color:#61766b;line-height:1.6}.panel{background:#ffffffd9;border:1px solid #fff;border-radius:24px;padding:24px;box-shadow:0 18px 45px #1b4b3914;margin:18px 0}.form{display:grid;grid-template-columns:1fr 1fr auto;gap:12px}input,select,button{font:inherit}input,select{width:100%;padding:13px;border:1px solid #c7d8cc;border-radius:12px;background:#fff}button{border:0;border-radius:12px;background:#086e5b;color:white;padding:13px 18px;font-weight:700;cursor:pointer}button:disabled{opacity:.5;cursor:default}.presets{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}.presets button{background:#e5f1e9;color:#236c55;padding:8px 12px;font-size:13px}.results{display:grid;gap:8px}.results button{display:flex;justify-content:space-between;gap:16px;text-align:left;background:#edf5ef;color:#204a3b}.results small{color:#61766b}.player{width:100%;margin:10px 0}.lyrics{display:grid;gap:10px}.line{display:flex;flex-wrap:wrap;gap:2px 5px;align-items:end;padding:14px;border-radius:13px;background:#f6f8f4;cursor:pointer}.line.active{background:#dbefe3;outline:2px solid #80c4a1}.unit{display:inline-flex;flex-direction:column;align-items:center;min-width:1em;line-height:1.35}.unit ruby{ruby-position:over}.unit rt{font-size:11px;color:#578172;user-select:text}.line-time{font-size:12px;color:#73897c;margin-right:10px}.source{border-top:1px solid #e1e9e1;margin-top:20px;padding-top:16px;font-size:13px;color:#65766d}@media(max-width:650px){.form{grid-template-columns:1fr}.results button{display:block}}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header class="top"><a href="../songs/index.html">♪ 唱懂粤语</a><a href="../songs/index.html">返回歌曲库</a></header>
+    <section class="hero"><h1>找歌学粤拼</h1><p>搜索粤语歌曲，选择正确演唱版本，再查看逐字粤拼。自动标注可能读错多音字，请对照原唱核对。</p></section>
+    <section class="panel" aria-label="搜索歌曲">
+      <form id="search-form" class="form"><input id="title" aria-label="歌名" placeholder="歌名" required><input id="artist" aria-label="歌手" placeholder="歌手" required><button type="submit">搜索歌词</button></form>
+      <div id="presets" class="presets" aria-label="推荐搜索"></div>
+      <p id="status" class="help" role="status">先选择歌曲或输入歌名和歌手。</p>
+      <div id="results" class="results"></div>
+    </section>
+    <section id="reader" class="panel" hidden>
+      <h2 id="selected-title"></h2><p id="selected-meta" class="help"></p>
+      <label class="help">选取本机音频，按 LRC 时间轴同步：<input id="audio-file" type="file" accept="audio/*"></label>
+      <audio id="audio" class="player" controls hidden></audio>
+      <div id="lyrics" class="lyrics"></div>
+      <p class="source">歌词来源：<a id="source-link" href="https://lrclib.net" target="_blank" rel="noopener noreferrer">LRCLIB</a> · 粤拼由 <a href="https://github.com/CanCLID/to-jyutping" target="_blank" rel="noopener noreferrer">ToJyutping</a> 自动生成。无歌词、版本不符或注音不准时，请换一个搜索结果。</p>
+    </section>
+  </div>
+  <script type="module" src="./lyrics-lab.js"></script>
+</body>
+</html>
