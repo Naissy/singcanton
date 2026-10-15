@@ -208,22 +208,17 @@ button:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible
 }
 
 .learning-page .full-lyrics [data-reading-index].is-reading {
-  color:#d83f48;
-  text-shadow:0 0 15px rgba(216,63,72,.28);
-  animation:reading-pulse .55s ease-out;
+  color:#ad6455;
 }
-.learning-page .full-lyrics .han.is-reading,
-.learning-page .full-lyrics .word-han span.is-reading {
-  display:inline-block;
-  transform:scale(1.13);
-}
-.learning-page .full-lyrics .jp.is-reading { color:#d83f48; }
-@keyframes reading-pulse {
-  from { filter:brightness(1.45); }
-  to { filter:brightness(1); }
+.learning-page .full-lyrics .han,
+.learning-page .full-lyrics .word-han span,
+.learning-page .full-lyrics .jp {
+  transition:color .18s ease;
 }
 @media (prefers-reduced-motion: reduce) {
-  .learning-page .full-lyrics [data-reading-index].is-reading { animation:none; transform:none; }
+  .learning-page .full-lyrics .han,
+  .learning-page .full-lyrics .word-han span,
+  .learning-page .full-lyrics .jp { transition:none; }
 }
 
 /* Let the song and lyrics sit directly on the page rather than in cards. */

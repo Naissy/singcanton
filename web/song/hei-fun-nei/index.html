@@ -120,10 +120,10 @@
         playFile('../../jyutping-audio/public/audio/' + unit.jyutping + '.mp3', '正在加载 ' + unit.character + ' · ' + unit.jyutping + '…', '正在读：' + unit.character + ' · ' + unit.jyutping + '（本地音节录音）', '无法播放 ' + unit.jyutping + ' 的本地录音；请检查 jyutping-audio 文件夹。');
       }
       function playEdgeLine(number, slow = false, line = null, chars = null) {
-        playFile('../../tts-samples/edge/lines/' + String(number).padStart(2, '0') + '.mp3', '正在加载第 ' + number + ' 句…', '正在播放第 ' + number + ' 句 Edge TTS（HiuGaai 女声）。', '无法播放第 ' + number + ' 句 Edge TTS 录音。', slow ? 0.55 : 0.65, line, chars);
+        playFile('../../tts-samples/edge/lines/' + String(number).padStart(2, '0') + '.mp3', '正在加载第 ' + number + ' 句…', '正在播放第 ' + number + ' 句 Edge TTS（HiuGaai 女声）。', '无法播放第 ' + number + ' 句 Edge TTS 录音。', slow ? 0.5 : 0.55, line, chars);
       }
       function playEdgeSpoken(number) {
-        playFile('../../tts-samples/edge/spoken/' + String(number).padStart(2, '0') + '.mp3', '正在加载第 ' + number + ' 句日常说法…', '正在播放第 ' + number + ' 句日常说法（HiuGaai 女声）。', '无法播放第 ' + number + ' 句日常说法录音。', 0.65);
+        playFile('../../tts-samples/edge/spoken/' + String(number).padStart(2, '0') + '.mp3', '正在加载第 ' + number + ' 句日常说法…', '正在播放第 ' + number + ' 句日常说法（HiuGaai 女声）。', '无法播放第 ' + number + ' 句日常说法录音。', 0.55);
       }
       function playEdgeCharacter(unit) {
         playFile('../../tts-samples/edge/chars/' + unit.character.codePointAt(0).toString(16) + '-' + unit.jyutping + '.mp3', '正在加载“' + unit.character + '”…', '正在播放“' + unit.character + '”的 Edge TTS 单字合成音；请与 ' + unit.jyutping + ' 录音比较。', '无法播放“' + unit.character + '”的 Edge TTS 单字录音。');
@@ -140,10 +140,10 @@
           if (!voice) return false;
           started = true;
           const utterance = new SpeechSynthesisUtterance(text);
-          utterance.voice = voice; utterance.lang = voice.lang; utterance.rate = slow ? 0.55 : 0.65;
+          utterance.voice = voice; utterance.lang = voice.lang; utterance.rate = slow ? 0.5 : 0.55;
           if (line && chars) {
             let onPosition = null; let hasBoundary = false;
-            utterance.onstart = () => { if (request !== playId) return; onPosition = beginReading(line, chars); const started = performance.now(); reading.timer = setInterval(() => { if (request === playId && !hasBoundary) followReading(Math.min(line.units.length - 1, Math.floor((performance.now() - started) / (slow ? 740 : 600)))); }, 120); };
+            utterance.onstart = () => { if (request !== playId) return; onPosition = beginReading(line, chars); const started = performance.now(); reading.timer = setInterval(() => { if (request === playId && !hasBoundary) followReading(Math.min(line.units.length - 1, Math.floor((performance.now() - started) / (slow ? 840 : 700)))); }, 120); };
             utterance.onboundary = event => { if (request === playId && onPosition) { hasBoundary = true; onPosition(event.charIndex); } };
             utterance.onend = () => { if (request === playId) clearReading(); };
           }

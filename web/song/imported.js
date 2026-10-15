@@ -2,6 +2,9 @@
   const lyrics = document.getElementById('lyrics');
   const toggle = document.getElementById('toggle-jp');
   const audio = document.getElementById('audio');
+  const player = document.getElementById('player');
+  player.defaultPlaybackRate = 0.55;
+  player.playbackRate = 0.55;
   const lines = [];
   fetch('lyrics.json').then(response => {
     if (!response.ok) throw new Error('无法加载歌词');
@@ -39,9 +42,9 @@
   audio.addEventListener('change', () => {
     if (audio.dataset.url) URL.revokeObjectURL(audio.dataset.url);
     if (audio.files[0]) audio.dataset.url = URL.createObjectURL(audio.files[0]);
-    document.getElementById('player').src = audio.dataset.url || '';
+    player.src = audio.dataset.url || '';
   });
-  document.getElementById('player').addEventListener('timeupdate', event => {
+  player.addEventListener('timeupdate', event => {
     const current = event.target.currentTime;
     let active = -1;
     lines.forEach((line, index) => {
