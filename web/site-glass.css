@@ -378,11 +378,13 @@ button:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible
   box-shadow: 0 14px 32px rgba(22,49,49,.14), inset 0 1px 0 rgba(255,255,255,.32);
   backdrop-filter: blur(18px) saturate(1.15); -webkit-backdrop-filter: blur(18px) saturate(1.15);
 }
-.library-page .song-card:nth-child(1) { --card-start:#263a55; --card-end:#315f80; }
-.library-page .song-card:nth-child(2) { --card-start:#694b57; --card-end:#a0786c; }
-.library-page .song-card:nth-child(3) { --card-start:#513d30; --card-end:#b15f16; }
-.library-page .song-card:nth-child(4) { --card-start:#40474c; --card-end:#777f82; }
-.library-page .song-card:nth-child(5) { --card-start:#352d2b; --card-end:#755342; }
+.library-page .song-card[href*="/hei-fun-nei/"] { --card-start:#263a55 !important; --card-end:#315f80 !important; }
+.library-page .song-card[href*="/cin-cin-kyut-go/"] { --card-start:#694b57 !important; --card-end:#a0786c !important; }
+.library-page .song-card[href*="/gau-zung/"] { --card-start:#513d30 !important; --card-end:#b15f16 !important; }
+.library-page .song-card[href*="/gu-co/"] { --card-start:#40474c !important; --card-end:#777f82 !important; }
+.library-page .song-card[href*="/fu-si-saan-haa/"] { --card-start:#352d2b !important; --card-end:#755342 !important; }
+.library-page .song-card[href*="/zi-siu-zou-jat-gin-lei-pou-dik-si/"] { --card-start:#365469 !important; --card-end:#557c89 !important; }
+.library-page .song-card[href*="/fau-kwaa/"] { --card-start:#4a405d !important; --card-end:#766281 !important; }
 .library-page .song-card:hover,
 .library-page .song-card:focus-visible {
   transform: translateY(-2px); border-color: rgba(255,255,255,.72);
