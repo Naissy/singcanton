@@ -109,6 +109,7 @@
   }
   function makeCharacters(line,index) {
     const chars=document.createElement('div'); chars.className='characters'; const phrases=dictionary.placements[index];
+    chars.style.setProperty('--lyric-cell','48px');
     for(let i=0;i<line.units.length;) {
       const phrase=phrases.find(([start])=>start===i);
       if(phrase){
