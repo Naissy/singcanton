@@ -52,7 +52,7 @@
     stop(); clip.src=edgeRoot+song.id+'/lines/'+String(number).padStart(2,'0')+'.mp3';
     const request=playId;
     clip.onended=clearReading; clip.onerror=clearReading;
-    clip.playbackRate=.35;
+    clip.playbackRate=.55;
     clip.play().then(()=>{if(request===playId){beginReading(line,chars);const advance=()=>{if(request!==playId||!reading)return;if(Number.isFinite(clip.duration)&&clip.duration>0)markReading(Math.min(line.units.length-1,Math.floor(clip.currentTime/clip.duration*line.units.length)));reading.frame=requestAnimationFrame(advance);};reading.frame=requestAnimationFrame(advance);status('正在播放第 '+number+' 句 '+edgeVoice+' '+(edgeVoice==='WanLung'?'男声':'女声')+'。');}}).catch(()=>{if(request===playId){clearReading();status('无法播放第 '+number+' 句微软录音。');}});
   }
   function playEdgeCharacter(unit) {
@@ -61,7 +61,7 @@
   }
   function playEdgeSpoken(number) {
     stop(); clip.src=edgeRoot+song.id+'/spoken/'+String(number).padStart(2,'0')+'.mp3';
-    clip.playbackRate=.35;
+    clip.playbackRate=.55;
     clip.play().then(()=>status('正在播放第 '+number+' 句的粤语口语说法。')).catch(()=>status('无法播放这句粤语口语说法。'));
   }
   function speak(text, line, chars) {
