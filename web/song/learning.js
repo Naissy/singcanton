@@ -59,6 +59,11 @@
     stop(); clip.src=edgeRoot+'chars/'+unit.character.codePointAt(0).toString(16)+'-'+(unit.jyutping||'unknown')+'.mp3';
     clip.play().then(()=>status('')).catch(()=>status('无法播放「'+unit.character+'」的微软录音。'));
   }
+  function playEdgeSpoken(number) {
+    stop(); clip.src=edgeRoot+song.id+'/spoken/'+String(number).padStart(2,'0')+'.mp3';
+    clip.playbackRate=.35;
+    clip.play().then(()=>status('正在播放第 '+number+' 句的粤语口语说法。')).catch(()=>status('无法播放这句粤语口语说法。'));
+  }
   function speak(text, line, chars) {
     stop();
     const request=playId;
@@ -122,10 +127,10 @@
       const row=document.createElement('div');row.className='full-row';const chars=makeCharacters(line,index);chars.classList.add('full-characters');const controls=document.createElement('div');controls.className='full-actions';
       const listen=makeButton('▶','full-listen',()=>source==='local'?speak(line.text,line,chars):playEdgeLine(index+1,line,chars));listen.setAttribute('aria-label','用当前发音版本听第 '+(index+1)+' 句');
       const daily=document.createElement('div');daily.className='daily-panel';daily.hidden=true;daily.id='daily-'+(index+1);
-      const title=document.createElement('div');title.className='panel-title';title.textContent='日常怎么说 · 粤语口语意译（待校订）';
+      const title=document.createElement('div');title.className='panel-title';title.textContent='日常怎么说 · 粤语口语';
       const body=document.createElement('p');body.textContent=line.spoken||'这句的日常说法还没有经过校订。';if(!line.spoken)body.className='daily-unavailable';
-      const note=document.createElement('small');note.textContent=line.note||'需要香港粤语母语者补充，不用未经核实的自动改写充当教学内容。';daily.append(title,body,note);
-      if(line.spoken){const play=makeButton('▶ 朗读日常说法','action',()=>speak(line.spoken));daily.append(play);}
+      daily.append(title,body);if(line.note){const note=document.createElement('small');note.textContent=line.note;daily.append(note);}
+      if(line.spoken){const play=makeButton('▶ 朗读日常说法','action',()=>source==='microsoft'?playEdgeSpoken(index+1):speak(line.spoken));daily.append(play);}
       const dailyButton=makeButton('日常用语','daily-button',()=>{daily.hidden=!daily.hidden;dailyButton.setAttribute('aria-expanded',String(!daily.hidden));});dailyButton.setAttribute('aria-expanded','false');dailyButton.setAttribute('aria-controls',daily.id);
       controls.append(listen);if(line.spoken)controls.append(dailyButton);row.append(chars,controls);item.append(row);if(line.spoken)item.append(daily);full.append(item);
     });
