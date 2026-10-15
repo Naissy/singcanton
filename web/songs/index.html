@@ -13,8 +13,8 @@
   <header class="top"><div class="wrap nav"><a class="brand" href="../index.html" aria-label="唱懂粤语，返回首页"><img class="brand-logo" src="../logo.png" alt="唱懂粤语 SingCanton"></a><nav class="navlinks" aria-label="主导航"><a aria-current="page" href="index.html">歌曲库</a></nav></div></header>
   <main class="wrap">
     <section class="hero"><div><div class="eyebrow">Cantonese song library</div><h1>听歌，学粤语。</h1><p>选一首熟悉的歌，从粤拼、发音和日常表达开始练习。</p></div></section>
-    <section class="section" aria-labelledby="library-title"><div class="section-head"><h2 id="library-title">歌曲库</h2><span class="count">7 首可进入学习</span></div>
-      <div class="filters"><input id="search" type="search" placeholder="搜索歌名或歌手…" aria-label="搜索歌名或歌手"><select id="artist" aria-label="筛选歌手"><option value="">所有歌手</option><option value="邓紫棋">邓紫棋</option><option value="陈慧娴">陈慧娴</option><option value="周柏豪">周柏豪</option><option value="AGA">AGA</option><option value="陈奕迅">陈奕迅</option><option value="Kiri T">Kiri T</option></select><select id="era" aria-label="筛选年代"><option value="">所有年代</option><option value="1980s">1980 年代</option><option value="2000s">2000 年代</option><option value="2010s">2010 年代</option><option value="2020s">2020 年代</option></select><select id="difficulty" aria-label="筛选难度"><option value="">所有难度</option><option value="中级">中级</option><option value="待评估">待评估</option></select><select id="style" aria-label="筛选声线和节奏"><option value="">声线与节奏</option><option value="男声">男声</option><option value="女声">女声</option><option value="慢歌">慢歌</option><option value="粤语流行">粤语流行</option><option value="粤语摇滚">粤语摇滚</option></select></div>
+    <section class="section" aria-labelledby="library-title"><div class="section-head"><h2 id="library-title">歌曲库</h2><span class="count" id="song-count"></span></div>
+      <div class="filters"><input id="search" type="search" placeholder="搜索歌名或歌手…" aria-label="搜索歌名或歌手"><select id="artist" aria-label="筛选歌手"><option value="">所有歌手</option></select><select id="era" aria-label="筛选年代"><option value="">所有年代</option></select><select id="difficulty" aria-label="筛选难度"><option value="">所有难度</option></select><select id="style" aria-label="筛选声线和节奏"><option value="">声线与节奏</option></select></div>
       <!-- Add only listener-facing metadata to cards; run python3 check_song_cards.py after editing. -->
       <div class="song-list">
       <a class="song-card" data-title="至少做一件離譜的事 至少做一件离谱的事" data-artist="Kiri T" data-era="2020s" data-difficulty="待评估" data-style="粤语流行 女声 慢歌" href="../song/zi-siu-zou-jat-gin-lei-pou-dik-si/index.html"><span class="cover"><img src="covers/zi-siu-zou-jat-gin-lei-pou-dik-si.webp" width="480" height="480" decoding="async" loading="lazy" alt="Kiri T《至少做一件離譜的事》单曲封面"></span><div><h3>至少做一件離譜的事</h3><p class="artist">Kiri T · 2024</p><div class="pills"><span class="pill">粤语流行</span></div></div></a>
@@ -40,6 +40,21 @@
       const inputs = Object.fromEntries(ids.map(id => [id, document.getElementById(id)]));
       const cards = [...document.querySelectorAll('.song-card')];
       const empty = document.getElementById('empty');
+      document.getElementById('song-count').textContent = `${cards.length} 首可进入学习`;
+      const facets = {
+        artist: cards.map(card => card.dataset.artist),
+        era: cards.map(card => card.dataset.era),
+        difficulty: cards.map(card => card.dataset.difficulty),
+        style: cards.flatMap(card => card.dataset.style.split(/\s+/))
+      };
+      for (const [id, values] of Object.entries(facets)) {
+        for (const value of new Set(values.filter(Boolean))) {
+          const option = document.createElement('option');
+          option.value = value;
+          option.textContent = id === 'era' ? value.replace(/s$/, ' 年代') : value;
+          inputs[id].append(option);
+        }
+      }
       function filter() {
         const q = inputs.search.value.trim().toLocaleLowerCase();
         let shown = 0;
