@@ -63,22 +63,51 @@
       let clip = null;
       let playId = 0;
       let source = 'local';
+      let reading = null;
+      function clearReading() {
+        if (!reading) return;
+        clearInterval(reading.timer);
+        reading.nodes.forEach(node => node.classList.remove('is-reading'));
+        reading = null;
+      }
+      function markReading(index) {
+        if (!reading || reading.index === index) return;
+        reading.nodes.forEach(node => node.classList.remove('is-reading'));
+        reading.index = index;
+        reading.nodes.filter(node => Number(node.dataset.readingIndex) === index).forEach(node => node.classList.add('is-reading'));
+      }
+      function beginReading(line, chars) {
+        clearReading();
+        reading = {nodes: [...chars.querySelectorAll('[data-reading-index]')], index: -1, timer: null};
+        markReading(0);
+        return characterOffset => {
+          let count = 0;
+          for (let i = 0; i <= characterOffset && i < line.text.length; i++) {
+            if (line.units[count] && line.text[i] === line.units[count].character) count++;
+          }
+          markReading(Math.min(count - 1, line.units.length - 1));
+        };
+      }
       function getClip(url) {
         if (audioCache.has(url)) { const cached = audioCache.get(url); audioCache.delete(url); audioCache.set(url, cached); return cached; }
         const audio = new Audio(url); audio.preload = 'auto'; audioCache.set(url, audio);
         if (audioCache.size > 32) audioCache.delete(audioCache.keys().next().value);
         return audio;
       }
-      function stop() { playId++; if (clip) { clip.pause(); clip.currentTime = 0; clip.playbackRate = 1; clip = null; } if ('speechSynthesis' in window) speechSynthesis.cancel(); }
-      function playFile(url, loading, playing, error, rate = 1) {
+      function stop() { playId++; clearReading(); if (clip) { clip.ontimeupdate = null; clip.onended = null; clip.onerror = null; clip.pause(); clip.currentTime = 0; clip.playbackRate = 1; clip = null; } if ('speechSynthesis' in window) speechSynthesis.cancel(); }
+      function playFile(url, loading, playing, error, rate = 1, line = null, chars = null) {
         stop(); const request = playId; clip = getClip(url); clip.currentTime = 0; clip.playbackRate = rate; status(loading);
-        clip.play().then(() => { if (request === playId) status(playing); }).catch(() => { if (request === playId) status(error); });
+        if (line && chars) {
+          clip.ontimeupdate = () => { if (reading && Number.isFinite(clip.duration) && clip.duration > 0) markReading(Math.min(line.units.length - 1, Math.floor(clip.currentTime / clip.duration * line.units.length))); };
+          clip.onended = clearReading; clip.onerror = clearReading;
+        }
+        clip.play().then(() => { if (request === playId) { if (line && chars) beginReading(line, chars); status(playing); } }).catch(() => { if (request === playId) { clearReading(); status(error); } });
       }
       function playSyllable(unit) {
         playFile('../../jyutping-audio/public/audio/' + unit.jyutping + '.mp3', '正在加载 ' + unit.character + ' · ' + unit.jyutping + '…', '正在读：' + unit.character + ' · ' + unit.jyutping + '（本地音节录音）', '无法播放 ' + unit.jyutping + ' 的本地录音；请检查 jyutping-audio 文件夹。');
       }
-      function playEdgeLine(number, slow = false) {
-        playFile('../../tts-samples/edge/lines/' + String(number).padStart(2, '0') + '.mp3', '正在加载第 ' + number + ' 句…', '正在播放第 ' + number + ' 句 Edge TTS（HiuGaai 女声）。', '无法播放第 ' + number + ' 句 Edge TTS 录音。', slow ? 0.8 : 1);
+      function playEdgeLine(number, slow = false, line = null, chars = null) {
+        playFile('../../tts-samples/edge/lines/' + String(number).padStart(2, '0') + '.mp3', '正在加载第 ' + number + ' 句…', '正在播放第 ' + number + ' 句 Edge TTS（HiuGaai 女声）。', '无法播放第 ' + number + ' 句 Edge TTS 录音。', slow ? 0.8 : 1, line, chars);
       }
       function playEdgeSpoken(number) {
         playFile('../../tts-samples/edge/spoken/' + String(number).padStart(2, '0') + '.mp3', '正在加载第 ' + number + ' 句日常说法…', '正在播放第 ' + number + ' 句日常说法（HiuGaai 女声）。', '无法播放第 ' + number + ' 句日常说法录音。');
@@ -87,8 +116,8 @@
         playFile('../../tts-samples/edge/chars/' + unit.character.codePointAt(0).toString(16) + '-' + unit.jyutping + '.mp3', '正在加载“' + unit.character + '”…', '正在播放“' + unit.character + '”的 Edge TTS 单字合成音；请与 ' + unit.jyutping + ' 录音比较。', '无法播放“' + unit.character + '”的 Edge TTS 单字录音。');
       }
       function playPronunciation(unit) { source === 'local' ? playSyllable(unit) : playEdgeCharacter(unit); }
-      function playSentence(line, number, slow) { source === 'local' ? speak(line.text, slow) : playEdgeLine(number, slow); }
-      function speak(text, slow) {
+      function playSentence(line, number, slow, chars) { source === 'local' ? speak(line.text, slow, line, chars) : playEdgeLine(number, slow, line, chars); }
+      function speak(text, slow, line = null, chars = null) {
         stop();
         if (!('speechSynthesis' in window)) { status('这个浏览器没有整句语音功能。'); return; }
         const request = playId; let started = false;
@@ -99,7 +128,13 @@
           started = true;
           const utterance = new SpeechSynthesisUtterance(text);
           utterance.voice = voice; utterance.lang = voice.lang; utterance.rate = slow ? 0.7 : 0.95;
-          utterance.onerror = () => { if (request === playId) status('整句粤语语音播放失败。'); };
+          if (line && chars) {
+            let onPosition = null; let hasBoundary = false;
+            utterance.onstart = () => { if (request !== playId) return; onPosition = beginReading(line, chars); const started = performance.now(); reading.timer = setInterval(() => { if (request === playId && !hasBoundary) markReading(Math.min(line.units.length - 1, Math.floor((performance.now() - started) / (slow ? 550 : 430)))); }, 120); };
+            utterance.onboundary = event => { if (request === playId && onPosition) { hasBoundary = true; onPosition(event.charIndex); } };
+            utterance.onend = () => { if (request === playId) clearReading(); };
+          }
+          utterance.onerror = () => { if (request === playId) { clearReading(); status('整句粤语语音播放失败。'); } };
           speechSynthesis.speak(utterance);
           status((slow ? '慢速' : '正常速度') + '整句朗读：' + text);
           return true;
@@ -145,12 +180,14 @@
             const [start, length, term] = phrase;
             const group = document.createElement('div'); group.className = 'word-group';
             const readings = document.createElement('div'); readings.className = 'word-jps';
-            line.units.slice(start, start + length).forEach(unit => {
+            line.units.slice(start, start + length).forEach((unit, offset) => {
               const jp = makeButton(unit.jyutping, 'jp', () => playPronunciation(unit));
+              jp.dataset.readingIndex = start + offset;
               jp.setAttribute('aria-label', '听 ' + unit.character + ' 的 ' + unit.jyutping + '，使用当前发音版本');
               readings.append(jp);
             });
-            const word = makeButton(term, 'word-han', () => showDictionary(line, lineIndex, start));
+            const word = makeButton('', 'word-han', () => showDictionary(line, lineIndex, start));
+            line.units.slice(start, start + length).forEach((unit, offset) => { const span = document.createElement('span'); span.textContent = unit.character; span.dataset.readingIndex = start + offset; word.append(span); });
             word.setAttribute('aria-label', '查看词语 ' + term + ' 的词卡');
             group.append(readings, word); chars.append(group);
             unitIndex += length;
@@ -159,8 +196,10 @@
           const unit = line.units[unitIndex];
           const cell = document.createElement('div'); cell.className = 'char';
           const jp = makeButton(unit.jyutping, 'jp', () => playPronunciation(unit));
+          jp.dataset.readingIndex = unitIndex;
           jp.setAttribute('aria-label', '听 ' + unit.character + ' 的 ' + unit.jyutping + '，使用当前发音版本');
           const han = makeButton(unit.character, 'han', () => showDictionary(line, lineIndex, unitIndex));
+          han.dataset.readingIndex = unitIndex;
           han.setAttribute('aria-label', '查看 ' + unit.character + ' 的字词卡片');
           cell.append(jp, han); chars.append(cell);
           unitIndex++;
@@ -175,7 +214,7 @@
           const fullRow = document.createElement('div'); fullRow.className = 'full-row';
           const fullChars = makeCharacters(line, index); fullChars.classList.add('full-characters');
           const controls = document.createElement('div'); controls.className = 'full-actions';
-          const fullListen = makeButton('▶', 'full-listen', () => playSentence(line, index + 1, false));
+          const fullListen = makeButton('▶', 'full-listen', () => playSentence(line, index + 1, false, fullChars));
           fullListen.setAttribute('aria-label', '用当前发音版本听第 ' + (index + 1) + ' 句');
           const spoken = document.createElement('div'); spoken.className = 'daily-panel'; spoken.hidden = true;
           spoken.id = 'daily-' + (index + 1);
