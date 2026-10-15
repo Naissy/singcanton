@@ -455,3 +455,26 @@ button:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible
 .learning-page[data-album="gau-zung"] { --album-light-a:#ffebd3; --album-light-b:#f5e1d1; }
 .learning-page[data-album="gu-co"] { --album-light-a:#e6e8eb; --album-light-b:#f1f2f4; }
 .learning-page[data-album="fu-si-saan-haa"] { --album-light-a:#eee1d9; --album-light-b:#e7e0dc; }
+
+/* Use the same column width for standalone characters and dictionary words. */
+.learning-page .full-characters { --lyric-cell:36px; column-gap:1px; }
+.learning-page .full-lyrics .char { width:var(--lyric-cell); min-width:var(--lyric-cell); padding-inline:0; }
+.learning-page .full-lyrics .word-group {
+  width:max-content;
+  min-width:0;
+  padding-inline:0;
+}
+.learning-page .full-lyrics .word-jps,
+.learning-page .full-lyrics .word-han {
+  display:grid;
+  grid-template-columns:repeat(var(--word-length), var(--lyric-cell));
+  column-gap:1px;
+  width:max-content;
+}
+.learning-page .full-lyrics .word-jps .jp,
+.learning-page .full-lyrics .word-han span { width:var(--lyric-cell); min-width:0; text-align:center; }
+.learning-page .full-lyrics .word-jps .jp { overflow:hidden; text-overflow:ellipsis; white-space:nowrap; }
+.learning-page .full-lyrics .word-han { padding-inline:0; border-color:transparent; }
+@media (max-width:660px) {
+  .learning-page .full-characters { --lyric-cell:39px; }
+}
