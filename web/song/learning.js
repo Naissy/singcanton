@@ -16,23 +16,34 @@
     clearInterval(reading.timer);
     clearTimeout(reading.stepTimer);
     cancelAnimationFrame(reading.frame);
-    reading.nodes.forEach(node => node.classList.remove('is-reading'));
+    reading.activeNodes.forEach(node => node.classList.remove('is-reading'));
     reading = null;
   }
   function markReading(index) {
     if (!reading || index === reading.index) return;
-    reading.nodes.forEach(node => node.classList.remove('is-reading'));
+    reading.activeNodes.forEach(node => node.classList.remove('is-reading'));
     reading.index = index;
-    reading.nodes.filter(node => Number(node.dataset.readingIndex) === index).forEach(node => node.classList.add('is-reading'));
+    reading.activeNodes = reading.nodes.filter(node => Number(node.dataset.readingIndex) === index);
+    reading.activeNodes.forEach(node => node.classList.add('is-reading'));
   }
   function followReading(index) {
-    if (!reading || index <= reading.index) return;
-    markReading(index);
+    if (!reading || index <= reading.target) return;
+    const current = reading;
+    current.target = index;
+    if (current.stepTimer !== null) return;
+    const advance = () => {
+      if (reading !== current) return;
+      current.stepTimer = null;
+      if (current.index >= current.target) return;
+      markReading(current.index + 1);
+      current.stepTimer = setTimeout(advance, 180);
+    };
+    advance();
   }
-  function beginReading(line, chars) {
+  function beginReading(line, chars, highlightFirst = true) {
     clearReading();
-    reading = {nodes: [...chars.querySelectorAll('[data-reading-index]')], index: -1, timer: null, stepTimer: null, frame: null, target: 0};
-    markReading(0);
+    reading = {nodes: [...chars.querySelectorAll('[data-reading-index]')], activeNodes: [], index: -1, timer: null, stepTimer: null, frame: null, target: 0};
+    if (highlightFirst) markReading(0);
     return characterOffset => {
       let count = 0;
       for (let i = 0; i <= characterOffset && i < line.text.length; i++) {
@@ -41,19 +52,45 @@
       followReading(Math.min(count - 1, line.units.length - 1));
     };
   }
-  function stop() { playId++; clearReading(); clip.ontimeupdate=null; clip.onended=null; clip.onerror=null; clip.pause(); clip.currentTime=0; clip.playbackRate=1; if ('speechSynthesis' in window) speechSynthesis.cancel(); }
+  function stop() { playId++; clearReading(); clip.ontimeupdate=null; clip.onplaying=null; clip.onended=null; clip.onerror=null; clip.pause(); clip.currentTime=0; clip.playbackRate=1; if ('speechSynthesis' in window) speechSynthesis.cancel(); }
   function playSyllable(unit, reading) {
     stop();
     if (!reading) { status('这处粤拼缺少声调，待校订。'); return; }
     clip.src='../../jyutping-audio/public/audio/'+reading+'.mp3';
     clip.play().then(()=>status('正在播放本地音节：'+unit.character+' · '+reading)).catch(()=>status('本地音节 '+reading+' 暂无录音。'));
   }
+  function playLocalSyllableLine(number, line, chars) {
+    stop();
+    const request = playId;
+    const syllableOnsets = window.syllableOnsets || {};
+    beginReading(line, chars, false);
+    const playUnit = index => {
+      if (request !== playId) return;
+      if (index === line.units.length) { clearReading(); status('逐字试听播放完毕。'); return; }
+      const unit = line.units[index];
+      if (!unit.jyutping) { playUnit(index + 1); return; }
+      clip.src = '../../jyutping-audio/public/audio/' + unit.jyutping + '.mp3';
+      clip.onplaying = () => {
+        const highlightAtOnset = () => {
+          if (request !== playId || !reading) return;
+          if (clip.currentTime >= (syllableOnsets[unit.jyutping] || 0)) markReading(index);
+          else reading.frame = requestAnimationFrame(highlightAtOnset);
+        };
+        highlightAtOnset();
+      };
+      clip.onended = () => playUnit(index + 1);
+      clip.onerror = () => { if (request === playId) { clearReading(); status('无法播放本地音节：' + unit.character + ' · ' + unit.jyutping); } };
+      clip.play().catch(() => { if (request === playId) { clearReading(); status('无法播放本地音节：' + unit.character + ' · ' + unit.jyutping); } });
+    };
+    playUnit(0);
+    status('正在逐字播放第 ' + number + ' 句。');
+  }
   function playEdgeLine(number, line, chars) {
     stop(); clip.src=edgeRoot+song.id+'/lines/'+String(number).padStart(2,'0')+'.mp3';
     const request=playId;
     clip.onended=clearReading; clip.onerror=clearReading;
     clip.playbackRate=.55;
-    clip.play().then(()=>{if(request===playId){beginReading(line,chars);const advance=()=>{if(request!==playId||!reading)return;if(Number.isFinite(clip.duration)&&clip.duration>0)markReading(Math.min(line.units.length-1,Math.floor(clip.currentTime/clip.duration*line.units.length)));reading.frame=requestAnimationFrame(advance);};reading.frame=requestAnimationFrame(advance);status('正在播放第 '+number+' 句 '+edgeVoice+' '+(edgeVoice==='WanLung'?'男声':'女声')+'。');}}).catch(()=>{if(request===playId){clearReading();status('无法播放第 '+number+' 句微软录音。');}});
+    clip.play().then(()=>{if(request===playId){beginReading(line,chars);const advance=()=>{if(request!==playId||!reading)return;if(Number.isFinite(clip.duration)&&clip.duration>0)followReading(Math.min(line.units.length-1,Math.floor(clip.currentTime/clip.duration*line.units.length)));reading.frame=requestAnimationFrame(advance);};reading.frame=requestAnimationFrame(advance);status('正在播放第 '+number+' 句 '+edgeVoice+' '+(edgeVoice==='WanLung'?'男声':'女声')+'。');}}).catch(()=>{if(request===playId){clearReading();status('无法播放第 '+number+' 句微软录音。');}});
   }
   function playEdgeCharacter(unit) {
     stop(); clip.src=edgeRoot+'chars/'+unit.character.codePointAt(0).toString(16)+'-'+(unit.jyutping||'unknown')+'.mp3';
@@ -72,9 +109,9 @@
     if (!voice) { status('设备未安装粤语语音；仍可使用逐字点读。'); return; }
     const utterance=new SpeechSynthesisUtterance(text); utterance.voice=voice; utterance.lang=voice.lang; utterance.rate=.35;
     if(line&&chars){
-      let onPosition=null; let hasBoundary=false;
-      utterance.onstart=()=>{if(request!==playId)return;onPosition=beginReading(line,chars);const started=performance.now();reading.timer=setInterval(()=>{if(request===playId&&!hasBoundary) followReading(Math.min(line.units.length-1,Math.floor((performance.now()-started)/1100)));},120);};
-      utterance.onboundary=e=>{if(request===playId&&onPosition){hasBoundary=true;onPosition(e.charIndex);}};
+      let onPosition=null;
+      utterance.onstart=()=>{if(request!==playId)return;onPosition=beginReading(line,chars);const started=performance.now();reading.timer=setInterval(()=>{if(request===playId) followReading(Math.min(line.units.length-1,Math.floor((performance.now()-started)/1100)));},120);};
+      utterance.onboundary=e=>{if(request===playId&&onPosition)onPosition(e.charIndex);};
       utterance.onend=()=>{if(request===playId)clearReading();};
     }
     utterance.onerror=()=>{if(request===playId){clearReading();status('整句粤语语音播放失败。');}}; speechSynthesis.speak(utterance); status('系统朗读：'+text);
@@ -125,7 +162,7 @@
     const full=$('full-lines');song.lines.forEach((line,index)=>{
       const item=document.createElement('div');item.className='full-item';if(line.stanza)item.classList.add('stanza-break');
       const row=document.createElement('div');row.className='full-row';const chars=makeCharacters(line,index);chars.classList.add('full-characters');const controls=document.createElement('div');controls.className='full-actions';
-      const listen=makeButton('▶','full-listen',()=>source==='local'?speak(line.text,line,chars):playEdgeLine(index+1,line,chars));listen.setAttribute('aria-label','用当前发音版本听第 '+(index+1)+' 句');
+      const listen=makeButton('▶','full-listen',()=>source==='local'?playLocalSyllableLine(index+1,line,chars):playEdgeLine(index+1,line,chars));listen.setAttribute('aria-label','用当前发音版本听第 '+(index+1)+' 句');
       const daily=document.createElement('div');daily.className='daily-panel';daily.hidden=true;daily.id='daily-'+(index+1);
       const title=document.createElement('div');title.className='panel-title';title.textContent='日常怎么说 · 粤语口语';
       const body=document.createElement('p');body.textContent=line.spoken||'这句的日常说法还没有经过校订。';if(!line.spoken)body.className='daily-unavailable';
@@ -135,7 +172,7 @@
       controls.append(listen);if(line.spoken)controls.append(dailyButton);row.append(chars,controls);item.append(row);if(line.spoken)item.append(daily);full.append(item);
     });
   }
-  function setSource(next){if(next==='microsoft'&&!song.audioReady)return;stop();source=next;const local=source==='local';$('source-local').setAttribute('aria-selected',String(local));$('source-microsoft').setAttribute('aria-selected',String(!local));$('audio-content').setAttribute('aria-labelledby',local?'source-local':'source-microsoft');$('source-note').textContent=local?'本地版：单字播放已标注的粤拼音节 MP3；整句使用当前设备的粤语语音。':'微软版：单字与整句使用预生成的 '+edgeVoice+(edgeVoice==='WanLung'?' 男声':' 女声')+'；单字合成未指定粤拼，可能读错多音字。';status('已切换到'+(local?'本地版':'微软版')+'。');}
+  function setSource(next){if(next==='microsoft'&&!song.audioReady)return;stop();source=next;const local=source==='local';$('source-local').setAttribute('aria-selected',String(local));$('source-microsoft').setAttribute('aria-selected',String(!local));$('audio-content').setAttribute('aria-labelledby',local?'source-local':'source-microsoft');$('source-note').textContent=local?'本地版：整句逐字播放已标注的粤拼音节录音，发声时点亮对应汉字。':'微软版：单字与整句使用预生成的 '+edgeVoice+(edgeVoice==='WanLung'?' 男声':' 女声')+'；单字合成未指定粤拼，可能读错多音字。';status('已切换到'+(local?'本地版':'微软版')+'。');}
   const microsoft=$('source-microsoft');if(song.audioReady){microsoft.disabled=false;microsoft.textContent='微软版';}
   $('source-local').addEventListener('click',()=>setSource('local'));microsoft.addEventListener('click',()=>setSource('microsoft'));
   $('toggle-jp').addEventListener('click',()=>{const on=$('toggle-jp').getAttribute('aria-pressed')!=='true';$('toggle-jp').setAttribute('aria-pressed',String(on));$('toggle-jp').textContent='粤拼 '+(on?'ON':'OFF');document.body.classList.toggle('hide-jp',!on);});
