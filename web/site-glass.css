@@ -486,6 +486,8 @@ button:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible
 .learning-page[data-album="jung-ji-sau-soeng-dik-neoi-jan"] { --album-light-a:#e5edf1; --album-light-b:#edf3f1; }
 .learning-page[data-album="zeoi-oi"] { --album-light-a:#e6eff0; --album-light-b:#f5e9e9; }
 .learning-page[data-album="siu-neoi-dik-kei-tou"] { --album-light-a:#e8f0e8; --album-light-b:#f5e9e6; }
+.learning-page[data-album="jyut-loeng-doi-biu-ngo"] { --album-light-a:#e3edf3; --album-light-b:#eef3e9; }
+.learning-page[data-album="man-zi"] { --album-light-a:#e6eee7; --album-light-b:#f0f3e8; }
 .learning-page[data-album="lou-paai-joek-wui-zi-bit-jiu"] .hero h1 { font-size:clamp(26px,2.7vw,35px); }
 /* Use the same column width for standalone characters and dictionary words. */
 .learning-page .full-characters { --lyric-cell:48px; column-gap:1px; }
