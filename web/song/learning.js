@@ -60,6 +60,7 @@
     clip.play().then(()=>status('正在播放本地音节：'+unit.character+' · '+reading)).catch(()=>status('本地音节 '+reading+' 暂无录音。'));
   }
   function playLocalSyllableLine(number, line, chars) {
+    if (!line.units.some(unit => unit.jyutping)) { playEdgeLine(number, line, chars, true); return; }
     stop();
     const request = playId;
     const syllableOnsets = window.syllableOnsets || {};
@@ -86,12 +87,12 @@
     playUnit(0);
     status('正在逐字播放第 ' + number + ' 句。');
   }
-  function playEdgeLine(number, line, chars) {
+  function playEdgeLine(number, line, chars, englishFallback = false) {
     stop(); clip.src=edgeRoot+song.id+'/lines/'+String(number).padStart(2,'0')+'.mp3';
     const request=playId;
     clip.onended=clearReading; clip.onerror=clearReading;
-    clip.playbackRate=.55;
-    clip.play().then(()=>{if(request===playId){beginReading(line,chars);const advance=()=>{if(request!==playId||!reading)return;if(Number.isFinite(clip.duration)&&clip.duration>0)followReading(Math.min(line.units.length-1,Math.floor(clip.currentTime/clip.duration*line.units.length)));reading.frame=requestAnimationFrame(advance);};reading.frame=requestAnimationFrame(advance);status('正在播放第 '+number+' 句 '+edgeVoice+' '+(edgeVoice==='WanLung'?'男声':'女声')+'。');}}).catch(()=>{if(request===playId){clearReading();status('无法播放第 '+number+' 句微软录音。');}});
+    clip.playbackRate=englishFallback||!line.units.some(unit=>unit.jyutping)?1:.55;
+    clip.play().then(()=>{if(request===playId){beginReading(line,chars);const advance=()=>{if(request!==playId||!reading)return;if(Number.isFinite(clip.duration)&&clip.duration>0)followReading(Math.min(line.units.length-1,Math.floor(clip.currentTime/clip.duration*line.units.length)));reading.frame=requestAnimationFrame(advance);};reading.frame=requestAnimationFrame(advance);status(englishFallback?'正在播放第 '+number+' 句英文录音。':'正在播放第 '+number+' 句 '+edgeVoice+' '+(edgeVoice==='WanLung'?'男声':'女声')+'。');}}).catch(()=>{if(request===playId){clearReading();status('无法播放第 '+number+' 句微软录音。');}});
   }
   function playEdgeCharacter(unit) {
     stop(); clip.src=edgeRoot+'chars/'+unit.character.codePointAt(0).toString(16)+'-'+(unit.jyutping||'unknown')+'.mp3';
@@ -148,6 +149,7 @@
   function makeCharacters(line,index) {
     const chars=document.createElement('div'); chars.className='characters'; const phrases=dictionary.placements[index];
     chars.style.setProperty('--lyric-cell','48px');
+    if (!line.units.some(unit => unit.jyutping)) { const plain=document.createElement('span');plain.className='latin-line';plain.textContent=line.text;chars.append(plain);return chars; }
     for(let i=0;i<line.units.length;) {
       const phrase=phrases.find(([start])=>start===i);
       if(phrase){
