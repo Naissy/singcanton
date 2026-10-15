@@ -84,17 +84,22 @@
     const unit=line.units[unitIndex];
     const phrase=dictionary.placements[lineIndex].find(([start,length])=>unitIndex>=start&&unitIndex<start+length);
     const term=phrase?phrase[2]:unit.character;
-    const reading=phrase?phrase[3]:(unit.candidates[0]||'待校订');
+    const reading=phrase?phrase[3]:(unit.candidates.length?unit.candidates.join(' / '):'待校订');
     const lookup=phrase?phrase[3]:unit.jyutping;
     const entry=dictionary.entries[term+'|'+lookup];
     $('dialog-char').textContent=entry&&entry.traditional!==term?entry.traditional+'（'+term+'）':term;
     $('dialog-heading').textContent=reading;
-    $('dialog-tone').textContent=phrase?'歌词中的词语 · 点粤拼听单字':tones[reading.slice(-1)]?'声调 '+reading.slice(-1)+' · '+tones[reading.slice(-1)]:'声调待校订';
+    $('dialog-tone').textContent=phrase?'歌词中的词语 · 点粤拼听单字':unit.candidates.length>1?'歌词正文采用第一个读音；其他读音可在此比较':tones[reading.slice(-1)]?'声调 '+reading.slice(-1)+' · '+tones[reading.slice(-1)]:'声调待校订';
     const definitions=$('dialog-definitions'); definitions.replaceChildren();
     const label=document.createElement('div'); label.className='dict-label'; label.textContent='Jyut Dictionary · 英文释义'; definitions.append(label);
     if(entry) entry.definitions.forEach(item=>{const row=document.createElement('p'); row.className='dict-definition'; row.textContent=item.text; const tag=document.createElement('span'); tag.className='dict-source'; tag.textContent='CC-CANTO'; row.append(tag); definitions.append(row);});
     else {const row=document.createElement('p');row.className='dict-note';row.textContent='此读音暂未在现有词典资料中找到对应释义。';definitions.append(row);}
     const note=document.createElement('p');note.className='dict-note';note.textContent='词典义项未按歌词语境人工校订。';definitions.append(note);
+    if (!phrase && unit.candidates.length > 1) {
+      const choices=document.createElement('div');choices.className='reading-choices';
+      unit.candidates.forEach(candidate=>choices.append(makeButton('▶ 本地 '+candidate,'action',()=>playSyllable(unit,candidate))));
+      definitions.append(choices);
+    }
     $('dialog-context').textContent='所在歌词：'+line.text;
     $('word-dialog').showModal();
   }
