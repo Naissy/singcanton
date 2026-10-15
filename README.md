@@ -1,9 +1,17 @@
-# Cantonese Song Learning
+# 粤唱粤识 SingCanton
 
-Static website for [singcanton.com](https://singcanton.com/).
+**用音乐，遇见更地道的粤语。** SingCanton 是以粤语歌曲为学习入口的香港粤语学习项目，帮助学习者把喜欢的歌词变成可读、可听、可理解的语言材料。
 
-The deployable site is in `web/`. Vercel uses `web/` as its Root Directory and deploys changes pushed to `main`.
+## 当前原型
 
-The other folders in this local workspace are research tools and prototypes. They are not part of this website repository.
+[singcanton.com](https://singcanton.com/) 提供歌曲库、逐字粤拼、单字点读、整句朗读、字词卡片，以及歌词与香港日常说法的对照。网站目前是静态原型；读音、释义和口语表达仍需持续由香港粤语母语者校订。
 
-To update the site, edit files under `web/`, commit, and push to `main`. The site has no build step or package installation.
+## 产品方向
+
+项目希望逐步形成“选歌 → 看准确粤拼 → 点读字词 → 听懂整句 → 学会日常表达 → 复习”的学习闭环。歌词导入、自动标音与人工校对、生词本，以及未来的 iOS App 和微信小程序，都属于规划，不代表当前网站已经提供这些功能。详细背景、功能范围和版权原则见 [项目简报](PROJECT_BRIEF.md)。
+
+歌词、专辑封面、原唱音频、词典数据和发音素材分别涉及不同权利；代码公开或资料可访问，不等于这些内容可自由再分发。正式扩充曲库前需逐项核查来源和使用条件。
+
+## 网站代码
+
+可部署网站位于 `web/`。Vercel 使用 `web/` 作为 Root Directory，`main` 分支更新后自动部署。当前网站没有构建步骤，也无需安装依赖。工作区里的其他研究工具和原型不属于此网站仓库。
