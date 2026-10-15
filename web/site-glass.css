@@ -361,7 +361,7 @@ button:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible
   min-height: 136px; padding: 16px; border: 1px solid rgba(255,255,255,.3); border-radius: 20px;
   color: #fff; cursor: pointer; overflow: hidden; position: relative; isolation: isolate;
   background: linear-gradient(135deg,rgba(255,255,255,.21),rgba(255,255,255,.02) 50%),
-    linear-gradient(120deg,var(--card-start),var(--card-end));
+    linear-gradient(120deg,var(--card-start,#263a55),var(--card-end,#315f80));
   box-shadow: 0 14px 32px rgba(22,49,49,.14), inset 0 1px 0 rgba(255,255,255,.32);
   backdrop-filter: blur(18px) saturate(1.15); -webkit-backdrop-filter: blur(18px) saturate(1.15);
 }
@@ -425,7 +425,7 @@ button:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible
 .library-page .song-card,.library-page .song-card:first-child {
   color: #fff;
   background: linear-gradient(135deg,rgba(255,255,255,.21),rgba(255,255,255,.02) 50%),
-    linear-gradient(120deg,var(--card-start),var(--card-end));
+    linear-gradient(120deg,var(--card-start,#263a55),var(--card-end,#315f80));
 }
 .library-page .song-card h3,.library-page .song-card:first-child h3 { color: #fff; }
 .library-page .song-card .pill { background: rgba(255,255,255,.19); color: #fff; }
