@@ -3,7 +3,21 @@
   const song = JSON.parse(document.getElementById('song-data').textContent);
   const dictionary = JSON.parse(document.getElementById('dictionary-data').textContent);
   const $ = id => document.getElementById(id);
-  const clip = new Audio();
+  let clip = new Audio();
+  const audioCache = new Map();
+  function getClip(url) {
+    if (audioCache.has(url)) {
+      const audio = audioCache.get(url);
+      audioCache.delete(url);
+      audioCache.set(url, audio);
+      return audio;
+    }
+    const audio = new Audio(url);
+    audio.preload = 'auto';
+    audioCache.set(url, audio);
+    if (audioCache.size > 64) audioCache.delete(audioCache.keys().next().value);
+    return audio;
+  }
   const tones = {'1':'高平','2':'高升','3':'中平','4':'低降','5':'低升','6':'低平'};
   const edgeVoice = song.ttsVoice === 'WanLung' ? 'WanLung' : 'HiuGaai';
   const edgeRoot = edgeVoice === 'WanLung' ? '../../tts-samples/edge/wan-lung/' : '../../tts-samples/edge/';
@@ -56,7 +70,8 @@
   function playSyllable(unit, reading) {
     stop();
     if (!reading) { status('这处粤拼缺少声调，待校订。'); return; }
-    clip.src='../../jyutping-audio/public/audio/'+reading+'.mp3';
+    clip=getClip('../../jyutping-audio/public/audio/'+reading+'.mp3');
+    clip.currentTime=0;
     clip.play().then(()=>status('正在播放本地音节：'+unit.character+' · '+reading)).catch(()=>status('本地音节 '+reading+' 暂无录音。'));
   }
   function playLocalSyllableLine(number, line, chars) {
@@ -70,7 +85,8 @@
       if (index === line.units.length) { clearReading(); status('逐字试听播放完毕。'); return; }
       const unit = line.units[index];
       if (!unit.jyutping) { playUnit(index + 1); return; }
-      clip.src = '../../jyutping-audio/public/audio/' + unit.jyutping + '.mp3';
+      clip = getClip('../../jyutping-audio/public/audio/' + unit.jyutping + '.mp3');
+      clip.currentTime = 0;
       clip.playbackRate = 1.08;
       clip.onplaying = () => {
         const highlightAtOnset = () => {
@@ -88,18 +104,18 @@
     status('正在逐字播放第 ' + number + ' 句。');
   }
   function playEdgeLine(number, line, chars, englishFallback = false) {
-    stop(); clip.src=edgeRoot+song.id+'/lines/'+String(number).padStart(2,'0')+'.mp3';
+    stop(); clip=getClip(edgeRoot+song.id+'/lines/'+String(number).padStart(2,'0')+'.mp3'); clip.currentTime=0;
     const request=playId;
     clip.onended=clearReading; clip.onerror=clearReading;
     clip.playbackRate=englishFallback||!line.units.some(unit=>unit.jyutping)?1:.55;
     clip.play().then(()=>{if(request===playId){beginReading(line,chars);const advance=()=>{if(request!==playId||!reading)return;if(Number.isFinite(clip.duration)&&clip.duration>0)followReading(Math.min(line.units.length-1,Math.floor(clip.currentTime/clip.duration*line.units.length)));reading.frame=requestAnimationFrame(advance);};reading.frame=requestAnimationFrame(advance);status(englishFallback?'正在播放第 '+number+' 句英文录音。':'正在播放第 '+number+' 句 '+edgeVoice+' '+(edgeVoice==='WanLung'?'男声':'女声')+'。');}}).catch(()=>{if(request===playId){clearReading();status('无法播放第 '+number+' 句微软录音。');}});
   }
   function playEdgeCharacter(unit) {
-    stop(); clip.src=edgeRoot+'chars/'+unit.character.codePointAt(0).toString(16)+'-'+(unit.jyutping||'unknown')+'.mp3';
+    stop(); clip=getClip(edgeRoot+'chars/'+unit.character.codePointAt(0).toString(16)+'-'+(unit.jyutping||'unknown')+'.mp3'); clip.currentTime=0;
     clip.play().then(()=>status('')).catch(()=>status('无法播放「'+unit.character+'」的微软录音。'));
   }
   function playEdgeSpoken(number) {
-    stop(); clip.src=edgeRoot+song.id+'/spoken/'+String(number).padStart(2,'0')+'.mp3';
+    stop(); clip=getClip(edgeRoot+song.id+'/spoken/'+String(number).padStart(2,'0')+'.mp3'); clip.currentTime=0;
     clip.playbackRate=.55;
     clip.play().then(()=>status('正在播放第 '+number+' 句的粤语口语说法。')).catch(()=>status('无法播放这句粤语口语说法。'));
   }
@@ -183,4 +199,18 @@
   themeButtons.forEach(b=>b.addEventListener('click',()=>setTheme(b.dataset.themeOption)));setTheme('forest');
   $('dialog-close').addEventListener('click',()=>$('word-dialog').close());$('word-dialog').addEventListener('click',e=>{if(e.target===$('word-dialog'))$('word-dialog').close();});
   render();setSource('local');
+  // Warm only the first few local sounds after the page has loaded. Mobile connections
+  // should not compete with the page or download the unused Microsoft version.
+  if (!navigator.connection?.saveData) {
+    window.addEventListener('load', () => {
+      const warm = () => {
+        const readings = [...new Set(song.lines[0].units.map(unit => unit.jyutping).filter(Boolean))].slice(0, 6);
+        readings.forEach(reading => {
+          getClip('../../jyutping-audio/public/audio/' + reading + '.mp3').load();
+        });
+      };
+      if ('requestIdleCallback' in window) requestIdleCallback(warm);
+      else setTimeout(warm, 200);
+    }, {once: true});
+  }
 })();

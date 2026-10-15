@@ -306,12 +306,14 @@
       $('word-dialog').addEventListener('click', e => { if (e.target === $('word-dialog')) $('word-dialog').close(); });
       render();
       setSource('local');
-      song.lines[0].units.slice(0, 6).forEach(unit => {
-        getClip('../../jyutping-audio/public/audio/' + unit.jyutping + '.mp3').load();
-        getClip('../../tts-samples/edge/chars/' + unit.character.codePointAt(0).toString(16) + '-' + unit.jyutping + '.mp3').load();
-      });
-      getClip('../../tts-samples/edge/lines/01.mp3').load();
-      getClip('../../tts-samples/edge/spoken/01.mp3').load();
+      if (!navigator.connection?.saveData) {
+        window.addEventListener('load', () => {
+          const warm = () => [...new Set(song.lines[0].units.map(unit => unit.jyutping).filter(Boolean))]
+            .slice(0, 6).forEach(reading => getClip('../../jyutping-audio/public/audio/' + reading + '.mp3').load());
+          if ('requestIdleCallback' in window) requestIdleCallback(warm);
+          else setTimeout(warm, 200);
+        }, {once: true});
+      }
       if ('speechSynthesis' in window) speechSynthesis.getVoices();
     })();
   </script>
