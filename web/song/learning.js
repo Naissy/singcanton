@@ -164,7 +164,6 @@
   }
   function makeCharacters(line,index) {
     const chars=document.createElement('div'); chars.className='characters'; const phrases=dictionary.placements[index];
-    chars.style.setProperty('--lyric-cell','48px');
     if (!line.units.some(unit => unit.jyutping)) { const plain=document.createElement('span');plain.className='latin-line';plain.textContent=line.text;chars.append(plain);return chars; }
     for(let i=0;i<line.units.length;) {
       const phrase=phrases.find(([start])=>start===i);

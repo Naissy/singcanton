@@ -478,7 +478,7 @@ button:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible
 .learning-page[data-album="cong-hoi-jat-sing-siu"] { --album-light-a:#f3e5d5; --album-light-b:#f8f0df; }
 .learning-page[data-album="lou-paai-joek-wui-zi-bit-jiu"] .hero h1 { font-size:clamp(26px,2.7vw,35px); }
 /* Use the same column width for standalone characters and dictionary words. */
-.learning-page .full-characters { --lyric-cell:36px; column-gap:1px; }
+.learning-page .full-characters { --lyric-cell:48px; column-gap:1px; }
 .learning-page .full-characters .latin-line { font-size:clamp(15px,1.6vw,19px); line-height:1.5; overflow-wrap:anywhere; }
 .learning-page .full-lyrics .char { width:var(--lyric-cell); min-width:var(--lyric-cell); padding-inline:0; }
 .learning-page .full-lyrics .word-group {
