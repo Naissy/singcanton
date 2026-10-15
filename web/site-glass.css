@@ -476,6 +476,16 @@ button:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible
 .learning-page[data-album="maan-bou-jan-sang-lou"] { --album-light-a:#f1e7f0; --album-light-b:#f8eff2; }
 .learning-page[data-album="fung-gai-zuk-ceoi"] { --album-light-a:#f4e7df; --album-light-b:#f6eee8; }
 .learning-page[data-album="cong-hoi-jat-sing-siu"] { --album-light-a:#f3e5d5; --album-light-b:#f8f0df; }
+.learning-page[data-album="zung-mou-jim"] { --album-light-a:#f2e9eb; --album-light-b:#f7f0ea; }
+.learning-page[data-album="bik-dak-taai-gan"] { --album-light-a:#ede8e0; --album-light-b:#f4eee6; }
+.learning-page[data-album="sai-soeng-zi-jau"] { --album-light-a:#e8eaf2; --album-light-b:#f5e9e7; }
+.learning-page[data-album="cyu-cyu-man"] { --album-light-a:#ebece7; --album-light-b:#f4efe7; }
+.learning-page[data-album="mung-bun"] { --album-light-a:#ede7f3; --album-light-b:#f4eaf1; }
+.learning-page[data-album="ho-sik-ngo-si-seoi-ping-zo"] { --album-light-a:#f4e5e7; --album-light-b:#f9eee8; }
+.learning-page[data-album="so-neoi"] { --album-light-a:#eee9e0; --album-light-b:#f3efe6; }
+.learning-page[data-album="jung-ji-sau-soeng-dik-neoi-jan"] { --album-light-a:#e5edf1; --album-light-b:#edf3f1; }
+.learning-page[data-album="zeoi-oi"] { --album-light-a:#e6eff0; --album-light-b:#f5e9e9; }
+.learning-page[data-album="siu-neoi-dik-kei-tou"] { --album-light-a:#e8f0e8; --album-light-b:#f5e9e6; }
 .learning-page[data-album="lou-paai-joek-wui-zi-bit-jiu"] .hero h1 { font-size:clamp(26px,2.7vw,35px); }
 /* Use the same column width for standalone characters and dictionary words. */
 .learning-page .full-characters { --lyric-cell:48px; column-gap:1px; }
