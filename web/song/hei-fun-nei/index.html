@@ -136,6 +136,7 @@
           const audio = getClip('../../jyutping-audio/public/audio/' + unit.jyutping + '.mp3');
           clip = audio;
           audio.currentTime = 0;
+          audio.playbackRate = 1.08;
           audio.onplaying = () => {
             const highlightAtOnset = () => {
               if (request !== playId || !reading) return;

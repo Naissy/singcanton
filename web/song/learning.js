@@ -70,6 +70,7 @@
       const unit = line.units[index];
       if (!unit.jyutping) { playUnit(index + 1); return; }
       clip.src = '../../jyutping-audio/public/audio/' + unit.jyutping + '.mp3';
+      clip.playbackRate = 1.08;
       clip.onplaying = () => {
         const highlightAtOnset = () => {
           if (request !== playId || !reading) return;
