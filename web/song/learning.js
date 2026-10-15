@@ -80,7 +80,7 @@
       const row=document.createElement('div');row.className='full-row';const chars=makeCharacters(line,index);chars.classList.add('full-characters');const controls=document.createElement('div');controls.className='full-actions';
       const listen=makeButton('▶','full-listen',()=>source==='local'?speak(line.text):playEdgeLine(index+1));listen.setAttribute('aria-label','用当前发音版本听第 '+(index+1)+' 句');
       const daily=document.createElement('div');daily.className='daily-panel';daily.hidden=true;daily.id='daily-'+(index+1);
-      const title=document.createElement('div');title.className='panel-title';title.textContent='日常怎么说 · 香港粤语示例';
+      const title=document.createElement('div');title.className='panel-title';title.textContent='日常怎么说 · 粤语口语意译（待校订）';
       const body=document.createElement('p');body.textContent=line.spoken||'这句的日常说法还没有经过校订。';if(!line.spoken)body.className='daily-unavailable';
       const note=document.createElement('small');note.textContent=line.note||'需要香港粤语母语者补充，不用未经核实的自动改写充当教学内容。';daily.append(title,body,note);
       if(line.spoken){const play=makeButton('▶ 朗读日常说法','action',()=>speak(line.spoken));daily.append(play);}
