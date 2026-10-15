@@ -5,6 +5,8 @@
   const $ = id => document.getElementById(id);
   const clip = new Audio();
   const tones = {'1':'高平','2':'高升','3':'中平','4':'低降','5':'低升','6':'低平'};
+  const edgeVoice = song.ttsVoice === 'WanLung' ? 'WanLung' : 'HiuGaai';
+  const edgeRoot = edgeVoice === 'WanLung' ? '../../tts-samples/edge/wan-lung/' : '../../tts-samples/edge/';
   let source = 'local'; let songUrl = null;
   const status = message => { $('status').textContent = message; };
   function stop() { clip.pause(); clip.currentTime=0; clip.playbackRate=1; $('song-audio').pause(); if ('speechSynthesis' in window) speechSynthesis.cancel(); }
@@ -15,11 +17,11 @@
     clip.play().then(()=>status('正在播放本地音节：'+unit.character+' · '+reading)).catch(()=>status('本地音节 '+reading+' 暂无录音。'));
   }
   function playEdgeLine(number) {
-    stop(); clip.src='../../tts-samples/edge/'+song.id+'/lines/'+String(number).padStart(2,'0')+'.mp3';
-    clip.play().then(()=>status('正在播放第 '+number+' 句 HiuGaai 女声。')).catch(()=>status('无法播放第 '+number+' 句微软录音。'));
+    stop(); clip.src=edgeRoot+song.id+'/lines/'+String(number).padStart(2,'0')+'.mp3';
+    clip.play().then(()=>status('正在播放第 '+number+' 句 '+edgeVoice+' '+(edgeVoice==='WanLung'?'男声':'女声')+'。')).catch(()=>status('无法播放第 '+number+' 句微软录音。'));
   }
   function playEdgeCharacter(unit) {
-    stop(); clip.src='../../tts-samples/edge/chars/'+unit.character.codePointAt(0).toString(16)+'-'+(unit.jyutping||'unknown')+'.mp3';
+    stop(); clip.src=edgeRoot+'chars/'+unit.character.codePointAt(0).toString(16)+'-'+(unit.jyutping||'unknown')+'.mp3';
     clip.play().then(()=>status('')).catch(()=>status('无法播放「'+unit.character+'」的微软录音。'));
   }
   function speak(text) {
@@ -86,7 +88,7 @@
       controls.append(listen,dailyButton);row.append(chars,controls);item.append(row,daily);full.append(item);
     });
   }
-  function setSource(next){if(next==='microsoft'&&!song.audioReady)return;stop();source=next;const local=source==='local';$('source-local').setAttribute('aria-selected',String(local));$('source-microsoft').setAttribute('aria-selected',String(!local));$('audio-content').setAttribute('aria-labelledby',local?'source-local':'source-microsoft');$('source-note').textContent=local?'本地版：单字播放已标注的粤拼音节 MP3；整句使用当前设备的粤语语音。':'微软版：单字与整句使用预生成的 HiuGaai 女声；单字合成未指定粤拼，可能读错多音字。';status('已切换到'+(local?'本地版':'微软版')+'。');}
+  function setSource(next){if(next==='microsoft'&&!song.audioReady)return;stop();source=next;const local=source==='local';$('source-local').setAttribute('aria-selected',String(local));$('source-microsoft').setAttribute('aria-selected',String(!local));$('audio-content').setAttribute('aria-labelledby',local?'source-local':'source-microsoft');$('source-note').textContent=local?'本地版：单字播放已标注的粤拼音节 MP3；整句使用当前设备的粤语语音。':'微软版：单字与整句使用预生成的 '+edgeVoice+(edgeVoice==='WanLung'?' 男声':' 女声')+'；单字合成未指定粤拼，可能读错多音字。';status('已切换到'+(local?'本地版':'微软版')+'。');}
   const microsoft=$('source-microsoft');if(song.audioReady){microsoft.disabled=false;microsoft.textContent='微软版';}
   $('source-local').addEventListener('click',()=>setSource('local'));microsoft.addEventListener('click',()=>setSource('microsoft'));
   $('toggle-jp').addEventListener('click',()=>{const on=$('toggle-jp').getAttribute('aria-pressed')!=='true';$('toggle-jp').setAttribute('aria-pressed',String(on));$('toggle-jp').textContent='粤拼 '+(on?'ON':'OFF');document.body.classList.toggle('hide-jp',!on);});
