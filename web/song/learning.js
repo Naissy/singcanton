@@ -1,0 +1,98 @@
+(() => {
+  'use strict';
+  const song = JSON.parse(document.getElementById('song-data').textContent);
+  const dictionary = JSON.parse(document.getElementById('dictionary-data').textContent);
+  const $ = id => document.getElementById(id);
+  const clip = new Audio();
+  const tones = {'1':'高平','2':'高升','3':'中平','4':'低降','5':'低升','6':'低平'};
+  let source = 'local'; let songUrl = null;
+  const status = message => { $('status').textContent = message; };
+  function stop() { clip.pause(); clip.currentTime=0; clip.playbackRate=1; $('song-audio').pause(); if ('speechSynthesis' in window) speechSynthesis.cancel(); }
+  function playSyllable(unit, reading) {
+    stop();
+    if (!reading) { status('这处粤拼缺少声调，待校订。'); return; }
+    clip.src='../../jyutping-audio/public/audio/'+reading+'.mp3';
+    clip.play().then(()=>status('正在播放本地音节：'+unit.character+' · '+reading)).catch(()=>status('本地音节 '+reading+' 暂无录音。'));
+  }
+  function playEdgeLine(number) {
+    stop(); clip.src='../../tts-samples/edge/'+song.id+'/lines/'+String(number).padStart(2,'0')+'.mp3';
+    clip.play().then(()=>status('正在播放第 '+number+' 句 HiuGaai 女声。')).catch(()=>status('无法播放第 '+number+' 句微软录音。'));
+  }
+  function playEdgeCharacter(unit) {
+    stop(); clip.src='../../tts-samples/edge/chars/'+unit.character.codePointAt(0).toString(16)+'-'+(unit.jyutping||'unknown')+'.mp3';
+    clip.play().then(()=>status('')).catch(()=>status('无法播放「'+unit.character+'」的微软录音。'));
+  }
+  function speak(text) {
+    stop();
+    if (!('speechSynthesis' in window)) { status('浏览器不支持整句朗读。'); return; }
+    const voice=speechSynthesis.getVoices().find(v=>/^yue[-_]/i.test(v.lang)||/^zh[-_]HK/i.test(v.lang));
+    if (!voice) { status('设备未安装粤语语音；仍可使用逐字点读。'); return; }
+    const utterance=new SpeechSynthesisUtterance(text); utterance.voice=voice; utterance.lang=voice.lang; utterance.rate=.9;
+    utterance.onerror=()=>status('整句粤语语音播放失败。'); speechSynthesis.speak(utterance); status('系统朗读：'+text);
+  }
+  function makeButton(label,className,action) { const button=document.createElement('button'); button.type='button'; button.className=className; button.textContent=label; button.addEventListener('click',action); return button; }
+  function showDictionary(line,lineIndex,unitIndex) {
+    const unit=line.units[unitIndex];
+    const phrase=dictionary.placements[lineIndex].find(([start,length])=>unitIndex>=start&&unitIndex<start+length);
+    const term=phrase?phrase[2]:unit.character;
+    const reading=phrase?phrase[3]:(unit.candidates.length?unit.candidates.join(' / '):'待校订');
+    const lookup=phrase?phrase[3]:unit.jyutping;
+    const entry=dictionary.entries[term+'|'+lookup];
+    $('dialog-char').textContent=entry&&entry.traditional!==term?entry.traditional+'（'+term+'）':term;
+    $('dialog-heading').textContent=reading;
+    $('dialog-tone').textContent=phrase?'歌词中的词语 · 点粤拼听单字':unit.candidates.length>1?'笔记列出多个候选读音，尚待语境校订':tones[reading.slice(-1)]?'声调 '+reading.slice(-1)+' · '+tones[reading.slice(-1)]:'声调待校订';
+    const definitions=$('dialog-definitions'); definitions.replaceChildren();
+    const label=document.createElement('div'); label.className='dict-label'; label.textContent='Jyut Dictionary · 英文释义'; definitions.append(label);
+    if(entry) entry.definitions.forEach(item=>{const row=document.createElement('p'); row.className='dict-definition'; row.textContent=item.text; const tag=document.createElement('span'); tag.className='dict-source'; tag.textContent='CC-CANTO'; row.append(tag); definitions.append(row);});
+    else {const row=document.createElement('p');row.className='dict-note';row.textContent='此读音暂未在现有词典资料中找到对应释义。';definitions.append(row);}
+    const note=document.createElement('p');note.className='dict-note';note.textContent='词典义项未按歌词语境人工校订。';definitions.append(note);
+    if (!phrase && unit.candidates.length > 1) {
+      const choices=document.createElement('div');choices.className='reading-choices';
+      unit.candidates.forEach(candidate=>choices.append(makeButton('▶ '+candidate,'action',()=>source==='local'?playSyllable(unit,candidate):playEdgeCharacter(unit))));
+      definitions.append(choices);
+    }
+    $('dialog-context').textContent='所在歌词：'+line.text;
+    $('word-dialog').showModal();
+  }
+  function playPronunciation(unit,line,index) {
+    if(source==='microsoft') { playEdgeCharacter(unit); return; }
+    if(unit.candidates.length===1) playSyllable(unit,unit.candidates[0]);
+    else showDictionary(line,index,line.units.indexOf(unit));
+  }
+  function makeCharacters(line,index) {
+    const chars=document.createElement('div'); chars.className='characters'; const phrases=dictionary.placements[index];
+    for(let i=0;i<line.units.length;) {
+      const phrase=phrases.find(([start])=>start===i);
+      if(phrase){
+        const [start,length,term]=phrase; const group=document.createElement('div');group.className='word-group';const readings=document.createElement('div');readings.className='word-jps';
+        line.units.slice(start,start+length).forEach(unit=>{const jp=makeButton(unit.candidates.length?unit.candidates.join('/'):'待校订','jp'+(unit.candidates.length>1?' candidate-jp':''),()=>playPronunciation(unit,line,index));jp.setAttribute('aria-label','听 '+unit.character+' 的标音，使用当前发音版本');readings.append(jp);});
+        const word=makeButton(term,'word-han',()=>showDictionary(line,index,start));word.setAttribute('aria-label','查看词语 '+term+' 的词卡');group.append(readings,word);chars.append(group);i+=length;continue;
+      }
+      const unit=line.units[i];const cell=document.createElement('div');cell.className='char';const jp=makeButton(unit.candidates.length?unit.candidates.join('/'):'待校订','jp'+(unit.candidates.length>1?' candidate-jp':''),()=>playPronunciation(unit,line,index));jp.setAttribute('aria-label','听 '+unit.character+' 的标音，使用当前发音版本');const han=makeButton(unit.character,'han',()=>showDictionary(line,index,i));han.setAttribute('aria-label','查看 '+unit.character+' 的字词卡片');cell.append(jp,han);chars.append(cell);i++;
+    }
+    return chars;
+  }
+  function render(){
+    const full=$('full-lines');song.lines.forEach((line,index)=>{
+      const item=document.createElement('div');item.className='full-item';if(line.stanza)item.classList.add('stanza-break');
+      const row=document.createElement('div');row.className='full-row';const chars=makeCharacters(line,index);chars.classList.add('full-characters');const controls=document.createElement('div');controls.className='full-actions';
+      const listen=makeButton('▶','full-listen',()=>source==='local'?speak(line.text):playEdgeLine(index+1));listen.setAttribute('aria-label','用当前发音版本听第 '+(index+1)+' 句');
+      const daily=document.createElement('div');daily.className='daily-panel';daily.hidden=true;daily.id='daily-'+(index+1);
+      const title=document.createElement('div');title.className='panel-title';title.textContent='日常怎么说 · 香港粤语示例';
+      const body=document.createElement('p');body.textContent=line.spoken||'这句的日常说法还没有经过校订。';if(!line.spoken)body.className='daily-unavailable';
+      const note=document.createElement('small');note.textContent=line.note||'需要香港粤语母语者补充，不用未经核实的自动改写充当教学内容。';daily.append(title,body,note);
+      if(line.spoken){const play=makeButton('▶ 朗读日常说法','action',()=>speak(line.spoken));daily.append(play);}
+      const dailyButton=makeButton('日常用语','daily-button',()=>{daily.hidden=!daily.hidden;dailyButton.setAttribute('aria-expanded',String(!daily.hidden));});dailyButton.setAttribute('aria-expanded','false');dailyButton.setAttribute('aria-controls',daily.id);
+      controls.append(listen,dailyButton);row.append(chars,controls);item.append(row,daily);full.append(item);
+    });
+  }
+  function setSource(next){if(next==='microsoft'&&!song.audioReady)return;stop();source=next;const local=source==='local';$('source-local').setAttribute('aria-selected',String(local));$('source-microsoft').setAttribute('aria-selected',String(!local));$('audio-content').setAttribute('aria-labelledby',local?'source-local':'source-microsoft');$('source-note').textContent=local?'本地版：单字播放已标注的粤拼音节 MP3；整句使用当前设备的粤语语音。':'微软版：单字与整句使用预生成的 HiuGaai 女声；单字合成未指定粤拼，可能读错多音字。';status('已切换到'+(local?'本地版':'微软版')+'。');}
+  const microsoft=$('source-microsoft');if(song.audioReady){microsoft.disabled=false;microsoft.textContent='微软版';}
+  $('source-local').addEventListener('click',()=>setSource('local'));microsoft.addEventListener('click',()=>setSource('microsoft'));
+  $('toggle-jp').addEventListener('click',()=>{const on=$('toggle-jp').getAttribute('aria-pressed')!=='true';$('toggle-jp').setAttribute('aria-pressed',String(on));$('toggle-jp').textContent='粤拼 '+(on?'ON':'OFF');document.body.classList.toggle('hide-jp',!on);});
+  const themeButtons=[...document.querySelectorAll('[data-theme-option]')];function setTheme(theme){if(!themeButtons.some(b=>b.dataset.themeOption===theme))return;document.body.dataset.theme=theme;themeButtons.forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.themeOption===theme)));try{localStorage.setItem('song-theme',theme);}catch(_){}}
+  themeButtons.forEach(b=>b.addEventListener('click',()=>setTheme(b.dataset.themeOption)));try{setTheme(localStorage.getItem('song-theme')||'forest');}catch(_){setTheme('forest');}
+  $('stop').addEventListener('click',()=>{stop();status('已停止播放。');});$('dialog-close').addEventListener('click',()=>$('word-dialog').close());$('word-dialog').addEventListener('click',e=>{if(e.target===$('word-dialog'))$('word-dialog').close();});
+  $('song-file').addEventListener('change',e=>{if(songUrl)URL.revokeObjectURL(songUrl);const file=e.target.files[0];songUrl=file?URL.createObjectURL(file):null;$('song-audio').src=songUrl||'';$('song-audio').hidden=!file;status(file?'已选择本机原曲：'+file.name:'未选择原曲。');});
+  render();setSource('local');
+})();
