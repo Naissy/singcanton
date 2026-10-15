@@ -14,6 +14,8 @@
   function clearReading() {
     if (!reading) return;
     clearInterval(reading.timer);
+    clearTimeout(reading.stepTimer);
+    cancelAnimationFrame(reading.frame);
     reading.nodes.forEach(node => node.classList.remove('is-reading'));
     reading = null;
   }
@@ -23,16 +25,28 @@
     reading.index = index;
     reading.nodes.filter(node => Number(node.dataset.readingIndex) === index).forEach(node => node.classList.add('is-reading'));
   }
+  function followReading(index) {
+    if (!reading || index <= reading.index) return;
+    reading.target = index;
+    if (reading.stepTimer) return;
+    const step = () => {
+      if (!reading) return;
+      reading.stepTimer = null;
+      if (reading.index < reading.target) markReading(reading.index + 1);
+      if (reading.index < reading.target) reading.stepTimer = setTimeout(step, 170);
+    };
+    step();
+  }
   function beginReading(line, chars) {
     clearReading();
-    reading = {nodes: [...chars.querySelectorAll('[data-reading-index]')], index: -1, timer: null};
+    reading = {nodes: [...chars.querySelectorAll('[data-reading-index]')], index: -1, timer: null, stepTimer: null, frame: null, target: 0};
     markReading(0);
     return characterOffset => {
       let count = 0;
       for (let i = 0; i <= characterOffset && i < line.text.length; i++) {
         if (line.units[count] && line.text[i] === line.units[count].character) count++;
       }
-      markReading(Math.min(count - 1, line.units.length - 1));
+      followReading(Math.min(count - 1, line.units.length - 1));
     };
   }
   function stop() { playId++; clearReading(); clip.ontimeupdate=null; clip.onended=null; clip.onerror=null; clip.pause(); clip.currentTime=0; clip.playbackRate=1; if ('speechSynthesis' in window) speechSynthesis.cancel(); }
@@ -45,9 +59,9 @@
   function playEdgeLine(number, line, chars) {
     stop(); clip.src=edgeRoot+song.id+'/lines/'+String(number).padStart(2,'0')+'.mp3';
     const request=playId;
-    clip.ontimeupdate=()=>{ if(Number.isFinite(clip.duration) && clip.duration>0) markReading(Math.min(line.units.length-1,Math.floor(clip.currentTime/clip.duration*line.units.length))); };
     clip.onended=clearReading; clip.onerror=clearReading;
-    clip.play().then(()=>{if(request===playId){beginReading(line,chars);status('正在播放第 '+number+' 句 '+edgeVoice+' '+(edgeVoice==='WanLung'?'男声':'女声')+'。');}}).catch(()=>{if(request===playId){clearReading();status('无法播放第 '+number+' 句微软录音。');}});
+    clip.playbackRate=.75;
+    clip.play().then(()=>{if(request===playId){beginReading(line,chars);const advance=()=>{if(request!==playId||!reading)return;if(Number.isFinite(clip.duration)&&clip.duration>0)markReading(Math.min(line.units.length-1,Math.floor(clip.currentTime/clip.duration*line.units.length)));reading.frame=requestAnimationFrame(advance);};reading.frame=requestAnimationFrame(advance);status('正在播放第 '+number+' 句 '+edgeVoice+' '+(edgeVoice==='WanLung'?'男声':'女声')+'。');}}).catch(()=>{if(request===playId){clearReading();status('无法播放第 '+number+' 句微软录音。');}});
   }
   function playEdgeCharacter(unit) {
     stop(); clip.src=edgeRoot+'chars/'+unit.character.codePointAt(0).toString(16)+'-'+(unit.jyutping||'unknown')+'.mp3';
@@ -59,10 +73,10 @@
     if (!('speechSynthesis' in window)) { status('浏览器不支持整句朗读。'); return; }
     const voice=speechSynthesis.getVoices().find(v=>/^yue[-_]/i.test(v.lang)||/^zh[-_]HK/i.test(v.lang));
     if (!voice) { status('设备未安装粤语语音；仍可使用逐字点读。'); return; }
-    const utterance=new SpeechSynthesisUtterance(text); utterance.voice=voice; utterance.lang=voice.lang; utterance.rate=.9;
+    const utterance=new SpeechSynthesisUtterance(text); utterance.voice=voice; utterance.lang=voice.lang; utterance.rate=.75;
     if(line&&chars){
       let onPosition=null; let hasBoundary=false;
-      utterance.onstart=()=>{if(request!==playId)return;onPosition=beginReading(line,chars);const started=performance.now();reading.timer=setInterval(()=>{if(request===playId&&!hasBoundary) markReading(Math.min(line.units.length-1,Math.floor((performance.now()-started)/430)));},120);};
+      utterance.onstart=()=>{if(request!==playId)return;onPosition=beginReading(line,chars);const started=performance.now();reading.timer=setInterval(()=>{if(request===playId&&!hasBoundary) followReading(Math.min(line.units.length-1,Math.floor((performance.now()-started)/520)));},120);};
       utterance.onboundary=e=>{if(request===playId&&onPosition){hasBoundary=true;onPosition(e.charIndex);}};
       utterance.onend=()=>{if(request===playId)clearReading();};
     }
