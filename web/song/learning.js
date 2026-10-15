@@ -60,7 +60,7 @@
     stop(); clip.src=edgeRoot+song.id+'/lines/'+String(number).padStart(2,'0')+'.mp3';
     const request=playId;
     clip.onended=clearReading; clip.onerror=clearReading;
-    clip.playbackRate=.75;
+    clip.playbackRate=.65;
     clip.play().then(()=>{if(request===playId){beginReading(line,chars);const advance=()=>{if(request!==playId||!reading)return;if(Number.isFinite(clip.duration)&&clip.duration>0)markReading(Math.min(line.units.length-1,Math.floor(clip.currentTime/clip.duration*line.units.length)));reading.frame=requestAnimationFrame(advance);};reading.frame=requestAnimationFrame(advance);status('正在播放第 '+number+' 句 '+edgeVoice+' '+(edgeVoice==='WanLung'?'男声':'女声')+'。');}}).catch(()=>{if(request===playId){clearReading();status('无法播放第 '+number+' 句微软录音。');}});
   }
   function playEdgeCharacter(unit) {
@@ -73,10 +73,10 @@
     if (!('speechSynthesis' in window)) { status('浏览器不支持整句朗读。'); return; }
     const voice=speechSynthesis.getVoices().find(v=>/^yue[-_]/i.test(v.lang)||/^zh[-_]HK/i.test(v.lang));
     if (!voice) { status('设备未安装粤语语音；仍可使用逐字点读。'); return; }
-    const utterance=new SpeechSynthesisUtterance(text); utterance.voice=voice; utterance.lang=voice.lang; utterance.rate=.75;
+    const utterance=new SpeechSynthesisUtterance(text); utterance.voice=voice; utterance.lang=voice.lang; utterance.rate=.65;
     if(line&&chars){
       let onPosition=null; let hasBoundary=false;
-      utterance.onstart=()=>{if(request!==playId)return;onPosition=beginReading(line,chars);const started=performance.now();reading.timer=setInterval(()=>{if(request===playId&&!hasBoundary) followReading(Math.min(line.units.length-1,Math.floor((performance.now()-started)/520)));},120);};
+      utterance.onstart=()=>{if(request!==playId)return;onPosition=beginReading(line,chars);const started=performance.now();reading.timer=setInterval(()=>{if(request===playId&&!hasBoundary) followReading(Math.min(line.units.length-1,Math.floor((performance.now()-started)/600)));},120);};
       utterance.onboundary=e=>{if(request===playId&&onPosition){hasBoundary=true;onPosition(e.charIndex);}};
       utterance.onend=()=>{if(request===playId)clearReading();};
     }
