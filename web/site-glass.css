@@ -372,6 +372,7 @@ button:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible
 .library-page .song-card[href*="/fu-si-saan-haa/"] { --card-start:#352d2b !important; --card-end:#755342 !important; }
 .library-page .song-card[href*="/zi-siu-zou-jat-gin-lei-pou-dik-si/"] { --card-start:#365469 !important; --card-end:#557c89 !important; }
 .library-page .song-card[href*="/fau-kwaa/"] { --card-start:#4a405d !important; --card-end:#766281 !important; }
+.library-page .song-card[href*="/lou-paai-joek-wui-zi-bit-jiu/"] { --card-start:#4b302d !important; --card-end:#915343 !important; }
 .library-page .song-card:hover,
 .library-page .song-card:focus-visible {
   transform: translateY(-2px); border-color: rgba(255,255,255,.72);
@@ -446,6 +447,8 @@ button:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible
 .learning-page[data-album="fu-si-saan-haa"] { --album-light-a:#eee1d9; --album-light-b:#e7e0dc; }
 .learning-page[data-album="zi-siu-zou-jat-gin-lei-pou-dik-si"] { --album-light-a:#d8e8f4; --album-light-b:#e5e4f1; }
 .learning-page[data-album="fau-kwaa"] { --album-light-a:#e3eadb; --album-light-b:#eee2db; }
+.learning-page[data-album="lou-paai-joek-wui-zi-bit-jiu"] { --album-light-a:#f3e6dd; --album-light-b:#f9ede8; }
+.learning-page[data-album="lou-paai-joek-wui-zi-bit-jiu"] .hero h1 { font-size:clamp(26px,2.7vw,35px); }
 /* Use the same column width for standalone characters and dictionary words. */
 .learning-page .full-characters { --lyric-cell:36px; column-gap:1px; }
 .learning-page .full-lyrics .char { width:var(--lyric-cell); min-width:var(--lyric-cell); padding-inline:0; }
