@@ -478,3 +478,7 @@ button:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible
 @media (max-width:660px) {
   .learning-page .full-characters { --lyric-cell:39px; }
 }
+
+/* Shared site logo in library and song headers. */
+.library-page .brand-logo,.learning-page .brand-logo { display:block; width:auto; height:46px; max-width:min(360px,65vw); object-fit:contain; mix-blend-mode:multiply; }
+@media (max-width:660px) { .library-page .brand-logo,.learning-page .brand-logo { height:36px; max-width:60vw; } }
