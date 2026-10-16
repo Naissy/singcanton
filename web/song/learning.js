@@ -31,6 +31,7 @@
     clearTimeout(reading.stepTimer);
     cancelAnimationFrame(reading.frame);
     reading.activeNodes.forEach(node => node.classList.remove('is-reading'));
+    reading.item?.classList.remove('is-playing');
     reading = null;
   }
   function markReading(index) {
@@ -56,7 +57,10 @@
   }
   function beginReading(line, chars, highlightFirst = true) {
     clearReading();
-    reading = {nodes: [...chars.querySelectorAll('[data-reading-index]')], activeNodes: [], index: -1, timer: null, stepTimer: null, frame: null, target: 0};
+    const item = chars.closest('.full-item');
+    reading = {nodes: [...chars.querySelectorAll('[data-reading-index]')], activeNodes: [], index: -1, timer: null, stepTimer: null, frame: null, target: 0, item};
+    item?.classList.add('is-playing');
+    item?.scrollIntoView({behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'instant' : 'smooth', block: 'start'});
     if (highlightFirst) markReading(0);
     return characterOffset => {
       let count = 0;
@@ -87,7 +91,7 @@
       if (!unit.jyutping) { playUnit(index + 1); return; }
       clip = getClip('../../jyutping-audio/public/audio/' + unit.jyutping + '.mp3');
       clip.currentTime = 0;
-      clip.playbackRate = 1.08;
+      clip.playbackRate = window.songSlowMode ? .75 : 1.08;
       clip.onplaying = () => {
         const highlightAtOnset = () => {
           if (request !== playId || !reading) return;
@@ -107,7 +111,7 @@
     stop(); clip=getClip(edgeRoot+song.id+'/lines/'+String(number).padStart(2,'0')+'.mp3'); clip.currentTime=0;
     const request=playId;
     clip.onended=clearReading; clip.onerror=clearReading;
-    clip.playbackRate=englishFallback||!line.units.some(unit=>unit.jyutping)?1:.55;
+    clip.playbackRate=englishFallback||!line.units.some(unit=>unit.jyutping)?1:(window.songSlowMode?.4:.55);
     clip.play().then(()=>{if(request===playId){beginReading(line,chars);const advance=()=>{if(request!==playId||!reading)return;if(Number.isFinite(clip.duration)&&clip.duration>0)followReading(Math.min(line.units.length-1,Math.floor(clip.currentTime/clip.duration*line.units.length)));reading.frame=requestAnimationFrame(advance);};reading.frame=requestAnimationFrame(advance);status(englishFallback?'正在播放第 '+number+' 句英文录音。':'正在播放第 '+number+' 句 '+edgeVoice+' '+(edgeVoice==='WanLung'?'男声':'女声')+'。');}}).catch(()=>{if(request===playId){clearReading();status('无法播放第 '+number+' 句微软录音。');}});
   }
   function playEdgeCharacter(unit) {
@@ -116,7 +120,7 @@
   }
   function playEdgeSpoken(number) {
     stop(); clip=getClip(edgeRoot+song.id+'/spoken/'+String(number).padStart(2,'0')+'.mp3'); clip.currentTime=0;
-    clip.playbackRate=.55;
+    clip.playbackRate=window.songSlowMode?.4:.55;
     clip.play().then(()=>status('正在播放第 '+number+' 句的粤语口语说法。')).catch(()=>status('无法播放这句粤语口语说法。'));
   }
   function speak(text, line, chars) {
@@ -125,7 +129,7 @@
     if (!('speechSynthesis' in window)) { status('浏览器不支持整句朗读。'); return; }
     const voice=speechSynthesis.getVoices().find(v=>/^yue[-_]/i.test(v.lang)||/^zh[-_]HK/i.test(v.lang));
     if (!voice) { status('设备未安装粤语语音；仍可使用逐字点读。'); return; }
-    const utterance=new SpeechSynthesisUtterance(text); utterance.voice=voice; utterance.lang=voice.lang; utterance.rate=.35;
+    const utterance=new SpeechSynthesisUtterance(text); utterance.voice=voice; utterance.lang=voice.lang; utterance.rate=window.songSlowMode?.3:.35;
     if(line&&chars){
       let onPosition=null;
       utterance.onstart=()=>{if(request!==playId)return;onPosition=beginReading(line,chars);const started=performance.now();reading.timer=setInterval(()=>{if(request===playId) followReading(Math.min(line.units.length-1,Math.floor((performance.now()-started)/1100)));},120);};
@@ -149,7 +153,7 @@
     const label=document.createElement('div'); label.className='dict-label'; label.textContent='Jyut Dictionary · 英文释义'; definitions.append(label);
     if(entry) entry.definitions.forEach(item=>{const row=document.createElement('p'); row.className='dict-definition'; row.textContent=item.text; const tag=document.createElement('span'); tag.className='dict-source'; tag.textContent='CC-CANTO'; row.append(tag); definitions.append(row);});
     else {const row=document.createElement('p');row.className='dict-note';row.textContent='此读音暂未在现有词典资料中找到对应释义。';definitions.append(row);}
-    const note=document.createElement('p');note.className='dict-note';note.textContent='词典义项未按歌词语境人工校订。';definitions.append(note);
+    const note=document.createElement('p');note.className='dict-note';note.textContent='词义会随语境变化。';definitions.append(note);
     if (!phrase && unit.candidates.length > 1) {
       const choices=document.createElement('div');choices.className='reading-choices';
       unit.candidates.forEach(candidate=>choices.append(makeButton('▶ 本地 '+candidate,'action',()=>playSyllable(unit,candidate))));
@@ -168,11 +172,10 @@
     for(let i=0;i<line.units.length;) {
       const phrase=phrases.find(([start])=>start===i);
       if(phrase){
-        const [start,length,term]=phrase; const group=document.createElement('div');group.className='word-group';group.style.setProperty('--word-length',length);const readings=document.createElement('div');readings.className='word-jps';
-        line.units.slice(start,start+length).forEach((unit,offset)=>{const jp=makeButton(unit.candidates[0]||'待校订','jp',()=>playPronunciation(unit,line,index));jp.dataset.readingIndex=start+offset;jp.setAttribute('aria-label','听 '+unit.character+' 的标音，使用当前发音版本');readings.append(jp);});
-        const word=makeButton('', 'word-han',()=>showDictionary(line,index,start));line.units.slice(start,start+length).forEach((unit,offset)=>{const span=document.createElement('span');span.textContent=unit.character;span.dataset.readingIndex=start+offset;word.append(span);});word.setAttribute('aria-label','查看词语 '+term+' 的词卡');group.append(readings,word);chars.append(group);i+=length;continue;
+        const [start,length,term]=phrase; const group=document.createElement('div');group.className='word-group';
+        line.units.slice(start,start+length).forEach((unit,offset)=>{const cell=document.createElement('ruby');cell.className='char word-cell';const han=makeButton(unit.character,'word-han',()=>showDictionary(line,index,start));han.dataset.readingIndex=start+offset;han.setAttribute('aria-label','查看词语 '+term+' 的词卡');const rt=document.createElement('rt');const jp=makeButton(unit.candidates[0]||'待校订','jp',()=>playPronunciation(unit,line,index));jp.dataset.readingIndex=start+offset;jp.setAttribute('aria-label','听 '+unit.character+' 的标音，使用当前发音版本');rt.append(jp);cell.append(han,rt);group.append(cell);});chars.append(group);i+=length;continue;
       }
-      const unit=line.units[i];if(!unit.jyutping&&!/\p{Script=Han}/u.test(unit.character)){const space=document.createElement('span');space.className='char';space.textContent=unit.character;chars.append(space);i++;continue;}const cell=document.createElement('div');cell.className='char';const jp=makeButton(unit.candidates[0]||'待校订','jp',()=>playPronunciation(unit,line,index));jp.dataset.readingIndex=i;jp.setAttribute('aria-label','听 '+unit.character+' 的标音，使用当前发音版本');const han=makeButton(unit.character,'han',()=>showDictionary(line,index,i));han.dataset.readingIndex=i;han.setAttribute('aria-label','查看 '+unit.character+' 的字词卡片');cell.append(jp,han);chars.append(cell);i++;
+      const unit=line.units[i];if(!unit.jyutping&&!/\p{Script=Han}/u.test(unit.character)){const space=document.createElement('span');space.className='char';space.textContent=unit.character;chars.append(space);i++;continue;}const cell=document.createElement('ruby');cell.className='char';const jp=makeButton(unit.candidates[0]||'待校订','jp',()=>playPronunciation(unit,line,index));jp.dataset.readingIndex=i;jp.setAttribute('aria-label','听 '+unit.character+' 的标音，使用当前发音版本');const han=makeButton(unit.character,'han',()=>showDictionary(line,index,i));han.dataset.readingIndex=i;han.setAttribute('aria-label','查看 '+unit.character+' 的字词卡片');const rt=document.createElement('rt');rt.append(jp);cell.append(han,rt);chars.append(cell);i++;
     }
     return chars;
   }
@@ -187,17 +190,18 @@
       daily.append(title,body);if(line.note){const note=document.createElement('small');note.textContent=line.note;daily.append(note);}
       if(line.spoken){const play=makeButton('▶ 朗读日常说法','action',()=>source==='microsoft'?playEdgeSpoken(index+1):speak(line.spoken));daily.append(play);}
       const dailyButton=makeButton('日常用语','daily-button',()=>{daily.hidden=!daily.hidden;dailyButton.setAttribute('aria-expanded',String(!daily.hidden));});dailyButton.setAttribute('aria-expanded','false');dailyButton.setAttribute('aria-controls',daily.id);
-      controls.append(listen);if(line.spoken)controls.append(dailyButton);row.append(chars,controls);item.append(row);if(line.spoken)item.append(daily);full.append(item);
+      controls.append(listen);row.append(controls,chars);if(line.spoken)row.append(dailyButton);item.append(row);if(line.spoken)item.append(daily);full.append(item);
     });
   }
   function setSource(next){if(next==='microsoft'&&!song.audioReady)return;stop();source=next;const local=source==='local';$('source-local').setAttribute('aria-selected',String(local));$('source-microsoft').setAttribute('aria-selected',String(!local));$('audio-content').setAttribute('aria-labelledby',local?'source-local':'source-microsoft');$('source-note').textContent=local?'本地版：整句逐字播放已标注的粤拼音节录音，发声时点亮对应汉字。':'微软版：单字与整句使用预生成的 '+edgeVoice+(edgeVoice==='WanLung'?' 男声':' 女声')+'；单字合成未指定粤拼，可能读错多音字。';status('已切换到'+(local?'本地版':'微软版')+'。');}
-  const microsoft=$('source-microsoft');if(song.audioReady){microsoft.disabled=false;microsoft.textContent='微软版';}
+  const microsoft=$('source-microsoft');if(song.audioReady){microsoft.disabled=false;microsoft.textContent='微软版';}else microsoft.hidden=true;
   $('source-local').addEventListener('click',()=>setSource('local'));microsoft.addEventListener('click',()=>setSource('microsoft'));
   $('toggle-jp').addEventListener('click',()=>{const on=$('toggle-jp').getAttribute('aria-pressed')!=='true';$('toggle-jp').setAttribute('aria-pressed',String(on));$('toggle-jp').textContent='粤拼 '+(on?'ON':'OFF');document.body.classList.toggle('hide-jp',!on);});
   const themeButtons=[...document.querySelectorAll('[data-theme-option]')];function setTheme(theme){if(!themeButtons.some(b=>b.dataset.themeOption===theme))return;document.body.dataset.theme=theme;themeButtons.forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.themeOption===theme)));}
   themeButtons.forEach(b=>b.addEventListener('click',()=>setTheme(b.dataset.themeOption)));setTheme('forest');
   $('dialog-close').addEventListener('click',()=>$('word-dialog').close());$('word-dialog').addEventListener('click',e=>{if(e.target===$('word-dialog'))$('word-dialog').close();});
   render();setSource('local');
+  window.songPlayer={stop, togglePause(){if(clip && !clip.paused){clip.pause();return false;}if(clip?.paused && clip.currentTime>0){clip.play();return true;}if('speechSynthesis' in window){if(speechSynthesis.paused){speechSynthesis.resume();return true;}speechSynthesis.pause();return false;}return false;}};
   // Warm only the first few local sounds after the page has loaded. Mobile connections
   // should not compete with the page or download the unused Microsoft version.
   if (!navigator.connection?.saveData) {
