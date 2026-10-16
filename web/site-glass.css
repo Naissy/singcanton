@@ -387,6 +387,16 @@ button:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible
 .library-page .song-card[href*="/maan-bou-jan-sang-lou/"] { --card-start:#735d72 !important; --card-end:#a77e98 !important; }
 .library-page .song-card[href*="/fung-gai-zuk-ceoi/"] { --card-start:#664744 !important; --card-end:#ae795c !important; }
 .library-page .song-card[href*="/cong-hoi-jat-sing-siu/"] { --card-start:#77502f !important; --card-end:#b78a58 !important; }
+.library-page .song-card[href*="/hei-tip-gaai/"] { --card-start:#3b3540 !important; --card-end:#786273 !important; }
+.library-page .song-card[href*="/sam-daam/"] { --card-start:#644c4c !important; --card-end:#ad837a !important; }
+.library-page .song-card[href*="/jing-faa-syu-haa/"] { --card-start:#3b3037 !important; --card-end:#8b5944 !important; }
+.library-page .song-card[href*="/zeoi-gaai-syun-jau/"] { --card-start:#4b4140 !important; --card-end:#897a78 !important; }
+.library-page .song-card[href*="/daai-go/"] { --card-start:#704654 !important; --card-end:#a97d8c !important; }
+.library-page .song-card[href*="/zung-san-mei-lai/"] { --card-start:#8d4d68 !important; --card-end:#c98095 !important; }
+.library-page .song-card[href*="/oi-jyu-sing/"] { --card-start:#633247 !important; --card-end:#ae697b !important; }
+.library-page .song-card[href*="/ming-ngaang/"] { --card-start:#343642 !important; --card-end:#727483 !important; }
+.library-page .song-card[href*="/gei-jik-min/"] { --card-start:#514321 !important; --card-end:#9c7f40 !important; }
+.library-page .song-card[href*="/gan-gap-lyun-lok-jan/"] { --card-start:#354d64 !important; --card-end:#89979b !important; }
 .library-page .song-card:hover,
 .library-page .song-card:focus-visible {
   transform: translateY(-2px); border-color: rgba(255,255,255,.72);
@@ -488,6 +498,16 @@ button:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible
 .learning-page[data-album="siu-neoi-dik-kei-tou"] { --album-light-a:#e8f0e8; --album-light-b:#f5e9e6; }
 .learning-page[data-album="jyut-loeng-doi-biu-ngo"] { --album-light-a:#e3edf3; --album-light-b:#eef3e9; }
 .learning-page[data-album="man-zi"] { --album-light-a:#e6eee7; --album-light-b:#f0f3e8; }
+.learning-page[data-album="hei-tip-gaai"] { --album-light-a:#e8e1e5; --album-light-b:#f3eff1; }
+.learning-page[data-album="sam-daam"] { --album-light-a:#efe2df; --album-light-b:#f8f1ef; }
+.learning-page[data-album="jing-faa-syu-haa"] { --album-light-a:#e6ded9; --album-light-b:#f2ebe8; }
+.learning-page[data-album="zeoi-gaai-syun-jau"] { --album-light-a:#e6e4e5; --album-light-b:#f2f0f1; }
+.learning-page[data-album="daai-go"] { --album-light-a:#e9dfe1; --album-light-b:#f4edef; }
+.learning-page[data-album="zung-san-mei-lai"] { --album-light-a:#f0e1e5; --album-light-b:#f8eef1; }
+.learning-page[data-album="oi-jyu-sing"] { --album-light-a:#f1e1e8; --album-light-b:#f8edf2; }
+.learning-page[data-album="ming-ngaang"] { --album-light-a:#e5e3e9; --album-light-b:#f1f0f4; }
+.learning-page[data-album="gei-jik-min"] { --album-light-a:#e1e8dc; --album-light-b:#f0f3eb; }
+.learning-page[data-album="gan-gap-lyun-lok-jan"] { --album-light-a:#e2e7eb; --album-light-b:#f0f3f5; }
 .learning-page[data-album="lou-paai-joek-wui-zi-bit-jiu"] .hero h1 { font-size:clamp(26px,2.7vw,35px); }
 /* Use the same column width for standalone characters and dictionary words. */
 .learning-page .full-characters { --lyric-cell:48px; column-gap:1px; }
