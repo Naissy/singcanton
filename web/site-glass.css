@@ -543,3 +543,6 @@ button:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible
 .learning-page[data-album="zik-joeng-mou-haan-hou"] { --album-light-a:#dce2dc; --album-light-b:#f1f5ef; }
 .learning-page[data-album="nei-mun-ngo-mun"] { --album-light-a:#dce4ee; --album-light-b:#f1f5f9; }
 .learning-page[data-album="gam-cing-sin-soeng"] { --album-light-a:#eee1d8; --album-light-b:#faf3ee; }
+
+.learning-page[data-album="jan-loi-jan-wong"] { --album-light-a:#e2e7e5; --album-light-b:#f3f6f4; }
+.learning-page[data-album="baak-mui-gwai"] { --album-light-a:#ddd9d9; --album-light-b:#f0ecec; }
