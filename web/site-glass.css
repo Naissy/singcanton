@@ -536,3 +536,45 @@ button:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible
 /* Shared site logo in library and song headers. */
 .library-page .brand-logo,.learning-page .brand-logo { display:block; width:auto; height:46px; max-width:min(360px,65vw); object-fit:contain; mix-blend-mode:multiply; }
 @media (max-width:660px) { .library-page .brand-logo,.learning-page .brand-logo { height:36px; max-width:60vw; } }
+
+/* twenty-song scoped colors */
+.library-page .song-card[href*="/ming-nin-gam-jat/"] { --card-start:#5d5c5b !important; --card-end:#918c86 !important; }
+.learning-page[data-album="ming-nin-gam-jat"] { --album-light-a:#e6e3e0; --album-light-b:#f3f0ed; }
+.library-page .song-card[href*="/pou-tou-sing-suk-si/"] { --card-start:#3c4138 !important; --card-end:#6a6c5c !important; }
+.learning-page[data-album="pou-tou-sing-suk-si"] { --album-light-a:#dcdad4; --album-light-b:#edebe7; }
+.library-page .song-card[href*="/to-fei-leon/"] { --card-start:#242b2d !important; --card-end:#4e524f !important; }
+.learning-page[data-album="to-fei-leon"] { --album-light-a:#d4d3d1; --album-light-b:#e8e8e5; }
+.library-page .song-card[href*="/seoi-jyut-jyu-go/"] { --card-start:#494b3e !important; --card-end:#797763 !important; }
+.learning-page[data-album="seoi-jyut-jyu-go"] { --album-light-a:#e0ddd6; --album-light-b:#efede8; }
+.library-page .song-card[href*="/saa-lung/"] { --card-start:#444a4a !important; --card-end:#737771 !important; }
+.learning-page[data-album="saa-lung"] { --album-light-a:#deddda; --album-light-b:#eeedea; }
+.library-page .song-card[href*="/sap-min-maai-fuk/"] { --card-start:#494b3e !important; --card-end:#797763 !important; }
+.learning-page[data-album="sap-min-maai-fuk"] { --album-light-a:#e0ddd6; --album-light-b:#efede8; }
+.library-page .song-card[href*="/cat-jau/"] { --card-start:#5e5a44 !important; --card-end:#92896a !important; }
+.learning-page[data-album="cat-jau"] { --album-light-a:#e7e2d8; --album-light-b:#f3f0e9; }
+.library-page .song-card[href*="/haa-jat-zaam-tin-hau/"] { --card-start:#4e4644 !important; --card-end:#7f726a !important; }
+.learning-page[data-album="haa-jat-zaam-tin-hau"] { --album-light-a:#e2dcd8; --album-light-b:#f0ece9; }
+.library-page .song-card[href*="/fung-zang-jyu-fung/"] { --card-start:#4e4644 !important; --card-end:#7f726a !important; }
+.learning-page[data-album="fung-zang-jyu-fung"] { --album-light-a:#e2dcd8; --album-light-b:#f0ece9; }
+.library-page .song-card[href*="/lyun-oi-daai-gwo-tin/"] { --card-start:#493f3b !important; --card-end:#79695f !important; }
+.learning-page[data-album="lyun-oi-daai-gwo-tin"] { --album-light-a:#e0d9d5; --album-light-b:#efebe7; }
+.library-page .song-card[href*="/je-haai-zi/"] { --card-start:#44415c !important; --card-end:#746c86 !important; }
+.learning-page[data-album="je-haai-zi"] { --album-light-a:#dedae0; --album-light-b:#eeebed; }
+.library-page .song-card[href*="/tung-oi/"] { --card-start:#5b5a65 !important; --card-end:#8e8992 !important; }
+.learning-page[data-album="tung-oi"] { --album-light-a:#e6e2e3; --album-light-b:#f2f0ef; }
+.library-page .song-card[href*="/sap-luk-hou-oi-jan/"] { --card-start:#5b4a3a !important; --card-end:#8e775e !important; }
+.learning-page[data-album="sap-luk-hou-oi-jan"] { --album-light-a:#e6ddd5; --album-light-b:#f2ede7; }
+.library-page .song-card[href*="/lei-gaa-ceot-zau/"] { --card-start:#3e3a3e !important; --card-end:#6c6463 !important; }
+.learning-page[data-album="lei-gaa-ceot-zau"] { --album-light-a:#dcd8d6; --album-light-b:#edeae8; }
+.library-page .song-card[href*="/ngo-dik-syun-jin/"] { --card-start:#1b3646 !important; --card-end:#435f6c !important; }
+.learning-page[data-album="ngo-dik-syun-jin"] { --album-light-a:#d1d7d9; --album-light-b:#e7eae9; }
+.library-page .song-card[href*="/tin-tai/"] { --card-start:#303e53 !important; --card-end:#5c687b !important; }
+.learning-page[data-album="tin-tai"] { --album-light-a:#d8d9dd; --album-light-b:#ebebec; }
+.library-page .song-card[href*="/bat-heoi-nei-zyu-ding-jat-jan/"] { --card-start:#3e5158 !important; --card-end:#6c7f82 !important; }
+.learning-page[data-album="bat-heoi-nei-zyu-ding-jat-jan"] { --album-light-a:#dcdfdf; --album-light-b:#edeeed; }
+.library-page .song-card[href*="/ng-go-fat/"] { --card-start:#545151 !important; --card-end:#867f79 !important; }
+.learning-page[data-album="ng-go-fat"] { --album-light-a:#e3dfdc; --album-light-b:#f1eeeb; }
+.library-page .song-card[href*="/kei-lok-lei-wai-si-wui-seon/"] { --card-start:#5d4851 !important; --card-end:#917479 !important; }
+.learning-page[data-album="kei-lok-lei-wai-si-wui-seon"] { --album-light-a:#e7dcdc; --album-light-b:#f3edeb; }
+.library-page .song-card[href*="/hou-sam-fan-sau/"] { --card-start:#65554a !important; --card-end:#9a8371 !important; }
+.learning-page[data-album="hou-sam-fan-sau"] { --album-light-a:#e9e0da; --album-light-b:#f4efea; }
