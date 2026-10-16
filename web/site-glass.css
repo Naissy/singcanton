@@ -578,3 +578,11 @@ button:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible
 .learning-page[data-album="kei-lok-lei-wai-si-wui-seon"] { --album-light-a:#e7dcdc; --album-light-b:#f3edeb; }
 .library-page .song-card[href*="/hou-sam-fan-sau/"] { --card-start:#65554a !important; --card-end:#9a8371 !important; }
 .learning-page[data-album="hou-sam-fan-sau"] { --album-light-a:#e9e0da; --album-light-b:#f4efea; }
+
+/* next-three scoped colors */
+.library-page .song-card[href*="/hung-luk-dang/"] { --card-start:#4c4a46 !important; --card-end:#929087 !important; }
+.learning-page[data-album="hung-luk-dang"] { --album-light-a:#eeede9; --album-light-b:#f9f8f5; }
+.library-page .song-card[href*="/siu-sing-daai-si/"] { --card-start:#51404b !important; --card-end:#9d838b !important; }
+.learning-page[data-album="siu-sing-daai-si"] { --album-light-a:#eee8eb; --album-light-b:#faf8f9; }
+.library-page .song-card[href*="/ngo-dik-giu-ngou/"] { --card-start:#674d49 !important; --card-end:#aa8578 !important; }
+.learning-page[data-album="ngo-dik-giu-ngou"] { --album-light-a:#f1e8e2; --album-light-b:#faf7f4; }
