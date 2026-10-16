@@ -568,3 +568,4 @@ button:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible
 .learning-page[data-album="nei-mun-dik-hang-fuk"] { --album-light-a:#dfe5e2; --album-light-b:#f3f5f2; }
 .learning-page[data-album="lin-zuk-kek"] { --album-light-a:#e4e2f1; --album-light-b:#f6f5fb; }
 .learning-page[data-album="sau-san-gei"] { --album-light-a:#eaded4; --album-light-b:#f7f0e9; }
+.learning-page[data-album="zuk-zaap"] { --album-light-a:#ece1e5; --album-light-b:#f8f2f5; }
