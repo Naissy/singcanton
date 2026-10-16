@@ -561,3 +561,4 @@ button:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible
 .learning-page[data-album="zang-hei"] { --album-light-a:#e9d9ca; --album-light-b:#f7eee5; }
 .learning-page[data-album="caan-huk-jau-hei"] { --album-light-a:#dedfe9; --album-light-b:#f1f3f8; }
 .learning-page[data-album="saan-lam-dou"] { --album-light-a:#dfe2e5; --album-light-b:#f2f4f6; }
+.learning-page[data-album="lit-neoi"] { --album-light-a:#eadbd4; --album-light-b:#f7eee9; }
