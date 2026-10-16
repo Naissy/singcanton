@@ -546,3 +546,6 @@ button:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible
 
 .learning-page[data-album="jan-loi-jan-wong"] { --album-light-a:#e2e7e5; --album-light-b:#f3f6f4; }
 .learning-page[data-album="baak-mui-gwai"] { --album-light-a:#ddd9d9; --album-light-b:#f0ecec; }
+
+.learning-page[data-album="huk-oi"] { --album-light-a:#e5e2e6; --album-light-b:#f3f1f4; }
+.learning-page[data-album="zaap-gwaan-sat-lyun"] { --album-light-a:#eee2dc; --album-light-b:#f8f3ef; }
