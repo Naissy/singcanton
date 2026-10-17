@@ -36,6 +36,7 @@ html[lang="zh-HK"], html[lang="zh-HK"] body, html[lang="zh-HK"] button { font-fa
 .learning-page .full-lyrics { max-width:720px; margin:0; padding:26px 26px 42px; }
 .learning-page .full-item { padding:11px 7px; scroll-margin-top:18vh; transition:background .18s ease; }
 .learning-page .full-item.stanza-break { margin-top:38px; padding-top:26px; border-top:1px solid var(--border); }
+.learning-page .full-item.stanza-break:first-child { margin-top:0; padding-top:11px; border-top:0; }
 .learning-page .full-item.is-playing { background:var(--soft); }
 .learning-page .full-row { display:flex; align-items:flex-start; justify-content:flex-start; gap:9px; }
 .learning-page .full-characters { --lyric-cell:49px; display:flex; flex:1 1 auto; min-width:0; flex-wrap:wrap; column-gap:2px; row-gap:7px; max-width:100%; line-height:1; }
