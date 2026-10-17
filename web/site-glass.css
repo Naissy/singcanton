@@ -621,6 +621,7 @@ body.learning-page[data-theme] {
   color:var(--ink);
 }
 body.learning-page .top { background:rgba(248,250,247,.82); border-color:var(--border); box-shadow:none; }
+body.learning-page .top .back { display:none; }
 body.learning-page .hero { background:transparent; border:0; box-shadow:none; backdrop-filter:none; -webkit-backdrop-filter:none; }
 body.learning-page .hero .cover { box-shadow:0 12px 28px rgba(13,53,80,.12); }
 body.learning-page .hero h1 { color:var(--ink); letter-spacing:-.025em; }
