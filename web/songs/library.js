@@ -126,7 +126,8 @@
   function cover(song,eager = false,fallback = song.title) {
     const wrap = el('span','library-cover');
     const image = document.createElement('img');
-    image.src = song.cover;
+    const source = song.cover;
+    image.src = source.startsWith('covers/') ? source.replace(/^covers\//,'card-covers/') : source;
     image.alt = '';
     image.width = 240;
     image.height = 240;
@@ -134,7 +135,10 @@
     const hue = [...song.artist].reduce((sum,char) => (sum * 31 + char.codePointAt(0)) % 360,7);
     wrap.style.setProperty('--cover-hue',hue);
     wrap.append(el('span','cover-initial',fallback[0]),image);
-    image.addEventListener('error',() => image.remove());
+    image.addEventListener('error',() => {
+      if (image.getAttribute('src') !== source) image.src = source;
+      else image.remove();
+    });
     return wrap;
   }
   function favoriteButton(song,extraClass = '') {
