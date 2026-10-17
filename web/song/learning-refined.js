@@ -14,10 +14,12 @@
   if (artistMeta && !artistMeta.textContent.startsWith('歌手 · ')) artistMeta.prepend('歌手 · ');
   hero.querySelectorAll('.tags .tag').forEach(tag => {
     const label = tag.textContent;
+    const palette = ['life', 'breakup', 'inspire', 'romance', 'nostalgia'];
     tag.dataset.category = /失戀|失恋|分手|離別|离别|心碎/.test(label) ? 'breakup'
       : /浪漫|愛|爱|情歌|暗戀|暗恋/.test(label) ? 'romance'
       : /勵志|励志|自信|堅持|坚持|自強|自强|希望/.test(label) ? 'inspire'
-      : /懷舊|怀旧|經典|经典|復古|复古|年代|回憶|回忆/.test(label) ? 'nostalgia' : 'life';
+      : /懷舊|怀旧|經典|经典|復古|复古|年代|回憶|回忆/.test(label) ? 'nostalgia'
+      : palette[[...label].reduce((sum, char) => sum + char.codePointAt(0), 0) % palette.length];
   });
   const unavailable = $('source-microsoft');
   if (unavailable?.disabled) unavailable.hidden = true;
