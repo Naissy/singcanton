@@ -31,16 +31,13 @@
     const convert = value => mode === 'traditional' ? toTraditional(value) : toSimplified(value);
 
     function apply(root) {
+      if (root.nodeType === Node.TEXT_NODE) {
+        convertText(root);
+        return;
+      }
       const walker = document.createTreeWalker(root, NodeFilter.SHOW_TEXT);
       let node;
-      while ((node = walker.nextNode())) {
-        if (!node.parentElement || node.parentElement.closest('[data-script-switcher]') || skipTags.has(node.parentElement.tagName)) continue;
-        const previous = originals.get(node);
-        const source = previous && previous.rendered === node.nodeValue ? previous.source : node.nodeValue;
-        const rendered = convert(source);
-        originals.set(node, { source, rendered });
-        if (node.nodeValue !== rendered) node.nodeValue = rendered;
-      }
+      while ((node = walker.nextNode())) convertText(node);
       const elements = root.nodeType === Node.ELEMENT_NODE ? [root, ...root.querySelectorAll('*')] : root.querySelectorAll('*');
       for (const element of elements) {
         if (element.closest('[data-script-switcher]')) continue;
@@ -56,6 +53,15 @@
           if (value !== rendered) element.setAttribute(name, rendered);
         }
       }
+    }
+
+    function convertText(node) {
+      if (!node.parentElement || node.parentElement.closest('[data-script-switcher]') || skipTags.has(node.parentElement.tagName)) return;
+      const previous = originals.get(node);
+      const source = previous && previous.rendered === node.nodeValue ? previous.source : node.nodeValue;
+      const rendered = convert(source);
+      originals.set(node, { source, rendered });
+      if (node.nodeValue !== rendered) node.nodeValue = rendered;
     }
 
     const nav = document.querySelector('.library-nav, .top .nav');
@@ -78,9 +84,14 @@
       nav.append(group);
     }
 
-    const observer = new MutationObserver(() => {
+    const observer = new MutationObserver(records => {
       observer.disconnect();
-      apply(document.body);
+      const changed = new Set();
+      for (const record of records) {
+        if (record.type === 'childList') record.addedNodes.forEach(node => changed.add(node));
+        else changed.add(record.target);
+      }
+      changed.forEach(node => { if (node.isConnected) apply(node); });
       observer.observe(document.body, { subtree: true, childList: true, characterData: true, attributes: true, attributeFilter: observedAttributes });
     });
     function render() {
