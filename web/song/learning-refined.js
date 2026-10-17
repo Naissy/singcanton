@@ -9,9 +9,16 @@
   document.body.classList.remove('hide-jp');
   document.documentElement.lang = 'zh-HK';
   const eyebrow = hero.querySelector('.eyebrow');
-  if (eyebrow) eyebrow.textContent = '唱的 · 读的 · 日常说的';
+  eyebrow?.remove();
   const artistMeta = hero.querySelector('.meta');
   if (artistMeta && !artistMeta.textContent.startsWith('歌手 · ')) artistMeta.prepend('歌手 · ');
+  hero.querySelectorAll('.tags .tag').forEach(tag => {
+    const label = tag.textContent;
+    tag.dataset.category = /失戀|失恋|分手|離別|离别|心碎/.test(label) ? 'breakup'
+      : /浪漫|愛|爱|情歌|暗戀|暗恋/.test(label) ? 'romance'
+      : /勵志|励志|自信|堅持|坚持|自強|自强|希望/.test(label) ? 'inspire'
+      : /懷舊|怀旧|經典|经典|復古|复古|年代|回憶|回忆/.test(label) ? 'nostalgia' : 'life';
+  });
   const unavailable = $('source-microsoft');
   if (unavailable?.disabled) unavailable.hidden = true;
   const tabs = toolbar.querySelector('.source-tabs');
