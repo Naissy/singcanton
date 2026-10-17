@@ -58,6 +58,18 @@
 
 **回退**：一条 CSS 声明，可单独移除。
 
+### 4. 歌曲页（桌面）：左侧专辑栏不再滑进顶栏底下
+**commit**：`Song page: keep the sticky album column clear of the sticky header`  
+**文件**：`web/song/learning-refined.css`（`@media (min-width:901px)` 内 `.learning-page .hero` 的 `top`）
+
+**改了什么**：`position:sticky; top:22px` → `top:88px`，并加注释说明 88 的来历（顶栏 `.nav` 高 70px + 1px 底边 + 17px 留白）。
+
+**为什么改**：顶栏 `.top` 在桌面端是 `position:sticky; top:0`（`site-glass.css` 第 104 行，只在 ≤660px 才改回 static），高 71px。专辑栏同样 sticky 但 `top:22px`，向下滚动时封面上方约 49px 会滑到顶栏底下被遮住。
+
+**验证**：1280×800 滚动 700px 后，专辑栏 top = 88px，顶栏 bottom = 71px，互不重叠。
+
+**回退**：一个数值。若日后顶栏高度变化需同步调整；更稳妥的做法是把顶栏高度抽成 CSS 变量，这里用 `calc(var(--top-height) + 17px)`，本次没有引入新变量以保持改动最小。
+
 ---
 
 ## 审阅后认为"不是问题"的项（无需改动）
