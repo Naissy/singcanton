@@ -3,7 +3,21 @@ html[lang="zh-HK"], html[lang="zh-HK"] body, html[lang="zh-HK"] button { font-fa
 .learning-page { --jyutping-action:#1a8cff; }
 .learning-page[data-theme="night"] { --jyutping-action:#73c4ff; }
 .learning-page .intro,.learning-page .full-title,.learning-page .full-hint,.learning-page .source-note { display:none; }
-.learning-page .hero .tags { display:none; }
+.learning-page .hero .tags { display:flex; flex-wrap:wrap; gap:6px; margin-top:10px; }
+.learning-page .hero .tag { background:#eaf5eb; color:#286447; border:0; border-radius:18px; padding:5px 9px; font-size:11px; font-weight:650; }
+.learning-page .hero .tag[data-category="breakup"] { background:#eaf1fa; color:#234c7b; }
+.learning-page .hero .tag[data-category="romance"] { background:#fceef1; color:#91334d; }
+.learning-page .hero .tag[data-category="inspire"] { background:#fbf1da; color:#775414; }
+.learning-page .hero .tag[data-category="nostalgia"] { background:#f1edfa; color:#634384; }
+.learning-page .hero .song-title-row { display:flex; align-items:center; gap:12px; min-width:0; }
+.learning-page .hero .song-title-row h1 { min-width:0; }
+.learning-page .song-favorite { display:grid; place-items:center; flex:none; width:44px; height:44px; padding:9px; border:0; border-radius:10px; background:transparent; color:#e53956; cursor:pointer; transition:transform .18s ease,background .18s ease; }
+.learning-page .song-favorite svg { width:25px; height:25px; fill:none; stroke:currentColor; stroke-width:1.9; stroke-linecap:round; stroke-linejoin:round; }
+.learning-page .song-favorite[aria-pressed="true"] svg { fill:currentColor; }
+.learning-page .song-favorite:hover { background:#fff0f2; transform:scale(1.08); }
+.learning-page .song-favorite:active { transform:scale(.92); }
+.learning-page .song-favorite:focus-visible { outline:2px solid #e53956; outline-offset:2px; }
+@media (prefers-reduced-motion:reduce) { .learning-page .song-favorite { transition:none; } }
 .learning-page .source-tabs [disabled],.learning-page .source-tabs [hidden] { display:none; }
 .learning-page .hero .voice-switch { grid-column:1 / -1; width:max-content; max-width:100%; }
 .learning-page .hero .voice-switch .source-tabs { display:flex; gap:4px; padding:4px; border-radius:12px; }
