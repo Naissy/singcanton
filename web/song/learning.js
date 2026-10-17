@@ -209,7 +209,8 @@
   function setSource(next){if(next==='microsoft'&&!song.audioReady)return;stop();source=next;const local=source==='local';$('source-local').setAttribute('aria-selected',String(local));$('source-microsoft').setAttribute('aria-selected',String(!local));$('audio-content').setAttribute('aria-labelledby',local?'source-local':'source-microsoft');$('source-note').textContent=local?'本地版：整句逐字播放已标注的粤拼音节录音，发声时点亮对应汉字。':'微软版：单字与整句使用预生成的 '+edgeVoice+(edgeVoice==='WanLung'?' 男声':' 女声')+'；单字合成未指定粤拼，可能读错多音字。';status('已切换到'+(local?'本地版':'微软版')+'。');}
   const microsoft=$('source-microsoft');if(song.audioReady){microsoft.disabled=false;microsoft.textContent='微软版';}else microsoft.hidden=true;
   $('source-local').addEventListener('click',()=>setSource('local'));microsoft.addEventListener('click',()=>setSource('microsoft'));
-  $('toggle-jp').addEventListener('click',()=>{const on=$('toggle-jp').getAttribute('aria-pressed')!=='true';$('toggle-jp').setAttribute('aria-pressed',String(on));$('toggle-jp').textContent='粤拼 '+(on?'ON':'OFF');document.body.classList.toggle('hide-jp',!on);});
+  $('toggle-jp')?.remove();
+  document.body.classList.remove('hide-jp');
   const themeButtons=[...document.querySelectorAll('[data-theme-option]')];function setTheme(theme){if(!themeButtons.some(b=>b.dataset.themeOption===theme))return;document.body.dataset.theme=theme;themeButtons.forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.themeOption===theme)));}
   themeButtons.forEach(b=>b.addEventListener('click',()=>setTheme(b.dataset.themeOption)));setTheme('forest');
   $('dialog-close').addEventListener('click',()=>$('word-dialog').close());$('word-dialog').addEventListener('click',e=>{if(e.target===$('word-dialog'))$('word-dialog').close();});
