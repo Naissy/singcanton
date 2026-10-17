@@ -693,3 +693,5 @@ body.learning-page .credits-footer { background:transparent; border-color:var(--
 .learning-page[data-album="ping-ming-mou-joeng"] { --album-light-a:#e3e9e8; --album-light-b:#efebe7; }
 
 .learning-page[data-album="haa-jat-wai-cin-dou"] { --album-light-a:#ece1da; --album-light-b:#eee8e2; }
+
+.learning-page[data-album="si-gwong-dou-lau-jat-geoi-waa"] { --album-light-a:#ecede9; --album-light-b:#e7e8e3; }
