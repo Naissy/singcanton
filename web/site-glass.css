@@ -665,3 +665,4 @@ body.learning-page .credits-footer { background:transparent; border-color:var(--
 .learning-page[data-album="jyu-ho-diu-ngaan-leoi"] { --album-light-a:#eaf2d6; --album-light-b:#f7e9df; }
 
 .learning-page[data-album="bat-jiu-geng-dung-oi-cing"] { --album-light-a:#f5e8ef; --album-light-b:#f3f1eb; }
+.learning-page[data-album="jat-zeoi-zoi-zeoi"] { --album-light-a:#f8e9ee; --album-light-b:#f2eee6; }
