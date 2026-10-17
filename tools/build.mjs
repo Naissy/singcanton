@@ -88,6 +88,7 @@ const libraryHtml = template
   .replace('{{LIBRARY_DATA}}', JSON.stringify(ordered.map(item => item.library)))
   .replace('{{COLLECTIONS_DATA}}', JSON.stringify(collections));
 outputs.push([path.join(output, 'songs/index.html'), libraryHtml]);
+outputs.push([path.join(output, 'songs/songs.json'), JSON.stringify(ordered.map(item => item.library), null, 2) + '\n']);
 
 let mismatches = 0;
 for (const [filename, html] of outputs) {

@@ -655,3 +655,5 @@ body.learning-page .credits-footer { background:transparent; border-color:var(--
   body.learning-page .hero { padding:8px 0; }
   body.learning-page .full-lyrics { padding-top:30px; }
 }
+
+.learning-page[data-album="cin-nin-jyu-jat-jat"] { --album-light-a:#e6e9dc; --album-light-b:#f4f1eb; }
