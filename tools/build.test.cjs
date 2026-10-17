@@ -11,10 +11,11 @@ const build = path.join(__dirname, 'build.mjs');
 test('--check is read-only and verifies every generated page and library', () => {
   const page = path.join(root, 'web/song/aa-mun/index.html');
   const library = path.join(root, 'web/songs/index.html');
-  const before = [fs.statSync(page).mtimeMs, fs.statSync(library).mtimeMs];
+  const libraryData = path.join(root, 'web/songs/songs.json');
+  const before = [page, library, libraryData].map(file => fs.statSync(file).mtimeMs);
   const run = spawnSync(process.execPath, [build, '--check'], {encoding: 'utf8'});
   assert.equal(run.status, 0, run.stderr);
-  assert.deepEqual([fs.statSync(page).mtimeMs, fs.statSync(library).mtimeMs], before);
+  assert.deepEqual([page, library, libraryData].map(file => fs.statSync(file).mtimeMs), before);
 });
 
 test('rebuild recreates byte-identical song pages and library in a separate output directory', () => {
@@ -26,8 +27,10 @@ test('rebuild recreates byte-identical song pages and library in a separate outp
       assert.deepEqual(fs.readFileSync(path.join(output, 'song', slug, 'index.html')),
         fs.readFileSync(path.join(root, 'web/song', slug, 'index.html')));
     }
-    assert.deepEqual(fs.readFileSync(path.join(output, 'songs/index.html')),
-      fs.readFileSync(path.join(root, 'web/songs/index.html')));
+    for (const file of ['index.html', 'songs.json']) {
+      assert.deepEqual(fs.readFileSync(path.join(output, 'songs', file)),
+        fs.readFileSync(path.join(root, 'web/songs', file)));
+    }
   } finally {
     fs.rmSync(output, {recursive: true, force: true});
   }
@@ -67,6 +70,7 @@ test('a new song JSON generates its page and library entry without writing deplo
     assert.match(page, /<h1>新歌测试<\/h1>/);
     assert.match(page, /"id":"generator-test-song"/);
     assert.match(fs.readFileSync(path.join(output, 'songs/index.html'), 'utf8'), /generator-test-song/);
+    assert.equal(JSON.parse(fs.readFileSync(path.join(output, 'songs/songs.json'), 'utf8')).at(-1).slug, fresh.slug);
   } finally {
     fs.rmSync(scratch, {recursive: true, force: true});
   }

@@ -3,6 +3,9 @@
   const MOODS = {breakup:'失恋离别',romance:'浪漫情歌',inspire:'励志自信',nostalgia:'怀旧经典',life:'人生亲友'};
   const ERAS = {pre90:'80年代及以前','90s':'90年代','00s':'2000年代','10s':'2010年至今'};
   const DIFFICULTIES = {easy:'入门',medium:'进阶',hard:'挑战'};
+  const SHOW_DIFFICULTY = false;
+  const ARTIST_NAMES = {'陈奕迅':'陳奕迅','陈慧娴':'陳慧嫻','邓紫棋':'鄧紫棋'};
+  const ARTIST_PORTRAITS = {'吳雨霏':'covers/fan-sau-jiu-han.webp'};
   const SORTS = ['default','year_desc','year_asc','diff_asc'];
   const VIEWS = ['grid','list'];
   const eraForYear = year => year <= 1989 ? 'pre90' : year <= 1999 ? '90s' : year <= 2009 ? '00s' : '10s';
@@ -11,12 +14,13 @@
     return {
       mood: MOODS[q.get('mood')] ? q.get('mood') : '',
       era: ERAS[q.get('era')] ? q.get('era') : '',
-      diff: DIFFICULTIES[q.get('diff')] ? q.get('diff') : '',
-      artist: q.get('artist') || '',
+      diff: SHOW_DIFFICULTY && DIFFICULTIES[q.get('diff')] ? q.get('diff') : '',
+      artist: ARTIST_NAMES[q.get('artist')] || q.get('artist') || '',
+      collection: q.get('collection') === 'starter' ? 'starter' : '',
       q: q.get('q') || '',
-      sort: SORTS.includes(q.get('sort')) ? q.get('sort') : 'default',
+      sort: SORTS.includes(q.get('sort')) && (SHOW_DIFFICULTY || q.get('sort') !== 'diff_asc') ? q.get('sort') : 'default',
       view: VIEWS.includes(q.get('view')) ? q.get('view') : 'grid',
-      results: ['mood','era','diff','artist','q','sort','view'].some(key => q.has(key))
+      results: ['mood','era','artist','q','collection','sort','view'].some(key => q.has(key)) || (SHOW_DIFFICULTY && q.has('diff'))
     };
   }
   function filterSongs(songs, state) {
@@ -27,6 +31,7 @@
       (!state.era || eraForYear(song.year) === state.era) &&
       (!state.diff || song.difficulty === state.diff) &&
       (!state.artist || song.artist === state.artist) &&
+      (!state.collection || (state.collection === 'starter' && (state.starterSlugs || []).includes(song.slug))) &&
       (!query || (song.search_key || `${song.title} ${song.artist}`).toLocaleLowerCase().includes(query))
     );
     if (state.sort === 'year_desc') result.sort((a,b) => b.year - a.year);
@@ -37,13 +42,21 @@
   if (typeof module !== 'undefined' && module.exports) module.exports = {readParams,filterSongs,eraForYear};
   if (typeof document === 'undefined') return;
 
-  const songs = JSON.parse(document.getElementById('library-data').textContent);
+  const songs = JSON.parse(document.getElementById('library-data').textContent).map(song => ({...song,artist:ARTIST_NAMES[song.artist] || song.artist}));
+  songs.filter(song => !MOODS[song.mood]).forEach(song => console.warn('Missing song mood:',song.slug));
   const collections = JSON.parse(document.getElementById('collections-data').textContent);
+  const starterSlugs = collections.find(item => item.id === 'starter')?.slugs || [];
   const bySlug = new Map(songs.map(song => [song.slug,song]));
   const app = document.getElementById('library-app');
   const search = document.getElementById('library-search');
   const staticLinks = document.getElementById('static-song-links');
+  const intro = document.querySelector('.library-intro');
+  const moodBar = document.getElementById('library-moods');
   let state = readParams(location.search);
+  try {
+    if (!new URLSearchParams(location.search).has('view') && localStorage.getItem('singcanton:v1:view') === 'list') state.view = 'list';
+  } catch (_) {}
+  state.starterSlugs = starterSlugs;
   let searchTimer;
   let drawerOpen = false;
   const progress = window.SingCantonProgress;
@@ -61,25 +74,30 @@
     return node;
   };
   const setState = (patch, replace = false) => {
-    state = {...state,...patch,results:true};
+    state = {...state,...patch};
+    state.results = patch.results ?? (Object.hasOwn(patch,'sort') || Object.hasOwn(patch,'view') || Boolean(state.mood || state.era || state.artist || state.q || state.collection || (SHOW_DIFFICULTY && state.diff)));
+    try { localStorage.setItem('singcanton:v1:view',state.view); } catch (_) {}
     const query = new URLSearchParams();
-    for (const key of ['mood','era','diff','artist','q']) if (state[key]) query.set(key,state[key]);
-    if (state.sort !== 'default') query.set('sort',state.sort);
-    if (state.view !== 'grid') query.set('view',state.view);
+    for (const key of ['mood','era','artist','q','collection']) if (state[key]) query.set(key,state[key]);
+    if (SHOW_DIFFICULTY && state.diff) query.set('diff',state.diff);
+    if (state.results && state.sort !== 'default') query.set('sort',state.sort);
+    if (state.results && state.view !== 'grid') query.set('view',state.view);
     if (state.results && !query.size) query.set('view','grid');
-    history[replace ? 'replaceState' : 'pushState']({},'',location.pathname + '?' + query);
+    history[replace ? 'replaceState' : 'pushState']({},'',location.pathname + (query.size ? '?' + query : ''));
     render();
     if (!replace) window.scrollTo(0,0);
   };
   const clearAll = () => {
-    state = readParams('');
+    const savedView = state.view;
+    state = {...readParams(''),view:savedView};
+    state.starterSlugs = starterSlugs;
     history.pushState({},'',location.pathname);
     search.value = '';
     drawerOpen = false;
     render();
     window.scrollTo(0,0);
   };
-  window.addEventListener('popstate',() => { state = readParams(location.search); search.value = state.q; render(); });
+  window.addEventListener('popstate',() => { state = {...readParams(location.search),starterSlugs}; search.value = state.q; render(); });
   document.addEventListener('keydown',event => {
     if (event.key === 'Escape' && drawerOpen) {
       drawerOpen = false;
@@ -93,7 +111,7 @@
     searchTimer = setTimeout(() => setState({q:search.value.trim()},true),200);
   });
 
-  function cover(song,eager = false) {
+  function cover(song,eager = false,fallback = song.title) {
     const wrap = el('span','library-cover');
     const image = document.createElement('img');
     image.src = song.cover;
@@ -103,29 +121,48 @@
     image.loading = eager ? 'eager' : 'lazy';
     const hue = [...song.artist].reduce((sum,char) => (sum * 31 + char.codePointAt(0)) % 360,7);
     wrap.style.setProperty('--cover-hue',hue);
-    wrap.append(el('span','cover-initial',song.title[0]),image);
+    wrap.append(el('span','cover-initial',fallback[0]),image);
     image.addEventListener('error',() => image.remove());
     return wrap;
   }
+  function favoriteButton(song,extraClass = '') {
+    const favorite = button('','favorite-button' + (extraClass ? ' ' + extraClass : ''),() => {
+      const regionName = favorite.closest('.library-section')?.getAttribute('aria-label');
+      progress?.toggleFavorite(song.slug);
+      render();
+      const region = [...app.querySelectorAll('.library-section')].find(item => item.getAttribute('aria-label') === regionName) || app;
+      const updated = [...region.querySelectorAll('.favorite-button')].find(item => item.dataset.songSlug === song.slug);
+      if (updated) {
+        updated.focus({preventScroll:true});
+        if (updated.getAttribute('aria-pressed') === 'true') updated.classList.add('favorite-pop');
+      }
+    });
+    favorite.dataset.songSlug = song.slug;
+    const saved = getProgress().favorites.some(item => item.slug === song.slug);
+    favorite.setAttribute('aria-label',`${saved ? '取消收藏' : '收藏'}《${song.title}》`);
+    favorite.setAttribute('aria-pressed',String(saved));
+    const heart = document.createElementNS('http://www.w3.org/2000/svg','svg');
+    heart.setAttribute('viewBox','0 0 24 24');
+    heart.setAttribute('aria-hidden','true');
+    const shape = document.createElementNS('http://www.w3.org/2000/svg','path');
+    shape.setAttribute('d','M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1.1-1.1a5.5 5.5 0 0 0-7.8 7.8L12 21l8.8-8.6a5.5 5.5 0 0 0 0-7.8Z');
+    heart.append(shape);
+    favorite.append(heart);
+    return favorite;
+  }
   function card(song,index = null,eager = false) {
-    const box = el('div','library-card');
-    const link = el('a','library-card-link');
-    link.href = `../song/${song.slug}/index.html`;
-    link.append(cover(song,eager));
-    if (index != null) link.append(el('span','order-badge',String(index + 1)));
-    const title = el('strong','card-title',song.title); title.lang = 'zh-HK';
-    const meta = el('span','card-meta',`${song.artist} · ${song.year}`); meta.lang = 'zh-HK';
-    link.append(title,meta);
-    const labels = el('span','card-labels');
-    labels.append(el('span','card-label',DIFFICULTIES[song.difficulty]),el('span','card-label',MOODS[song.mood]));
-    link.append(labels);
-    box.append(link);
-    const favorite = button('♡','favorite-button',() => { progress?.toggleFavorite(song.slug); render(); });
-    favorite.setAttribute('aria-label',`收藏《${song.title}》`);
-    favorite.setAttribute('aria-pressed',String(getProgress().favorites.some(item => item.slug === song.slug)));
-    if (favorite.getAttribute('aria-pressed') === 'true') favorite.textContent = '♥';
-    box.append(favorite);
-    if (getProgress().learned.includes(song.slug)) box.append(el('span','learned-badge','✓ 已学会'));
+    const box = el('article','library-card');
+    const artwork = el('div','artwork');
+    artwork.append(cover(song,eager));
+    const play = button('▶','play-button',() => { location.href = `../song/${song.slug}/index.html`; });
+    play.setAttribute('aria-label',`打开《${song.title}》歌曲页`);
+    artwork.append(play,favoriteButton(song));
+    const title = el('a','card-title',song.title);
+    title.href = `../song/${song.slug}/index.html`;
+    title.lang = 'zh-HK';
+    const meta = el('div','card-meta',`${song.artist} · ${song.year}`);
+    meta.lang = 'zh-HK';
+    box.append(artwork,title,meta);
     return box;
   }
   function section(title,items,kind = 'shelf',extra = '') {
@@ -134,118 +171,141 @@
     const heading = el('div','section-heading');
     heading.append(el('h2','',title));
     if (extra) heading.append(el('span','section-extra',extra));
-    const track = el('div',kind === 'shelf' ? 'shelf-track' : kind === 'grid' ? 'home-grid' : 'tile-track');
+    const track = el('div',kind === 'shelf' ? 'shelf-track' : kind === 'grid' ? 'home-grid' : kind === 'recent' ? 'recent-grid' : 'tile-track');
     track.tabIndex = 0;
     items.forEach(item => track.append(item));
     if (kind === 'shelf') {
       const controls = el('span','shelf-controls');
-      controls.append(button('‹','shelf-arrow',() => track.scrollBy({left:-360,behavior:'smooth'})),button('›','shelf-arrow',() => track.scrollBy({left:360,behavior:'smooth'})));
+      const previous = button('‹','shelf-arrow',() => track.scrollBy({left:-360,behavior:'smooth'}));
+      const next = button('›','shelf-arrow',() => track.scrollBy({left:360,behavior:'smooth'}));
+      previous.setAttribute('aria-label',`${title}：向左移动`);
+      next.setAttribute('aria-label',`${title}：向右移动`);
+      controls.append(previous,next);
       heading.append(controls);
     }
     region.append(heading,track);
     return region;
   }
-  function tile(label,count,hue,click) {
+  function tile(label,count,category,click) {
     const node = button('', 'category-tile',click);
-    node.style.setProperty('--tile-hue',hue);
-    node.append(el('strong','',label),el('span','',`${count} 首`));
+    node.dataset.category = category;
+    node.append(el('strong','',label),el('span','',`${count} 首`),el('em','',String(count)));
     return node;
+  }
+  function recentItem(song) {
+    const link = el('a','recent-item');
+    link.href = `../song/${song.slug}/index.html`;
+    const copy = el('span','recent-copy');
+    const title = el('strong','',song.title); title.lang = 'zh-HK';
+    const detail = el('small','',`继续学习 · ${song.artist}`); detail.lang = 'zh-HK';
+    copy.append(title,detail);
+    link.append(cover(song,true),copy);
+    return link;
   }
   function home() {
     const frame = document.createDocumentFragment();
     const current = getProgress();
-    const recent = current.history.map(item => bySlug.get(item.slug)).filter(Boolean).slice(0,10);
-    if (recent.length) frame.append(section('继续学习',recent.map((song,i) => card(song,null,i < 4))));
+    const recent = current.history.map(item => bySlug.get(item.slug)).filter(Boolean).slice(0,6);
+    if (recent.length) frame.append(section('继续学习',recent.map(recentItem),'recent'));
     const favorites = current.favorites.map(item => bySlug.get(item.slug)).filter(Boolean);
     if (favorites.length) frame.append(section('我的收藏',favorites.map((song,i) => card(song,null,!recent.length && i < 4))));
-    const starter = collections.find(item => item.id === 'starter');
-    const starterSongs = starter.slugs.map(slug => bySlug.get(slug)).filter(Boolean);
-    const learnedCount = starterSongs.filter(song => current.learned.includes(song.slug)).length;
-    frame.append(section('新手从这里开始',starterSongs.map((song,i) => card(song,i,!recent.length && !favorites.length && i < 4)),'已学会 ' + learnedCount + ' / ' + starterSongs.length));
     const artists = new Map();
     songs.forEach(song => { const row = artists.get(song.artist) || {count:0,latest:song}; row.count++; if (song.year > row.latest.year) row.latest = song; artists.set(song.artist,row); });
     const topArtists = [...artists].sort((a,b) => b[1].count - a[1].count || b[1].latest.year - a[1].latest.year).slice(0,10);
-    frame.append(section('热门歌手',topArtists.map(([artist,info]) => {
+    frame.append(section('热门歌手',topArtists.map(([artist,info],index) => {
       const node = button('','artist-tile',() => setState({artist}));
-      node.append(cover(info.latest),el('strong','',artist),el('span','',`${info.count} 首`));
+      const portrait = ARTIST_PORTRAITS[artist] ? {...info.latest,cover:ARTIST_PORTRAITS[artist]} : info.latest;
+      node.append(cover(portrait,index < 4,artist),el('strong','',artist),el('span','',`${info.count} 首`));
       return node;
     })));
-    frame.append(section('按年代',Object.entries(ERAS).map(([key,label],i) => tile(label,songs.filter(song => eraForYear(song.year) === key).length,[200,260,150,20][i],() => setState({era:key}))),'tiles'));
-    frame.append(section('按情绪',Object.entries(MOODS).map(([key,label],i) => tile(label,songs.filter(song => song.mood === key).length,[340,300,30,60,170][i],() => setState({mood:key}))),'tiles'));
-    const all = section('全部歌曲',songs.slice(0,12).map(song => card(song)), 'grid', `${songs.length} 首`);
+    frame.append(section('按年代',Object.entries(ERAS).map(([key,label]) => tile(label,songs.filter(song => eraForYear(song.year) === key).length,key,() => setState({era:key}))),'tiles'));
+    frame.append(section('按情绪',Object.entries(MOODS).map(([key,label]) => tile(label,songs.filter(song => song.mood === key).length,key,() => setState({mood:key}))),'tiles'));
+    const all = section('全部歌曲',songs.slice(0,12).map((song,index) => card(song,null,index < 4)), 'grid', `${songs.length} 首`);
     all.append(button(`查看全部 ${songs.length} 首 →`,'view-all',() => setState({results:true})));
     frame.append(all);
     return frame;
   }
-  function chip(label,pressed,click) {
+  function chip(label,pressed,click,category = '') {
     const node = button(label,'filter-chip' + (pressed ? ' selected' : ''),click);
     node.setAttribute('aria-pressed',String(pressed));
+    if (category) node.dataset.category = category;
     return node;
   }
   function filterGroup(label,key,values) {
     const row = el('div','filter-group');
     row.append(el('strong','',label));
-    Object.entries(values).forEach(([value,name]) => row.append(chip(name,state[key] === value,() => setState({[key]:state[key] === value ? '' : value}))));
+    Object.entries(values).forEach(([value,name]) => row.append(chip(name,state[key] === value,() => setState({[key]:state[key] === value ? '' : value}),key === 'mood' || key === 'era' ? value : '')));
     return row;
   }
   function results() {
     const frame = document.createDocumentFragment();
     const chosen = el('div','selected-filters');
-    for (const [key,labels] of [['mood',MOODS],['era',ERAS],['diff',DIFFICULTIES]]) if (state[key]) chosen.append(chip(`${labels[state[key]]} ×`,true,() => setState({[key]:''})));
+    for (const [key,labels] of [['mood',MOODS],['era',ERAS]]) if (state[key]) chosen.append(chip(`${labels[state[key]]} ×`,true,() => setState({[key]:''}),state[key]));
+    if (SHOW_DIFFICULTY && state.diff) chosen.append(chip(`${DIFFICULTIES[state.diff]} ×`,true,() => setState({diff:''})));
     if (state.artist) chosen.append(chip(`${state.artist} ×`,true,() => setState({artist:''})));
     if (state.q) chosen.append(chip(`“${state.q}” ×`,true,() => {search.value='';setState({q:''});}));
+    if (state.collection) chosen.append(chip('新手合集 ×',true,() => setState({collection:''})));
     chosen.append(button('清除全部','clear-all',clearAll));
-    frame.append(chosen);
     const filters = el('div','filters-wrap' + (drawerOpen ? ' open' : ''));
     filters.id = 'library-filters';
-    filters.append(filterGroup('难度','diff',DIFFICULTIES),filterGroup('年代','era',ERAS),filterGroup('情绪','mood',MOODS));
+    if (SHOW_DIFFICULTY) filters.append(filterGroup('难度','diff',DIFFICULTIES));
+    filters.append(filterGroup('年代','era',ERAS),filterGroup('情绪','mood',MOODS));
     const artistCounts = new Map();
     songs.forEach(song => artistCounts.set(song.artist,(artistCounts.get(song.artist) || 0) + 1));
     const top = [...artistCounts].sort((a,b) => b[1]-a[1]).slice(0,8);
     filters.append(filterGroup('歌手','artist',Object.fromEntries(top.map(([artist]) => [artist,artist]))));
     filters.append(button('完成','drawer-close',() => { drawerOpen=false; render(); }));
-    const mobileToggle = button('筛选 (' + ['mood','era','diff','artist'].filter(key => state[key]).length + ')','mobile-filter-button',() => {
+    const mobileToggle = button('筛选 (' + ['mood','era','artist'].filter(key => state[key]).length + ')','mobile-filter-button',() => {
       drawerOpen = !drawerOpen;
       render();
       app.querySelector(drawerOpen ? '.drawer-close' : '.mobile-filter-button')?.focus();
     });
     mobileToggle.setAttribute('aria-expanded',String(drawerOpen));
     mobileToggle.setAttribute('aria-controls','library-filters');
-    frame.append(mobileToggle,filters);
     const filtered = filterSongs(songs,state);
+    frame.append(el('h2','results-title',`筛选结果 ${filtered.length} 首`),chosen,mobileToggle,filters);
     const toolbar = el('div','results-toolbar');
     toolbar.append(el('span','',`${filtered.length} 首歌曲`));
     const sort = document.createElement('select'); sort.setAttribute('aria-label','排序');
-    [['default','默认排序'],['year_desc','年份：新到旧'],['year_asc','年份：旧到新'],['diff_asc','难度：易到难']].forEach(([value,label]) => { const option = new Option(label,value); sort.append(option); });
+    const sorts = [['default','默认排序'],['year_desc','年份：新到旧'],['year_asc','年份：旧到新']];
+    if (SHOW_DIFFICULTY) sorts.push(['diff_asc','难度：易到难']);
+    sorts.forEach(([value,label]) => { const option = new Option(label,value); sort.append(option); });
     sort.value = state.sort; sort.addEventListener('change',() => setState({sort:sort.value}));
     toolbar.append(sort);
-    toolbar.append(chip('网格',state.view === 'grid',() => setState({view:'grid'})),chip('列表',state.view === 'list',() => setState({view:'list'})));
+    for (const [view,icon,label] of [['grid','▦','网格'],['list','☰','列表']]) {
+      const toggle = button(icon,'view-button' + (state.view === view ? ' selected' : ''),() => setState({view,results:true}));
+      toggle.setAttribute('aria-label',label);
+      toggle.setAttribute('aria-pressed',String(state.view === view));
+      toolbar.append(toggle);
+    }
     frame.append(toolbar);
     if (!filtered.length) {
       const empty = el('div','empty-results');
-      empty.append(el('p','', '没有符合的歌曲'),button('清除筛选','clear-all',clearAll));
+      empty.append(el('p','', '没有符合的歌曲，试试清除筛选。'),button('清除筛选','clear-all',clearAll));
       frame.append(empty);
     } else if (state.view === 'grid') {
       const grid = el('div','results-grid'); filtered.forEach(song => grid.append(card(song))); frame.append(grid);
     } else {
       const list = el('div','results-list');
       filtered.forEach((song,i) => {
-        const row = el('div','result-row');
+        const row = el('article','result-row');
         const link = el('a','result-link'); link.href = `../song/${song.slug}/index.html`;
         link.append(el('span','row-number',String(i+1)),cover(song));
         const names = el('span','row-names');
         const title = el('strong','',song.title); title.lang = 'zh-HK';
         const artist = el('small','',song.artist); artist.lang = 'zh-HK';
-        names.append(title,artist); link.append(names,el('span','row-year',String(song.year)),el('span','row-mood',MOODS[song.mood]),el('span','row-diff',['easy','medium','hard'].map((d,n) => n <= ['easy','medium','hard'].indexOf(song.difficulty) ? '●' : '○').join('')));
-        row.append(link); list.append(row);
+        names.append(title,artist); link.append(names,el('span','row-mood',MOODS[song.mood] || ''),el('span','row-year',String(song.year)));
+        row.append(link,favoriteButton(song,'row-favorite')); list.append(row);
       });
       frame.append(list);
     }
     return frame;
   }
   function render() {
+    moodBar.replaceChildren(chip('全部',!state.mood,() => setState({mood:''})));
+    for (const [value,label] of Object.entries(MOODS)) moodBar.append(chip(label,state.mood === value,() => setState({mood:state.mood === value ? '' : value}),value));
+    intro.hidden = state.results;
     app.replaceChildren(state.results ? results() : home());
-    window.applySongCardColors?.(app);
     staticLinks.hidden = true;
   }
   render();
