@@ -681,3 +681,4 @@ body.learning-page .credits-footer { background:transparent; border-color:var(--
 .learning-page[data-album="jat-nin-zi-gai"] { --album-light-a:#e8ecf5; --album-light-b:#f1e9ef; }
 .learning-page[data-album="zeoi-hau-maan-caan"] { --album-light-a:#e8ecf5; --album-light-b:#f1e9ef; }
 .learning-page[data-album="haan-kei"] { --album-light-a:#e2eeec; --album-light-b:#f2e9dc; }
+.learning-page[data-album="am-jung"] { --album-light-a:#eeeaf1; --album-light-b:#e9eff0; }
