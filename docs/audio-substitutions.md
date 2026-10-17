@@ -1,0 +1,5 @@
+# Microsoft single-character audio substitutions
+
+| Song slug | Displayed character | Jyutping | Spoken substitute | Audio file | Reason |
+| --- | --- | --- | --- | --- | --- |
+| `ngo-mun-dou-si-ze-joeng-zoeng-daai-dik` | 驀 | `mak6` | 麥 | `web/tts-samples/edge/chars/9a40-mak6.mp3` | Edge TTS repeatedly failed on isolated 驀; 麥 has the same verified Jyutping. |

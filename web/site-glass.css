@@ -596,3 +596,5 @@ button:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible
 .learning-page[data-album="oi-nei-bin-sing-han-nei"] { --album-light-a:#f0e7d8; --album-light-b:#f8f4eb; }
 
 .learning-page[data-album="lau-bat-dai"] { --album-light-a:#dcebf0; --album-light-b:#eef4f2; }
+
+.learning-page[data-album="ngo-mun-dou-si-ze-joeng-zoeng-daai-dik"] { --album-light-a:#e7e4e5; --album-light-b:#f5f1f1; }
