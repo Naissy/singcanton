@@ -5,6 +5,8 @@
   const toolbar = $('learning-settings');
   const lines = [...document.querySelectorAll('#full-lines .full-item')];
   if (!hero || !toolbar || !lines.length) return;
+  $('toggle-jp')?.remove();
+  document.body.classList.remove('hide-jp');
   document.documentElement.lang = 'zh-HK';
   const eyebrow = hero.querySelector('.eyebrow');
   if (eyebrow) eyebrow.textContent = '唱的 · 读的 · 日常说的';
@@ -12,7 +14,7 @@
   settings.className = 'settings-panel';
   const summary = document.createElement('summary');
   summary.textContent = '⚙ 设置';
-  summary.setAttribute('aria-label', '打开发音与显示设置');
+  summary.setAttribute('aria-label', '打开发音设置');
   settings.append(summary);
   toolbar.before(settings);
   settings.append(toolbar);
@@ -30,7 +32,6 @@
       hero.insertBefore(voiceSwitch, settings);
     } else tabs.hidden = true;
   }
-  const toggle = $('toggle-jp');
   const raw = $('song-data')?.textContent;
   let song = null;
   try { song = JSON.parse(raw); } catch { /* The ordinary sentence buttons remain available. */ }
@@ -335,7 +336,6 @@
     slowButton.setAttribute('aria-pressed', String(slow));
     if (queue?.audio) queue.audio.playbackRate = rate();
   });
-  const jpButton = make('粤拼 开', 'jyutping', () => toggle?.click());
   const settingsButton = make('⚙ 设置', 'settings', () => {
     settings.open = !settings.open;
     settingsButton.setAttribute('aria-expanded', String(settings.open));
@@ -343,12 +343,6 @@
   document.body.append(bar);
   slowButton.setAttribute('aria-pressed', 'false');
   settingsButton.setAttribute('aria-expanded', 'false');
-  jpButton.setAttribute('aria-pressed', 'true');
-  toggle?.addEventListener('click', () => {
-    const on = toggle.getAttribute('aria-pressed') === 'true';
-    jpButton.textContent = on ? '粤拼 开' : '粤拼 关';
-    jpButton.setAttribute('aria-pressed', String(on));
-  });
   function rate() {
     const microsoft = $('source-microsoft')?.getAttribute('aria-selected') === 'true';
     return microsoft ? (slow ? .4 : .55) : (slow ? .75 : 1.08);
