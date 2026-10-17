@@ -5,7 +5,18 @@
   const DIFFICULTIES = {easy:'入门',medium:'进阶',hard:'挑战'};
   const SHOW_DIFFICULTY = false;
   const ARTIST_NAMES = {'陈奕迅':'陳奕迅','陈慧娴':'陳慧嫻','邓紫棋':'鄧紫棋'};
-  const ARTIST_PORTRAITS = {'吳雨霏':'covers/fan-sau-jiu-han.webp'};
+  const ARTIST_PORTRAITS = {
+    '容祖兒':'artists/joey-yung.webp',
+    '陳奕迅':'artists/eason-chan.webp',
+    '楊千嬅':'artists/miriam-yeung.webp',
+    '鄧麗欣':'artists/stephy-tang.webp',
+    '謝安琪':'artists/kay-tse.webp',
+    '吳雨霏':'artists/kary-ng.webp',
+    '衛蘭':'artists/janice-vidal.webp',
+    'MC 張天賦':'artists/mc-cheung.webp',
+    '鄭秀文':'artists/sammi-cheng.webp',
+    'Twins':'artists/twins.webp'
+  };
   const SORTS = ['default','year_desc','year_asc','diff_asc'];
   const VIEWS = ['grid','list'];
   const eraForYear = year => year <= 1989 ? 'pre90' : year <= 1999 ? '90s' : year <= 2009 ? '00s' : '10s';
@@ -214,6 +225,7 @@
     const topArtists = [...artists].sort((a,b) => b[1].count - a[1].count || b[1].latest.year - a[1].latest.year).slice(0,10);
     frame.append(section('热门歌手',topArtists.map(([artist,info],index) => {
       const node = button('','artist-tile',() => setState({artist}));
+      if (ARTIST_PORTRAITS[artist]) node.classList.add('has-portrait');
       const portrait = ARTIST_PORTRAITS[artist] ? {...info.latest,cover:ARTIST_PORTRAITS[artist]} : info.latest;
       node.append(cover(portrait,index < 4,artist),el('strong','',artist),el('span','',`${info.count} 首`));
       return node;
