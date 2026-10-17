@@ -91,7 +91,6 @@ a{color:inherit;text-decoration:none}
 .artist-tile{flex:0 0 150px;min-width:0;padding:10px;border:0;border-radius:10px;background:transparent;color:var(--ink);text-align:center;scroll-snap-align:start}
 .artist-tile:hover,.artist-tile:focus-visible{background:var(--hov)}
 .artist-tile .library-cover{width:100%;border-radius:50%}
-.artist-tile.has-portrait .library-cover img{object-position:center 30%}
 .artist-tile .cover-initial{font-size:36px}
 .artist-tile strong,.artist-tile span:last-child{display:block;margin-top:7px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .artist-tile strong{font-size:15px;font-weight:700}
