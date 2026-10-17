@@ -218,4 +218,7 @@
       else setTimeout(warm, 200);
     }, {once: true});
   }
+  const navigationScript = document.createElement('script');
+  navigationScript.src = new URL('../navigation-progress.js', document.currentScript.src).href;
+  document.head.append(navigationScript);
 })();
