@@ -25,6 +25,7 @@
   let playId = 0;
   const status = message => { $('status').textContent = message; };
   let reading = null;
+  let linePlayback = null;
   function clearReading() {
     if (!reading) return;
     clearInterval(reading.timer);
@@ -70,7 +71,7 @@
       followReading(Math.min(count - 1, line.units.length - 1));
     };
   }
-  function stop() { playId++; clearReading(); clip.ontimeupdate=null; clip.onplaying=null; clip.onended=null; clip.onerror=null; clip.pause(); clip.currentTime=0; clip.playbackRate=1; if ('speechSynthesis' in window) speechSynthesis.cancel(); }
+  function stop() { playId++; clearReading(); if (linePlayback) { linePlayback.timers.forEach(clearTimeout); linePlayback.sources.forEach(source => { try { source.stop(); } catch {} }); linePlayback.context.close(); linePlayback = null; } clip.ontimeupdate=null; clip.onplaying=null; clip.onended=null; clip.onerror=null; clip.pause(); clip.currentTime=0; clip.playbackRate=1; if ('speechSynthesis' in window) speechSynthesis.cancel(); }
   function playSyllable(unit, reading) {
     stop();
     if (!reading) { status('这处粤拼缺少声调，待校订。'); return; }
@@ -78,36 +79,44 @@
     clip.currentTime=0;
     clip.play().then(()=>status('正在播放本地音节：'+unit.character+' · '+reading)).catch(()=>status('本地音节 '+reading+' 暂无录音。'));
   }
-  function playLocalSyllableLine(number, line, chars) {
+  async function playLocalSyllableLine(number, line, chars) {
     if (!line.units.some(unit => unit.jyutping)) { playEdgeLine(number, line, chars, true); return; }
     stop();
     const request = playId;
     const syllableOnsets = window.syllableOnsets || {};
-    const lineAudio = new Audio();
-    clip = lineAudio;
+    const Context = window.AudioContext || window.webkitAudioContext;
+    if (!Context) { status('此浏览器不支持整句逐字播放，请使用微软版。'); return; }
+    const context = new Context();
+    const playback = {context, sources: [], timers: []};
+    linePlayback = playback;
     beginReading(line, chars, false);
-    const playUnit = index => {
+    const units = line.units.map((unit, index) => ({unit, index})).filter(({unit}) => unit.jyutping);
+    status('正在载入第 ' + number + ' 句音频…');
+    try {
+      await context.resume();
+      const buffers = await Promise.all(units.map(async ({unit}) => {
+        const response = await fetch('../../jyutping-audio/public/audio/' + unit.jyutping + '.mp3');
+        if (!response.ok) throw new Error(unit.jyutping);
+        return context.decodeAudioData(await response.arrayBuffer());
+      }));
       if (request !== playId) return;
-      if (index === line.units.length) { clearReading(); status('逐字试听播放完毕。'); return; }
-      const unit = line.units[index];
-      if (!unit.jyutping) { playUnit(index + 1); return; }
-      lineAudio.src = '../../jyutping-audio/public/audio/' + unit.jyutping + '.mp3';
-      lineAudio.currentTime = 0;
-      lineAudio.playbackRate = window.songSlowMode ? .75 : 1.08;
-      lineAudio.onplaying = () => {
-        const highlightAtOnset = () => {
-          if (request !== playId || !reading) return;
-          if (lineAudio.currentTime >= (syllableOnsets[unit.jyutping] || 0)) markReading(index);
-          else reading.frame = requestAnimationFrame(highlightAtOnset);
-        };
-        highlightAtOnset();
-      };
-      lineAudio.onended = () => playUnit(index + 1);
-      lineAudio.onerror = () => { if (request === playId) { clearReading(); status('无法播放本地音节：' + unit.character + ' · ' + unit.jyutping); } };
-      lineAudio.play().catch(() => { if (request === playId) { clearReading(); status('无法播放本地音节：' + unit.character + ' · ' + unit.jyutping); } });
-    };
-    playUnit(0);
-    status('正在逐字播放第 ' + number + ' 句。');
+      const rate = window.songSlowMode ? .75 : 1.08;
+      let at = context.currentTime + .05;
+      units.forEach(({unit, index}, i) => {
+        const source = context.createBufferSource();
+        source.buffer = buffers[i];
+        source.playbackRate.value = rate;
+        source.connect(context.destination);
+        source.start(at);
+        playback.sources.push(source);
+        playback.timers.push(setTimeout(() => { if (request === playId) markReading(index); }, Math.max(0, (at - context.currentTime + (syllableOnsets[unit.jyutping] || 0) / rate) * 1000)));
+        at += buffers[i].duration / rate;
+      });
+      playback.sources.at(-1).onended = () => { if (request === playId) { clearReading(); linePlayback = null; context.close(); status('逐字试听播放完毕。'); } };
+      status('正在逐字播放第 ' + number + ' 句。');
+    } catch (error) {
+      if (request === playId) { clearReading(); linePlayback = null; context.close(); status('无法播放第 ' + number + ' 句本地音节。'); }
+    }
   }
   function playEdgeLine(number, line, chars, englishFallback = false) {
     stop(); clip=getClip(edgeRoot+song.id+'/lines/'+String(number).padStart(2,'0')+'.mp3'); clip.currentTime=0;
