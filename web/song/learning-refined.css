@@ -50,7 +50,42 @@ html[lang="zh-HK"], html[lang="zh-HK"] body, html[lang="zh-HK"] button { font-fa
 .learning-page.hide-jp ruby rt,.learning-page.hide-jp .word-jps { display:none; }
 .learning-page .reading-bar { display:none; }
 .learning-page dialog { position:fixed; left:auto; right:24px; top:50%; transform:translateY(-50%); width:min(380px,calc(100vw - 48px)); max-height:80vh; margin:0; }
-.learning-page dialog::backdrop { background:rgba(15,29,32,.18); }
+.learning-page dialog::backdrop { background:rgba(0,0,0,.35); }
+.learning-page dialog .dialog-char { font-size:32px; line-height:1.25; margin:4px 0; }
+.learning-page dialog .dict-detail { padding:12px 0; border-top:1px solid var(--border); }
+.learning-page dialog .dict-detail h3 { margin:0 0 6px; color:var(--muted); font-size:12px; font-weight:750; }
+.learning-page dialog .dict-detail p { margin:0; color:var(--ink); font-size:14px; line-height:1.65; overflow-wrap:anywhere; }
+.learning-page dialog .dict-license { margin:12px 0 0; color:var(--muted); font-size:11px; line-height:1.5; overflow-wrap:anywhere; }
+.learning-page dialog.word-card { width:min(430px,calc(100vw - 48px)); padding:0 20px 20px; border:1px solid var(--border); border-radius:22px; background:var(--surface); color:var(--ink); box-shadow:0 24px 70px #10251b38; backdrop-filter:none; }
+.learning-page dialog.word-card .dict-sticky-head { position:sticky; z-index:2; top:0; display:grid; grid-template-columns:minmax(0,1fr) 44px; padding:18px 0 10px; background:var(--surface); border-bottom:1px solid var(--border); }
+.learning-page dialog.word-card .dialog-char { grid-column:1; margin:0; font-size:27px; font-weight:750; letter-spacing:.02em; }
+.learning-page dialog.word-card .dialog-jp { grid-column:1; margin:0; color:var(--jyutping-action); font-size:15px; font-weight:800; }
+.learning-page dialog .dict-reading { display:inline-flex; align-items:center; min-height:36px; padding:3px 7px; margin:2px 0; border:0; border-radius:8px; background:transparent; color:var(--jyutping-action); font-size:12px; font-weight:800; text-decoration:underline; text-underline-offset:3px; cursor:pointer; }
+.learning-page dialog .dialog-jp .dict-reading { min-height:44px; margin:0 0 2px -7px; font-size:17px; }
+.learning-page dialog .dict-reading:hover,.learning-page dialog .dict-reading:focus-visible,.learning-page dialog .dict-reading.is-playing { background:color-mix(in srgb,var(--jyutping-action) 12%,transparent); outline:2px solid transparent; }
+.learning-page dialog .dict-reading:focus-visible { outline-color:var(--jyutping-action); }
+.learning-page dialog.word-card .dialog-tone { grid-column:1; margin:0; font-size:12px; }
+.learning-page dialog.word-card .dialog-close { float:none; grid-column:2; grid-row:1 / 4; justify-self:end; position:static; width:44px; height:44px; border-radius:12px; }
+.learning-page dialog .dict-card-meta { display:flex; flex-wrap:wrap; gap:6px; margin:12px 0 0; }
+.learning-page dialog .dict-card-meta span { padding:4px 9px; border-radius:999px; background:var(--soft); color:var(--accent); font-size:11px; font-weight:750; }
+.learning-page dialog .dict-detail { padding:13px 0 2px; border:0; }
+.learning-page dialog .dict-detail h3 { font-size:12px; letter-spacing:0; text-transform:none; }
+.learning-page dialog .dict-detail:first-of-type p { font-size:16px; font-weight:650; }
+.learning-page dialog .dict-examples ul { display:grid; gap:8px; margin:0; padding:0; list-style:none; }
+.learning-page dialog .dict-examples li { padding:10px 12px; border-radius:11px; background:var(--soft); line-height:1.55; }
+.learning-page dialog .dict-example-line { display:block; color:var(--ink); font-size:15px; line-height:1.45; }
+.learning-page dialog .dict-example-unit { display:inline-flex; flex-direction:column-reverse; align-items:center; min-width:2.3em; ruby-position:over; }
+.learning-page dialog .dict-example-unit rt { display:block; font-size:11px; line-height:1.2; }
+.learning-page dialog .dict-example-unit .dict-reading { min-height:24px; margin:0; padding:0 2px; font-size:11px; }
+.learning-page dialog .dict-example-unit.is-target span,.learning-page dialog .dict-example-line mark { color:var(--jyutping-action); font-weight:800; background:transparent; }
+.learning-page dialog .dict-example-unit.is-target .dict-reading { color:var(--jyutping-action); }
+.learning-page dialog .dict-example-full-reading { margin-top:3px; }
+.learning-page dialog .dict-examples li small { display:block; margin-top:3px; color:var(--muted); font-size:12px; overflow-wrap:anywhere; }
+.learning-page dialog .dict-english,.learning-page dialog .dict-license { margin-top:14px; color:var(--muted); font-size:12px; }
+.learning-page dialog .dict-english summary,.learning-page dialog .dict-license summary { cursor:pointer; color:var(--accent); font-weight:700; }
+.learning-page dialog .dict-english p,.learning-page dialog .dict-license p { margin:6px 0; line-height:1.5; }
+.learning-page dialog .dict-license { padding-top:12px; border-top:1px solid var(--border); }
+.learning-page dialog .dict-license a { overflow-wrap:anywhere; }
 @media (min-width:901px) {
   .learning-page main.wrap { display:grid; grid-template-columns:320px minmax(0,720px); column-gap:32px; align-items:start; }
   .learning-page .hero { grid-column:1; display:flex; flex-direction:column; align-items:flex-start; gap:16px; position:sticky; top:22px; margin:12px 0 0; padding:23px; }
@@ -80,7 +115,10 @@ html[lang="zh-HK"], html[lang="zh-HK"] body, html[lang="zh-HK"] button { font-fa
   .learning-page .reading-bar { display:flex; position:fixed; z-index:30; left:0; right:0; bottom:0; padding:7px 10px calc(7px + env(safe-area-inset-bottom)); gap:5px; justify-content:space-around; border-top:1px solid var(--border); background:var(--surface); box-shadow:0 -8px 30px #14292320; }
   .learning-page .reading-bar button { min-width:44px; min-height:44px; padding:7px 9px; border:0; border-radius:10px; background:transparent; color:var(--ink); font-size:12px; font-weight:650; }
   .learning-page .reading-bar button:first-child,.learning-page .reading-bar button[aria-pressed="true"] { background:var(--soft); color:var(--accent); }
-  .learning-page dialog { left:0; right:0; bottom:0; top:auto; transform:none; width:100%; max-width:100%; max-height:82dvh; margin:auto 0 0; border-radius:20px 20px 0 0; }
+  .learning-page dialog,.learning-page dialog.word-card { left:0; right:0; bottom:0; top:auto; transform:none; width:100%; max-width:100%; max-height:85dvh; margin:auto 0 0; border-radius:20px 20px 0 0; }
+  .learning-page dialog.word-card { padding:0 18px calc(20px + env(safe-area-inset-bottom)); }
+  .learning-page dialog.word-card .dict-sticky-head { padding-top:22px; }
+  .learning-page dialog.word-card .dict-drag-handle { position:absolute; top:7px; left:50%; width:44px; height:5px; transform:translateX(-50%); border-radius:999px; background:var(--border); touch-action:none; }
 }
 @media (prefers-reduced-motion:reduce) { .learning-page .full-item { transition:none; } }
 @media (prefers-reduced-motion:reduce) { .learning-page .full-lyrics .jp.jp-pop { animation:none; } }
