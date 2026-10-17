@@ -241,11 +241,12 @@
             continue;
           }
           const unit = line.units[unitIndex];
+          const clickedIndex = unitIndex;
           const cell = document.createElement('ruby'); cell.className = 'char';
           const jp = makeButton(unit.jyutping, 'jp', () => playPronunciation(unit));
           jp.dataset.readingIndex = unitIndex;
           jp.setAttribute('aria-label', '听 ' + unit.character + ' 的 ' + unit.jyutping + '，使用当前发音版本');
-          const han = makeButton(unit.character, 'han', () => showDictionary(line, lineIndex, unitIndex));
+          const han = makeButton(unit.character, 'han', () => showDictionary(line, lineIndex, clickedIndex));
           han.dataset.readingIndex = unitIndex;
           han.setAttribute('aria-label', '查看 ' + unit.character + ' 的字词卡片');
           const rt = document.createElement('rt'); rt.append(jp); cell.append(han, rt); chars.append(cell);
