@@ -34,6 +34,255 @@
   const raw = $('song-data')?.textContent;
   let song = null;
   try { song = JSON.parse(raw); } catch { /* The ordinary sentence buttons remain available. */ }
+  let activeDictionary = null;
+  const simplifiedTags = new Map([['動詞','动词'],['語素','语素'],['名詞','名词'],['形容詞','形容词'],['詞綴','词缀'],['量詞','量词'],['副詞','副词'],['介詞','介词'],['代詞','代词'],['連詞','连词'],['助詞','助词'],['數詞','数词'],['區別詞','区别词'],['語句','语句'],['書面語','书面语']]);
+  const dictionaryAudio = new Audio();
+  let dictionaryPlayback = 0;
+  let activeReadingButton = null;
+  const syllablesIn = reading => (reading.split('/')[0].match(/[a-z]+[1-6]/gi) || []);
+  const stopDictionaryReading = () => {
+    dictionaryPlayback++;
+    dictionaryAudio.pause();
+    dictionaryAudio.onended = null;
+    dictionaryAudio.onerror = null;
+    activeReadingButton?.classList.remove('is-playing');
+    activeReadingButton = null;
+  };
+  $('word-dialog')?.addEventListener('close', stopDictionaryReading);
+  const readingButton = (reading, label) => {
+    const button = document.createElement('button');
+    button.type = 'button';
+    button.className = 'dict-reading';
+    button.textContent = reading;
+    button.lang = 'yue-Latn';
+    button.title = '播放本地粤拼音节录音';
+    button.setAttribute('aria-label', `点读${label}的粤拼 ${reading}`);
+    button.addEventListener('click', () => {
+      const syllables = syllablesIn(reading);
+      if (!syllables.length) return;
+      window.songPlayer?.stop();
+      stopDictionaryReading();
+      const request = dictionaryPlayback;
+      activeReadingButton = button;
+      button.classList.add('is-playing');
+      const playNext = index => {
+        if (request !== dictionaryPlayback) return;
+        if (index === syllables.length) { stopDictionaryReading(); return; }
+        dictionaryAudio.src = new URL(`../jyutping-audio/public/audio/${syllables[index]}.mp3`, dictionaryScriptBase).href;
+        dictionaryAudio.currentTime = 0;
+        dictionaryAudio.playbackRate = window.songSlowMode ? .75 : 1;
+        dictionaryAudio.onended = () => playNext(index + 1);
+        dictionaryAudio.onerror = () => {
+          if (request !== dictionaryPlayback) return;
+          stopDictionaryReading();
+          const status = $('status');
+          if (status) status.textContent = `音节 ${syllables[index]} 暂无本地录音。`;
+        };
+        dictionaryAudio.play().catch(() => dictionaryAudio.onerror?.());
+      };
+      playNext(0);
+    });
+    return button;
+  };
+  const dictionaryScriptBase = document.currentScript.src;
+  let dictionaryExtrasRequested = false;
+  const refreshOpenDictionary = () => {
+    if (activeDictionary && $('word-dialog')?.open) window.renderDictionaryDetails(...activeDictionary);
+  };
+  function loadDictionaryExtras() {
+    if (dictionaryExtrasRequested) return;
+    dictionaryExtrasRequested = true;
+    for (const file of ['wordshk-cards.js', 'mandarin-glosses.js']) {
+      const script = document.createElement('script');
+      script.src = new URL(file, dictionaryScriptBase).href;
+      script.onload = refreshOpenDictionary;
+      document.head.append(script);
+    }
+  }
+  window.renderDictionaryDetails = (term, reading, line, entry) => {
+    loadDictionaryExtras();
+    const container = $('dialog-definitions');
+    if (!container) return;
+    activeDictionary = [term, reading, line, entry];
+    const dialog = $('word-dialog');
+    dialog?.classList.add('word-card');
+    dialog?.setAttribute('aria-labelledby', 'dialog-char');
+    if (dialog && !dialog.querySelector('.dict-sticky-head')) {
+      const header = document.createElement('div');
+      header.className = 'dict-sticky-head';
+      const handle = document.createElement('div');
+      handle.className = 'dict-drag-handle';
+      handle.setAttribute('aria-hidden', 'true');
+      header.append(handle, $('dialog-char'), $('dialog-heading'), $('dialog-tone'), $('dialog-close'));
+      dialog.prepend(header);
+      let touchStart = null;
+      handle.addEventListener('pointerdown', event => { touchStart = event.clientY; handle.setPointerCapture(event.pointerId); });
+      handle.addEventListener('pointerup', event => {
+        if (touchStart !== null && event.clientY - touchStart > 70) dialog.close();
+        touchStart = null;
+      });
+      dialog.addEventListener('close', () => { document.body.style.overflow = dialog.dataset.previousOverflow || ''; });
+    }
+    if (dialog && !dialog.open) {
+      dialog.dataset.previousOverflow = document.body.style.overflow;
+      document.body.style.overflow = 'hidden';
+    }
+    container.classList.add('word-card-body');
+    const heading = $('dialog-heading');
+    if (heading && syllablesIn(reading).length) heading.replaceChildren(readingButton(reading, term));
+    const section = (title, content) => {
+      const block = document.createElement('section');
+      block.className = 'dict-detail';
+      const heading = document.createElement('h3');
+      heading.textContent = title;
+      block.append(heading);
+      const body = document.createElement('p');
+      body.textContent = content;
+      block.append(body);
+      container.append(block);
+    };
+    const examplesSection = (title, examples) => {
+      if (!examples.length) return;
+      const block = document.createElement('section');
+      block.className = 'dict-detail dict-examples';
+      const heading = document.createElement('h3');
+      heading.textContent = title;
+      const list = document.createElement('ul');
+      examples.forEach(example => {
+        const item = document.createElement('li');
+        const parts = example.yue.match(/^(.*)\s+\(([^()]*)\)$/);
+        const exampleText = parts ? parts[1] : example.yue;
+        const syllables = parts ? syllablesIn(parts[2]) : [];
+        const hanCount = [...exampleText].filter(char => /\p{Script=Han}/u.test(char)).length;
+        const targetStart = exampleText.indexOf(term);
+        const yue = document.createElement('div');
+        yue.className = 'dict-example-line';
+        if (hanCount && hanCount === syllables.length) {
+          let hanIndex = 0;
+          [...exampleText].forEach((char, index) => {
+            if (!/\p{Script=Han}/u.test(char)) { yue.append(document.createTextNode(char)); return; }
+            const ruby = document.createElement('ruby');
+            ruby.className = 'dict-example-unit';
+            if (targetStart >= 0 && index >= targetStart && index < targetStart + term.length) ruby.classList.add('is-target');
+            const base = document.createElement('span');
+            base.textContent = char;
+            const rt = document.createElement('rt');
+            rt.append(readingButton(syllables[hanIndex++], char));
+            ruby.append(base, rt);
+            yue.append(ruby);
+          });
+        } else {
+          const before = targetStart < 0 ? exampleText : exampleText.slice(0, targetStart);
+          yue.append(document.createTextNode(before));
+          if (targetStart >= 0) {
+            const mark = document.createElement('mark');
+            mark.textContent = term;
+            yue.append(mark, document.createTextNode(exampleText.slice(targetStart + term.length)));
+          }
+          if (syllables.length) {
+            const fullReading = document.createElement('div');
+            fullReading.className = 'dict-example-full-reading';
+            fullReading.append(readingButton(parts[2], exampleText));
+            item.append(yue, fullReading);
+          } else item.append(yue);
+        }
+        if (!yue.parentNode) item.append(yue);
+        if (example.eng) {
+          const eng = document.createElement('small');
+          eng.textContent = example.eng;
+          item.append(eng);
+        }
+        list.append(item);
+      });
+      block.append(heading, list);
+      container.append(block);
+    };
+    const existing = [...container.children];
+    container.replaceChildren();
+    const primaryReading = reading.split(' / ')[0];
+    const records = window.singcantonWordshkCards?.[term + '|' + primaryReading]?.slice(0, 2) || [];
+    const glosses = window.singcantonMandarinGlosses;
+    const mandarin = glosses?.[term + '|' + primaryReading]
+      || (entry?.traditional && glosses?.[entry.traditional + '|' + primaryReading]);
+    if (records.length) {
+      const senses = records.flatMap(record => record.senses.slice(0, 2));
+      const chinese = senses.filter(sense => sense.yue);
+      const english = senses.map(sense => sense.eng).filter(Boolean);
+      const usage = senses.flatMap(sense => sense.examples).filter(example => example.yue);
+      const phrases = usage.filter(example => !/[。！？!?]/.test(example.yue) && example.yue.length <= 24).slice(0, 3);
+      const sentences = usage.filter(example => !phrases.includes(example)).slice(0, 2);
+      const tags = [...new Set(records.flatMap(record => [...record.pos, ...record.labels]))].map(tag => simplifiedTags.get(tag) || tag);
+      const meta = document.createElement('div');
+      meta.className = 'dict-card-meta';
+      tags.forEach(tag => { const badge = document.createElement('span'); badge.textContent = tag; meta.append(badge); });
+      container.append(meta);
+      if (mandarin) section('普通话释义', mandarin);
+      if (chinese.length) section('粤语解释', chinese.map(sense => sense.yue).join('；'));
+      examplesSection('配词与用法', phrases);
+      examplesSection('粤语例句', sentences);
+      if (english.length) {
+        const englishDetails = document.createElement('details');
+        englishDetails.className = 'dict-english';
+        const englishSummary = document.createElement('summary');
+        englishSummary.textContent = '英文释义';
+        const text = document.createElement('p');
+        text.textContent = english.join('；');
+        englishDetails.append(englishSummary, text);
+        container.append(englishDetails);
+      }
+      const credit = document.createElement('details');
+      credit.className = 'dict-license';
+      const creditSummary = document.createElement('summary');
+      creditSummary.textContent = '来源：粤典 words.hk · 授权说明';
+      const creditText = document.createElement('p');
+      creditText.textContent = '© 2026 香港辭書有限公司。按非商业开放资料授权协议 1.0 使用。';
+      const link = document.createElement('a');
+      link.href = records[0].url;
+      link.target = '_blank';
+      link.rel = 'noopener noreferrer';
+      link.textContent = '查看原词条与授权标记';
+      credit.append(creditSummary, creditText, link);
+      container.append(credit);
+    } else {
+      const english = entry?.definitions?.map(item => item.text).filter(Boolean) || [];
+      if (mandarin) section('普通话释义', mandarin);
+      if (line.meaning || line.spoken) section('中文说明 · 本句语境', line.meaning || `日常说法：${line.spoken}`);
+      if (english.length) {
+        const englishDetails = document.createElement('details');
+        englishDetails.className = 'dict-english';
+        const englishSummary = document.createElement('summary');
+        englishSummary.textContent = '英文释义';
+        const text = document.createElement('p');
+        text.textContent = english.slice(0, 3).join('；');
+        englishDetails.append(englishSummary, text);
+        container.append(englishDetails);
+      }
+      if (!mandarin && !english.length && !line.meaning && !line.spoken) section('词义', '目前没有经过核实的词典释义。');
+      const credit = document.createElement('details');
+      credit.className = 'dict-license';
+      const creditSummary = document.createElement('summary');
+      creditSummary.textContent = '来源：Jyut Dictionary · 资料说明';
+      const creditText = document.createElement('p');
+      creditText.textContent = '此卡的英文词义来自项目内置的 Jyut Dictionary 资料；本句中文说明不是词典释义。';
+      const link = document.createElement('a');
+      link.href = 'https://github.com/aaronhktan/jyut-dict';
+      link.target = '_blank';
+      link.rel = 'noopener noreferrer';
+      link.textContent = '查看项目资料';
+      credit.append(creditSummary, creditText, link);
+      container.append(credit);
+    }
+    existing.filter(node => node.classList.contains('reading-choices')).forEach(node => container.append(node));
+    const context = $('dialog-context');
+    if (context) context.hidden = true;
+  };
+  const credits = document.querySelector('.credits-footer .credits-inner');
+  if (credits) {
+    const attribution = document.createElement('p');
+    attribution.className = 'wordshk-attribution';
+    attribution.innerHTML = '<strong>粤语词典</strong> 已公开词条摘录自 <a href="https://words.hk/" target="_blank" rel="noopener noreferrer">粵典 words.hk</a>（© 2026 香港辭書有限公司），按<a href="https://words.hk/base/hoifong/" target="_blank" rel="noopener noreferrer">非商业开放资料授权协议 1.0</a>使用；具体词条的来源链接见词卡。本站与粤典没有官方合作。';
+    credits.append(attribution);
+  }
   const spokenReadings = window.singcantonSpokenJyutping?.[document.body.dataset.album] || [];
   lines.forEach((item, index) => {
     const panel = item.querySelector('.daily-panel');
@@ -198,3 +447,9 @@
   $('source-microsoft')?.addEventListener('click', stopQueue);
   window.addEventListener('pagehide', stopQueue);
 })();
+if (!window.__singcantonProgressLoading) {
+  window.__singcantonProgressLoading = true;
+  const progressScript = document.createElement('script');
+  progressScript.src = '../../progress.js';
+  document.head.append(progressScript);
+}

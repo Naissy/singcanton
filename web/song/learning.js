@@ -160,6 +160,7 @@
       definitions.append(choices);
     }
     $('dialog-context').textContent='所在歌词：'+line.text;
+    window.renderDictionaryDetails?.(term,reading,line,entry);
     $('word-dialog').showModal();
   }
   function playPronunciation(unit,line,index) {
@@ -202,6 +203,23 @@
   $('dialog-close').addEventListener('click',()=>$('word-dialog').close());$('word-dialog').addEventListener('click',e=>{if(e.target===$('word-dialog'))$('word-dialog').close();});
   render();setSource('local');
   window.songPlayer={stop, togglePause(){if(clip && !clip.paused){clip.pause();return false;}if(clip?.paused && clip.currentTime>0){clip.play();return true;}if('speechSynthesis' in window){if(speechSynthesis.paused){speechSynthesis.resume();return true;}speechSynthesis.pause();return false;}return false;}};
+  // Older song pages omit the shared word-card presentation files.
+  // Load them once here so every song uses the same dictionary card.
+  const learningScript = document.currentScript.src;
+  const loadRefinedIfMissing = () => {
+    if (document.querySelector('script[src*="learning-refined.js"]')) return;
+    if (!document.querySelector('link[href*="learning-refined.css"]')) {
+      const style = document.createElement('link');
+      style.rel = 'stylesheet';
+      style.href = new URL('learning-refined.css', learningScript).href;
+      document.head.append(style);
+    }
+    const refined = document.createElement('script');
+    refined.src = new URL('learning-refined.js', learningScript).href;
+    document.body.append(refined);
+  };
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', loadRefinedIfMissing, {once:true});
+  else loadRefinedIfMissing();
   // Warm only the first few local sounds after the page has loaded. Mobile connections
   // should not compete with the page or download the unused Microsoft version.
   if (!navigator.connection?.saveData) {
