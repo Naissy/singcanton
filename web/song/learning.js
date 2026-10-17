@@ -177,7 +177,7 @@
   }
   function playPronunciation(unit,line,index) {
     if(source==='microsoft') { playEdgeCharacter(unit); return; }
-    playSyllable(unit,unit.candidates[0]);
+    playSyllable(unit,unit.jyutping||unit.candidates[0]);
   }
   function makeCharacters(line,index) {
     const chars=document.createElement('div'); chars.className='characters'; const phrases=dictionary.placements[index];
@@ -186,9 +186,9 @@
       const phrase=phrases.find(([start])=>start===i);
       if(phrase){
         const [start,length,term]=phrase; const group=document.createElement('div');group.className='word-group';
-        line.units.slice(start,start+length).forEach((unit,offset)=>{const cell=document.createElement('ruby');cell.className='char word-cell';const han=makeButton(unit.character,'word-han',()=>showDictionary(line,index,start));han.dataset.readingIndex=start+offset;han.setAttribute('aria-label','查看词语 '+term+' 的词卡');const rt=document.createElement('rt');const jp=makeButton(unit.candidates[0]||'待校订','jp',()=>playPronunciation(unit,line,index));jp.dataset.readingIndex=start+offset;jp.setAttribute('aria-label','听 '+unit.character+' 的标音，使用当前发音版本');rt.append(jp);cell.append(han,rt);group.append(cell);});chars.append(group);i+=length;continue;
+        line.units.slice(start,start+length).forEach((unit,offset)=>{const cell=document.createElement('ruby');cell.className='char word-cell';const han=makeButton(unit.character,'word-han',()=>showDictionary(line,index,start));han.dataset.readingIndex=start+offset;han.setAttribute('aria-label','查看词语 '+term+' 的词卡');const rt=document.createElement('rt');const jp=makeButton(unit.jyutping||unit.candidates[0]||'待校订','jp',()=>playPronunciation(unit,line,index));jp.dataset.readingIndex=start+offset;jp.setAttribute('aria-label','听 '+unit.character+' 的标音，使用当前发音版本');rt.append(jp);cell.append(han,rt);group.append(cell);});chars.append(group);i+=length;continue;
       }
-      const unit=line.units[i];if(!unit.jyutping&&!/\p{Script=Han}/u.test(unit.character)){const space=document.createElement('span');space.className='char';space.textContent=unit.character;chars.append(space);i++;continue;}const unitIndex=i;const cell=document.createElement('ruby');cell.className='char';const jp=makeButton(unit.candidates[0]||'待校订','jp',()=>playPronunciation(unit,line,index));jp.dataset.readingIndex=unitIndex;jp.setAttribute('aria-label','听 '+unit.character+' 的标音，使用当前发音版本');const han=makeButton(unit.character,'han',()=>showDictionary(line,index,unitIndex));han.dataset.readingIndex=unitIndex;han.setAttribute('aria-label','查看 '+unit.character+' 的字词卡片');const rt=document.createElement('rt');rt.append(jp);cell.append(han,rt);chars.append(cell);i++;
+      const unit=line.units[i];if(!unit.jyutping&&!/\p{Script=Han}/u.test(unit.character)){const space=document.createElement('span');space.className='char';space.textContent=unit.character;chars.append(space);i++;continue;}const unitIndex=i;const cell=document.createElement('ruby');cell.className='char';const jp=makeButton(unit.jyutping||unit.candidates[0]||'待校订','jp',()=>playPronunciation(unit,line,index));jp.dataset.readingIndex=unitIndex;jp.setAttribute('aria-label','听 '+unit.character+' 的标音，使用当前发音版本');const han=makeButton(unit.character,'han',()=>showDictionary(line,index,unitIndex));han.dataset.readingIndex=unitIndex;han.setAttribute('aria-label','查看 '+unit.character+' 的字词卡片');const rt=document.createElement('rt');rt.append(jp);cell.append(han,rt);chars.append(cell);i++;
     }
     return chars;
   }
