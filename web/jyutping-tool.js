@@ -12,10 +12,17 @@
   function loadConverter() {
     if (window.ToJyutping) return Promise.resolve();
     if (!loading) loading = new Promise((resolve, reject) => {
+      // The CDN entry is CommonJS and writes its API to `exports`.
+      const converter = {};
+      window.exports = converter;
       const script = document.createElement('script');
       script.src = 'https://unpkg.com/to-jyutping@3.1.1';
       script.async = true;
-      script.onload = () => window.ToJyutping ? resolve() : reject(new Error('Converter unavailable'));
+      script.onload = () => {
+        if (typeof converter.getJyutpingList !== 'function') return reject(new Error('Converter unavailable'));
+        window.ToJyutping = converter;
+        resolve();
+      };
       script.onerror = () => reject(new Error('Converter download failed'));
       document.head.append(script);
     }).catch(error => { loading = null; throw error; });

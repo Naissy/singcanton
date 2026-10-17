@@ -21,7 +21,7 @@ test('粤拼工具只在提交时加载词库并显示结果', async () => {
   nodes.get('jyutping-form').submit({preventDefault() { prevented = true; }});
   assert.equal(prevented, true);
   assert.equal(scripts.length, 1);
-  context.window.ToJyutping = {getJyutpingList() { return [['你','nei5'],['好','hou2']]; }, getJyutping() { return '你(nei5)好(hou2)'; }};
+  Object.assign(context.window.exports, {getJyutpingList() { return [['你','nei5'],['好','hou2']]; }, getJyutping() { return '你(nei5)好(hou2)'; }});
   scripts[0].onload();
   await new Promise(resolve => setImmediate(resolve));
   assert.equal(nodes.get('jyutping-result').hidden, false);
