@@ -571,6 +571,7 @@ button:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible
 .learning-page[data-album="taa-bat-zeon-ngo-huk"] { --album-light-a:#e6efd8; --album-light-b:#f4f2e9; }
 .learning-page[data-album="hak-baak-ziu"] { --album-light-a:#e6efd8; --album-light-b:#f4f2e9; }
 .learning-page[data-album="jin-haa"] { --album-light-a:#f1e4d8; --album-light-b:#e4ece3; }
+.learning-page[data-album="jan-fei-cou-muk"] { --album-light-a:#f3e3e6; --album-light-b:#e5e9df; }
 .learning-page[data-album="duk-gaa-cyun"] { --album-light-a:#dfe3e7; --album-light-b:#f2f4f6; }
 .learning-page[data-album="nei-mun-dik-hang-fuk"] { --album-light-a:#dfe5e2; --album-light-b:#f3f5f2; }
 .learning-page[data-album="lin-zuk-kek"] { --album-light-a:#e4e2f1; --album-light-b:#f6f5fb; }
