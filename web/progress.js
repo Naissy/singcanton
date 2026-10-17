@@ -40,24 +40,24 @@
     if (slug && title && !document.getElementById('song-progress-controls')) {
       const api = window.SingCantonProgress;
       api.addHistory(slug);
-      const controls = document.createElement('div');
-      controls.id = 'song-progress-controls';
-      controls.style.cssText = 'display:flex;flex-wrap:wrap;gap:8px;margin:12px 0';
-      for (const [label,key,toggle] of [['收藏','favorites','toggleFavorite'],['已学会','learned','toggleLearned']]) {
-        const action = document.createElement('button');
-        action.type = 'button';
-        action.style.cssText = 'min-height:44px;padding:8px 14px;border:1px solid currentColor;border-radius:22px;background:transparent;color:inherit;cursor:pointer';
-        const update = () => {
-          const active = api.getState()[key].some(item => (typeof item === 'string' ? item : item.slug) === slug);
-          action.textContent = `${active ? '✓ ' : key === 'favorites' ? '♡ ' : ''}${label}`;
-          action.setAttribute('aria-pressed',String(active));
-        };
-        action.setAttribute('aria-label',`${label}《${title.textContent}》`);
-        action.addEventListener('click',() => { api[toggle](slug); update(); });
-        update();
-        controls.append(action);
-      }
-      title.after(controls);
+      const heading = document.createElement('div');
+      heading.className = 'song-title-row';
+      title.before(heading);
+      heading.append(title);
+      const action = document.createElement('button');
+      action.id = 'song-progress-controls';
+      action.className = 'song-favorite';
+      action.type = 'button';
+      action.innerHTML = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1.1-1.1a5.5 5.5 0 0 0-7.8 7.8L12 21l8.8-8.6a5.5 5.5 0 0 0 0-7.8Z"/></svg>';
+      const update = () => {
+        const active = api.getState().favorites.some(item => item.slug === slug);
+        action.setAttribute('aria-pressed',String(active));
+        action.setAttribute('aria-label',`${active ? '取消收藏' : '收藏'}《${title.textContent}》`);
+        action.title = active ? '取消收藏' : '收藏';
+      };
+      action.addEventListener('click',() => { api.toggleFavorite(slug); update(); });
+      update();
+      heading.append(action);
     }
   }
 })();

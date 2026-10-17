@@ -10,6 +10,8 @@
   document.documentElement.lang = 'zh-HK';
   const eyebrow = hero.querySelector('.eyebrow');
   if (eyebrow) eyebrow.textContent = '唱的 · 读的 · 日常说的';
+  const artistMeta = hero.querySelector('.meta');
+  if (artistMeta && !artistMeta.textContent.startsWith('歌手 · ')) artistMeta.prepend('歌手 · ');
   const unavailable = $('source-microsoft');
   if (unavailable?.disabled) unavailable.hidden = true;
   const tabs = toolbar.querySelector('.source-tabs');
