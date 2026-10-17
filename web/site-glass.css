@@ -683,3 +683,4 @@ body.learning-page .credits-footer { background:transparent; border-color:var(--
 .learning-page[data-album="haan-kei"] { --album-light-a:#e2eeec; --album-light-b:#f2e9dc; }
 .learning-page[data-album="am-jung"] { --album-light-a:#eeeaf1; --album-light-b:#e9eff0; }
 .learning-page[data-album="oi-jyu-tung-dik-bin-jyun"] { --album-light-a:#f3e8ed; --album-light-b:#e9ecec; }
+.learning-page[data-album="joek-ding"] { --album-light-a:#eeeaf1; --album-light-b:#e9eff0; }
