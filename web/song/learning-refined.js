@@ -10,14 +10,6 @@
   document.documentElement.lang = 'zh-HK';
   const eyebrow = hero.querySelector('.eyebrow');
   if (eyebrow) eyebrow.textContent = '唱的 · 读的 · 日常说的';
-  const settings = document.createElement('details');
-  settings.className = 'settings-panel';
-  const summary = document.createElement('summary');
-  summary.textContent = '⚙ 设置';
-  summary.setAttribute('aria-label', '打开发音设置');
-  settings.append(summary);
-  toolbar.before(settings);
-  settings.append(toolbar);
   const unavailable = $('source-microsoft');
   if (unavailable?.disabled) unavailable.hidden = true;
   const tabs = toolbar.querySelector('.source-tabs');
@@ -29,9 +21,10 @@
       voiceSwitch.className = 'voice-switch';
       voiceSwitch.setAttribute('aria-label', '选择发音版本');
       voiceSwitch.append(tabs);
-      hero.insertBefore(voiceSwitch, settings);
+      hero.append(voiceSwitch);
     } else tabs.hidden = true;
   }
+  toolbar.remove();
   const raw = $('song-data')?.textContent;
   let song = null;
   try { song = JSON.parse(raw); } catch { /* The ordinary sentence buttons remain available. */ }
@@ -336,13 +329,8 @@
     slowButton.setAttribute('aria-pressed', String(slow));
     if (queue?.audio) queue.audio.playbackRate = rate();
   });
-  const settingsButton = make('⚙ 设置', 'settings', () => {
-    settings.open = !settings.open;
-    settingsButton.setAttribute('aria-expanded', String(settings.open));
-  });
   document.body.append(bar);
   slowButton.setAttribute('aria-pressed', 'false');
-  settingsButton.setAttribute('aria-expanded', 'false');
   function rate() {
     const microsoft = $('source-microsoft')?.getAttribute('aria-selected') === 'true';
     return microsoft ? (slow ? .4 : .55) : (slow ? .75 : 1.08);
