@@ -687,3 +687,5 @@ body.learning-page .credits-footer { background:transparent; border-color:var(--
 .learning-page[data-album="oi-mui"] { --album-light-a:#edf0de; --album-light-b:#e4edeb; }
 
 .learning-page[data-album="jat-jan-zi-ging"] { --album-light-a:#e5e5e2; --album-light-b:#f0efeb; }
+
+.learning-page[data-album="dak-leon-si-mung-jau-sin-ging"] { --album-light-a:#f2eada; --album-light-b:#e1ede6; }
