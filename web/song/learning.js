@@ -159,7 +159,8 @@
     const entry=dictionary.entries[term+'|'+lookup];
     $('dialog-char').textContent=entry&&entry.traditional!==term?entry.traditional+'（'+term+'）':term;
     $('dialog-heading').textContent=reading;
-    $('dialog-tone').textContent=phrase?'歌词中的词语 · 点粤拼听单字':unit.candidates.length>1?'歌词正文采用第一个读音；其他读音可在此比较':tones[reading.slice(-1)]?'声调 '+reading.slice(-1)+' · '+tones[reading.slice(-1)]:'声调待校订';
+    $('dialog-tone').textContent=phrase?'':tones[unit.jyutping.slice(-1)]?'声调 '+unit.jyutping.slice(-1)+' · '+tones[unit.jyutping.slice(-1)]:'';
+    $('dialog-tone').hidden=!$('dialog-tone').textContent;
     const definitions=$('dialog-definitions'); definitions.replaceChildren();
     const label=document.createElement('div'); label.className='dict-label'; label.textContent='Jyut Dictionary · 英文释义'; definitions.append(label);
     if(entry) entry.definitions.forEach(item=>{const row=document.createElement('p'); row.className='dict-definition'; row.textContent=item.text; const tag=document.createElement('span'); tag.className='dict-source'; tag.textContent='CC-CANTO'; row.append(tag); definitions.append(row);});

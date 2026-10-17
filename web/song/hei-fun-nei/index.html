@@ -206,7 +206,8 @@
         const entry = dictionary.entries[term + '|' + reading];
         $('dialog-char').textContent = entry.traditional === term ? term : entry.traditional + '（' + term + '）';
         $('dialog-heading').textContent = reading;
-        $('dialog-tone').textContent = phrase ? '歌词中的词语 · 点上方粤拼仍可听单字' : '声调 ' + reading.slice(-1) + ' · ' + tones[reading.slice(-1)];
+        $('dialog-tone').textContent = phrase ? '' : '声调 ' + reading.slice(-1) + ' · ' + tones[reading.slice(-1)];
+        $('dialog-tone').hidden = ! $('dialog-tone').textContent;
         const definitions = $('dialog-definitions'); definitions.replaceChildren();
         const label = document.createElement('div'); label.className = 'dict-label'; label.textContent = 'Jyut Dictionary · 英文释义'; definitions.append(label);
         entry.definitions.forEach(item => {
