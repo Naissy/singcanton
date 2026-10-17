@@ -74,8 +74,13 @@ html[lang="zh-HK"], html[lang="zh-HK"] body, html[lang="zh-HK"] button { font-fa
   .learning-page .full-characters { --lyric-cell:40px; gap:5px 1px; }
   .learning-page .full-lyrics .jp,.learning-page .full-lyrics .word-group .jp { font-size:11.5px; min-height:26px; }
   .learning-page .full-lyrics .han,.learning-page .full-lyrics .word-han { font-size:23px; min-height:44px; }
-  .learning-page .full-actions { margin-top:21px; }
-  .learning-page .full-row .daily-button { margin:17px 0 0 auto; padding:6px 8px; font-size:11px; }
+  /* Phones: the play and daily-speech buttons stack in one 44px column so the lyric cells keep the rest of the width. */
+  .learning-page .full-item { padding-inline:2px; }
+  .learning-page .full-row { display:grid; grid-template-columns:44px minmax(0,1fr); column-gap:9px; row-gap:6px; align-items:start; }
+  .learning-page .full-actions { grid-column:1; grid-row:1; margin-top:21px; }
+  .learning-page .full-characters { grid-column:2; grid-row:1 / span 2; }
+  .learning-page .full-row .daily-button { grid-column:1; grid-row:2; width:44px; min-height:44px; margin:0; padding:0; justify-content:center; font-size:0; }
+  .learning-page .full-row .daily-button::before { margin:0; font-size:18px; }
   .learning-page .daily-panel { margin-left:53px; }
   .learning-page .reading-bar { display:flex; position:fixed; z-index:30; left:0; right:0; bottom:0; padding:7px 10px calc(7px + env(safe-area-inset-bottom)); gap:5px; justify-content:space-around; border-top:1px solid var(--border); background:var(--surface); box-shadow:0 -8px 30px #14292320; }
   .learning-page .reading-bar button { min-width:44px; min-height:44px; padding:7px 9px; border:0; border-radius:10px; background:transparent; color:var(--ink); font-size:12px; font-weight:650; }
