@@ -59,17 +59,17 @@
   let selected = 0;
   function select(index, scroll = true) {
     selected = Math.max(0, Math.min(index, lines.length - 1));
-    lines.forEach((item, i) => item.classList.toggle('is-selected', i === selected));
+    lines.forEach((item, i) => { if (item.classList.contains('is-selected') !== (i === selected)) item.classList.toggle('is-selected', i === selected); });
     if (scroll) lines[selected].scrollIntoView({behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'instant' : 'smooth', block: 'start'});
   }
   lines.forEach((item, i) => item.addEventListener('click', () => { selected = i; }));
   const observer = new MutationObserver(() => {
     const current = lines.findIndex(item => item.querySelector('.is-reading'));
     if (current < 0) {
-      if (!queue) lines.forEach(item => item.classList.remove('is-playing'));
+      if (!queue) lines.forEach(item => { if (item.classList.contains('is-playing')) item.classList.remove('is-playing'); });
       return;
     }
-    lines.forEach((item, i) => item.classList.toggle('is-playing', i === current));
+    lines.forEach((item, i) => { if (item.classList.contains('is-playing') !== (i === current)) item.classList.toggle('is-playing', i === current); });
     if (current !== selected) select(current);
   });
   observer.observe($('full-lines'), {subtree:true, attributes:true, attributeFilter:['class']});
@@ -142,7 +142,7 @@
       unitIndex = queue.unit;
       url = '../../jyutping-audio/public/audio/' + line.units[queue.unit].jyutping + '.mp3';
     }
-    lines.forEach(other => other.classList.toggle('is-playing', other === item));
+    lines.forEach(other => { if (other.classList.contains('is-playing') !== (other === item)) other.classList.toggle('is-playing', other === item); });
     item.querySelectorAll('.is-reading').forEach(node => node.classList.remove('is-reading'));
     item.querySelectorAll('[data-reading-index="' + unitIndex + '"]').forEach(node => node.classList.add('is-reading'));
     select(queue.line);
