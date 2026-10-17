@@ -600,3 +600,57 @@ button:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible
 .learning-page[data-album="ngo-mun-dou-si-ze-joeng-zoeng-daai-dik"] { --album-light-a:#e7e4e5; --album-light-b:#f5f1f1; }
 
 .learning-page[data-album="oi-dik-waan-go"] { --album-light-a:#f4ecd7; --album-light-b:#f4f0ea; }
+
+
+/* Keep song cards quiet so the cover carries the visual identity. */
+.library-page .song-card,.library-page .song-card:first-child { color:#0D3550; background:rgba(255,255,255,.88); }
+.library-page .song-card h3,.library-page .song-card:first-child h3 { color:#0D3550; }
+.library-page .song-card .pill { background:#E8F6EF; color:#266d5b; }
+
+/* Mint Editorial: one quiet reading palette for every song. */
+body.learning-page[data-theme] {
+  --page:#F8FAF7; --surface:#fff; --ink:#0D3550; --muted:#58717a;
+  --accent:#0b8069; --on-accent:#fff; --soft:#E8F6EF;
+  --border:#d9e9e4; --panel:#f3faf7;
+  --glass-paper:rgba(255,255,255,.78); --glass-control:rgba(255,255,255,.72);
+  --glass-rim:rgba(213,234,226,.8); --glass-shadow:none;
+  --jyutping-link:#0b8069; --jyutping-action:#0b8069;
+  background:radial-gradient(ellipse 660px 460px at 4% 5%,rgba(184,237,211,.28),transparent 75%),
+    radial-gradient(ellipse 680px 540px at 96% 13%,rgba(196,228,239,.3),transparent 78%),
+    #F8FAF7;
+  color:var(--ink);
+}
+body.learning-page .top { background:rgba(248,250,247,.82); border-color:var(--border); box-shadow:none; }
+body.learning-page .hero { background:transparent; border:0; box-shadow:none; backdrop-filter:none; -webkit-backdrop-filter:none; }
+body.learning-page .hero .cover { box-shadow:0 12px 28px rgba(13,53,80,.12); }
+body.learning-page .hero h1 { color:var(--ink); letter-spacing:-.025em; }
+body.learning-page .eyebrow { color:#12A887; }
+body.learning-page .theme-switch { display:none; }
+body.learning-page .toolbar,
+body.learning-page .hero .settings-panel .toolbar,
+body.learning-page .reading-bar {
+  background:rgba(255,255,255,.82); border-color:var(--border);
+  box-shadow:0 8px 28px rgba(13,53,80,.055);
+  backdrop-filter:blur(16px); -webkit-backdrop-filter:blur(16px);
+}
+body.learning-page .hero > .toolbar { background:transparent; border:0; box-shadow:none; backdrop-filter:none; -webkit-backdrop-filter:none; }
+body.learning-page .full-lyrics { background:transparent; border:0; box-shadow:none; backdrop-filter:none; -webkit-backdrop-filter:none; }
+body.learning-page .full-item { background:transparent; box-shadow:none; }
+body.learning-page .full-item.stanza-break { border-color:var(--border); }
+body.learning-page .full-item.is-playing { background:rgba(232,246,239,.65); }
+body.learning-page .full-lyrics .han,
+body.learning-page .full-lyrics .word-han { color:var(--ink); }
+body.learning-page .full-lyrics .jp,
+body.learning-page .full-lyrics .word-group .jp { color:var(--jyutping-action); }
+body.learning-page .full-listen { background:transparent; border-radius:10px; color:var(--accent); }
+body.learning-page .full-listen:hover,
+body.learning-page .full-listen:focus-visible { background:var(--soft); }
+body.learning-page .daily-panel,
+body.learning-page .panel { background:rgba(255,255,255,.72); border:1px solid var(--border); box-shadow:none; }
+body.learning-page dialog,
+body.learning-page dialog.word-card { background:rgba(255,255,255,.96); border:1px solid var(--border); color:var(--ink); box-shadow:0 24px 60px rgba(13,53,80,.12); }
+body.learning-page .credits-footer { background:transparent; border-color:var(--border); color:var(--muted); }
+@media (min-width:901px) {
+  body.learning-page .hero { padding:8px 0; }
+  body.learning-page .full-lyrics { padding-top:30px; }
+}
