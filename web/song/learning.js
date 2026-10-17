@@ -83,26 +83,28 @@
     stop();
     const request = playId;
     const syllableOnsets = window.syllableOnsets || {};
+    const lineAudio = new Audio();
+    clip = lineAudio;
     beginReading(line, chars, false);
     const playUnit = index => {
       if (request !== playId) return;
       if (index === line.units.length) { clearReading(); status('逐字试听播放完毕。'); return; }
       const unit = line.units[index];
       if (!unit.jyutping) { playUnit(index + 1); return; }
-      clip = getClip('../../jyutping-audio/public/audio/' + unit.jyutping + '.mp3');
-      clip.currentTime = 0;
-      clip.playbackRate = window.songSlowMode ? .75 : 1.08;
-      clip.onplaying = () => {
+      lineAudio.src = '../../jyutping-audio/public/audio/' + unit.jyutping + '.mp3';
+      lineAudio.currentTime = 0;
+      lineAudio.playbackRate = window.songSlowMode ? .75 : 1.08;
+      lineAudio.onplaying = () => {
         const highlightAtOnset = () => {
           if (request !== playId || !reading) return;
-          if (clip.currentTime >= (syllableOnsets[unit.jyutping] || 0)) markReading(index);
+          if (lineAudio.currentTime >= (syllableOnsets[unit.jyutping] || 0)) markReading(index);
           else reading.frame = requestAnimationFrame(highlightAtOnset);
         };
         highlightAtOnset();
       };
-      clip.onended = () => playUnit(index + 1);
-      clip.onerror = () => { if (request === playId) { clearReading(); status('无法播放本地音节：' + unit.character + ' · ' + unit.jyutping); } };
-      clip.play().catch(() => { if (request === playId) { clearReading(); status('无法播放本地音节：' + unit.character + ' · ' + unit.jyutping); } });
+      lineAudio.onended = () => playUnit(index + 1);
+      lineAudio.onerror = () => { if (request === playId) { clearReading(); status('无法播放本地音节：' + unit.character + ' · ' + unit.jyutping); } };
+      lineAudio.play().catch(() => { if (request === playId) { clearReading(); status('无法播放本地音节：' + unit.character + ' · ' + unit.jyutping); } });
     };
     playUnit(0);
     status('正在逐字播放第 ' + number + ' 句。');

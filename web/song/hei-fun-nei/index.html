@@ -127,14 +127,15 @@
         stop();
         const request = playId;
         const syllableOnsets = window.syllableOnsets || {};
+        const audio = new Audio();
+        clip = audio;
         beginReading(line, chars, false);
         const playUnit = index => {
           if (request !== playId) return;
           if (index === line.units.length) { clearReading(); status('逐字播放完毕。'); return; }
           const unit = line.units[index];
           if (!unit.jyutping) { playUnit(index + 1); return; }
-          const audio = getClip('../../jyutping-audio/public/audio/' + unit.jyutping + '.mp3');
-          clip = audio;
+          audio.src = '../../jyutping-audio/public/audio/' + unit.jyutping + '.mp3';
           audio.currentTime = 0;
           audio.playbackRate = window.songSlowMode ? 0.75 : 1.08;
           audio.onplaying = () => {
