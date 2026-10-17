@@ -675,3 +675,4 @@ body.learning-page .credits-footer { background:transparent; border-color:var(--
 .learning-page[data-album="gei-zi-gei-dik-cing-syu"] { --album-light-a:#e2edf0; --album-light-b:#edf1ed; }
 .learning-page[data-album="lin-gam-seot"] { --album-light-a:#ebe8e2; --album-light-b:#eee6e7; }
 .learning-page[data-album="siu-zung-jau-leoi"] { --album-light-a:#f1e7e7; --album-light-b:#ebe8ed; }
+.learning-page[data-album="gou-mui-zing-zyun"] { --album-light-a:#f6ece1; --album-light-b:#eef0ea; }
