@@ -193,7 +193,7 @@
     return chars;
   }
   function render(){
-    const full=$('full-lines');song.lines.forEach((line,index)=>{
+    const full=$('full-lines');const fragment=document.createDocumentFragment();song.lines.forEach((line,index)=>{
       const item=document.createElement('div');item.className='full-item';if(line.stanza)item.classList.add('stanza-break');
       const row=document.createElement('div');row.className='full-row';const chars=makeCharacters(line,index);chars.classList.add('full-characters');const controls=document.createElement('div');controls.className='full-actions';
       const listen=makeButton('▶','full-listen',()=>source==='local'?playLocalSyllableLine(index+1,line,chars):playEdgeLine(index+1,line,chars));listen.setAttribute('aria-label','用当前发音版本听第 '+(index+1)+' 句');
@@ -203,8 +203,9 @@
       daily.append(title,body);if(line.note){const note=document.createElement('small');note.textContent=line.note;daily.append(note);}
       if(line.spoken){const play=makeButton('▶ 朗读日常说法','action',()=>source==='microsoft'?playEdgeSpoken(index+1):speak(line.spoken));daily.append(play);}
       const dailyButton=makeButton('日常用语','daily-button',()=>{daily.hidden=!daily.hidden;dailyButton.setAttribute('aria-expanded',String(!daily.hidden));});dailyButton.setAttribute('aria-expanded','false');dailyButton.setAttribute('aria-controls',daily.id);
-      controls.append(listen);row.append(controls,chars);if(line.spoken)row.append(dailyButton);item.append(row);if(line.spoken)item.append(daily);full.append(item);
+      controls.append(listen);row.append(controls,chars);if(line.spoken)row.append(dailyButton);item.append(row);if(line.spoken)item.append(daily);fragment.append(item);
     });
+    full.append(fragment);
   }
   function setSource(next){if(next==='microsoft'&&!song.audioReady)return;stop();source=next;const local=source==='local';$('source-local').setAttribute('aria-selected',String(local));$('source-microsoft').setAttribute('aria-selected',String(!local));$('audio-content').setAttribute('aria-labelledby',local?'source-local':'source-microsoft');$('source-note').textContent=local?'本地版：整句逐字播放已标注的粤拼音节录音，发声时点亮对应汉字。':'微软版：单字与整句使用预生成的 '+edgeVoice+(edgeVoice==='WanLung'?' 男声':' 女声')+'；单字合成未指定粤拼，可能读错多音字。';status('已切换到'+(local?'本地版':'微软版')+'。');}
   const microsoft=$('source-microsoft');if(song.audioReady){microsoft.disabled=false;microsoft.textContent='微软版';}else microsoft.hidden=true;

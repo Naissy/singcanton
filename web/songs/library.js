@@ -5,7 +5,19 @@
   const DIFFICULTIES = {easy:'入门',medium:'进阶',hard:'挑战'};
   const SHOW_DIFFICULTY = false;
   const ARTIST_NAMES = {'陈奕迅':'陳奕迅','陈慧娴':'陳慧嫻','邓紫棋':'鄧紫棋'};
-  const ARTIST_PORTRAITS = {'吳雨霏':'covers/fan-sau-jiu-han.webp'};
+  const ARTIST_TILE_COVERS = {
+    'covers/zuk-zaap.webp':'artist-covers/zuk-zaap.webp',
+    'covers/to-fei-leon.webp':'artist-covers/to-fei-leon.webp',
+    'covers/lit-neoi.webp':'artist-covers/lit-neoi.webp',
+    'covers/din-dang-daam.webp':'artist-covers/din-dang-daam.webp',
+    'covers/saan-lam-dou.webp':'artist-covers/saan-lam-dou.webp',
+    'covers/fan-sau-jiu-han.webp':'artist-covers/fan-sau-jiu-han.webp',
+    'covers/gaai-dang-maan-caan.webp':'artist-covers/gaai-dang-maan-caan.webp',
+    'covers/sai-jat.webp':'artist-covers/sai-jat.webp',
+    'covers/zung-san-mei-lai.webp':'artist-covers/zung-san-mei-lai.webp',
+    'covers/ngo-mun-dou-si-ze-joeng-zoeng-daai-dik.webp':'artist-covers/ngo-mun-dou-si-ze-joeng-zoeng-daai-dik.webp',
+    'covers/haa-jat-zaam-tin-hau.webp':'artist-covers/haa-jat-zaam-tin-hau.webp'
+  };
   const SORTS = ['default','year_desc','year_asc','diff_asc'];
   const VIEWS = ['grid','list'];
   const eraForYear = year => year <= 1989 ? 'pre90' : year <= 1999 ? '90s' : year <= 2009 ? '00s' : '10s';
@@ -114,7 +126,8 @@
   function cover(song,eager = false,fallback = song.title) {
     const wrap = el('span','library-cover');
     const image = document.createElement('img');
-    image.src = song.cover;
+    const source = song.cover;
+    image.src = source.startsWith('covers/') ? source.replace(/^covers\//,'card-covers/') : source;
     image.alt = '';
     image.width = 240;
     image.height = 240;
@@ -122,7 +135,10 @@
     const hue = [...song.artist].reduce((sum,char) => (sum * 31 + char.codePointAt(0)) % 360,7);
     wrap.style.setProperty('--cover-hue',hue);
     wrap.append(el('span','cover-initial',fallback[0]),image);
-    image.addEventListener('error',() => image.remove());
+    image.addEventListener('error',() => {
+      if (image.getAttribute('src') !== source) image.src = source;
+      else image.remove();
+    });
     return wrap;
   }
   function favoriteButton(song,extraClass = '') {
@@ -214,8 +230,9 @@
     const topArtists = [...artists].sort((a,b) => b[1].count - a[1].count || b[1].latest.year - a[1].latest.year).slice(0,10);
     frame.append(section('热门歌手',topArtists.map(([artist,info],index) => {
       const node = button('','artist-tile',() => setState({artist}));
-      const portrait = ARTIST_PORTRAITS[artist] ? {...info.latest,cover:ARTIST_PORTRAITS[artist]} : info.latest;
-      node.append(cover(portrait,index < 4,artist),el('strong','',artist),el('span','',`${info.count} 首`));
+      const sourceCover = artist === '吳雨霏' ? 'covers/fan-sau-jiu-han.webp' : info.latest.cover;
+      const tileCover = {...info.latest,cover:ARTIST_TILE_COVERS[sourceCover] || sourceCover};
+      node.append(cover(tileCover,index < 4,artist),el('strong','',artist),el('span','',`${info.count} 首`));
       return node;
     })));
     frame.append(section('按年代',Object.entries(ERAS).map(([key,label]) => tile(label,songs.filter(song => eraForYear(song.year) === key).length,key,() => setState({era:key}))),'tiles'));
