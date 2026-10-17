@@ -661,3 +661,5 @@ body.learning-page .credits-footer { background:transparent; border-color:var(--
 .learning-page[data-album="bat-to-bat-him"] { --album-light-a:#e5eff1; --album-light-b:#f7f0f1; }
 
 .learning-page[data-album="fong-bat-dai"] { --album-light-a:#f4e9bd; --album-light-b:#e6edf0; }
+
+.learning-page[data-album="jyu-ho-diu-ngaan-leoi"] { --album-light-a:#eaf2d6; --album-light-b:#f7e9df; }
