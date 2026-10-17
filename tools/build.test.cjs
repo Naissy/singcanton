@@ -1,0 +1,73 @@
+const test = require('node:test');
+const assert = require('node:assert/strict');
+const fs = require('node:fs');
+const os = require('node:os');
+const path = require('node:path');
+const {spawnSync} = require('node:child_process');
+
+const root = path.resolve(__dirname, '..');
+const build = path.join(__dirname, 'build.mjs');
+
+test('--check is read-only and verifies every generated page and library', () => {
+  const page = path.join(root, 'web/song/aa-mun/index.html');
+  const library = path.join(root, 'web/songs/index.html');
+  const before = [fs.statSync(page).mtimeMs, fs.statSync(library).mtimeMs];
+  const run = spawnSync(process.execPath, [build, '--check'], {encoding: 'utf8'});
+  assert.equal(run.status, 0, run.stderr);
+  assert.deepEqual([fs.statSync(page).mtimeMs, fs.statSync(library).mtimeMs], before);
+});
+
+test('rebuild recreates byte-identical song pages and library in a separate output directory', () => {
+  const output = fs.mkdtempSync(path.join(os.tmpdir(), 'singcanton-build-'));
+  try {
+    const run = spawnSync(process.execPath, [build, '--out', output], {encoding: 'utf8'});
+    assert.equal(run.status, 0, run.stderr);
+    for (const slug of ['aa-mun', 'hei-fun-nei', 'can-pang-mat-jau']) {
+      assert.deepEqual(fs.readFileSync(path.join(output, 'song', slug, 'index.html')),
+        fs.readFileSync(path.join(root, 'web/song', slug, 'index.html')));
+    }
+    assert.deepEqual(fs.readFileSync(path.join(output, 'songs/index.html')),
+      fs.readFileSync(path.join(root, 'web/songs/index.html')));
+  } finally {
+    fs.rmSync(output, {recursive: true, force: true});
+  }
+});
+
+test('a new song JSON generates its page and library entry without writing deployed files', () => {
+  const scratch = fs.mkdtempSync(path.join(os.tmpdir(), 'singcanton-new-'));
+  const data = path.join(scratch, 'data');
+  const output = path.join(scratch, 'web');
+  fs.mkdirSync(data);
+  try {
+    const source = path.join(root, 'data/songs');
+    for (const name of fs.readdirSync(source)) fs.symlinkSync(path.join(source, name), path.join(data, name));
+    const original = JSON.parse(fs.readFileSync(path.join(source, 'aa-mun.json'), 'utf8'));
+    const nextLibraryIndex = fs.readdirSync(source).filter(name => name.endsWith('.json')).length;
+    const fresh = structuredClone(original);
+    fresh.slug = 'generator-test-song';
+    fresh.song.id = fresh.slug;
+    fresh.song.title = '新歌测试';
+    fresh.song.lines = [fresh.song.lines[0]];
+    fresh.dictionary.placements = [fresh.dictionary.placements[0]];
+    fresh.library.slug = fresh.slug;
+    fresh.library.title = fresh.song.title;
+    fresh.library.cover = 'covers/generator-test-song.webp';
+    fresh.render = {
+      variant: 'standard', cssVersion: '20261016-cover-colors', libraryIndex: nextLibraryIndex,
+      staticLinkHtml: '<a href="../song/generator-test-song/index.html" lang="zh-HK">新歌测试 · 容祖兒</a>',
+      albumUrl: 'https://example.com/album', coverAlt: '测试唱片封面',
+      tagHtml: '<span class="tag">粤语流行</span>',
+      introHtml: '<p class="intro">测试简介</p>',
+      noticeHtml: '<p class="notice">测试来源</p>'
+    };
+    fs.writeFileSync(path.join(data, `${fresh.slug}.json`), JSON.stringify(fresh));
+    const run = spawnSync(process.execPath, [build, '--data', data, '--out', output, '--only', fresh.slug], {encoding: 'utf8'});
+    assert.equal(run.status, 0, run.stderr);
+    const page = fs.readFileSync(path.join(output, 'song', fresh.slug, 'index.html'), 'utf8');
+    assert.match(page, /<h1>新歌测试<\/h1>/);
+    assert.match(page, /"id":"generator-test-song"/);
+    assert.match(fs.readFileSync(path.join(output, 'songs/index.html'), 'utf8'), /generator-test-song/);
+  } finally {
+    fs.rmSync(scratch, {recursive: true, force: true});
+  }
+});
