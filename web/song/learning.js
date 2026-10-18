@@ -1,5 +1,8 @@
 (() => {
   'use strict';
+  const observability = document.createElement('script');
+  observability.src = new URL('../vercel-observability.js', document.currentScript.src);
+  document.head.appendChild(observability);
   const song = JSON.parse(document.getElementById('song-data').textContent);
   const dictionary = JSON.parse(document.getElementById('dictionary-data').textContent);
   const $ = id => document.getElementById(id);
