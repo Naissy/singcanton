@@ -706,3 +706,4 @@ body.learning-page .credits-footer { background:transparent; border-color:var(--
 .learning-page[data-album="jat-aga"] { --album-light-a:#efe9ec; --album-light-b:#e8edf0; }
 .learning-page[data-album="jyun-aga"] { --album-light-a:#eaf1f5; --album-light-b:#eff2f1; }
 .learning-page[data-album="soeng-soeng"] { --album-light-a:#f1e9eb; --album-light-b:#ececf0; }
+.learning-page[data-album="jyut-kau-haa-dik-jan"] { --album-light-a:#f1e9eb; --album-light-b:#ececf0; }
