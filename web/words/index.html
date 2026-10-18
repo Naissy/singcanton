@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>我的单词卡 · 粤唱粤识 SingCanton</title>
+  <meta name="description" content="查看在歌词中收藏的粤语词汇、粤拼与释义。">
+  <link rel="icon" type="image/png" href="../favicon.png">
+  <link rel="stylesheet" href="../songs/library.css">
+  <link rel="stylesheet" href="words.css">
+</head>
+<body>
+  <header class="library-top"><div class="library-wrap library-nav">
+    <a class="library-brand" href="../songs/" aria-label="粤唱粤识，返回歌曲库"><img src="../logo.png" width="165" height="49" alt="粤唱粤识 SingCanton"></a>
+    <a class="words-nav-link" href="../songs/">歌曲库 →</a>
+  </div></header>
+  <main class="library-wrap words-main">
+    <p class="words-eyebrow">MY WORDS / 粵語詞彙</p>
+    <h1>我的单词卡<span id="word-count"></span></h1>
+    <p class="words-intro">从喜欢的歌词里，收集想记住的粤语词。</p>
+    <div id="word-cards" class="word-grid" aria-live="polite"><p class="words-empty">正在读取收藏的词汇…</p></div>
+  </main>
+  <footer class="library-footer library-wrap">收藏仅保存在本设备 · <a href="../credits/">来源与致谢 →</a></footer>
+  <script src="words.js" defer></script>
+  <script src="../script-switcher.js" defer></script>
+</body>
+</html>

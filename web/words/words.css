@@ -1,0 +1,31 @@
+.words-nav-link{margin-left:auto;color:var(--g-text);font-size:14px;font-weight:700}
+.words-main{padding-top:54px;padding-bottom:64px;min-height:68vh}
+.words-eyebrow{margin:0 0 12px;color:var(--g-text);font-size:11px;font-weight:800;letter-spacing:.16em}
+.words-main h1{margin:0;color:#0d3550;font-size:clamp(32px,4vw,46px);line-height:1.2}
+.words-main h1 span{margin-left:12px;color:var(--g-text);font-size:18px;font-weight:600}
+.words-intro{margin:14px 0 30px;color:var(--sub);font-size:15px}
+.word-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:14px}
+.word-card{min-width:0;padding:20px;border:1px solid var(--mint-border);border-radius:14px;background:var(--white)}
+.word-card-head{display:flex;align-items:flex-start;justify-content:space-between;gap:12px}
+.word-reading{margin:0 0 3px;color:var(--g-text);font-size:13px;font-weight:700}
+.word-term{margin:0;color:#0d3550;font-size:30px;line-height:1.3}
+.word-favorite{display:grid;place-items:center;flex:none;width:44px;height:44px;padding:0;border:0;background:transparent;color:#c07c13;font-size:27px;line-height:1}
+.word-favorite:hover{opacity:.72}
+.word-types{display:flex;flex-wrap:wrap;gap:5px;margin:12px 0}
+.word-type{padding:3px 8px;border-radius:8px;background:var(--part-bg,#e8f6ef);color:var(--part-ink,#0a7a5a);font-size:12px;font-weight:700}
+.word-type[data-part="noun"]{--part-bg:#eaf1fa;--part-ink:#234c7b}
+.word-type[data-part="verb"]{--part-bg:#fceef1;--part-ink:#91334d}
+.word-type[data-part="adjective"]{--part-bg:#fbf1da;--part-ink:#775414}
+.word-type[data-part="adverb"]{--part-bg:#f1edfa;--part-ink:#634384}
+.word-type[data-part="classifier"]{--part-bg:#eaf5eb;--part-ink:#286447}
+.word-type[data-part="pronoun"]{--part-bg:#f7eee4;--part-ink:#76532e}
+.word-type[data-part="preposition"]{--part-bg:#e8f4f7;--part-ink:#216574}
+.word-type[data-part="conjunction"]{--part-bg:#f6ebf3;--part-ink:#81436c}
+.word-type[data-part="affix"]{--part-bg:#edf2e4;--part-ink:#54682a}
+.word-type[data-part="morpheme"]{--part-bg:#eef0f5;--part-ink:#4a5871}
+.word-gloss{margin:8px 0;color:#58717a;font-size:14px;line-height:1.55}
+.word-gloss strong{margin-right:9px;color:var(--g-text)}
+.word-source{display:inline-block;margin-top:12px;color:var(--g-text);font-size:13px;font-weight:700}
+.word-source:hover{text-decoration:underline}
+.words-empty{grid-column:1/-1;padding:32px 0;color:var(--sub);font-size:15px}
+@media(max-width:650px){.words-main{padding-top:36px}.word-grid{grid-template-columns:1fr}.word-card{padding:18px}}
