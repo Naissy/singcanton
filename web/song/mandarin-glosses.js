@@ -1,6 +1,8 @@
 // Original Mandarin gloss drafts for the Cantonese readings used in the songs.
 // Keep each meaning short and review polysemous characters against song context.
 window.singcantonMandarinGlosses = {
+  '溝|kau1': '沟渠；使不同事物混合或相通；在口语中也可指搭讪、追求。',
+  '辛|san1': '辛辣；辛苦；也用作天干名称。',
   '冰冷|bing1 laang5': '像冰一样冷；温度很低。',
   '我|ngo5': '说话人自己。',
   '你|nei5': '说话时所面对的人。',

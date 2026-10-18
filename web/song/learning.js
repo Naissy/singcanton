@@ -26,6 +26,7 @@
   const edgeRoot = edgeVoice === 'WanLung' ? '../../tts-samples/edge/wan-lung/' : '../../tts-samples/edge/';
   let source = 'local';
   let playId = 0;
+  let clearWordReading = null;
   const status = message => { $('status').textContent = message; };
   let reading = null;
   let linePlayback = null;
@@ -74,7 +75,7 @@
       followReading(Math.min(count - 1, line.units.length - 1));
     };
   }
-  function stop() { playId++; clearReading(); if (linePlayback) { linePlayback.timers.forEach(clearTimeout); linePlayback.sources.forEach(source => { try { source.stop(); } catch {} }); linePlayback.context.close(); linePlayback = null; } clip.ontimeupdate=null; clip.onplaying=null; clip.onended=null; clip.onerror=null; clip.pause(); clip.currentTime=0; clip.playbackRate=1; if ('speechSynthesis' in window) speechSynthesis.cancel(); }
+  function stop() { playId++; clearReading(); clearWordReading?.(); clearWordReading=null; if (linePlayback) { linePlayback.timers.forEach(clearTimeout); linePlayback.sources.forEach(source => { try { source.stop(); } catch {} }); linePlayback.context.close(); linePlayback = null; } clip.ontimeupdate=null; clip.onplaying=null; clip.onended=null; clip.onerror=null; clip.pause(); clip.currentTime=0; clip.playbackRate=1; if ('speechSynthesis' in window) speechSynthesis.cancel(); }
   function playSyllable(unit, reading) {
     stop();
     if (!reading) { status('这处粤拼缺少声调，待校订。'); return; }
@@ -182,6 +183,40 @@
     if(source==='microsoft') { playEdgeCharacter(unit); return; }
     playSyllable(unit,unit.jyutping||unit.candidates[0]);
   }
+  function playWord(units, onUnit) {
+    stop();
+    clearWordReading = () => onUnit?.(-1);
+    const request = playId;
+    const audio = new Audio();
+    clip = audio;
+    const next = index => {
+      if (request !== playId) return;
+      if (index >= units.length) { clearWordReading?.(); clearWordReading=null; return; }
+      const unit = units[index];
+      const reading = unit.jyutping;
+      if (!reading) { next(index + 1); return; }
+      onUnit?.(index);
+      audio.src = source === 'microsoft'
+        ? edgeRoot + 'chars/' + unit.character.codePointAt(0).toString(16) + '-' + reading + '.mp3'
+        : '../../jyutping-audio/public/audio/' + reading + '.mp3';
+      audio.currentTime = 0;
+      audio.playbackRate = window.songSlowMode ? .75 : 1;
+      audio.onended = () => next(index + 1);
+      audio.onerror = () => { clearWordReading?.(); clearWordReading=null; status('这个音节暂时无法播放。'); };
+      audio.play().catch(() => audio.onerror?.());
+    };
+    next(0);
+  }
+  function openWord(term, reading, line) {
+    const entry = dictionary.entries[term + '|' + reading];
+    $('dialog-char').textContent = term;
+    $('dialog-heading').textContent = reading;
+    $('dialog-tone').textContent = '粤典词汇 · 点粤拼听发音';
+    $('dialog-definitions').replaceChildren();
+    $('dialog-context').textContent = '所在歌词：' + line.text;
+    window.renderDictionaryDetails?.(term, reading, line, entry);
+    $('word-dialog').showModal();
+  }
   function makeCharacters(line,index) {
     const chars=document.createElement('div'); chars.className='characters'; const phrases=dictionary.placements[index];
     if (!line.units.some(unit => unit.jyutping)) { const plain=document.createElement('span');plain.className='latin-line';plain.textContent=line.text;chars.append(plain);return chars; }
@@ -210,7 +245,7 @@
     });
     full.append(fragment);
   }
-  function setSource(next){if(next==='microsoft'&&!song.audioReady)return;stop();source=next;const local=source==='local';$('source-local').setAttribute('aria-selected',String(local));$('source-microsoft').setAttribute('aria-selected',String(!local));$('audio-content').setAttribute('aria-labelledby',local?'source-local':'source-microsoft');$('source-note').textContent=local?'本地版：整句逐字播放已标注的粤拼音节录音，发声时点亮对应汉字。':'微软版：单字与整句使用预生成的 '+edgeVoice+(edgeVoice==='WanLung'?' 男声':' 女声')+'；单字合成未指定粤拼，可能读错多音字。';status('已切换到'+(local?'本地版':'微软版')+'。');}
+  function setSource(next){if(next==='microsoft'&&!song.audioReady)return;stop();source=next;const local=source==='local';$('source-local').setAttribute('aria-selected',String(local));$('source-microsoft').setAttribute('aria-selected',String(!local));$('audio-content').setAttribute('aria-labelledby',local?'source-local':'source-microsoft');$('source-note').textContent=local?'本地版：整句逐字播放已标注的粤拼音节录音，发声时点亮对应汉字。':'微软版：单字与整句使用预生成的 '+edgeVoice+(edgeVoice==='WanLung'?' 男声':' 女声')+'；单字合成未指定粤拼，可能读错多音字。';status('');}
   const microsoft=$('source-microsoft');if(song.audioReady){microsoft.disabled=false;microsoft.textContent='微软版';}else microsoft.hidden=true;
   $('source-local').addEventListener('click',()=>setSource('local'));microsoft.addEventListener('click',()=>setSource('microsoft'));
   $('toggle-jp')?.remove();
@@ -220,6 +255,18 @@
   $('dialog-close').addEventListener('click',()=>$('word-dialog').close());$('word-dialog').addEventListener('click',e=>{if(e.target===$('word-dialog'))$('word-dialog').close();});
   render();setSource('local');
   window.songPlayer={stop, togglePause(){if(clip && !clip.paused){clip.pause();return false;}if(clip?.paused && clip.currentTime>0){clip.play();return true;}if('speechSynthesis' in window){if(speechSynthesis.paused){speechSynthesis.resume();return true;}speechSynthesis.pause();return false;}return false;}};
+  window.songLearningApi = {
+    song, dictionary, makeCharacters, showDictionary, openWord, playWord, stop,
+    playLine(index, chars) {
+      const line = song.lines[index];
+      if (line) return source === 'local' ? playLocalSyllableLine(index + 1, line, chars) : playEdgeLine(index + 1, line, chars);
+    },
+    playSpoken(index) {
+      const line = song.lines[index];
+      if (line?.spoken) return source === 'microsoft' ? playEdgeSpoken(index + 1) : speak(line.spoken);
+    },
+    playUnit(unit) { playPronunciation(unit); }
+  };
   // Older song pages omit the shared word-card presentation files.
   // Load them once here so every song uses the same dictionary card.
   const learningScript = document.currentScript.src;
@@ -237,6 +284,13 @@
   };
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', loadRefinedIfMissing, {once:true});
   else loadRefinedIfMissing();
+  const modesStyle = document.createElement('link');
+  modesStyle.rel = 'stylesheet';
+  modesStyle.href = new URL('learning-modes.css', learningScript).href;
+  document.head.append(modesStyle);
+  const modesScript = document.createElement('script');
+  modesScript.src = new URL('learning-modes.js', learningScript).href;
+  document.body.append(modesScript);
   // Warm only the first few local sounds after the page has loaded. Mobile connections
   // should not compete with the page or download the unused Microsoft version.
   if (!navigator.connection?.saveData) {

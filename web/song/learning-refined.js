@@ -98,6 +98,7 @@
     if (dictionaryExtrasRequested) return;
     dictionaryExtrasRequested = true;
     for (const file of ['wordshk-cards.js', 'mandarin-glosses.js']) {
+      if (file === 'wordshk-cards.js' && window.singcantonWordshkCards) continue;
       const script = document.createElement('script');
       script.src = new URL(file, dictionaryScriptBase).href;
       script.onload = refreshOpenDictionary;
@@ -411,6 +412,8 @@
   }
   all.setAttribute('aria-label', '连续播放整首歌词的学习发音');
   document.addEventListener('keydown', event => {
+    const activeMode = document.querySelector('.learning-mode-tab[aria-selected="true"]');
+    if (activeMode && activeMode.dataset.mode !== 'read') return;
     if (event.altKey || event.ctrlKey || event.metaKey || /INPUT|TEXTAREA|SELECT/.test(event.target.tagName) || event.target.isContentEditable || $('word-dialog')?.open) return;
     if (event.key === 'ArrowDown') { event.preventDefault(); select(selected + 1); }
     if (event.key === 'ArrowUp') { event.preventDefault(); select(selected - 1); }
