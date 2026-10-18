@@ -8,6 +8,7 @@
 
   const slug = document.body.dataset.album || api.song.id;
   const progressKey = `singcanton:v1:progress:${slug}`;
+  const favoritesKey = 'singcanton:v1:vocabulary-book';
   const readJson = (key, fallback) => {
     try { return JSON.parse(localStorage.getItem(key)) || fallback; } catch { return fallback; }
   };
@@ -18,6 +19,7 @@
     words: new Set(Array.isArray(saved.words) ? saved.words : []),
     last: saved.last || null
   };
+  const favorites = new Set(readJson(favoritesKey, []));
   const lineIds = api.song.lines.map((line, index) => {
     if (line.id) return line.id;
     let hash = 2166136261;
@@ -278,17 +280,18 @@
       };
       body.append(meaning('普', mandarin || '暂无普通话释义'), meaning('粤', cantonese || '暂无粤语解释'));
       const actions = node('div', 'vocab-actions');
-      const play = button('▶', 'mode-round', () => api.playWord(word.units, index => {
+      const play = button('▶', 'vocab-icon vocab-play', () => api.playWord(word.units, index => {
         reading.classList.toggle('is-playing', index >= 0);
       }));
       play.setAttribute('aria-label', `播放${word.term}`);
-      const learned = button(progress.words.has(word.id) ? '✓' : '○', 'mode-round', () => {
-        if (progress.words.has(word.id)) progress.words.delete(word.id); else progress.words.add(word.id);
-        save(); renderVocab();
+      const favoriteKey = `${slug}|${word.id}`;
+      const favorite = button(favorites.has(favoriteKey) ? '★' : '☆', 'vocab-icon vocab-favorite', () => {
+        if (favorites.has(favoriteKey)) favorites.delete(favoriteKey); else favorites.add(favoriteKey);
+        writeJson(favoritesKey, [...favorites]); renderVocab();
       });
-      learned.setAttribute('aria-label', progress.words.has(word.id) ? `取消学会${word.term}` : `标记学会${word.term}`);
-      learned.setAttribute('aria-pressed', String(progress.words.has(word.id)));
-      actions.append(play, learned);
+      favorite.setAttribute('aria-label', favorites.has(favoriteKey) ? `取消收藏${word.term}` : `收藏${word.term}`);
+      favorite.setAttribute('aria-pressed', String(favorites.has(favoriteKey)));
+      actions.append(play, favorite);
       row.append(term, body, actions); panel.append(row);
     }
     const credit = node('p', 'vocab-credit', '词条参考粤典 words.hk · 普通话释义由本站整理 · ');

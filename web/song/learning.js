@@ -95,7 +95,7 @@
     linePlayback = playback;
     beginReading(line, chars, false);
     const units = line.units.map((unit, index) => ({unit, index})).filter(({unit}) => unit.jyutping);
-    status('正在载入第 ' + number + ' 句音频…');
+    status('');
     try {
       await context.resume();
       const buffers = await Promise.all(units.map(async ({unit}) => {
@@ -116,8 +116,8 @@
         playback.timers.push(setTimeout(() => { if (request === playId) markReading(index); }, Math.max(0, (at - context.currentTime + (syllableOnsets[unit.jyutping] || 0) / rate) * 1000)));
         at += buffers[i].duration / rate;
       });
-      playback.sources.at(-1).onended = () => { if (request === playId) { clearReading(); linePlayback = null; context.close(); status('逐字试听播放完毕。'); } };
-      status('正在逐字播放第 ' + number + ' 句。');
+      playback.sources.at(-1).onended = () => { if (request === playId) { clearReading(); linePlayback = null; context.close(); status(''); } };
+      status('');
     } catch (error) {
       if (request === playId) { clearReading(); linePlayback = null; context.close(); status('无法播放第 ' + number + ' 句本地音节。'); }
     }

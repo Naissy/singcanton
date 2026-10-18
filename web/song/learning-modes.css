@@ -19,7 +19,7 @@
 .learning-page .learning-related{display:flex;align-items:center;flex-wrap:wrap;gap:7px;margin:12px 0 20px}
 .learning-page .learning-actions{display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:9px;margin:23px 0 12px}
 .learning-page .learning-options{display:flex;justify-content:center;flex-wrap:wrap;gap:8px}
-.learning-page .mode-primary,.learning-page .mode-secondary,.learning-page .mode-chip,.learning-page .mode-learned,.learning-page .mode-round{min-height:44px;border-radius:22px;font-size:14px;font-weight:700;cursor:pointer}
+.learning-page .mode-primary,.learning-page .mode-secondary,.learning-page .mode-chip,.learning-page .mode-learned{min-height:44px;border-radius:22px;font-size:14px;font-weight:700;cursor:pointer}
 .learning-page .mode-primary{padding:0 21px;border:1px solid var(--g,#0f9d73);background:var(--g,#0f9d73);color:#fff}
 .learning-page .mode-primary:hover{background:var(--g-hover,#0c8a65)}
 .learning-page .mode-secondary,.learning-page .mode-chip,.learning-page .mode-learned{padding:0 15px;border:1px solid var(--border,#d9e9e4);background:#fff;color:var(--g-text,#0a7a5a)}
@@ -47,8 +47,12 @@
 .learning-page .vocab-gloss{margin:4px 0;color:var(--muted,#58717a);font-size:14px;line-height:1.55}
 .learning-page .vocab-gloss-label{display:inline-block;min-width:28px;margin-right:8px;color:var(--g-text,#0a7a5a);font-weight:700}
 .learning-page .vocab-actions{display:flex;gap:3px}
-.learning-page .mode-round{width:44px;padding:0;border:1px solid var(--border,#d9e9e4);background:#fff;color:var(--g-text,#0a7a5a)}
-.learning-page .mode-round[aria-pressed="true"]{background:var(--g,#0f9d73);color:#fff}
+.learning-page .vocab-icon{display:grid;place-items:center;width:44px;height:44px;padding:0;border:0;border-radius:8px;background:transparent;font-size:23px;line-height:1;cursor:pointer}
+.learning-page .vocab-play{color:var(--g-text,#0a7a5a);font-size:20px}
+.learning-page .vocab-favorite{color:#a56a10;font-size:27px}
+.learning-page .vocab-icon:hover{opacity:.72}
+.learning-page .vocab-favorite[aria-pressed="true"]{color:#c07c13}
+.learning-page .status:empty{display:none}
 .learning-page .vocab-credit,.learning-page .learning-empty{margin:25px 0;color:var(--muted,#58717a);font-size:12px;line-height:1.6}
 .learning-page .vocab-credit a{color:var(--g-text,#0a7a5a);text-decoration:underline}
 @media(min-width:901px){.learning-page .learning-mode-tabs{margin-top:12px}}
