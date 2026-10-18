@@ -711,3 +711,4 @@ body.learning-page .credits-footer { background:transparent; border-color:var(--
 .learning-page[data-album="seon-gin-lee"] { --album-light-a:#f0ebea; --album-light-b:#e9e5e4; }
 .learning-page[data-album="ham-cuk"] { --album-light-a:#f1e9eb; --album-light-b:#ececf0; }
 .learning-page[data-album="zi-maa-hoi-mun"] { --album-light-a:#f1e9eb; --album-light-b:#ececf0; }
+.learning-page[data-album="hang-fuk-mun"] { --album-light-a:#f6eee8; --album-light-b:#efe6df; }
