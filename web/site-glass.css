@@ -701,3 +701,4 @@ body.learning-page .credits-footer { background:transparent; border-color:var(--
 .learning-page[data-album="ting-fung"] { --album-light-a:#e5ece6; --album-light-b:#eef1ea; }
 .learning-page[data-album="haa-zi-fung-mat-si"] { --album-light-a:#e5f0ed; --album-light-b:#edf1e4; }
 .learning-page[data-album="bin-jat-go-faat-ming-liu-encore"] { --album-light-a:#e5e7ec; --album-light-b:#eef0f2; }
+.learning-page[data-album="gei-dak"] { --album-light-a:#e5e7ec; --album-light-b:#eef0f2; }
