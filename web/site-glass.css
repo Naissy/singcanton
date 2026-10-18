@@ -704,3 +704,4 @@ body.learning-page .credits-footer { background:transparent; border-color:var(--
 .learning-page[data-album="gei-dak"] { --album-light-a:#e5e7ec; --album-light-b:#eef0f2; }
 .learning-page[data-album="jau-syun-sai-gaai-mou-tung-waa"] { --album-light-a:#f6ebeb; --album-light-b:#efefec; }
 .learning-page[data-album="jat-aga"] { --album-light-a:#efe9ec; --album-light-b:#e8edf0; }
+.learning-page[data-album="jyun-aga"] { --album-light-a:#eaf1f5; --album-light-b:#eff2f1; }
