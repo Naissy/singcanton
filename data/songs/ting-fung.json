@@ -1,0 +1,1704 @@
+{
+  "slug": "ting-fung",
+  "song": {
+    "title": "聽風",
+    "artist": "林家謙",
+    "audioReady": true,
+    "ttsVoice": "HiuGaai",
+    "id": "ting-fung",
+    "lines": [
+      {
+        "text": "曾看過的那雨後長彩虹",
+        "units": [
+          {
+            "character": "曾",
+            "jyutping": "cang4",
+            "candidates": [
+              "cang4",
+              "zang1"
+            ]
+          },
+          {
+            "character": "看",
+            "jyutping": "hon3",
+            "candidates": [
+              "hon3",
+              "hon1"
+            ]
+          },
+          {
+            "character": "過",
+            "jyutping": "gwo3",
+            "candidates": [
+              "gwo3",
+              "gwo1",
+              "go2",
+              "gwo2",
+              "go1",
+              "go3",
+              "go4"
+            ]
+          },
+          {
+            "character": "的",
+            "jyutping": "dik1",
+            "candidates": [
+              "dik1"
+            ]
+          },
+          {
+            "character": "那",
+            "jyutping": "naa5",
+            "candidates": [
+              "naa5",
+              "naa1",
+              "naa4",
+              "no4",
+              "no6",
+              "no1",
+              "no5",
+              "naa6",
+              "naa2",
+              "laa1",
+              "lo1",
+              "naa3",
+              "laa5",
+              "laa4",
+              "lo4"
+            ]
+          },
+          {
+            "character": "雨",
+            "jyutping": "jyu5",
+            "candidates": [
+              "jyu5",
+              "jyu6"
+            ]
+          },
+          {
+            "character": "後",
+            "jyutping": "hau6",
+            "candidates": [
+              "hau6",
+              "hau2"
+            ]
+          },
+          {
+            "character": "長",
+            "jyutping": "coeng4",
+            "candidates": [
+              "coeng4",
+              "zoeng2",
+              "zoeng6",
+              "coeng2",
+              "coeng1"
+            ]
+          },
+          {
+            "character": "彩",
+            "jyutping": "coi2",
+            "candidates": [
+              "coi2"
+            ]
+          },
+          {
+            "character": "虹",
+            "jyutping": "hung4",
+            "candidates": [
+              "hung4",
+              "hung3"
+            ]
+          }
+        ],
+        "startSeconds": 16.45,
+        "stanza": false,
+        "spoken": "我記得雨後嗰道長長嘅彩虹。",
+        "note": ""
+      },
+      {
+        "text": "如驟覺今天可失了蹤",
+        "units": [
+          {
+            "character": "如",
+            "jyutping": "jyu4",
+            "candidates": [
+              "jyu4"
+            ]
+          },
+          {
+            "character": "驟",
+            "jyutping": "zau6",
+            "candidates": [
+              "zaau6",
+              "zau6"
+            ]
+          },
+          {
+            "character": "覺",
+            "jyutping": "gok3",
+            "candidates": [
+              "gok3",
+              "gaau3",
+              "gaau1",
+              "gaau4"
+            ]
+          },
+          {
+            "character": "今",
+            "jyutping": "gam1",
+            "candidates": [
+              "gam1"
+            ]
+          },
+          {
+            "character": "天",
+            "jyutping": "tin1",
+            "candidates": [
+              "tin1"
+            ]
+          },
+          {
+            "character": "可",
+            "jyutping": "ho2",
+            "candidates": [
+              "ho2",
+              "hak1",
+              "ko1"
+            ]
+          },
+          {
+            "character": "失",
+            "jyutping": "sat1",
+            "candidates": [
+              "sat1",
+              "jat6"
+            ]
+          },
+          {
+            "character": "了",
+            "jyutping": "liu5",
+            "candidates": [
+              "liu5",
+              "liu1",
+              "liu4",
+              "laa1",
+              "liu2"
+            ]
+          },
+          {
+            "character": "蹤",
+            "jyutping": "zung1",
+            "candidates": [
+              "zung1"
+            ]
+          }
+        ],
+        "startSeconds": 22.95,
+        "stanza": false,
+        "spoken": "今日突然覺得，佢好似消失咗。",
+        "note": ""
+      },
+      {
+        "text": "隨風飄動 聽雷暴刮起的風",
+        "units": [
+          {
+            "character": "隨",
+            "jyutping": "ceoi4",
+            "candidates": [
+              "ceoi4"
+            ]
+          },
+          {
+            "character": "風",
+            "jyutping": "fung1",
+            "candidates": [
+              "fung1",
+              "fung3"
+            ]
+          },
+          {
+            "character": "飄",
+            "jyutping": "piu1",
+            "candidates": [
+              "piu1"
+            ]
+          },
+          {
+            "character": "動",
+            "jyutping": "dung6",
+            "candidates": [
+              "dung6"
+            ]
+          },
+          {
+            "character": " ",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "聽",
+            "jyutping": "ting1",
+            "candidates": [
+              "teng1",
+              "ting3",
+              "ting1"
+            ]
+          },
+          {
+            "character": "雷",
+            "jyutping": "leoi4",
+            "candidates": [
+              "leoi4"
+            ]
+          },
+          {
+            "character": "暴",
+            "jyutping": "bou6",
+            "candidates": [
+              "bou6",
+              "bok3",
+              "buk6",
+              "bou2"
+            ]
+          },
+          {
+            "character": "刮",
+            "jyutping": "gwaat3",
+            "candidates": [
+              "gwaat3",
+              "gwaat2"
+            ]
+          },
+          {
+            "character": "起",
+            "jyutping": "hei2",
+            "candidates": [
+              "hei2"
+            ]
+          },
+          {
+            "character": "的",
+            "jyutping": "dik1",
+            "candidates": [
+              "dik1"
+            ]
+          },
+          {
+            "character": "風",
+            "jyutping": "fung1",
+            "candidates": [
+              "fung1",
+              "fung3"
+            ]
+          }
+        ],
+        "startSeconds": 28.83,
+        "stanza": false,
+        "spoken": "跟住風飄，聽吓雷雨刮起嘅風。",
+        "note": ""
+      },
+      {
+        "text": "或會聽到葉兒在起舞",
+        "units": [
+          {
+            "character": "或",
+            "jyutping": "waak6",
+            "candidates": [
+              "waak6",
+              "waa6",
+              "wik6"
+            ]
+          },
+          {
+            "character": "會",
+            "jyutping": "wui6",
+            "candidates": [
+              "wui5",
+              "wui6",
+              "wui2",
+              "wui3",
+              "kui2",
+              "kui3",
+              "kwui2"
+            ]
+          },
+          {
+            "character": "聽",
+            "jyutping": "ting1",
+            "candidates": [
+              "teng1",
+              "ting3",
+              "ting1"
+            ]
+          },
+          {
+            "character": "到",
+            "jyutping": "dou3",
+            "candidates": [
+              "dou3",
+              "dou2"
+            ]
+          },
+          {
+            "character": "葉",
+            "jyutping": "jip6",
+            "candidates": [
+              "jip6",
+              "sip3",
+              "jip2"
+            ]
+          },
+          {
+            "character": "兒",
+            "jyutping": "ji4",
+            "candidates": [
+              "ji4",
+              "ngai4",
+              "ji1",
+              "ai4"
+            ]
+          },
+          {
+            "character": "在",
+            "jyutping": "zoi6",
+            "candidates": [
+              "zoi6",
+              "zoi2"
+            ]
+          },
+          {
+            "character": "起",
+            "jyutping": "hei2",
+            "candidates": [
+              "hei2"
+            ]
+          },
+          {
+            "character": "舞",
+            "jyutping": "mou5",
+            "candidates": [
+              "mou5"
+            ]
+          }
+        ],
+        "startSeconds": 34.38,
+        "stanza": false,
+        "spoken": "或者會聽到樹葉喺度跳舞。",
+        "note": ""
+      },
+      {
+        "text": "來到曾被吹翻的寒舍內",
+        "units": [
+          {
+            "character": "來",
+            "jyutping": "loi4",
+            "candidates": [
+              "loi4",
+              "lai4",
+              "loi6",
+              "lai2",
+              "loi2",
+              "lei4"
+            ]
+          },
+          {
+            "character": "到",
+            "jyutping": "dou3",
+            "candidates": [
+              "dou3",
+              "dou2"
+            ]
+          },
+          {
+            "character": "曾",
+            "jyutping": "cang4",
+            "candidates": [
+              "cang4",
+              "zang1"
+            ]
+          },
+          {
+            "character": "被",
+            "jyutping": "bei6",
+            "candidates": [
+              "bei6",
+              "pei5",
+              "pei1"
+            ]
+          },
+          {
+            "character": "吹",
+            "jyutping": "ceoi1",
+            "candidates": [
+              "ceoi1",
+              "ceoi3"
+            ]
+          },
+          {
+            "character": "翻",
+            "jyutping": "faan1",
+            "candidates": [
+              "faan1",
+              "faan2"
+            ]
+          },
+          {
+            "character": "的",
+            "jyutping": "dik1",
+            "candidates": [
+              "dik1"
+            ]
+          },
+          {
+            "character": "寒",
+            "jyutping": "hon4",
+            "candidates": [
+              "hon4"
+            ]
+          },
+          {
+            "character": "舍",
+            "jyutping": "se2",
+            "candidates": [
+              "se3",
+              "se5",
+              "se2"
+            ]
+          },
+          {
+            "character": "內",
+            "jyutping": "noi6",
+            "candidates": [
+              "noi6",
+              "naap6",
+              "noi2",
+              "si1",
+              "noi3",
+              "laap6",
+              "loi6"
+            ]
+          }
+        ],
+        "startSeconds": 40.64,
+        "stanza": true,
+        "spoken": "我返到曾經畀風吹亂嘅屋企。",
+        "note": ""
+      },
+      {
+        "text": "遍地瓦礫 太感慨",
+        "units": [
+          {
+            "character": "遍",
+            "jyutping": "pin3",
+            "candidates": [
+              "pin3",
+              "bin3"
+            ]
+          },
+          {
+            "character": "地",
+            "jyutping": "dei6",
+            "candidates": [
+              "dei6",
+              "deng6",
+              "dei2",
+              "di4"
+            ]
+          },
+          {
+            "character": "瓦",
+            "jyutping": "ngaa5",
+            "candidates": [
+              "ngaa5",
+              "ngaa6",
+              "aa2",
+              "ngaa2",
+              "aa3",
+              "aa5"
+            ]
+          },
+          {
+            "character": "礫",
+            "jyutping": "lik1",
+            "candidates": [
+              "lik1",
+              "lik6",
+              "lok6"
+            ]
+          },
+          {
+            "character": " ",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "太",
+            "jyutping": "taai3",
+            "candidates": [
+              "taai3",
+              "taai2"
+            ]
+          },
+          {
+            "character": "感",
+            "jyutping": "gam2",
+            "candidates": [
+              "gam2"
+            ]
+          },
+          {
+            "character": "慨",
+            "jyutping": "koi2",
+            "candidates": [
+              "koi3",
+              "koi2"
+            ]
+          }
+        ],
+        "startSeconds": 47.99,
+        "stanza": false,
+        "spoken": "周圍都係瓦礫，真係好感慨。",
+        "note": ""
+      },
+      {
+        "text": "片刻安靜 再重拾半點清醒",
+        "units": [
+          {
+            "character": "片",
+            "jyutping": "pin3",
+            "candidates": [
+              "pin3",
+              "pin2",
+              "pin1"
+            ]
+          },
+          {
+            "character": "刻",
+            "jyutping": "hak1",
+            "candidates": [
+              "hak1",
+              "haak1"
+            ]
+          },
+          {
+            "character": "安",
+            "jyutping": "on1",
+            "candidates": [
+              "on1",
+              "ngon1"
+            ]
+          },
+          {
+            "character": "靜",
+            "jyutping": "zing6",
+            "candidates": [
+              "zing6",
+              "zing2"
+            ]
+          },
+          {
+            "character": " ",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "再",
+            "jyutping": "zoi3",
+            "candidates": [
+              "zoi3"
+            ]
+          },
+          {
+            "character": "重",
+            "jyutping": "cung4",
+            "candidates": [
+              "cung4",
+              "cung5",
+              "zung6",
+              "cung6"
+            ]
+          },
+          {
+            "character": "拾",
+            "jyutping": "sap6",
+            "candidates": [
+              "sap6",
+              "gip3",
+              "sip3",
+              "gip6",
+              "saap6"
+            ]
+          },
+          {
+            "character": "半",
+            "jyutping": "bun3",
+            "candidates": [
+              "bun3"
+            ]
+          },
+          {
+            "character": "點",
+            "jyutping": "dim2",
+            "candidates": [
+              "dim2"
+            ]
+          },
+          {
+            "character": "清",
+            "jyutping": "cing1",
+            "candidates": [
+              "cing1",
+              "ceng1"
+            ]
+          },
+          {
+            "character": "醒",
+            "jyutping": "sing1",
+            "candidates": [
+              "sing2",
+              "seng2",
+              "sing1"
+            ]
+          }
+        ],
+        "startSeconds": 52.52,
+        "stanza": false,
+        "spoken": "靜一陣，等自己清醒返少少。",
+        "note": ""
+      },
+      {
+        "text": "讓那灰塵化為塵埃",
+        "units": [
+          {
+            "character": "讓",
+            "jyutping": "joeng6",
+            "candidates": [
+              "joeng6"
+            ]
+          },
+          {
+            "character": "那",
+            "jyutping": "naa5",
+            "candidates": [
+              "naa5",
+              "naa1",
+              "naa4",
+              "no4",
+              "no6",
+              "no1",
+              "no5",
+              "naa6",
+              "naa2",
+              "laa1",
+              "lo1",
+              "naa3",
+              "laa5",
+              "laa4",
+              "lo4"
+            ]
+          },
+          {
+            "character": "灰",
+            "jyutping": "fui1",
+            "candidates": [
+              "fui1",
+              "fiu1"
+            ]
+          },
+          {
+            "character": "塵",
+            "jyutping": "can4",
+            "candidates": [
+              "can4",
+              "can2"
+            ]
+          },
+          {
+            "character": "化",
+            "jyutping": "faa3",
+            "candidates": [
+              "faa3",
+              "faa1",
+              "faa2"
+            ]
+          },
+          {
+            "character": "為",
+            "jyutping": "wai6",
+            "candidates": [
+              "wai4",
+              "wai6",
+              "wai2"
+            ]
+          },
+          {
+            "character": "塵",
+            "jyutping": "can4",
+            "candidates": [
+              "can4",
+              "can2"
+            ]
+          },
+          {
+            "character": "埃",
+            "jyutping": "oi1",
+            "candidates": [
+              "oi1",
+              "aai1",
+              "ngaai1",
+              "ngoi1"
+            ]
+          }
+        ],
+        "startSeconds": 58.44,
+        "stanza": false,
+        "spoken": "等啲灰塵慢慢落返地。",
+        "note": ""
+      },
+      {
+        "text": "Hmm",
+        "units": [
+          {
+            "character": "H",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "m",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "m",
+            "jyutping": "",
+            "candidates": []
+          }
+        ],
+        "startSeconds": 64.78,
+        "stanza": true,
+        "spoken": "嗯，停一停，聽吓風。",
+        "note": ""
+      },
+      {
+        "text": "Hmm",
+        "units": [
+          {
+            "character": "H",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "m",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "m",
+            "jyutping": "",
+            "candidates": []
+          }
+        ],
+        "startSeconds": 70.55,
+        "stanza": false,
+        "spoken": "嗯，停一停，聽吓風。",
+        "note": ""
+      },
+      {
+        "text": "平靜的擁抱怒與哀樂",
+        "units": [
+          {
+            "character": "平",
+            "jyutping": "ping4",
+            "candidates": [
+              "ping4",
+              "peng4",
+              "ping5"
+            ]
+          },
+          {
+            "character": "靜",
+            "jyutping": "zing6",
+            "candidates": [
+              "zing6",
+              "zing2"
+            ]
+          },
+          {
+            "character": "的",
+            "jyutping": "dik1",
+            "candidates": [
+              "dik1"
+            ]
+          },
+          {
+            "character": "擁",
+            "jyutping": "jung2",
+            "candidates": [
+              "jung2",
+              "ung2"
+            ]
+          },
+          {
+            "character": "抱",
+            "jyutping": "pou5",
+            "candidates": [
+              "pou5",
+              "paau1",
+              "bou6"
+            ]
+          },
+          {
+            "character": "怒",
+            "jyutping": "nou6",
+            "candidates": [
+              "nou6",
+              "nu1",
+              "lou6"
+            ]
+          },
+          {
+            "character": "與",
+            "jyutping": "jyu5",
+            "candidates": [
+              "jyu5",
+              "jyu4",
+              "jyu6"
+            ]
+          },
+          {
+            "character": "哀",
+            "jyutping": "oi1",
+            "candidates": [
+              "oi1",
+              "ngoi1"
+            ]
+          },
+          {
+            "character": "樂",
+            "jyutping": "lok6",
+            "candidates": [
+              "ngok6",
+              "lok6",
+              "ngaau6",
+              "lok3",
+              "aau4",
+              "ngaau4",
+              "aau6",
+              "ok6"
+            ]
+          }
+        ],
+        "startSeconds": 76.63,
+        "stanza": false,
+        "spoken": "平靜咁接納開心同唔開心。",
+        "note": ""
+      },
+      {
+        "text": "如風來 釋放",
+        "units": [
+          {
+            "character": "如",
+            "jyutping": "jyu4",
+            "candidates": [
+              "jyu4"
+            ]
+          },
+          {
+            "character": "風",
+            "jyutping": "fung1",
+            "candidates": [
+              "fung1",
+              "fung3"
+            ]
+          },
+          {
+            "character": "來",
+            "jyutping": "loi4",
+            "candidates": [
+              "loi4",
+              "lai4",
+              "loi6",
+              "lai2",
+              "loi2",
+              "lei4"
+            ]
+          },
+          {
+            "character": " ",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "釋",
+            "jyutping": "sik1",
+            "candidates": [
+              "sik1",
+              "jik6"
+            ]
+          },
+          {
+            "character": "放",
+            "jyutping": "fong3",
+            "candidates": [
+              "fong3",
+              "fong2"
+            ]
+          }
+        ],
+        "startSeconds": 82.33,
+        "stanza": false,
+        "spoken": "風嚟嘅時候，就放低心入面嘅嘢。",
+        "note": ""
+      },
+      {
+        "text": "片刻安靜 要重拾半點清醒",
+        "units": [
+          {
+            "character": "片",
+            "jyutping": "pin3",
+            "candidates": [
+              "pin3",
+              "pin2",
+              "pin1"
+            ]
+          },
+          {
+            "character": "刻",
+            "jyutping": "hak1",
+            "candidates": [
+              "hak1",
+              "haak1"
+            ]
+          },
+          {
+            "character": "安",
+            "jyutping": "on1",
+            "candidates": [
+              "on1",
+              "ngon1"
+            ]
+          },
+          {
+            "character": "靜",
+            "jyutping": "zing6",
+            "candidates": [
+              "zing6",
+              "zing2"
+            ]
+          },
+          {
+            "character": " ",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "要",
+            "jyutping": "jiu3",
+            "candidates": [
+              "jiu3",
+              "jiu2",
+              "jiu1"
+            ]
+          },
+          {
+            "character": "重",
+            "jyutping": "cung4",
+            "candidates": [
+              "cung4",
+              "cung5",
+              "zung6",
+              "cung6"
+            ]
+          },
+          {
+            "character": "拾",
+            "jyutping": "sap6",
+            "candidates": [
+              "sap6",
+              "gip3",
+              "sip3",
+              "gip6",
+              "saap6"
+            ]
+          },
+          {
+            "character": "半",
+            "jyutping": "bun3",
+            "candidates": [
+              "bun3"
+            ]
+          },
+          {
+            "character": "點",
+            "jyutping": "dim2",
+            "candidates": [
+              "dim2"
+            ]
+          },
+          {
+            "character": "清",
+            "jyutping": "cing1",
+            "candidates": [
+              "cing1",
+              "ceng1"
+            ]
+          },
+          {
+            "character": "醒",
+            "jyutping": "sing1",
+            "candidates": [
+              "sing2",
+              "seng2",
+              "sing1"
+            ]
+          }
+        ],
+        "startSeconds": 124.58,
+        "stanza": false,
+        "spoken": "靜一陣，等自己重新清醒。",
+        "note": ""
+      },
+      {
+        "text": "為昨天 請再度提起勁",
+        "units": [
+          {
+            "character": "為",
+            "jyutping": "wai6",
+            "candidates": [
+              "wai6",
+              "wai4",
+              "wai2"
+            ]
+          },
+          {
+            "character": "昨",
+            "jyutping": "zok3",
+            "candidates": [
+              "zok3",
+              "zok6"
+            ]
+          },
+          {
+            "character": "天",
+            "jyutping": "tin1",
+            "candidates": [
+              "tin1"
+            ]
+          },
+          {
+            "character": " ",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "請",
+            "jyutping": "ceng2",
+            "candidates": [
+              "ceng2",
+              "cing2",
+              "cing1",
+              "king4",
+              "zing6"
+            ]
+          },
+          {
+            "character": "再",
+            "jyutping": "zoi3",
+            "candidates": [
+              "zoi3"
+            ]
+          },
+          {
+            "character": "度",
+            "jyutping": "dou6",
+            "candidates": [
+              "dou6",
+              "dok6",
+              "dou2"
+            ]
+          },
+          {
+            "character": "提",
+            "jyutping": "tai4",
+            "candidates": [
+              "tai4",
+              "si4"
+            ]
+          },
+          {
+            "character": "起",
+            "jyutping": "hei2",
+            "candidates": [
+              "hei2"
+            ]
+          },
+          {
+            "character": "勁",
+            "jyutping": "ging3",
+            "candidates": [
+              "ging3",
+              "ging6",
+              "ging4"
+            ]
+          }
+        ],
+        "startSeconds": 130.25,
+        "stanza": true,
+        "spoken": "為咗昨日經歷過嘅事，再振作起來。",
+        "note": ""
+      },
+      {
+        "text": "Hmm",
+        "units": [
+          {
+            "character": "H",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "m",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "m",
+            "jyutping": "",
+            "candidates": []
+          }
+        ],
+        "startSeconds": 136.85,
+        "stanza": false,
+        "spoken": "嗯，停一停，聽吓風。",
+        "note": ""
+      },
+      {
+        "text": "Hmm",
+        "units": [
+          {
+            "character": "H",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "m",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "m",
+            "jyutping": "",
+            "candidates": []
+          }
+        ],
+        "startSeconds": 142.87,
+        "stanza": false,
+        "spoken": "嗯，停一停，聽吓風。",
+        "note": ""
+      },
+      {
+        "text": "平靜的擁抱怒與哀樂",
+        "units": [
+          {
+            "character": "平",
+            "jyutping": "ping4",
+            "candidates": [
+              "ping4",
+              "peng4",
+              "ping5"
+            ]
+          },
+          {
+            "character": "靜",
+            "jyutping": "zing6",
+            "candidates": [
+              "zing6",
+              "zing2"
+            ]
+          },
+          {
+            "character": "的",
+            "jyutping": "dik1",
+            "candidates": [
+              "dik1"
+            ]
+          },
+          {
+            "character": "擁",
+            "jyutping": "jung2",
+            "candidates": [
+              "jung2",
+              "ung2"
+            ]
+          },
+          {
+            "character": "抱",
+            "jyutping": "pou5",
+            "candidates": [
+              "pou5",
+              "paau1",
+              "bou6"
+            ]
+          },
+          {
+            "character": "怒",
+            "jyutping": "nou6",
+            "candidates": [
+              "nou6",
+              "nu1",
+              "lou6"
+            ]
+          },
+          {
+            "character": "與",
+            "jyutping": "jyu5",
+            "candidates": [
+              "jyu5",
+              "jyu4",
+              "jyu6"
+            ]
+          },
+          {
+            "character": "哀",
+            "jyutping": "oi1",
+            "candidates": [
+              "oi1",
+              "ngoi1"
+            ]
+          },
+          {
+            "character": "樂",
+            "jyutping": "lok6",
+            "candidates": [
+              "ngok6",
+              "lok6",
+              "ngaau6",
+              "lok3",
+              "aau4",
+              "ngaau4",
+              "aau6",
+              "ok6"
+            ]
+          }
+        ],
+        "startSeconds": 148.93,
+        "stanza": false,
+        "spoken": "平靜咁接納開心同唔開心。",
+        "note": ""
+      },
+      {
+        "text": "如風來 釋放",
+        "units": [
+          {
+            "character": "如",
+            "jyutping": "jyu4",
+            "candidates": [
+              "jyu4"
+            ]
+          },
+          {
+            "character": "風",
+            "jyutping": "fung1",
+            "candidates": [
+              "fung1",
+              "fung3"
+            ]
+          },
+          {
+            "character": "來",
+            "jyutping": "loi4",
+            "candidates": [
+              "loi4",
+              "lai4",
+              "loi6",
+              "lai2",
+              "loi2",
+              "lei4"
+            ]
+          },
+          {
+            "character": " ",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "釋",
+            "jyutping": "sik1",
+            "candidates": [
+              "sik1",
+              "jik6"
+            ]
+          },
+          {
+            "character": "放",
+            "jyutping": "fong3",
+            "candidates": [
+              "fong3",
+              "fong2"
+            ]
+          }
+        ],
+        "startSeconds": 154.51,
+        "stanza": false,
+        "spoken": "風嚟嘅時候，就放低心入面嘅嘢。",
+        "note": ""
+      },
+      {
+        "text": "Hmm",
+        "units": [
+          {
+            "character": "H",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "m",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "m",
+            "jyutping": "",
+            "candidates": []
+          }
+        ],
+        "startSeconds": 161.21,
+        "stanza": false,
+        "spoken": "嗯，停一停，聽吓風。",
+        "note": ""
+      },
+      {
+        "text": "Hmm",
+        "units": [
+          {
+            "character": "H",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "m",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "m",
+            "jyutping": "",
+            "candidates": []
+          }
+        ],
+        "startSeconds": 167.14,
+        "stanza": false,
+        "spoken": "嗯，停一停，聽吓風。",
+        "note": ""
+      },
+      {
+        "text": "沉着的撐過暴雨風沙",
+        "units": [
+          {
+            "character": "沉",
+            "jyutping": "cam4",
+            "candidates": [
+              "cam4",
+              "zam6"
+            ]
+          },
+          {
+            "character": "着",
+            "jyutping": "zoek6",
+            "candidates": [
+              "zoek6",
+              "zoek3",
+              "ziu1",
+              "zoek2",
+              "zoek4"
+            ]
+          },
+          {
+            "character": "的",
+            "jyutping": "dik1",
+            "candidates": [
+              "dik1"
+            ]
+          },
+          {
+            "character": "撐",
+            "jyutping": "caang1",
+            "candidates": [
+              "caang1",
+              "caang3",
+              "jaang3",
+              "zaang6"
+            ]
+          },
+          {
+            "character": "過",
+            "jyutping": "gwo3",
+            "candidates": [
+              "gwo3",
+              "gwo1",
+              "go2",
+              "gwo2",
+              "go1",
+              "go3",
+              "go4"
+            ]
+          },
+          {
+            "character": "暴",
+            "jyutping": "bou6",
+            "candidates": [
+              "bou6",
+              "bok3",
+              "buk6",
+              "bou2"
+            ]
+          },
+          {
+            "character": "雨",
+            "jyutping": "jyu5",
+            "candidates": [
+              "jyu5",
+              "jyu6"
+            ]
+          },
+          {
+            "character": "風",
+            "jyutping": "fung1",
+            "candidates": [
+              "fung1",
+              "fung3"
+            ]
+          },
+          {
+            "character": "沙",
+            "jyutping": "saa1",
+            "candidates": [
+              "saa1",
+              "saa3",
+              "saa4"
+            ]
+          }
+        ],
+        "startSeconds": 173.16,
+        "stanza": true,
+        "spoken": "沉住氣，捱過暴雨同風沙。",
+        "note": ""
+      },
+      {
+        "text": "壞與好都是你跟我 一起可以渡過",
+        "units": [
+          {
+            "character": "壞",
+            "jyutping": "waai6",
+            "candidates": [
+              "waai6",
+              "waai2"
+            ]
+          },
+          {
+            "character": "與",
+            "jyutping": "jyu5",
+            "candidates": [
+              "jyu5",
+              "jyu4",
+              "jyu6"
+            ]
+          },
+          {
+            "character": "好",
+            "jyutping": "hou2",
+            "candidates": [
+              "hou2",
+              "hou3"
+            ]
+          },
+          {
+            "character": "都",
+            "jyutping": "dou1",
+            "candidates": [
+              "dou1"
+            ]
+          },
+          {
+            "character": "是",
+            "jyutping": "si6",
+            "candidates": [
+              "si6",
+              "si2"
+            ]
+          },
+          {
+            "character": "你",
+            "jyutping": "nei5",
+            "candidates": [
+              "nei5",
+              "lei5"
+            ]
+          },
+          {
+            "character": "跟",
+            "jyutping": "gan1",
+            "candidates": [
+              "gan1"
+            ]
+          },
+          {
+            "character": "我",
+            "jyutping": "ngo5",
+            "candidates": [
+              "ngo5",
+              "o5"
+            ]
+          },
+          {
+            "character": " ",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "一",
+            "jyutping": "jat1",
+            "candidates": [
+              "jat1"
+            ]
+          },
+          {
+            "character": "起",
+            "jyutping": "hei2",
+            "candidates": [
+              "hei2"
+            ]
+          },
+          {
+            "character": "可",
+            "jyutping": "ho2",
+            "candidates": [
+              "ho2",
+              "hak1",
+              "ko1"
+            ]
+          },
+          {
+            "character": "以",
+            "jyutping": "ji5",
+            "candidates": [
+              "ji5"
+            ]
+          },
+          {
+            "character": "渡",
+            "jyutping": "dou6",
+            "candidates": [
+              "dou6",
+              "dou2"
+            ]
+          },
+          {
+            "character": "過",
+            "jyutping": "gwo3",
+            "candidates": [
+              "gwo3",
+              "gwo1",
+              "go2",
+              "gwo2",
+              "go1",
+              "go3",
+              "go4"
+            ]
+          }
+        ],
+        "startSeconds": 178.62,
+        "stanza": false,
+        "spoken": "無論好壞，我哋都可以一齊渡過。",
+        "note": ""
+      }
+    ]
+  },
+  "dictionary": {
+    "entries": {},
+    "placements": [
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      []
+    ]
+  },
+  "library": {
+    "slug": "ting-fung",
+    "title": "聽風",
+    "artist": "林家謙",
+    "year": 2019,
+    "cover": "covers/ting-fung.webp",
+    "mood": "healing",
+    "mood_secondary": "life",
+    "mood_source": "歌詞主題",
+    "difficulty": "medium",
+    "difficulty_source": "自然意象與書面詞彙",
+    "tags": [
+      "粵語流行",
+      "療癒",
+      "抒情"
+    ],
+    "added_at": "2026-10-18",
+    "search_key": "聽風 听风 林家謙 林家谦 Terence Lam Wind"
+  },
+  "audio": {
+    "ready": true,
+    "voice": "HiuGaai",
+    "localSyllableRoot": "../../jyutping-audio/public/audio/",
+    "edgeRoot": "../../tts-samples/edge/"
+  },
+  "sources": [
+    {
+      "role": "lyrics",
+      "label": "LRCLIB",
+      "url": "https://lrclib.net/api/get/35918475"
+    },
+    {
+      "role": "lyrics-check",
+      "label": "木蘭詞",
+      "url": "https://www.mulanci.org/lyric/tl331960/"
+    },
+    {
+      "role": "jyp-check",
+      "label": "粵拼歌詞",
+      "url": "https://www.jyut6.com/lrc.show.php?id=3677"
+    },
+    {
+      "role": "album",
+      "label": "Apple Music",
+      "url": "https://music.apple.com/hk/album/%E8%81%BD%E9%A2%A8/1564698519?i=1564698520"
+    },
+    {
+      "role": "artist",
+      "label": "林家謙官網",
+      "url": "https://www.terencelam0903.com/wind.html"
+    }
+  ],
+  "render": {
+    "variant": "standard",
+    "cssVersion": "20261016-cover-colors",
+    "libraryIndex": 155,
+    "staticLinkHtml": "<a href=\"../song/ting-fung/index.html\" lang=\"zh-HK\">聽風 · 林家謙</a>",
+    "albumUrl": "https://music.apple.com/hk/album/%E8%81%BD%E9%A2%A8/1564698519?i=1564698520",
+    "coverAlt": "林家謙《聽風》單曲封面",
+    "noticeHtml": "<p class=\"notice\">同步歌詞：<a href=\"https://lrclib.net/api/get/35918475\" target=\"_blank\" rel=\"noopener noreferrer\">LRCLIB</a>；歌詞核對：<a href=\"https://www.mulanci.org/lyric/tl331960/\" target=\"_blank\" rel=\"noopener noreferrer\">木蘭詞</a>；粵拼參考：<a href=\"https://www.jyut6.com/lrc.show.php?id=3677\" target=\"_blank\" rel=\"noopener noreferrer\">粵拼歌詞</a>；唱片資料：<a href=\"https://music.apple.com/hk/album/%E8%81%BD%E9%A2%A8/1564698519?i=1564698520\" target=\"_blank\" rel=\"noopener noreferrer\">Apple Music</a>。</p>"
+  }
+}

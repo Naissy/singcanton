@@ -698,3 +698,4 @@ body.learning-page .credits-footer { background:transparent; border-color:var(--
 
 .learning-page[data-album="san-kei-dik-wu-tou-mo-jeok"] { --album-light-a:#f3eee5; --album-light-b:#ede8db; }
 .learning-page[data-album="mau-zung-lou-pang-jau"] { --album-light-a:#e2e9eb; --album-light-b:#ebeff0; }
+.learning-page[data-album="ting-fung"] { --album-light-a:#e5ece6; --album-light-b:#eef1ea; }
