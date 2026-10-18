@@ -12,8 +12,10 @@ test('喜欢你：点击荡、多、冰分别打开自己的字词卡', () => {
   const lineIndex = song.lines.findIndex(line => line.text === '随处荡多冰冷');
   assert.notEqual(lineIndex, -1);
 
-  const start = html.indexOf('function makeCharacters(');
-  const end = html.indexOf('function render()', start);
+  assert.match(html, /<script src="\.\.\/learning\.js"><\/script>/);
+  const source = fs.readFileSync(path.join(__dirname, 'learning.js'), 'utf8');
+  const start = source.indexOf('function makeCharacters(');
+  const end = source.indexOf('function render(){', start);
   assert.ok(start >= 0 && end > start);
   const makeNode = tag => ({ tag, children: [], dataset: {}, append(...nodes) { this.children.push(...nodes); }, setAttribute() {} });
   const calls = [];
@@ -29,7 +31,7 @@ test('喜欢你：点击荡、多、冰分别打开自己的字词卡', () => {
     }
   };
   vm.createContext(context);
-  vm.runInContext(html.slice(start, end) + '\nthis.makeCharacters = makeCharacters;', context);
+  vm.runInContext(source.slice(start, end) + '\nthis.makeCharacters = makeCharacters;', context);
   const root = context.makeCharacters(song.lines[lineIndex], lineIndex);
   const buttons = [];
   const collect = node => {

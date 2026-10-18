@@ -223,6 +223,20 @@
     const current = getProgress();
     const recent = current.history.map(item => bySlug.get(item.slug)).filter(Boolean).slice(0,6);
     if (recent.length) frame.append(section('继续学习',recent.map(recentItem),'recent'));
+    let savedWords = [];
+    try {
+      const value = JSON.parse(localStorage.getItem('singcanton:v1:vocabulary-book') || '[]');
+      if (Array.isArray(value)) savedWords = value.filter(key => typeof key === 'string' && key.includes('|'));
+    } catch (_) {}
+    const wordSection = el('section','library-section word-book-section');
+    wordSection.setAttribute('aria-label','我的单词卡');
+    const wordHeading = el('div','section-heading');
+    wordHeading.append(el('h2','', '我的单词卡'));
+    const wordLink = el('a','word-book-link');
+    wordLink.href = '../words/';
+    wordLink.append(el('span','word-book-symbol','☆'),el('span','',savedWords.length ? `已收藏 ${savedWords.length} 个词汇` : '收藏歌词里的词汇，从这里开始'),el('strong','', '查看单词卡 →'));
+    wordSection.append(wordHeading,wordLink);
+    frame.append(wordSection);
     const favorites = current.favorites.map(item => bySlug.get(item.slug)).filter(Boolean);
     if (favorites.length) frame.append(section('我的收藏',favorites.map((song,i) => card(song,null,!recent.length && i < 4))));
     const artists = new Map();
