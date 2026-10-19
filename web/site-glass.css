@@ -720,3 +720,4 @@ body.learning-page .credits-footer { background:transparent; border-color:var(--
 .learning-page[data-album="dum-dum-gin-lee"] { --album-light-a:#f4e8df; --album-light-b:#e8ebdd; }
 .learning-page[data-album="idk-gin-lee"] { --album-light-a:#f2e8ed; --album-light-b:#def0ef; }
 .learning-page[data-album="mei-naam-zi-jyu-hoeng-jin"] { --album-light-a:#f5e9eb; --album-light-b:#eadfe7; }
+.learning-page[data-album="gong-hou"] { --album-light-a:#f4edfa; --album-light-b:#e5f5f4; }
