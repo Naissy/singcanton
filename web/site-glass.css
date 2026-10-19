@@ -713,3 +713,4 @@ body.learning-page .credits-footer { background:transparent; border-color:var(--
 .learning-page[data-album="zi-maa-hoi-mun"] { --album-light-a:#f1e9eb; --album-light-b:#ececf0; }
 .learning-page[data-album="hang-fuk-mun"] { --album-light-a:#f6eee8; --album-light-b:#efe6df; }
 .learning-page[data-album="jat-ceot-si-joeng-gaai-dang-on-seoi"] { --album-light-a:#fff4d8; --album-light-b:#f9e8c9; }
+.learning-page[data-album="kei-hou"] { --album-light-a:#f4f0e9; --album-light-b:#e6e2d8; }
