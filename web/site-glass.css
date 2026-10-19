@@ -722,3 +722,4 @@ body.learning-page .credits-footer { background:transparent; border-color:var(--
 .learning-page[data-album="mei-naam-zi-jyu-hoeng-jin"] { --album-light-a:#f5e9eb; --album-light-b:#eadfe7; }
 .learning-page[data-album="gong-hou"] { --album-light-a:#f4edfa; --album-light-b:#e5f5f4; }
 .learning-page[data-album="fu-kap-jau-hoi"] { --album-light-a:#f6e8dc; --album-light-b:#eee7e1; }
+.learning-page[data-album="piu-syut"] { --album-light-a:#f7e6e8; --album-light-b:#eee8de; }
