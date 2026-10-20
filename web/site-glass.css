@@ -738,3 +738,4 @@ body.learning-page .credits-footer { background:transparent; border-color:var(--
 .learning-page[data-album="jat-sang-zung-zeoi-oi"] { --album-light-a:#fff0bc; --album-light-b:#e7ebf6; }
 .learning-page[data-album="bat-zoi-jau-jyu"] { --album-light-a:#f4f0e7; --album-light-b:#ece4d3; }
 .learning-page[data-album="zan-dik-oi-nei"] { --album-light-a:#f5e4df; --album-light-b:#e8ecdf; }
+.learning-page[data-album="jau-cing-seoi-jyut"] { --album-light-a:#f3e8e7; --album-light-b:#ecece8; }
