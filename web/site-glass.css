@@ -751,3 +751,5 @@ body.learning-page .credits-footer { background:transparent; border-color:var(--
 .learning-page[data-album="naan-ling-syut-gou-uk"] { --album-light-a:#f7e9d5; --album-light-b:#f2e4e7; }
 
 .learning-page[data-album="faan-deoi-mou-haau"] { --album-light-a:#e2edf2; --album-light-b:#f1e7e0; }
+
+.learning-page[data-album="siu-zyu-haam"] { --album-light-a:#e8efe1; --album-light-b:#f2ece6; }
