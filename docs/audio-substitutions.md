@@ -6,3 +6,5 @@
 | `jat-ceot-si-joeng-gaai-dang-on-seoi` | 薔 | `coeng4` | 場 | `web/tts-samples/edge/chars/8594-coeng4.mp3` | Edge TTS repeatedly failed on isolated 薔; 場 has the same verified Jyutping. |
 | `kei-hou` | 惻 | `cak1` | 測 | `web/tts-samples/edge/chars/60fb-cak1.mp3` | Edge TTS repeatedly failed on isolated 惻; 測 has the same verified Jyutping. |
 | `daan-lyun-ze-gin-siu-si` | 闋 | `kyut3` | 決 | `web/tts-samples/edge/chars/95cb-kyut3.mp3` | Edge TTS returned no audio for isolated 闋; 決 has the same verified Jyutping. |
+| `king-lok` | 綣 | `hyun3` | 勸 | `web/tts-samples/edge/wan-lung/chars/7da3-hyun3.mp3` | Edge TTS returned no audio for isolated 綣; 勸 has the same verified Jyutping. |
+| `king-lok` | 殻 | `hok3` | 殼 | `web/tts-samples/edge/wan-lung/chars/6bbb-hok3.mp3` | Edge TTS returned no audio for isolated 殻; 殼 has the same verified Jyutping. |

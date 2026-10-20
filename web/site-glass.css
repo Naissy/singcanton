@@ -770,3 +770,4 @@ body.learning-page .credits-footer { background:transparent; border-color:var(--
 
 .learning-page[data-album="gwaai-gwaai-bou-dou"] { --album-light-a:#eee9e9; --album-light-b:#e9ebed; }
 .learning-page[data-album="gong"] { --album-light-a:#f3f1f6; --album-light-b:#e8eaf3; }
+.learning-page[data-album="king-lok"] { --album-light-a:#e9eeed; --album-light-b:#e2e9ec; }
