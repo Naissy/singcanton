@@ -737,3 +737,4 @@ body.learning-page .credits-footer { background:transparent; border-color:var(--
 .learning-page[data-album="sai-heoi-dik-nok-jin"] { --album-light-a:#f4efe3; --album-light-b:#e7f1ee; }
 .learning-page[data-album="jat-sang-zung-zeoi-oi"] { --album-light-a:#fff0bc; --album-light-b:#e7ebf6; }
 .learning-page[data-album="bat-zoi-jau-jyu"] { --album-light-a:#f4f0e7; --album-light-b:#ece4d3; }
+.learning-page[data-album="zan-dik-oi-nei"] { --album-light-a:#f5e4df; --album-light-b:#e8ecdf; }
