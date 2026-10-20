@@ -761,3 +761,5 @@ body.learning-page .credits-footer { background:transparent; border-color:var(--
 .learning-page[data-album="ji-kei-daai-lau"] { --album-light-a:#e6e8e8; --album-light-b:#eeeae5; }
 
 .learning-page[data-album="faan-sing"] { --album-light-a:#e5e5ee; --album-light-b:#f0eceb; }
+
+.learning-page[data-album="soeng-zing-soeng"] { --album-light-a:#f6e8ee; --album-light-b:#f2e9e8; }
