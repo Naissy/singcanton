@@ -778,3 +778,5 @@ body.learning-page .credits-footer { background:transparent; border-color:var(--
 .learning-page[data-album="si-hau-bat-zou"] { --album-light-a:#f2e9dc; --album-light-b:#eee3d5; }
 
 .learning-page[data-album="siu-sam-dei-waat"] { --album-light-a:#f0f1d8; --album-light-b:#e8eddb; }
+
+.learning-page[data-album="kei-ji-zung-zi"] { --album-light-a:#e4edf3; --album-light-b:#f0ebe4; }
