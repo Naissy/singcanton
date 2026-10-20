@@ -132,8 +132,6 @@
     image.width = 240;
     image.height = 240;
     image.loading = eager ? 'eager' : 'lazy';
-    const hue = [...song.artist].reduce((sum,char) => (sum * 31 + char.codePointAt(0)) % 360,7);
-    wrap.style.setProperty('--cover-hue',hue);
     wrap.append(el('span','cover-initial',fallback[0]),image);
     image.addEventListener('error',() => {
       if (image.getAttribute('src') !== source) image.src = source;
@@ -338,6 +336,7 @@
     intro.hidden = state.results;
     app.replaceChildren(state.results ? results() : home());
     staticLinks.hidden = true;
+    window.applySongCardColors?.(app);
   }
   render();
 })();
