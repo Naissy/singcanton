@@ -763,3 +763,5 @@ body.learning-page .credits-footer { background:transparent; border-color:var(--
 .learning-page[data-album="faan-sing"] { --album-light-a:#e5e5ee; --album-light-b:#f0eceb; }
 
 .learning-page[data-album="soeng-zing-soeng"] { --album-light-a:#f6e8ee; --album-light-b:#f2e9e8; }
+
+.learning-page[data-album="lyun-jan-seoi-jyu"] { --album-light-a:#f0e7ee; --album-light-b:#f1e9e6; }
