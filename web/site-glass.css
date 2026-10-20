@@ -790,3 +790,5 @@ body.learning-page .credits-footer { background:transparent; border-color:var(--
 .learning-page[data-album="ngau-zoeng-ji-sei"] { --album-light-a:#e4eee8; --album-light-b:#e9e9e3; }
 
 .learning-page[data-album="soeng-dat-jin"] { --album-light-a: #f1eff3; --album-light-b: #e9edf1; }
+
+.learning-page[data-album="faa-hoi"] { --album-light-a: #f1e9d9; --album-light-b: #e5eee8; }
