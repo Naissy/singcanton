@@ -743,3 +743,5 @@ body.learning-page .credits-footer { background:transparent; border-color:var(--
 .learning-page[data-album="gau-jat-dik-zuk-zik"] { --album-light-a:#e7eef0; --album-light-b:#f0e9df; }
 
 .learning-page[data-album="zou-baan-fo-ce"] { --album-light-a:#f3edcf; --album-light-b:#f7eadc; }
+
+.learning-page[data-album="ceon-cau"] { --album-light-a:#e6edf5; --album-light-b:#f1f2f5; }
