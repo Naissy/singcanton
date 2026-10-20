@@ -728,3 +728,4 @@ body.learning-page .credits-footer { background:transparent; border-color:var(--
 .learning-page[data-album="ci-si-gu-jan-loi"] { --album-light-a:#f7eddb; --album-light-b:#e9e7e1; }
 .learning-page[data-album="zuk-fuk"] { --album-light-a:#e9f1df; --album-light-b:#f8e6d8; }
 .learning-page[data-album="naan-dak-jau-cing-jan"] { --album-light-a:#e8eeeb; --album-light-b:#f4e8ec; }
+.learning-page[data-album="zan-zung"] { --album-light-a:#f7ede4; --album-light-b:#f3e1d6; }
