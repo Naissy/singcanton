@@ -767,3 +767,5 @@ body.learning-page .credits-footer { background:transparent; border-color:var(--
 .learning-page[data-album="lyun-jan-seoi-jyu"] { --album-light-a:#f0e7ee; --album-light-b:#f1e9e6; }
 
 .learning-page[data-album="co-sam-siu-dou"] { --album-light-a:#e4e9ee; --album-light-b:#edece7; }
+
+.learning-page[data-album="gwaai-gwaai-bou-dou"] { --album-light-a:#eee9e9; --album-light-b:#e9ebed; }
