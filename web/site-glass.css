@@ -757,3 +757,5 @@ body.learning-page .credits-footer { background:transparent; border-color:var(--
 .learning-page[data-album="jyun-mong-zi-jik"] { --album-light-a:#e9ebf4; --album-light-b:#f2efeb; }
 
 .learning-page[data-album="zyu-gok-gwong-wan"] { --album-light-a:#f7ead7; --album-light-b:#f3e8e4; }
+
+.learning-page[data-album="ji-kei-daai-lau"] { --album-light-a:#e6e8e8; --album-light-b:#eeeae5; }
