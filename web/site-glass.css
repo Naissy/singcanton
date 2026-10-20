@@ -782,3 +782,5 @@ body.learning-page .credits-footer { background:transparent; border-color:var(--
 .learning-page[data-album="kei-ji-zung-zi"] { --album-light-a:#e4edf3; --album-light-b:#f0ebe4; }
 
 .learning-page[data-album="hei-lau"] { --album-light-a:#efe8dc; --album-light-b:#e6e8e4; }
+
+.learning-page[data-album="hak-bo-lei"] { --album-light-a:#e4eeea; --album-light-b:#e0edf0; }
