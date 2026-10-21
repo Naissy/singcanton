@@ -868,3 +868,5 @@ body.learning-page .credits-footer { background:transparent; border-color:var(--
 .learning-page[data-album="can-oi-dik"] { --album-light-a: #fff4d7; --album-light-b: #e7ebf0; }
 
 .learning-page[data-album="jing-zoi"] { --album-light-a: #e3eef1; --album-light-b: #efe7d9; }
+
+.learning-page[data-album="nim"] { --album-light-a: #f5e7e9; --album-light-b: #ebebeb; }
