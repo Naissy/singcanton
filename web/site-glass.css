@@ -802,3 +802,5 @@ body.learning-page .credits-footer { background:transparent; border-color:var(--
 .learning-page[data-album="gau-ming-dou-cou"] { --album-light-a: #f3e8e6; --album-light-b: #e9e2e4; }
 
 .learning-page[data-album="wui-jik-bun-fan-zung"] { --album-light-a: #e8eef0; --album-light-b: #e6ebed; }
+
+.learning-page[data-album="yan-ngo-siu"] { --album-light-a: #eae9e9; --album-light-b: #e7e7e8; }
