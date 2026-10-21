@@ -848,3 +848,5 @@ body.learning-page .credits-footer { background:transparent; border-color:var(--
 .learning-page[data-album="zeoi-hou-dik-gaai-joek"] { --album-light-a: #e2ebf9; --album-light-b: #ede9f4; }
 
 .learning-page[data-album="cau"] { --album-light-a: #f2e6e1; --album-light-b: #eee4df; }
+
+.learning-page[data-album="waai-ji-jan-sang"] { --album-light-a: #e3ece9; --album-light-b: #e8edeb; }
