@@ -852,3 +852,5 @@ body.learning-page .credits-footer { background:transparent; border-color:var(--
 .learning-page[data-album="waai-ji-jan-sang"] { --album-light-a: #e3ece9; --album-light-b: #e8edeb; }
 
 .learning-page[data-album="siu-sam-pung-tau"] { --album-light-a: #efe7e6; --album-light-b: #e9e7e5; }
+
+.learning-page[data-album="syut-fong-ze"] { --album-light-a: #ededed; --album-light-b: #e7e7e7; }
