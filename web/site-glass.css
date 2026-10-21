@@ -886,3 +886,5 @@ body.learning-page .credits-footer { background:transparent; border-color:var(--
 .learning-page[data-album="jan-ngo-siu"] { --album-light-a: #ebebeb; --album-light-b: #eee5e6; }
 
 .learning-page[data-album="laan-tik-mei-bit-si-waai-zaap-gwaan"] { --album-light-a: #f4e7d0; --album-light-b: #e6ede8; }
+.learning-page[data-album="sai-min"] { --album-light-a: #e4edf7; --album-light-b: #e7e8f1; }
+.learning-page[data-album="ji-sap-ng-jyun-mou-kuk"] { --album-light-a: #e8e7e5; --album-light-b: #e7e9e7; }
