@@ -860,3 +860,5 @@ body.learning-page .credits-footer { background:transparent; border-color:var(--
 .learning-page[data-album="baak-maan-daai-dou"] { --album-light-a: #e9e8e4; --album-light-b: #efede8; }
 
 .learning-page[data-album="gam-tung-zi"] { --album-light-a: #e8e5ed; --album-light-b: #ede8e5; }
+
+.learning-page[data-album="gwok-zai-gu-duk-dang-kap"] { --album-light-a: #f5e9d7; --album-light-b: #e6edf3; }
