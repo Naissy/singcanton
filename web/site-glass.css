@@ -812,3 +812,5 @@ body.learning-page .credits-footer { background:transparent; border-color:var(--
 .learning-page[data-album="mou-ji-ming-zong-dik-tung"] { --album-light-a: #efe8df; --album-light-b: #f2e8dd; }
 
 .learning-page[data-album="fong-haa-fong-bat-haa"] { --album-light-a: #eeeceb; --album-light-b: #e8e6e5; }
+
+.learning-page[data-album="mat-cit-zip-zuk-ze"] { --album-light-a: #e5edf0; --album-light-b: #e7ece9; }
