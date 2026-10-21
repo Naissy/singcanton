@@ -884,3 +884,5 @@ body.learning-page .credits-footer { background:transparent; border-color:var(--
 .learning-page[data-album="tung-wong-ling-jat-go-sai-gaai-dik-ceot-hau"] { --album-light-a: #e8edf1; --album-light-b: #e5ece3; }
 
 .learning-page[data-album="jan-ngo-siu"] { --album-light-a: #ebebeb; --album-light-b: #eee5e6; }
+
+.learning-page[data-album="laan-tik-mei-bit-si-waai-zaap-gwaan"] { --album-light-a: #f4e7d0; --album-light-b: #e6ede8; }
