@@ -9,3 +9,4 @@
 | `king-lok` | 綣 | `hyun3` | 勸 | `web/tts-samples/edge/wan-lung/chars/7da3-hyun3.mp3` | Edge TTS returned no audio for isolated 綣; 勸 has the same verified Jyutping. |
 | `king-lok` | 殻 | `hok3` | 殼 | `web/tts-samples/edge/wan-lung/chars/6bbb-hok3.mp3` | Edge TTS returned no audio for isolated 殻; 殼 has the same verified Jyutping. |
 | `mou-daap-on` | 咹 | `on1` | 安 | `web/tts-samples/edge/wan-lung/chars/54b9-on1.mp3` | Edge TTS returned no audio for isolated 咹; 安 has the same verified Jyutping. |
+| `tung-wong-ling-jat-go-sai-gaai-dik-ceot-hau` | 竪 | `syu6` | 豎 | `web/tts-samples/edge/chars/7aea-syu6.mp3` | Edge TTS returned no audio for isolated 竪; 豎 is the same-meaning standard form with verified `syu6`. |
