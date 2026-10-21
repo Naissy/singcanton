@@ -832,3 +832,5 @@ body.learning-page .credits-footer { background:transparent; border-color:var(--
 .learning-page[data-album="switch-jace-chan"] { --album-light-a: #f5edda; --album-light-b: #eee4e8; }
 
 .learning-page[data-album="kwan-sau-dau-jace"] { --album-light-a: #e5eff9; --album-light-b: #e9e3f5; }
+
+.learning-page[data-album="sai-gaai-do-liu-jat-go-mak-saang-jan"] { --album-light-a: #f2e9d8; --album-light-b: #e9e3db; }
