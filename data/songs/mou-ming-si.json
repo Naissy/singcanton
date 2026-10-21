@@ -1,0 +1,3848 @@
+{
+  "slug": "mou-ming-si",
+  "song": {
+    "title": "無名氏",
+    "artist": "MC 張天賦",
+    "audioReady": true,
+    "ttsVoice": "WanLung",
+    "id": "mou-ming-si",
+    "lines": [
+      {
+        "text": "誰於街角提醒我 扒手想過來開鎖",
+        "units": [
+          {
+            "character": "誰",
+            "jyutping": "seoi4",
+            "candidates": [
+              "seoi4",
+              "seoi2"
+            ]
+          },
+          {
+            "character": "於",
+            "jyutping": "jyu1",
+            "candidates": [
+              "jyu1",
+              "wu1",
+              "jyu4"
+            ]
+          },
+          {
+            "character": "街",
+            "jyutping": "gaai1",
+            "candidates": [
+              "gaai1"
+            ]
+          },
+          {
+            "character": "角",
+            "jyutping": "gok3",
+            "candidates": [
+              "gok3",
+              "gok2",
+              "luk6"
+            ]
+          },
+          {
+            "character": "提",
+            "jyutping": "tai4",
+            "candidates": [
+              "tai4",
+              "si4"
+            ]
+          },
+          {
+            "character": "醒",
+            "jyutping": "sing2",
+            "candidates": [
+              "seng2",
+              "sing2",
+              "sing1"
+            ]
+          },
+          {
+            "character": "我",
+            "jyutping": "ngo5",
+            "candidates": [
+              "ngo5",
+              "o5"
+            ]
+          },
+          {
+            "character": " ",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "扒",
+            "jyutping": "paa4",
+            "candidates": [
+              "paa4",
+              "paa2",
+              "paa1",
+              "baat3",
+              "paa3"
+            ]
+          },
+          {
+            "character": "手",
+            "jyutping": "sau2",
+            "candidates": [
+              "sau2",
+              "sau5"
+            ]
+          },
+          {
+            "character": "想",
+            "jyutping": "soeng2",
+            "candidates": [
+              "soeng2"
+            ]
+          },
+          {
+            "character": "過",
+            "jyutping": "gwo3",
+            "candidates": [
+              "gwo3",
+              "gwo1",
+              "go2",
+              "gwo2",
+              "go1",
+              "go3",
+              "go4"
+            ]
+          },
+          {
+            "character": "來",
+            "jyutping": "loi4",
+            "candidates": [
+              "loi4",
+              "lai4",
+              "loi6",
+              "lai2",
+              "loi2",
+              "lei4"
+            ]
+          },
+          {
+            "character": "開",
+            "jyutping": "hoi1",
+            "candidates": [
+              "hoi1"
+            ]
+          },
+          {
+            "character": "鎖",
+            "jyutping": "so2",
+            "candidates": [
+              "so2"
+            ]
+          }
+        ],
+        "stanza": true,
+        "spoken": "喺街角有人提醒我，小心扒手偷嘢。",
+        "note": ""
+      },
+      {
+        "text": "誰撐起傘來遮我 如果黑雨淋濕我",
+        "units": [
+          {
+            "character": "誰",
+            "jyutping": "seoi4",
+            "candidates": [
+              "seoi4",
+              "seoi2"
+            ]
+          },
+          {
+            "character": "撐",
+            "jyutping": "caang1",
+            "candidates": [
+              "caang3",
+              "caang1",
+              "jaang3",
+              "zaang6"
+            ]
+          },
+          {
+            "character": "起",
+            "jyutping": "hei2",
+            "candidates": [
+              "hei2"
+            ]
+          },
+          {
+            "character": "傘",
+            "jyutping": "saan3",
+            "candidates": [
+              "saan3"
+            ]
+          },
+          {
+            "character": "來",
+            "jyutping": "loi4",
+            "candidates": [
+              "loi4",
+              "lai4",
+              "loi6",
+              "lai2",
+              "loi2",
+              "lei4"
+            ]
+          },
+          {
+            "character": "遮",
+            "jyutping": "ze1",
+            "candidates": [
+              "ze1"
+            ]
+          },
+          {
+            "character": "我",
+            "jyutping": "ngo5",
+            "candidates": [
+              "ngo5",
+              "o5"
+            ]
+          },
+          {
+            "character": " ",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "如",
+            "jyutping": "jyu4",
+            "candidates": [
+              "jyu4"
+            ]
+          },
+          {
+            "character": "果",
+            "jyutping": "gwo2",
+            "candidates": [
+              "gwo2",
+              "gu2",
+              "go2"
+            ]
+          },
+          {
+            "character": "黑",
+            "jyutping": "hak1",
+            "candidates": [
+              "haak1",
+              "hak1"
+            ]
+          },
+          {
+            "character": "雨",
+            "jyutping": "jyu5",
+            "candidates": [
+              "jyu5",
+              "jyu6"
+            ]
+          },
+          {
+            "character": "淋",
+            "jyutping": "lam4",
+            "candidates": [
+              "lam4",
+              "lam2",
+              "nam4",
+              "lam6",
+              "nam6"
+            ]
+          },
+          {
+            "character": "濕",
+            "jyutping": "sap1",
+            "candidates": [
+              "sap1"
+            ]
+          },
+          {
+            "character": "我",
+            "jyutping": "ngo5",
+            "candidates": [
+              "ngo5",
+              "o5"
+            ]
+          }
+        ],
+        "stanza": false,
+        "spoken": "落黑雨時，有人擔遮幫我避雨。",
+        "note": ""
+      },
+      {
+        "text": "去坐巴士錢不夠 你來付費請我坐",
+        "units": [
+          {
+            "character": "去",
+            "jyutping": "heoi3",
+            "candidates": [
+              "heoi3",
+              "heoi2"
+            ]
+          },
+          {
+            "character": "坐",
+            "jyutping": "zo6",
+            "candidates": [
+              "zo6",
+              "co5",
+              "zo5"
+            ]
+          },
+          {
+            "character": "巴",
+            "jyutping": "baa1",
+            "candidates": [
+              "baa1",
+              "baa2",
+              "paa4"
+            ]
+          },
+          {
+            "character": "士",
+            "jyutping": "si6",
+            "candidates": [
+              "si2",
+              "si6",
+              "si4"
+            ]
+          },
+          {
+            "character": "錢",
+            "jyutping": "cin2",
+            "candidates": [
+              "cin2",
+              "cin4",
+              "zin2"
+            ]
+          },
+          {
+            "character": "不",
+            "jyutping": "bat1",
+            "candidates": [
+              "bat1",
+              "fau2",
+              "pei1"
+            ]
+          },
+          {
+            "character": "夠",
+            "jyutping": "gau3",
+            "candidates": [
+              "gau3",
+              "gaau3"
+            ]
+          },
+          {
+            "character": " ",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "你",
+            "jyutping": "nei5",
+            "candidates": [
+              "nei5",
+              "lei5"
+            ]
+          },
+          {
+            "character": "來",
+            "jyutping": "loi4",
+            "candidates": [
+              "loi4",
+              "lai4",
+              "loi6",
+              "lai2",
+              "loi2",
+              "lei4"
+            ]
+          },
+          {
+            "character": "付",
+            "jyutping": "fu6",
+            "candidates": [
+              "fu6"
+            ]
+          },
+          {
+            "character": "費",
+            "jyutping": "fai3",
+            "candidates": [
+              "fai3",
+              "bei3"
+            ]
+          },
+          {
+            "character": "請",
+            "jyutping": "ceng2",
+            "candidates": [
+              "ceng2",
+              "cing2",
+              "cing1",
+              "king4",
+              "zing6"
+            ]
+          },
+          {
+            "character": "我",
+            "jyutping": "ngo5",
+            "candidates": [
+              "ngo5",
+              "o5"
+            ]
+          },
+          {
+            "character": "坐",
+            "jyutping": "zo6",
+            "candidates": [
+              "zo6",
+              "co5",
+              "zo5"
+            ]
+          }
+        ],
+        "stanza": false,
+        "spoken": "我唔夠錢搭巴士，你幫我畀車費。",
+        "note": ""
+      },
+      {
+        "text": "跟你是好友麽 為何熱心幫我",
+        "units": [
+          {
+            "character": "跟",
+            "jyutping": "gan1",
+            "candidates": [
+              "gan1"
+            ]
+          },
+          {
+            "character": "你",
+            "jyutping": "nei5",
+            "candidates": [
+              "nei5",
+              "lei5"
+            ]
+          },
+          {
+            "character": "是",
+            "jyutping": "si6",
+            "candidates": [
+              "si6",
+              "si2"
+            ]
+          },
+          {
+            "character": "好",
+            "jyutping": "hou2",
+            "candidates": [
+              "hou2",
+              "hou3"
+            ]
+          },
+          {
+            "character": "友",
+            "jyutping": "jau5",
+            "candidates": [
+              "jau5",
+              "jau2"
+            ]
+          },
+          {
+            "character": "麽",
+            "jyutping": "mo1",
+            "candidates": [
+              "mo1"
+            ]
+          },
+          {
+            "character": " ",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "為",
+            "jyutping": "wai6",
+            "candidates": [
+              "wai6",
+              "wai4",
+              "wai2"
+            ]
+          },
+          {
+            "character": "何",
+            "jyutping": "ho4",
+            "candidates": [
+              "ho4",
+              "ho6",
+              "ho2"
+            ]
+          },
+          {
+            "character": "熱",
+            "jyutping": "jit6",
+            "candidates": [
+              "jit6",
+              "jit2"
+            ]
+          },
+          {
+            "character": "心",
+            "jyutping": "sam1",
+            "candidates": [
+              "sam1",
+              "san1"
+            ]
+          },
+          {
+            "character": "幫",
+            "jyutping": "bong1",
+            "candidates": [
+              "bong1"
+            ]
+          },
+          {
+            "character": "我",
+            "jyutping": "ngo5",
+            "candidates": [
+              "ngo5",
+              "o5"
+            ]
+          }
+        ],
+        "stanza": false,
+        "spoken": "我哋又唔係老友，你點解咁熱心幫我？",
+        "note": ""
+      },
+      {
+        "text": "明明不需要 待我好",
+        "units": [
+          {
+            "character": "明",
+            "jyutping": "ming4",
+            "candidates": [
+              "ming4",
+              "ming2"
+            ]
+          },
+          {
+            "character": "明",
+            "jyutping": "ming4",
+            "candidates": [
+              "ming4",
+              "ming2"
+            ]
+          },
+          {
+            "character": "不",
+            "jyutping": "bat1",
+            "candidates": [
+              "bat1",
+              "fau2",
+              "pei1"
+            ]
+          },
+          {
+            "character": "需",
+            "jyutping": "seoi1",
+            "candidates": [
+              "seoi1"
+            ]
+          },
+          {
+            "character": "要",
+            "jyutping": "jiu3",
+            "candidates": [
+              "jiu3",
+              "jiu2",
+              "jiu1"
+            ]
+          },
+          {
+            "character": " ",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "待",
+            "jyutping": "doi6",
+            "candidates": [
+              "doi6",
+              "daai1"
+            ]
+          },
+          {
+            "character": "我",
+            "jyutping": "ngo5",
+            "candidates": [
+              "ngo5",
+              "o5"
+            ]
+          },
+          {
+            "character": "好",
+            "jyutping": "hou2",
+            "candidates": [
+              "hou2",
+              "hou3"
+            ]
+          }
+        ],
+        "stanza": true,
+        "spoken": "你明明冇責任對我咁好。",
+        "note": ""
+      },
+      {
+        "text": "為何竟普照 我路途",
+        "units": [
+          {
+            "character": "為",
+            "jyutping": "wai6",
+            "candidates": [
+              "wai6",
+              "wai4",
+              "wai2"
+            ]
+          },
+          {
+            "character": "何",
+            "jyutping": "ho4",
+            "candidates": [
+              "ho4",
+              "ho6",
+              "ho2"
+            ]
+          },
+          {
+            "character": "竟",
+            "jyutping": "ging2",
+            "candidates": [
+              "ging2"
+            ]
+          },
+          {
+            "character": "普",
+            "jyutping": "pou2",
+            "candidates": [
+              "pou2"
+            ]
+          },
+          {
+            "character": "照",
+            "jyutping": "ziu3",
+            "candidates": [
+              "ziu3"
+            ]
+          },
+          {
+            "character": " ",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "我",
+            "jyutping": "ngo5",
+            "candidates": [
+              "ngo5",
+              "o5"
+            ]
+          },
+          {
+            "character": "路",
+            "jyutping": "lou6",
+            "candidates": [
+              "lou6",
+              "lou2",
+              "lou3"
+            ]
+          },
+          {
+            "character": "途",
+            "jyutping": "tou4",
+            "candidates": [
+              "tou4"
+            ]
+          }
+        ],
+        "stanza": false,
+        "spoken": "你嘅善意點解照亮咗我嘅路？",
+        "note": ""
+      },
+      {
+        "text": "其實你 不過路人",
+        "units": [
+          {
+            "character": "其",
+            "jyutping": "kei4",
+            "candidates": [
+              "kei4",
+              "gei1",
+              "gei6"
+            ]
+          },
+          {
+            "character": "實",
+            "jyutping": "sat6",
+            "candidates": [
+              "sat6"
+            ]
+          },
+          {
+            "character": "你",
+            "jyutping": "nei5",
+            "candidates": [
+              "nei5",
+              "lei5"
+            ]
+          },
+          {
+            "character": " ",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "不",
+            "jyutping": "bat1",
+            "candidates": [
+              "bat1",
+              "fau2",
+              "pei1"
+            ]
+          },
+          {
+            "character": "過",
+            "jyutping": "gwo3",
+            "candidates": [
+              "gwo3",
+              "gwo1",
+              "go2",
+              "gwo2",
+              "go1",
+              "go3",
+              "go4"
+            ]
+          },
+          {
+            "character": "路",
+            "jyutping": "lou6",
+            "candidates": [
+              "lou6",
+              "lou2",
+              "lou3"
+            ]
+          },
+          {
+            "character": "人",
+            "jyutping": "jan4",
+            "candidates": [
+              "jan4",
+              "jan2",
+              "jan1"
+            ]
+          }
+        ],
+        "stanza": false,
+        "spoken": "其實你只係一個路過嘅人。",
+        "note": ""
+      },
+      {
+        "text": "回頭就 再找不到",
+        "units": [
+          {
+            "character": "回",
+            "jyutping": "wui4",
+            "candidates": [
+              "wui4",
+              "wui2",
+              "wui6"
+            ]
+          },
+          {
+            "character": "頭",
+            "jyutping": "tau4",
+            "candidates": [
+              "tau4",
+              "tau2"
+            ]
+          },
+          {
+            "character": "就",
+            "jyutping": "zau6",
+            "candidates": [
+              "zau6"
+            ]
+          },
+          {
+            "character": " ",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "再",
+            "jyutping": "zoi3",
+            "candidates": [
+              "zoi3"
+            ]
+          },
+          {
+            "character": "找",
+            "jyutping": "zaau2",
+            "candidates": [
+              "zaau2"
+            ]
+          },
+          {
+            "character": "不",
+            "jyutping": "bat1",
+            "candidates": [
+              "bat1",
+              "fau2",
+              "pei1"
+            ]
+          },
+          {
+            "character": "到",
+            "jyutping": "dou3",
+            "candidates": [
+              "dou3",
+              "dou2"
+            ]
+          }
+        ],
+        "stanza": false,
+        "spoken": "一回頭，已經搵唔返你。",
+        "note": ""
+      },
+      {
+        "text": "小恩賜 大美好",
+        "units": [
+          {
+            "character": "小",
+            "jyutping": "siu2",
+            "candidates": [
+              "siu2"
+            ]
+          },
+          {
+            "character": "恩",
+            "jyutping": "jan1",
+            "candidates": [
+              "jan1"
+            ]
+          },
+          {
+            "character": "賜",
+            "jyutping": "ci3",
+            "candidates": [
+              "ci3"
+            ]
+          },
+          {
+            "character": " ",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "大",
+            "jyutping": "daai6",
+            "candidates": [
+              "daai6",
+              "taai3",
+              "daai2",
+              "daai1"
+            ]
+          },
+          {
+            "character": "美",
+            "jyutping": "mei5",
+            "candidates": [
+              "mei5"
+            ]
+          },
+          {
+            "character": "好",
+            "jyutping": "hou2",
+            "candidates": [
+              "hou2",
+              "hou3"
+            ]
+          }
+        ],
+        "stanza": false,
+        "spoken": "少少幫助，帶嚟好大嘅溫暖。",
+        "note": ""
+      },
+      {
+        "text": "給悲劇都市 還原 樂觀指數",
+        "units": [
+          {
+            "character": "給",
+            "jyutping": "kap1",
+            "candidates": [
+              "kap1"
+            ]
+          },
+          {
+            "character": "悲",
+            "jyutping": "bei1",
+            "candidates": [
+              "bei1"
+            ]
+          },
+          {
+            "character": "劇",
+            "jyutping": "kek6",
+            "candidates": [
+              "kek6"
+            ]
+          },
+          {
+            "character": "都",
+            "jyutping": "dou1",
+            "candidates": [
+              "dou1"
+            ]
+          },
+          {
+            "character": "市",
+            "jyutping": "si5",
+            "candidates": [
+              "si5",
+              "si2",
+              "si6"
+            ]
+          },
+          {
+            "character": " ",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "還",
+            "jyutping": "waan4",
+            "candidates": [
+              "waan4",
+              "syun4"
+            ]
+          },
+          {
+            "character": "原",
+            "jyutping": "jyun4",
+            "candidates": [
+              "jyun4",
+              "jyun5",
+              "jyun6"
+            ]
+          },
+          {
+            "character": " ",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "樂",
+            "jyutping": "lok6",
+            "candidates": [
+              "lok6",
+              "ngok6",
+              "ngaau6",
+              "lok3",
+              "aau4",
+              "ngaau4",
+              "aau6",
+              "ok6"
+            ]
+          },
+          {
+            "character": "觀",
+            "jyutping": "gun1",
+            "candidates": [
+              "gun1",
+              "gun3",
+              "gwun1",
+              "gwun3"
+            ]
+          },
+          {
+            "character": "指",
+            "jyutping": "zi2",
+            "candidates": [
+              "zi2"
+            ]
+          },
+          {
+            "character": "數",
+            "jyutping": "sou3",
+            "candidates": [
+              "sou3",
+              "sou2",
+              "sok3",
+              "cuk1"
+            ]
+          }
+        ],
+        "stanza": false,
+        "spoken": "令呢個城市重新多返啲希望。",
+        "note": ""
+      },
+      {
+        "text": "讓人間 接近消失的光 再望到",
+        "units": [
+          {
+            "character": "讓",
+            "jyutping": "joeng6",
+            "candidates": [
+              "joeng6"
+            ]
+          },
+          {
+            "character": "人",
+            "jyutping": "jan4",
+            "candidates": [
+              "jan4",
+              "jan2",
+              "jan1"
+            ]
+          },
+          {
+            "character": "間",
+            "jyutping": "gaan1",
+            "candidates": [
+              "gaan1",
+              "gaan3",
+              "haan4"
+            ]
+          },
+          {
+            "character": " ",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "接",
+            "jyutping": "zip3",
+            "candidates": [
+              "zip3"
+            ]
+          },
+          {
+            "character": "近",
+            "jyutping": "gan6",
+            "candidates": [
+              "gan6",
+              "kan5",
+              "gan2"
+            ]
+          },
+          {
+            "character": "消",
+            "jyutping": "siu1",
+            "candidates": [
+              "siu1"
+            ]
+          },
+          {
+            "character": "失",
+            "jyutping": "sat1",
+            "candidates": [
+              "sat1",
+              "jat6"
+            ]
+          },
+          {
+            "character": "的",
+            "jyutping": "dik1",
+            "candidates": [
+              "dik1"
+            ]
+          },
+          {
+            "character": "光",
+            "jyutping": "gwong1",
+            "candidates": [
+              "gwong1",
+              "gong1",
+              "gwong4"
+            ]
+          },
+          {
+            "character": " ",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "再",
+            "jyutping": "zoi3",
+            "candidates": [
+              "zoi3"
+            ]
+          },
+          {
+            "character": "望",
+            "jyutping": "mong6",
+            "candidates": [
+              "mong6",
+              "mong4",
+              "mong2"
+            ]
+          },
+          {
+            "character": "到",
+            "jyutping": "dou3",
+            "candidates": [
+              "dou3",
+              "dou2"
+            ]
+          }
+        ],
+        "stanza": false,
+        "spoken": "令我再見到人間仲有善良嘅光。",
+        "note": ""
+      },
+      {
+        "text": "掛念簡單的相處 各懷善意的偶遇",
+        "units": [
+          {
+            "character": "掛",
+            "jyutping": "gwaa3",
+            "candidates": [
+              "gwaa3",
+              "kwaa3",
+              "gwaa2"
+            ]
+          },
+          {
+            "character": "念",
+            "jyutping": "nim6",
+            "candidates": [
+              "nim6",
+              "jaa6",
+              "je6",
+              "lim6",
+              "din6"
+            ]
+          },
+          {
+            "character": "簡",
+            "jyutping": "gaan2",
+            "candidates": [
+              "gaan2",
+              "kaan2"
+            ]
+          },
+          {
+            "character": "單",
+            "jyutping": "daan1",
+            "candidates": [
+              "daan1",
+              "sim4",
+              "sin4",
+              "sin6"
+            ]
+          },
+          {
+            "character": "的",
+            "jyutping": "dik1",
+            "candidates": [
+              "dik1"
+            ]
+          },
+          {
+            "character": "相",
+            "jyutping": "soeng1",
+            "candidates": [
+              "soeng1",
+              "soeng2",
+              "soeng3"
+            ]
+          },
+          {
+            "character": "處",
+            "jyutping": "cyu3",
+            "candidates": [
+              "cyu3",
+              "cyu5",
+              "cyu2",
+              "syu3",
+              "syu2"
+            ]
+          },
+          {
+            "character": " ",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "各",
+            "jyutping": "gok3",
+            "candidates": [
+              "gok3"
+            ]
+          },
+          {
+            "character": "懷",
+            "jyutping": "waai4",
+            "candidates": [
+              "waai4"
+            ]
+          },
+          {
+            "character": "善",
+            "jyutping": "sin6",
+            "candidates": [
+              "sin6"
+            ]
+          },
+          {
+            "character": "意",
+            "jyutping": "ji3",
+            "candidates": [
+              "ji3",
+              "ji2",
+              "ji1"
+            ]
+          },
+          {
+            "character": "的",
+            "jyutping": "dik1",
+            "candidates": [
+              "dik1"
+            ]
+          },
+          {
+            "character": "偶",
+            "jyutping": "ngau5",
+            "candidates": [
+              "ngau5",
+              "au5"
+            ]
+          },
+          {
+            "character": "遇",
+            "jyutping": "jyu6",
+            "candidates": [
+              "jyu6"
+            ]
+          }
+        ],
+        "stanza": true,
+        "spoken": "我懷念大家帶住善意偶然相遇。",
+        "note": ""
+      },
+      {
+        "text": "自何日失信心 懷疑另有意思",
+        "units": [
+          {
+            "character": "自",
+            "jyutping": "zi6",
+            "candidates": [
+              "zi6",
+              "zi2",
+              "gi6"
+            ]
+          },
+          {
+            "character": "何",
+            "jyutping": "ho4",
+            "candidates": [
+              "ho4",
+              "ho6",
+              "ho2"
+            ]
+          },
+          {
+            "character": "日",
+            "jyutping": "jat6",
+            "candidates": [
+              "jat6",
+              "mik6",
+              "jat2"
+            ]
+          },
+          {
+            "character": "失",
+            "jyutping": "sat1",
+            "candidates": [
+              "sat1",
+              "jat6"
+            ]
+          },
+          {
+            "character": "信",
+            "jyutping": "seon3",
+            "candidates": [
+              "seon3",
+              "san1",
+              "seon2"
+            ]
+          },
+          {
+            "character": "心",
+            "jyutping": "sam1",
+            "candidates": [
+              "sam1",
+              "san1"
+            ]
+          },
+          {
+            "character": " ",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "懷",
+            "jyutping": "waai4",
+            "candidates": [
+              "waai4"
+            ]
+          },
+          {
+            "character": "疑",
+            "jyutping": "ji4",
+            "candidates": [
+              "ji4"
+            ]
+          },
+          {
+            "character": "另",
+            "jyutping": "ling6",
+            "candidates": [
+              "ling6"
+            ]
+          },
+          {
+            "character": "有",
+            "jyutping": "jau5",
+            "candidates": [
+              "jau5",
+              "jau6"
+            ]
+          },
+          {
+            "character": "意",
+            "jyutping": "ji3",
+            "candidates": [
+              "ji3",
+              "ji2",
+              "ji1"
+            ]
+          },
+          {
+            "character": "思",
+            "jyutping": "si1",
+            "candidates": [
+              "si1",
+              "si3",
+              "soi1"
+            ]
+          }
+        ],
+        "stanza": false,
+        "spoken": "由幾時開始，我唔再相信別人嘅好意？",
+        "note": ""
+      },
+      {
+        "text": "明明不需要 待我好",
+        "units": [
+          {
+            "character": "明",
+            "jyutping": "ming4",
+            "candidates": [
+              "ming4",
+              "ming2"
+            ]
+          },
+          {
+            "character": "明",
+            "jyutping": "ming4",
+            "candidates": [
+              "ming4",
+              "ming2"
+            ]
+          },
+          {
+            "character": "不",
+            "jyutping": "bat1",
+            "candidates": [
+              "bat1",
+              "fau2",
+              "pei1"
+            ]
+          },
+          {
+            "character": "需",
+            "jyutping": "seoi1",
+            "candidates": [
+              "seoi1"
+            ]
+          },
+          {
+            "character": "要",
+            "jyutping": "jiu3",
+            "candidates": [
+              "jiu3",
+              "jiu2",
+              "jiu1"
+            ]
+          },
+          {
+            "character": " ",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "待",
+            "jyutping": "doi6",
+            "candidates": [
+              "doi6",
+              "daai1"
+            ]
+          },
+          {
+            "character": "我",
+            "jyutping": "ngo5",
+            "candidates": [
+              "ngo5",
+              "o5"
+            ]
+          },
+          {
+            "character": "好",
+            "jyutping": "hou2",
+            "candidates": [
+              "hou2",
+              "hou3"
+            ]
+          }
+        ],
+        "stanza": false,
+        "spoken": "你明明冇責任對我咁好。",
+        "note": ""
+      },
+      {
+        "text": "為何竟普照 我路途",
+        "units": [
+          {
+            "character": "為",
+            "jyutping": "wai6",
+            "candidates": [
+              "wai6",
+              "wai4",
+              "wai2"
+            ]
+          },
+          {
+            "character": "何",
+            "jyutping": "ho4",
+            "candidates": [
+              "ho4",
+              "ho6",
+              "ho2"
+            ]
+          },
+          {
+            "character": "竟",
+            "jyutping": "ging2",
+            "candidates": [
+              "ging2"
+            ]
+          },
+          {
+            "character": "普",
+            "jyutping": "pou2",
+            "candidates": [
+              "pou2"
+            ]
+          },
+          {
+            "character": "照",
+            "jyutping": "ziu3",
+            "candidates": [
+              "ziu3"
+            ]
+          },
+          {
+            "character": " ",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "我",
+            "jyutping": "ngo5",
+            "candidates": [
+              "ngo5",
+              "o5"
+            ]
+          },
+          {
+            "character": "路",
+            "jyutping": "lou6",
+            "candidates": [
+              "lou6",
+              "lou2",
+              "lou3"
+            ]
+          },
+          {
+            "character": "途",
+            "jyutping": "tou4",
+            "candidates": [
+              "tou4"
+            ]
+          }
+        ],
+        "stanza": true,
+        "spoken": "你嘅善意點解照亮咗我嘅路？",
+        "note": ""
+      },
+      {
+        "text": "其實你 不過路人",
+        "units": [
+          {
+            "character": "其",
+            "jyutping": "kei4",
+            "candidates": [
+              "kei4",
+              "gei1",
+              "gei6"
+            ]
+          },
+          {
+            "character": "實",
+            "jyutping": "sat6",
+            "candidates": [
+              "sat6"
+            ]
+          },
+          {
+            "character": "你",
+            "jyutping": "nei5",
+            "candidates": [
+              "nei5",
+              "lei5"
+            ]
+          },
+          {
+            "character": " ",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "不",
+            "jyutping": "bat1",
+            "candidates": [
+              "bat1",
+              "fau2",
+              "pei1"
+            ]
+          },
+          {
+            "character": "過",
+            "jyutping": "gwo3",
+            "candidates": [
+              "gwo3",
+              "gwo1",
+              "go2",
+              "gwo2",
+              "go1",
+              "go3",
+              "go4"
+            ]
+          },
+          {
+            "character": "路",
+            "jyutping": "lou6",
+            "candidates": [
+              "lou6",
+              "lou2",
+              "lou3"
+            ]
+          },
+          {
+            "character": "人",
+            "jyutping": "jan4",
+            "candidates": [
+              "jan4",
+              "jan2",
+              "jan1"
+            ]
+          }
+        ],
+        "stanza": false,
+        "spoken": "其實你只係一個路過嘅人。",
+        "note": ""
+      },
+      {
+        "text": "回頭就 再找不到",
+        "units": [
+          {
+            "character": "回",
+            "jyutping": "wui4",
+            "candidates": [
+              "wui4",
+              "wui2",
+              "wui6"
+            ]
+          },
+          {
+            "character": "頭",
+            "jyutping": "tau4",
+            "candidates": [
+              "tau4",
+              "tau2"
+            ]
+          },
+          {
+            "character": "就",
+            "jyutping": "zau6",
+            "candidates": [
+              "zau6"
+            ]
+          },
+          {
+            "character": " ",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "再",
+            "jyutping": "zoi3",
+            "candidates": [
+              "zoi3"
+            ]
+          },
+          {
+            "character": "找",
+            "jyutping": "zaau2",
+            "candidates": [
+              "zaau2"
+            ]
+          },
+          {
+            "character": "不",
+            "jyutping": "bat1",
+            "candidates": [
+              "bat1",
+              "fau2",
+              "pei1"
+            ]
+          },
+          {
+            "character": "到",
+            "jyutping": "dou3",
+            "candidates": [
+              "dou3",
+              "dou2"
+            ]
+          }
+        ],
+        "stanza": false,
+        "spoken": "一回頭，已經搵唔返你。",
+        "note": ""
+      },
+      {
+        "text": "小恩賜 大美好",
+        "units": [
+          {
+            "character": "小",
+            "jyutping": "siu2",
+            "candidates": [
+              "siu2"
+            ]
+          },
+          {
+            "character": "恩",
+            "jyutping": "jan1",
+            "candidates": [
+              "jan1"
+            ]
+          },
+          {
+            "character": "賜",
+            "jyutping": "ci3",
+            "candidates": [
+              "ci3"
+            ]
+          },
+          {
+            "character": " ",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "大",
+            "jyutping": "daai6",
+            "candidates": [
+              "daai6",
+              "taai3",
+              "daai2",
+              "daai1"
+            ]
+          },
+          {
+            "character": "美",
+            "jyutping": "mei5",
+            "candidates": [
+              "mei5"
+            ]
+          },
+          {
+            "character": "好",
+            "jyutping": "hou2",
+            "candidates": [
+              "hou2",
+              "hou3"
+            ]
+          }
+        ],
+        "stanza": false,
+        "spoken": "少少幫助，帶嚟好大嘅溫暖。",
+        "note": ""
+      },
+      {
+        "text": "給悲劇都市 還原 樂觀指數",
+        "units": [
+          {
+            "character": "給",
+            "jyutping": "kap1",
+            "candidates": [
+              "kap1"
+            ]
+          },
+          {
+            "character": "悲",
+            "jyutping": "bei1",
+            "candidates": [
+              "bei1"
+            ]
+          },
+          {
+            "character": "劇",
+            "jyutping": "kek6",
+            "candidates": [
+              "kek6"
+            ]
+          },
+          {
+            "character": "都",
+            "jyutping": "dou1",
+            "candidates": [
+              "dou1"
+            ]
+          },
+          {
+            "character": "市",
+            "jyutping": "si5",
+            "candidates": [
+              "si5",
+              "si2",
+              "si6"
+            ]
+          },
+          {
+            "character": " ",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "還",
+            "jyutping": "waan4",
+            "candidates": [
+              "waan4",
+              "syun4"
+            ]
+          },
+          {
+            "character": "原",
+            "jyutping": "jyun4",
+            "candidates": [
+              "jyun4",
+              "jyun5",
+              "jyun6"
+            ]
+          },
+          {
+            "character": " ",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "樂",
+            "jyutping": "lok6",
+            "candidates": [
+              "lok6",
+              "ngok6",
+              "ngaau6",
+              "lok3",
+              "aau4",
+              "ngaau4",
+              "aau6",
+              "ok6"
+            ]
+          },
+          {
+            "character": "觀",
+            "jyutping": "gun1",
+            "candidates": [
+              "gun1",
+              "gun3",
+              "gwun1",
+              "gwun3"
+            ]
+          },
+          {
+            "character": "指",
+            "jyutping": "zi2",
+            "candidates": [
+              "zi2"
+            ]
+          },
+          {
+            "character": "數",
+            "jyutping": "sou3",
+            "candidates": [
+              "sou3",
+              "sou2",
+              "sok3",
+              "cuk1"
+            ]
+          }
+        ],
+        "stanza": false,
+        "spoken": "令呢個城市重新多返啲希望。",
+        "note": ""
+      },
+      {
+        "text": "讓人間 接近消失的光 再望到",
+        "units": [
+          {
+            "character": "讓",
+            "jyutping": "joeng6",
+            "candidates": [
+              "joeng6"
+            ]
+          },
+          {
+            "character": "人",
+            "jyutping": "jan4",
+            "candidates": [
+              "jan4",
+              "jan2",
+              "jan1"
+            ]
+          },
+          {
+            "character": "間",
+            "jyutping": "gaan1",
+            "candidates": [
+              "gaan1",
+              "gaan3",
+              "haan4"
+            ]
+          },
+          {
+            "character": " ",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "接",
+            "jyutping": "zip3",
+            "candidates": [
+              "zip3"
+            ]
+          },
+          {
+            "character": "近",
+            "jyutping": "gan6",
+            "candidates": [
+              "gan6",
+              "kan5",
+              "gan2"
+            ]
+          },
+          {
+            "character": "消",
+            "jyutping": "siu1",
+            "candidates": [
+              "siu1"
+            ]
+          },
+          {
+            "character": "失",
+            "jyutping": "sat1",
+            "candidates": [
+              "sat1",
+              "jat6"
+            ]
+          },
+          {
+            "character": "的",
+            "jyutping": "dik1",
+            "candidates": [
+              "dik1"
+            ]
+          },
+          {
+            "character": "光",
+            "jyutping": "gwong1",
+            "candidates": [
+              "gwong1",
+              "gong1",
+              "gwong4"
+            ]
+          },
+          {
+            "character": " ",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "再",
+            "jyutping": "zoi3",
+            "candidates": [
+              "zoi3"
+            ]
+          },
+          {
+            "character": "望",
+            "jyutping": "mong6",
+            "candidates": [
+              "mong6",
+              "mong4",
+              "mong2"
+            ]
+          },
+          {
+            "character": "到",
+            "jyutping": "dou3",
+            "candidates": [
+              "dou3",
+              "dou2"
+            ]
+          }
+        ],
+        "stanza": false,
+        "spoken": "令我再見到人間仲有善良嘅光。",
+        "note": ""
+      },
+      {
+        "text": "願傳頌 你的好",
+        "units": [
+          {
+            "character": "願",
+            "jyutping": "jyun6",
+            "candidates": [
+              "jyun6",
+              "jyun2"
+            ]
+          },
+          {
+            "character": "傳",
+            "jyutping": "cyun4",
+            "candidates": [
+              "cyun4",
+              "zyun6",
+              "zyun2",
+              "zyun3"
+            ]
+          },
+          {
+            "character": "頌",
+            "jyutping": "zung6",
+            "candidates": [
+              "zung6",
+              "jung4"
+            ]
+          },
+          {
+            "character": " ",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "你",
+            "jyutping": "nei5",
+            "candidates": [
+              "nei5",
+              "lei5"
+            ]
+          },
+          {
+            "character": "的",
+            "jyutping": "dik1",
+            "candidates": [
+              "dik1"
+            ]
+          },
+          {
+            "character": "好",
+            "jyutping": "hou2",
+            "candidates": [
+              "hou2",
+              "hou3"
+            ]
+          }
+        ],
+        "stanza": true,
+        "spoken": "我想將你嘅好講畀更多人知。",
+        "note": ""
+      },
+      {
+        "text": "好比旱地種 薰衣草",
+        "units": [
+          {
+            "character": "好",
+            "jyutping": "hou2",
+            "candidates": [
+              "hou2",
+              "hou3"
+            ]
+          },
+          {
+            "character": "比",
+            "jyutping": "bei2",
+            "candidates": [
+              "bei2",
+              "bei6",
+              "bei3",
+              "pei4"
+            ]
+          },
+          {
+            "character": "旱",
+            "jyutping": "hon5",
+            "candidates": [
+              "hon5"
+            ]
+          },
+          {
+            "character": "地",
+            "jyutping": "dei6",
+            "candidates": [
+              "dei6",
+              "deng6",
+              "dei2",
+              "di4"
+            ]
+          },
+          {
+            "character": "種",
+            "jyutping": "zung2",
+            "candidates": [
+              "zung2",
+              "zung3"
+            ]
+          },
+          {
+            "character": " ",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "薰",
+            "jyutping": "fan1",
+            "candidates": [
+              "fan1",
+              "wan1"
+            ]
+          },
+          {
+            "character": "衣",
+            "jyutping": "ji1",
+            "candidates": [
+              "ji1",
+              "ji3"
+            ]
+          },
+          {
+            "character": "草",
+            "jyutping": "cou2",
+            "candidates": [
+              "cou2"
+            ]
+          }
+        ],
+        "stanza": false,
+        "spoken": "你嘅善意好似喺乾地種出薰衣草。",
+        "note": ""
+      },
+      {
+        "text": "無名氏 毋問回報",
+        "units": [
+          {
+            "character": "無",
+            "jyutping": "mou4",
+            "candidates": [
+              "mou4",
+              "mo4",
+              "mou5"
+            ]
+          },
+          {
+            "character": "名",
+            "jyutping": "ming4",
+            "candidates": [
+              "ming4",
+              "meng2",
+              "meng4"
+            ]
+          },
+          {
+            "character": "氏",
+            "jyutping": "si6",
+            "candidates": [
+              "si6",
+              "zi1"
+            ]
+          },
+          {
+            "character": " ",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "毋",
+            "jyutping": "mou4",
+            "candidates": [
+              "mou4"
+            ]
+          },
+          {
+            "character": "問",
+            "jyutping": "man6",
+            "candidates": [
+              "man6"
+            ]
+          },
+          {
+            "character": "回",
+            "jyutping": "wui4",
+            "candidates": [
+              "wui4",
+              "wui2",
+              "wui6"
+            ]
+          },
+          {
+            "character": "報",
+            "jyutping": "bou3",
+            "candidates": [
+              "bou3",
+              "bou2",
+              "bou5"
+            ]
+          }
+        ],
+        "stanza": false,
+        "spoken": "你冇留低姓名，亦冇要求回報。",
+        "note": ""
+      },
+      {
+        "text": "留芳於瘠土",
+        "units": [
+          {
+            "character": "留",
+            "jyutping": "lau4",
+            "candidates": [
+              "lau4",
+              "lau1"
+            ]
+          },
+          {
+            "character": "芳",
+            "jyutping": "fong1",
+            "candidates": [
+              "fong1"
+            ]
+          },
+          {
+            "character": "於",
+            "jyutping": "jyu1",
+            "candidates": [
+              "jyu1",
+              "wu1",
+              "jyu4"
+            ]
+          },
+          {
+            "character": "瘠",
+            "jyutping": "zek3",
+            "candidates": [
+              "zek3",
+              "zik3",
+              "zik6"
+            ]
+          },
+          {
+            "character": "土",
+            "jyutping": "tou2",
+            "candidates": [
+              "tou2"
+            ]
+          }
+        ],
+        "stanza": false,
+        "spoken": "善意喺貧瘠嘅地方都留得低。",
+        "note": ""
+      },
+      {
+        "text": "明明心灰了 又碰到",
+        "units": [
+          {
+            "character": "明",
+            "jyutping": "ming4",
+            "candidates": [
+              "ming4",
+              "ming2"
+            ]
+          },
+          {
+            "character": "明",
+            "jyutping": "ming4",
+            "candidates": [
+              "ming4",
+              "ming2"
+            ]
+          },
+          {
+            "character": "心",
+            "jyutping": "sam1",
+            "candidates": [
+              "sam1",
+              "san1"
+            ]
+          },
+          {
+            "character": "灰",
+            "jyutping": "fui1",
+            "candidates": [
+              "fui1",
+              "fiu1"
+            ]
+          },
+          {
+            "character": "了",
+            "jyutping": "liu5",
+            "candidates": [
+              "liu5",
+              "liu1",
+              "liu4",
+              "laa1",
+              "liu2"
+            ]
+          },
+          {
+            "character": " ",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "又",
+            "jyutping": "jau6",
+            "candidates": [
+              "jau6"
+            ]
+          },
+          {
+            "character": "碰",
+            "jyutping": "pung3",
+            "candidates": [
+              "pung3"
+            ]
+          },
+          {
+            "character": "到",
+            "jyutping": "dou3",
+            "candidates": [
+              "dou3",
+              "dou2"
+            ]
+          }
+        ],
+        "stanza": true,
+        "spoken": "我已經灰心，偏偏又遇到好人。",
+        "note": ""
+      },
+      {
+        "text": "如羣星普照 我路途",
+        "units": [
+          {
+            "character": "如",
+            "jyutping": "jyu4",
+            "candidates": [
+              "jyu4"
+            ]
+          },
+          {
+            "character": "羣",
+            "jyutping": "kwan4",
+            "candidates": [
+              "kwan4"
+            ]
+          },
+          {
+            "character": "星",
+            "jyutping": "sing1",
+            "candidates": [
+              "sing1",
+              "seng1"
+            ]
+          },
+          {
+            "character": "普",
+            "jyutping": "pou2",
+            "candidates": [
+              "pou2"
+            ]
+          },
+          {
+            "character": "照",
+            "jyutping": "ziu3",
+            "candidates": [
+              "ziu3"
+            ]
+          },
+          {
+            "character": " ",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "我",
+            "jyutping": "ngo5",
+            "candidates": [
+              "ngo5",
+              "o5"
+            ]
+          },
+          {
+            "character": "路",
+            "jyutping": "lou6",
+            "candidates": [
+              "lou6",
+              "lou2",
+              "lou3"
+            ]
+          },
+          {
+            "character": "途",
+            "jyutping": "tou4",
+            "candidates": [
+              "tou4"
+            ]
+          }
+        ],
+        "stanza": false,
+        "spoken": "佢哋好似好多星星，照亮我嘅路。",
+        "note": ""
+      },
+      {
+        "text": "無限個 親切路人 潛藏在 冷冰冰小島",
+        "units": [
+          {
+            "character": "無",
+            "jyutping": "mou4",
+            "candidates": [
+              "mou4",
+              "mo4",
+              "mou5"
+            ]
+          },
+          {
+            "character": "限",
+            "jyutping": "haan6",
+            "candidates": [
+              "haan6"
+            ]
+          },
+          {
+            "character": "個",
+            "jyutping": "go3",
+            "candidates": [
+              "go3",
+              "go2",
+              "go6"
+            ]
+          },
+          {
+            "character": " ",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "親",
+            "jyutping": "can1",
+            "candidates": [
+              "can1",
+              "can3"
+            ]
+          },
+          {
+            "character": "切",
+            "jyutping": "cit3",
+            "candidates": [
+              "cit3",
+              "cai3",
+              "cit1"
+            ]
+          },
+          {
+            "character": "路",
+            "jyutping": "lou6",
+            "candidates": [
+              "lou6",
+              "lou2",
+              "lou3"
+            ]
+          },
+          {
+            "character": "人",
+            "jyutping": "jan4",
+            "candidates": [
+              "jan4",
+              "jan2",
+              "jan1"
+            ]
+          },
+          {
+            "character": " ",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "潛",
+            "jyutping": "cim4",
+            "candidates": [
+              "cim4"
+            ]
+          },
+          {
+            "character": "藏",
+            "jyutping": "cong4",
+            "candidates": [
+              "cong4",
+              "zong6",
+              "zong1"
+            ]
+          },
+          {
+            "character": "在",
+            "jyutping": "zoi6",
+            "candidates": [
+              "zoi6",
+              "zoi2"
+            ]
+          },
+          {
+            "character": " ",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "冷",
+            "jyutping": "laang5",
+            "candidates": [
+              "laang5",
+              "laang1",
+              "lang1"
+            ]
+          },
+          {
+            "character": "冰",
+            "jyutping": "bing1",
+            "candidates": [
+              "bing1",
+              "jing4",
+              "king4"
+            ]
+          },
+          {
+            "character": "冰",
+            "jyutping": "bing1",
+            "candidates": [
+              "bing1",
+              "jing4",
+              "king4"
+            ]
+          },
+          {
+            "character": "小",
+            "jyutping": "siu2",
+            "candidates": [
+              "siu2"
+            ]
+          },
+          {
+            "character": "島",
+            "jyutping": "dou2",
+            "candidates": [
+              "dou2"
+            ]
+          }
+        ],
+        "stanza": false,
+        "spoken": "喺呢個冷冰冰嘅城市，其實藏住好多熱心嘅路人。",
+        "note": ""
+      },
+      {
+        "text": "心穿了 為我補",
+        "units": [
+          {
+            "character": "心",
+            "jyutping": "sam1",
+            "candidates": [
+              "sam1",
+              "san1"
+            ]
+          },
+          {
+            "character": "穿",
+            "jyutping": "cyun1",
+            "candidates": [
+              "cyun1"
+            ]
+          },
+          {
+            "character": "了",
+            "jyutping": "liu5",
+            "candidates": [
+              "liu5",
+              "liu1",
+              "liu4",
+              "laa1",
+              "liu2"
+            ]
+          },
+          {
+            "character": " ",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "為",
+            "jyutping": "wai6",
+            "candidates": [
+              "wai6",
+              "wai4",
+              "wai2"
+            ]
+          },
+          {
+            "character": "我",
+            "jyutping": "ngo5",
+            "candidates": [
+              "ngo5",
+              "o5"
+            ]
+          },
+          {
+            "character": "補",
+            "jyutping": "bou2",
+            "candidates": [
+              "bou2"
+            ]
+          }
+        ],
+        "stanza": false,
+        "spoken": "我個心受咗傷，你幫我修補。",
+        "note": ""
+      },
+      {
+        "text": "感激遇到你 證實仁慈並非 是少數",
+        "units": [
+          {
+            "character": "感",
+            "jyutping": "gam2",
+            "candidates": [
+              "gam2"
+            ]
+          },
+          {
+            "character": "激",
+            "jyutping": "gik1",
+            "candidates": [
+              "gik1"
+            ]
+          },
+          {
+            "character": "遇",
+            "jyutping": "jyu6",
+            "candidates": [
+              "jyu6"
+            ]
+          },
+          {
+            "character": "到",
+            "jyutping": "dou3",
+            "candidates": [
+              "dou3",
+              "dou2"
+            ]
+          },
+          {
+            "character": "你",
+            "jyutping": "nei5",
+            "candidates": [
+              "nei5",
+              "lei5"
+            ]
+          },
+          {
+            "character": " ",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "證",
+            "jyutping": "zing3",
+            "candidates": [
+              "zing3"
+            ]
+          },
+          {
+            "character": "實",
+            "jyutping": "sat6",
+            "candidates": [
+              "sat6"
+            ]
+          },
+          {
+            "character": "仁",
+            "jyutping": "jan4",
+            "candidates": [
+              "jan4",
+              "ngan4",
+              "jan2"
+            ]
+          },
+          {
+            "character": "慈",
+            "jyutping": "ci4",
+            "candidates": [
+              "ci4"
+            ]
+          },
+          {
+            "character": "並",
+            "jyutping": "bing6",
+            "candidates": [
+              "bing6",
+              "bing3"
+            ]
+          },
+          {
+            "character": "非",
+            "jyutping": "fei1",
+            "candidates": [
+              "fei1",
+              "fei2"
+            ]
+          },
+          {
+            "character": " ",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "是",
+            "jyutping": "si6",
+            "candidates": [
+              "si6",
+              "si2"
+            ]
+          },
+          {
+            "character": "少",
+            "jyutping": "siu2",
+            "candidates": [
+              "siu2",
+              "siu3"
+            ]
+          },
+          {
+            "character": "數",
+            "jyutping": "sou3",
+            "candidates": [
+              "sou3",
+              "sou2",
+              "sok3",
+              "cuk1"
+            ]
+          }
+        ],
+        "stanza": false,
+        "spoken": "多謝遇到你，令我相信好心人唔少。",
+        "note": ""
+      },
+      {
+        "text": "近乎哭 你就伸出雙手 抱抱",
+        "units": [
+          {
+            "character": "近",
+            "jyutping": "gan6",
+            "candidates": [
+              "gan6",
+              "kan5",
+              "gan2"
+            ]
+          },
+          {
+            "character": "乎",
+            "jyutping": "fu4",
+            "candidates": [
+              "fu4",
+              "fu1",
+              "wu4"
+            ]
+          },
+          {
+            "character": "哭",
+            "jyutping": "huk1",
+            "candidates": [
+              "huk1"
+            ]
+          },
+          {
+            "character": " ",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "你",
+            "jyutping": "nei5",
+            "candidates": [
+              "nei5",
+              "lei5"
+            ]
+          },
+          {
+            "character": "就",
+            "jyutping": "zau6",
+            "candidates": [
+              "zau6"
+            ]
+          },
+          {
+            "character": "伸",
+            "jyutping": "san1",
+            "candidates": [
+              "san1"
+            ]
+          },
+          {
+            "character": "出",
+            "jyutping": "ceot1",
+            "candidates": [
+              "ceot1",
+              "cet1",
+              "cyut1"
+            ]
+          },
+          {
+            "character": "雙",
+            "jyutping": "soeng1",
+            "candidates": [
+              "soeng1",
+              "sung1"
+            ]
+          },
+          {
+            "character": "手",
+            "jyutping": "sau2",
+            "candidates": [
+              "sau2",
+              "sau5"
+            ]
+          },
+          {
+            "character": " ",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "抱",
+            "jyutping": "pou5",
+            "candidates": [
+              "pou5",
+              "paau1",
+              "bou6"
+            ]
+          },
+          {
+            "character": "抱",
+            "jyutping": "pou5",
+            "candidates": [
+              "pou5",
+              "paau1",
+              "bou6"
+            ]
+          }
+        ],
+        "stanza": false,
+        "spoken": "我就嚟喊嗰陣，你伸手抱住我。",
+        "note": ""
+      },
+      {
+        "text": "羣星隱進人海裏",
+        "units": [
+          {
+            "character": "羣",
+            "jyutping": "kwan4",
+            "candidates": [
+              "kwan4"
+            ]
+          },
+          {
+            "character": "星",
+            "jyutping": "sing1",
+            "candidates": [
+              "sing1",
+              "seng1"
+            ]
+          },
+          {
+            "character": "隱",
+            "jyutping": "jan2",
+            "candidates": [
+              "jan2",
+              "jan3"
+            ]
+          },
+          {
+            "character": "進",
+            "jyutping": "zeon3",
+            "candidates": [
+              "zeon3"
+            ]
+          },
+          {
+            "character": "人",
+            "jyutping": "jan4",
+            "candidates": [
+              "jan4",
+              "jan2",
+              "jan1"
+            ]
+          },
+          {
+            "character": "海",
+            "jyutping": "hoi2",
+            "candidates": [
+              "hoi2"
+            ]
+          },
+          {
+            "character": "裏",
+            "jyutping": "leoi5",
+            "candidates": [
+              "leoi5",
+              "lei5",
+              "lei1"
+            ]
+          }
+        ],
+        "stanza": true,
+        "spoken": "幫過我嘅人又走返入人群。",
+        "note": ""
+      },
+      {
+        "text": "從不需要誰嘉許",
+        "units": [
+          {
+            "character": "從",
+            "jyutping": "cung4",
+            "candidates": [
+              "cung4",
+              "sung1",
+              "zung6",
+              "cung1",
+              "zung1",
+              "zung3"
+            ]
+          },
+          {
+            "character": "不",
+            "jyutping": "bat1",
+            "candidates": [
+              "bat1",
+              "fau2",
+              "pei1"
+            ]
+          },
+          {
+            "character": "需",
+            "jyutping": "seoi1",
+            "candidates": [
+              "seoi1"
+            ]
+          },
+          {
+            "character": "要",
+            "jyutping": "jiu3",
+            "candidates": [
+              "jiu3",
+              "jiu2",
+              "jiu1"
+            ]
+          },
+          {
+            "character": "誰",
+            "jyutping": "seoi4",
+            "candidates": [
+              "seoi4",
+              "seoi2"
+            ]
+          },
+          {
+            "character": "嘉",
+            "jyutping": "gaa1",
+            "candidates": [
+              "gaa1"
+            ]
+          },
+          {
+            "character": "許",
+            "jyutping": "heoi2",
+            "candidates": [
+              "heoi2",
+              "fu2"
+            ]
+          }
+        ],
+        "stanza": false,
+        "spoken": "佢哋從來唔需要人讚。",
+        "note": ""
+      },
+      {
+        "text": "如這恩我還不了",
+        "units": [
+          {
+            "character": "如",
+            "jyutping": "jyu4",
+            "candidates": [
+              "jyu4"
+            ]
+          },
+          {
+            "character": "這",
+            "jyutping": "ze5",
+            "candidates": [
+              "ze5",
+              "ze2",
+              "ze3"
+            ]
+          },
+          {
+            "character": "恩",
+            "jyutping": "jan1",
+            "candidates": [
+              "jan1"
+            ]
+          },
+          {
+            "character": "我",
+            "jyutping": "ngo5",
+            "candidates": [
+              "ngo5",
+              "o5"
+            ]
+          },
+          {
+            "character": "還",
+            "jyutping": "waan4",
+            "candidates": [
+              "waan4",
+              "syun4"
+            ]
+          },
+          {
+            "character": "不",
+            "jyutping": "bat1",
+            "candidates": [
+              "bat1",
+              "fau2",
+              "pei1"
+            ]
+          },
+          {
+            "character": "了",
+            "jyutping": "liu5",
+            "candidates": [
+              "liu5",
+              "liu1",
+              "liu4",
+              "laa1",
+              "liu2"
+            ]
+          }
+        ],
+        "stanza": false,
+        "spoken": "如果我冇辦法報答呢份恩情，",
+        "note": ""
+      },
+      {
+        "text": "餘溫等我傳開去",
+        "units": [
+          {
+            "character": "餘",
+            "jyutping": "jyu4",
+            "candidates": [
+              "jyu4"
+            ]
+          },
+          {
+            "character": "溫",
+            "jyutping": "wan1",
+            "candidates": [
+              "wan1"
+            ]
+          },
+          {
+            "character": "等",
+            "jyutping": "dang2",
+            "candidates": [
+              "dang2"
+            ]
+          },
+          {
+            "character": "我",
+            "jyutping": "ngo5",
+            "candidates": [
+              "ngo5",
+              "o5"
+            ]
+          },
+          {
+            "character": "傳",
+            "jyutping": "cyun4",
+            "candidates": [
+              "cyun4",
+              "zyun6",
+              "zyun2",
+              "zyun3"
+            ]
+          },
+          {
+            "character": "開",
+            "jyutping": "hoi1",
+            "candidates": [
+              "hoi1"
+            ]
+          },
+          {
+            "character": "去",
+            "jyutping": "heoi3",
+            "candidates": [
+              "heoi3",
+              "heoi2"
+            ]
+          }
+        ],
+        "stanza": false,
+        "spoken": "我會將呢份溫暖再傳畀其他人。",
+        "note": ""
+      }
+    ]
+  },
+  "dictionary": {
+    "entries": {
+      "街|gaai1": {
+        "traditional": "街",
+        "definitions": [
+          {
+            "text": "street",
+            "source": "CC"
+          },
+          {
+            "text": "CL:條|条[tiao2]",
+            "source": "CC"
+          }
+        ]
+      },
+      "醒|sing2": {
+        "traditional": "醒",
+        "definitions": [
+          {
+            "text": "(adjective) 1. smart; 2. clever; (slang) give (money, advice, somethings as gift)",
+            "source": "CCY"
+          },
+          {
+            "text": "to wake up",
+            "source": "CCY"
+          },
+          {
+            "text": "smart",
+            "source": "CCY"
+          }
+        ]
+      },
+      "我|ngo5": {
+        "traditional": "我",
+        "definitions": [
+          {
+            "text": "I",
+            "source": "CCY"
+          }
+        ]
+      },
+      "手|sau2": {
+        "traditional": "手",
+        "definitions": [
+          {
+            "text": "(noun) 1. classifier for used goods (firsthand, second-hand); 2. (financial terminology) the unit of tradable stocks",
+            "source": "CCY"
+          },
+          {
+            "text": "hand",
+            "source": "CCY"
+          }
+        ]
+      },
+      "想|soeng2": {
+        "traditional": "想",
+        "definitions": [
+          {
+            "text": "to imagine",
+            "source": "CCY"
+          },
+          {
+            "text": "to think",
+            "source": "CCY"
+          }
+        ]
+      },
+      "起|hei2": {
+        "traditional": "起",
+        "definitions": [
+          {
+            "text": "to rise",
+            "source": "CCY"
+          }
+        ]
+      },
+      "如|jyu4": {
+        "traditional": "如",
+        "definitions": [
+          {
+            "text": "(verb) Like",
+            "source": "CCY"
+          },
+          {
+            "text": "as",
+            "source": "CCY"
+          }
+        ]
+      },
+      "雨|jyu5": {
+        "traditional": "雨",
+        "definitions": [
+          {
+            "text": "rain M: 阵zhèn [阵] / 场cháng [场]/rainy/KangXi radical 173",
+            "source": "CCY"
+          },
+          {
+            "text": "rain",
+            "source": "CC"
+          },
+          {
+            "text": "to wet",
+            "source": "CC"
+          }
+        ]
+      },
+      "去|heoi3": {
+        "traditional": "去",
+        "definitions": [
+          {
+            "text": "(adjective) passed away",
+            "source": "CCY"
+          },
+          {
+            "text": "to go/to go to (a place)/to cause to go or send (sb)/(when used either before or after a verb) to go in order to do sth/to be apart from in space or time/(after a verb of motion indicates…",
+            "source": "CCY"
+          },
+          {
+            "text": "to go",
+            "source": "CC"
+          }
+        ]
+      },
+      "士|si6": {
+        "traditional": "士",
+        "definitions": [
+          {
+            "text": "member of the senior ministerial class (old)",
+            "source": "CCY"
+          }
+        ]
+      },
+      "不|bat1": {
+        "traditional": "不",
+        "definitions": [
+          {
+            "text": "(negative prefix)",
+            "source": "CCY"
+          }
+        ]
+      },
+      "你|nei5": {
+        "traditional": "你",
+        "definitions": [
+          {
+            "text": "you (informal, as opposed to courteous 您nín [您])",
+            "source": "CCY"
+          }
+        ]
+      },
+      "跟|gan1": {
+        "traditional": "跟",
+        "definitions": [
+          {
+            "text": "heel",
+            "source": "CCY"
+          }
+        ]
+      },
+      "是|si6": {
+        "traditional": "是",
+        "definitions": [
+          {
+            "text": "correct; right; true",
+            "source": "CC"
+          },
+          {
+            "text": "(adverb for emphatic assertion)",
+            "source": "CC"
+          },
+          {
+            "text": "to be (followed by substantives only)",
+            "source": "CC"
+          }
+        ]
+      },
+      "好|hou2": {
+        "traditional": "好",
+        "definitions": [
+          {
+            "text": "good",
+            "source": "CCY"
+          }
+        ]
+      },
+      "何|ho4": {
+        "traditional": "何",
+        "definitions": [
+          {
+            "text": "1. what 2. how 3. why 4. which 5. where 6. a surname 7. when",
+            "source": "CCY"
+          }
+        ]
+      },
+      "心|sam1": {
+        "traditional": "心",
+        "definitions": [
+          {
+            "text": "heart",
+            "source": "CCY"
+          }
+        ]
+      },
+      "明|ming4": {
+        "traditional": "明",
+        "definitions": [
+          {
+            "text": "(adjective) obvious",
+            "source": "CCY"
+          },
+          {
+            "text": "bright",
+            "source": "CCY"
+          }
+        ]
+      },
+      "需|seoi1": {
+        "traditional": "需",
+        "definitions": [
+          {
+            "text": "(noun) Demand",
+            "source": "CCY"
+          }
+        ]
+      },
+      "要|jiu3": {
+        "traditional": "要",
+        "definitions": [
+          {
+            "text": "important",
+            "source": "CCY"
+          }
+        ]
+      },
+      "路|lou6": {
+        "traditional": "路",
+        "definitions": [
+          {
+            "text": "road M: 条tiáo [条]",
+            "source": "CCY"
+          }
+        ]
+      },
+      "人|jan4": {
+        "traditional": "人",
+        "definitions": [
+          {
+            "text": "man/person/people M: 个gè [个] / 位wèi [位]/mankind/someone else",
+            "source": "CCY"
+          },
+          {
+            "text": "person; people",
+            "source": "CC"
+          },
+          {
+            "text": "CL:個|个[ge4],位[wei4]",
+            "source": "CC"
+          }
+        ]
+      },
+      "就|zau6": {
+        "traditional": "就",
+        "definitions": [
+          {
+            "text": "(verb)1. obey; (adverb) 1. since…then; 2. because of (something), then…; 3. soon; (adverb) exactly;",
+            "source": "CCY"
+          },
+          {
+            "text": "at once",
+            "source": "CCY"
+          }
+        ]
+      },
+      "再|zoi3": {
+        "traditional": "再",
+        "definitions": [
+          {
+            "text": "second; another",
+            "source": "CC"
+          },
+          {
+            "text": "again; once more; re-",
+            "source": "CC"
+          },
+          {
+            "text": "then (after sth, and not until then)",
+            "source": "CC"
+          }
+        ]
+      },
+      "找|zaau2": {
+        "traditional": "找",
+        "definitions": [
+          {
+            "text": "(verb) Search;",
+            "source": "CCY"
+          }
+        ]
+      },
+      "到|dou3": {
+        "traditional": "到",
+        "definitions": [
+          {
+            "text": "(verb) reach",
+            "source": "CCY"
+          },
+          {
+            "text": "to (a place)",
+            "source": "CCY"
+          }
+        ]
+      },
+      "恩|jan1": {
+        "traditional": "恩",
+        "definitions": [
+          {
+            "text": "favor",
+            "source": "CCY"
+          }
+        ]
+      },
+      "美|mei5": {
+        "traditional": "美",
+        "definitions": [
+          {
+            "text": "beautiful",
+            "source": "CCY"
+          }
+        ]
+      },
+      "都|dou1": {
+        "traditional": "都",
+        "definitions": [
+          {
+            "text": "(noun) 1. city; 2. capital",
+            "source": "CCY"
+          },
+          {
+            "text": "all",
+            "source": "CCY"
+          }
+        ]
+      },
+      "原|jyun4": {
+        "traditional": "原",
+        "definitions": [
+          {
+            "text": "former",
+            "source": "CCY"
+          }
+        ]
+      },
+      "接|zip3": {
+        "traditional": "接",
+        "definitions": [
+          {
+            "text": "to receive",
+            "source": "CCY"
+          }
+        ]
+      },
+      "近|gan6": {
+        "traditional": "近",
+        "definitions": [
+          {
+            "text": "near",
+            "source": "CCY"
+          }
+        ]
+      },
+      "失|sat1": {
+        "traditional": "失",
+        "definitions": [
+          {
+            "text": "to lose",
+            "source": "CCY"
+          }
+        ]
+      },
+      "的|dik1": {
+        "traditional": "的",
+        "definitions": [
+          {
+            "text": "(noun) target",
+            "source": "CCY"
+          },
+          {
+            "text": "of",
+            "source": "CCY"
+          }
+        ]
+      },
+      "望|mong6": {
+        "traditional": "望",
+        "definitions": [
+          {
+            "text": "to hope",
+            "source": "CC"
+          },
+          {
+            "text": "towards",
+            "source": "CC"
+          },
+          {
+            "text": "to visit",
+            "source": "CC"
+          }
+        ]
+      },
+      "念|nim6": {
+        "traditional": "念",
+        "definitions": [
+          {
+            "text": "(verb) Think of",
+            "source": "CCY"
+          },
+          {
+            "text": "to read/to study (a subject)/to attend (a school)/to read aloud/to miss (sb)/idea/remembrance/twenty (banker's anti-fraud numeral corresponding to 廿, 20)/to think of/to miss/to remember/t…",
+            "source": "CCY"
+          },
+          {
+            "text": "idea",
+            "source": "CC"
+          }
+        ]
+      },
+      "相|soeng1": {
+        "traditional": "相",
+        "definitions": [
+          {
+            "text": "(noun) photo",
+            "source": "CCY"
+          },
+          {
+            "text": "each other",
+            "source": "CCY"
+          }
+        ]
+      },
+      "各|gok3": {
+        "traditional": "各",
+        "definitions": [
+          {
+            "text": "each",
+            "source": "CCY"
+          }
+        ]
+      },
+      "意|ji3": {
+        "traditional": "意",
+        "definitions": [
+          {
+            "text": "idea",
+            "source": "CCY"
+          }
+        ]
+      },
+      "自|zi6": {
+        "traditional": "自",
+        "definitions": [
+          {
+            "text": "from",
+            "source": "CCY"
+          }
+        ]
+      },
+      "日|jat6": {
+        "traditional": "日",
+        "definitions": [
+          {
+            "text": "sun",
+            "source": "CCY"
+          }
+        ]
+      },
+      "有|jau5": {
+        "traditional": "有",
+        "definitions": [
+          {
+            "text": "has or have",
+            "source": "CCY"
+          },
+          {
+            "text": "to have",
+            "source": "CCY"
+          }
+        ]
+      },
+      "思|si1": {
+        "traditional": "思",
+        "definitions": [
+          {
+            "text": "(verb) 1. Miss; 2. To think of; (noun) 1. Idea; 2. Thinking",
+            "source": "CCY"
+          },
+          {
+            "text": "to think/to consider/to long for/to miss/thoughts/state of mind/mood/feeling",
+            "source": "CCY"
+          },
+          {
+            "text": "to think",
+            "source": "CC"
+          }
+        ]
+      },
+      "比|bei2": {
+        "traditional": "比",
+        "definitions": [
+          {
+            "text": "(particle used for comparison and \"-er than\")",
+            "source": "CCY"
+          }
+        ]
+      },
+      "地|dei6": {
+        "traditional": "地",
+        "definitions": [
+          {
+            "text": "(slang) suffix of pronouns, same as \"哋\"",
+            "source": "CCY"
+          },
+          {
+            "text": "-ly/structural particle: used before a verb or adjective, linking it to preceding modifying adverbial adjunct/earth/soil/ground/region/the base of the coffin",
+            "source": "CCY"
+          },
+          {
+            "text": "-ly",
+            "source": "CC"
+          }
+        ]
+      },
+      "留|lau4": {
+        "traditional": "留",
+        "definitions": [
+          {
+            "text": "to leave (a message etc)",
+            "source": "CCY"
+          }
+        ]
+      },
+      "了|liu5": {
+        "traditional": "了",
+        "definitions": [
+          {
+            "text": "(modal particle intensifying preceding clause)",
+            "source": "CCY"
+          }
+        ]
+      },
+      "又|jau6": {
+        "traditional": "又",
+        "definitions": [
+          {
+            "text": "(conjunction) used as the and in a mixed fraction e.g. 1- ½",
+            "source": "CCY"
+          },
+          {
+            "text": "(once) again",
+            "source": "CCY"
+          }
+        ]
+      },
+      "星|sing1": {
+        "traditional": "星",
+        "definitions": [
+          {
+            "text": "(noun) 1. planet; 2. Sparks; 3. Celebrity; (slang) to slap (someone's face)",
+            "source": "CCY"
+          },
+          {
+            "text": "star",
+            "source": "CCY"
+          }
+        ]
+      },
+      "在|zoi6": {
+        "traditional": "在",
+        "definitions": [
+          {
+            "text": "(preposition) 1. On, in, at; (verb) Be (alive)",
+            "source": "CCY"
+          },
+          {
+            "text": "(located) at",
+            "source": "CCY"
+          }
+        ]
+      },
+      "冷|laang5": {
+        "traditional": "冷",
+        "definitions": [
+          {
+            "text": "(noun) knitting yarn",
+            "source": "CCY"
+          },
+          {
+            "text": "cold/deserted/desolate/unusual/unexpected/unfamiliar/disinterested/neglected/sarcastic/displeased/sneaky",
+            "source": "CCY"
+          }
+        ]
+      },
+      "冰|bing1": {
+        "traditional": "冰",
+        "definitions": [
+          {
+            "text": "ice M: 块kuài [块]/methamphetamine (slang)/icicles/cold/frost/to freeze/iced/ice-cold",
+            "source": "CCY"
+          },
+          {
+            "text": "ice",
+            "source": "CC"
+          },
+          {
+            "text": "unfriendly",
+            "source": "CC"
+          }
+        ]
+      },
+      "穿|cyun1": {
+        "traditional": "穿",
+        "definitions": [
+          {
+            "text": "to bore through",
+            "source": "CCY"
+          }
+        ]
+      },
+      "感|gam2": {
+        "traditional": "感",
+        "definitions": [
+          {
+            "text": "(verb) Get a cold",
+            "source": "CCY"
+          }
+        ]
+      },
+      "仁|jan4": {
+        "traditional": "仁",
+        "definitions": [
+          {
+            "text": "humane",
+            "source": "CCY"
+          }
+        ]
+      },
+      "慈|ci4": {
+        "traditional": "慈",
+        "definitions": [
+          {
+            "text": "compassionate",
+            "source": "CCY"
+          }
+        ]
+      },
+      "非|fei1": {
+        "traditional": "非",
+        "definitions": [
+          {
+            "text": "to not be",
+            "source": "CCY"
+          }
+        ]
+      },
+      "少|siu2": {
+        "traditional": "少",
+        "definitions": [
+          {
+            "text": "few",
+            "source": "CCY"
+          }
+        ]
+      },
+      "出|ceot1": {
+        "traditional": "出",
+        "definitions": [
+          {
+            "text": "(adjective) outside; (verb) to pay (salary)",
+            "source": "CCY"
+          },
+          {
+            "text": "to go out",
+            "source": "CCY"
+          }
+        ]
+      },
+      "抱|pou5": {
+        "traditional": "抱",
+        "definitions": [
+          {
+            "text": "to hold/to carry (in one's arms)/to hug/to embrace/to surround/to cherish",
+            "source": "CCY"
+          }
+        ]
+      },
+      "海|hoi2": {
+        "traditional": "海",
+        "definitions": [
+          {
+            "text": "ocean",
+            "source": "CCY"
+          }
+        ]
+      },
+      "等|dang2": {
+        "traditional": "等",
+        "definitions": [
+          {
+            "text": "class",
+            "source": "CCY"
+          }
+        ]
+      }
+    },
+    "placements": [
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      []
+    ]
+  },
+  "library": {
+    "slug": "mou-ming-si",
+    "title": "無名氏",
+    "artist": "MC 張天賦",
+    "year": 2026,
+    "cover": "covers/mou-ming-si.webp",
+    "mood": "溫暖",
+    "mood_secondary": "感恩",
+    "mood_source": "歌詞主題",
+    "difficulty": "medium",
+    "difficulty_source": "粵語流行歌曲",
+    "tags": [
+      "粵語流行",
+      "治癒",
+      "善意"
+    ],
+    "added_at": "2026-10-20",
+    "search_key": "無名氏 无名氏 MC 張天賦 Cheung Tinfu"
+  },
+  "audio": {
+    "ready": true,
+    "voice": "WanLung",
+    "localSyllableRoot": "../../jyutping-audio/public/audio/",
+    "edgeRoot": "../../tts-samples/edge/wan-lung/"
+  },
+  "sources": [
+    {
+      "role": "lyrics",
+      "label": "my903 派台歌",
+      "url": "https://www.my903.com/article/6066"
+    },
+    {
+      "role": "album",
+      "label": "Apple Music",
+      "url": "https://music.apple.com/hk/album/%E7%84%A1%E5%90%8D%E6%B0%8F/1868628417"
+    }
+  ],
+  "render": {
+    "variant": "standard",
+    "cssVersion": "20261016-cover-colors",
+    "libraryIndex": 256,
+    "staticLinkHtml": "<a href=\"../song/mou-ming-si/index.html\" lang=\"zh-HK\">無名氏 · MC 張天賦</a>",
+    "albumUrl": "https://music.apple.com/hk/album/%E7%84%A1%E5%90%8D%E6%B0%8F/1868628417",
+    "coverAlt": "MC 張天賦《無名氏 - Single》唱片封面",
+    "noticeHtml": "<p class=\"notice\">歌詞與粵拼核對：<a href=\"https://www.my903.com/article/6066\" target=\"_blank\" rel=\"noopener noreferrer\">my903 派台歌</a>；唱片資料：<a href=\"https://music.apple.com/hk/album/%E7%84%A1%E5%90%8D%E6%B0%8F/1868628417\" target=\"_blank\" rel=\"noopener noreferrer\">Apple Music</a>。</p>"
+  }
+}
