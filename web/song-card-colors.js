@@ -40,7 +40,7 @@
   }
 
   function applyColor(image) {
-    const card = image.closest('.song-card, .library-card');
+    const card = image.closest('.song-card, .library-card') || image.closest('.library-cover');
     if (!card || !image.naturalWidth) return;
     try {
       const color = colorFromCover(image);
@@ -60,7 +60,7 @@
   }
 
   function applySongCardColors(root = document) {
-    root.querySelectorAll('.song-card .cover img, .library-card .library-cover img').forEach(image => {
+    root.querySelectorAll('.song-card .cover img, .library-cover img').forEach(image => {
       if (image.complete) applyColor(image);
       else image.addEventListener('load', () => applyColor(image), {once: true});
     });

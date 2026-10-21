@@ -828,3 +828,5 @@ body.learning-page .credits-footer { background:transparent; border-color:var(--
 .learning-page[data-album="wui-cyun-jyu-dik-ptsd"] { --album-light-a: #e0e9f2; --album-light-b: #dcecf0; }
 
 .learning-page[data-album="si-naa-mo-sing-sai-hou-daai"] { --album-light-a: #eeeee9; --album-light-b: #e5ebe5; }
+
+.learning-page[data-album="switch-jace-chan"] { --album-light-a: #f5edda; --album-light-b: #eee4e8; }
