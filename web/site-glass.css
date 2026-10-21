@@ -808,3 +808,5 @@ body.learning-page .credits-footer { background:transparent; border-color:var(--
 .learning-page[data-album="seung-sam-dik-si-hau-bit-suet-waa"] { --album-light-a: #e3edf0; --album-light-b: #e9ebeb; }
 
 .learning-page[data-album="zi-faat-sing-san-ging-faan-jing"] { --album-light-a: #e9ece7; --album-light-b: #e4e9e8; }
+
+.learning-page[data-album="mou-ji-ming-zong-dik-tung"] { --album-light-a: #efe8df; --album-light-b: #f2e8dd; }
