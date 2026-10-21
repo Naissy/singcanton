@@ -838,3 +838,5 @@ body.learning-page .credits-footer { background:transparent; border-color:var(--
 .learning-page[data-album="wan-dik-zi-seot"] { --album-light-a: #eeeaf0; --album-light-b: #e6e9ed; }
 
 .learning-page[data-album="bit-wai-gou"] { --album-light-a: #e4eee9; --album-light-b: #e9e9e3; }
+
+.learning-page[data-album="nei-dik-syun-sat"] { --album-light-a: #f3e8e6; --album-light-b: #eee8e8; }
