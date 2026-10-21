@@ -804,3 +804,5 @@ body.learning-page .credits-footer { background:transparent; border-color:var(--
 .learning-page[data-album="wui-jik-bun-fan-zung"] { --album-light-a: #e8eef0; --album-light-b: #e6ebed; }
 
 .learning-page[data-album="yan-ngo-siu"] { --album-light-a: #eae9e9; --album-light-b: #e7e7e8; }
+
+.learning-page[data-album="seung-sam-dik-si-hau-bit-suet-waa"] { --album-light-a: #e3edf0; --album-light-b: #e9ebeb; }
