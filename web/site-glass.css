@@ -876,3 +876,5 @@ body.learning-page .credits-footer { background:transparent; border-color:var(--
 .learning-page[data-album="kau-gau-dik-jung-hei"] { --album-light-a: #e5eef2; --album-light-b: #ebe7e5; }
 
 .learning-page[data-album="hung-mou-zi-dei"] { --album-light-a: #dfe9ec; --album-light-b: #e7ecef; }
+
+.learning-page[data-album="ling-dim-jat-miu-hau-dik-sai-gaai"] { --album-light-a: #deecf1; --album-light-b: #eee7df; }
