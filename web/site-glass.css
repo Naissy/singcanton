@@ -822,3 +822,5 @@ body.learning-page .credits-footer { background:transparent; border-color:var(--
 .learning-page[data-album="mou-jau-mou-jyun-mou-gu-dik-han"] { --album-light-a: #ebe7f2; --album-light-b: #ece4ee; }
 
 .learning-page[data-album="heoi-ji-jan-jyu-ngo"] { --album-light-a: #e7eaf1; --album-light-b: #e3e9ee; }
+
+.learning-page[data-album="tin-sang-ji-ban"] { --album-light-a: #f8eedf; --album-light-b: #f4e3d3; }
