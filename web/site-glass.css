@@ -889,3 +889,4 @@ body.learning-page .credits-footer { background:transparent; border-color:var(--
 .learning-page[data-album="sai-min"] { --album-light-a: #e4edf7; --album-light-b: #e7e8f1; }
 .learning-page[data-album="ji-sap-ng-jyun-mou-kuk"] { --album-light-a: #e8e7e5; --album-light-b: #e7e9e7; }
 .learning-page[data-album="seoi-zai-lok-jyun"] { --album-light-a: #e5edf0; --album-light-b: #e8e4d9; }
+.learning-page[data-album="waan-jyun-leoi"] { --album-light-a: #e0e8e9; --album-light-b: #efe7e1; }
