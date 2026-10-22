@@ -892,3 +892,4 @@ body.learning-page .credits-footer { background:transparent; border-color:var(--
 .learning-page[data-album="waan-jyun-leoi"] { --album-light-a: #e0e8e9; --album-light-b: #efe7e1; }
 .learning-page[data-album="pou-dou-zung-sang"] { --album-light-a: #f4e9d6; --album-light-b: #e9e6da; }
 .learning-page[data-album="cau-jip-jyun"] { --album-light-a: #e9e8e3; --album-light-b: #e5e4e0; }
+.learning-page[data-album="dung-gwai-han-ding"] { --album-light-a: #e2e9e3; --album-light-b: #e7e9e4; }
