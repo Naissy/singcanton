@@ -12,3 +12,4 @@
 | `tung-wong-ling-jat-go-sai-gaai-dik-ceot-hau` | 竪 | `syu6` | 豎 | `web/tts-samples/edge/chars/7aea-syu6.mp3` | Edge TTS returned no audio for isolated 竪; 豎 is the same-meaning standard form with verified `syu6`. |
 | `ji-sap-ng-jyun-mou-kuk` | 𥚃 | `leoi5` | 裡 | `web/tts-samples/edge/chars/25683-leoi5.mp3` | Edge TTS returned no audio for isolated 𥚃; 裡 is the standard form with the same verified Jyutping. |
 | `sang-joek-bing-fo` | 讒 | `caam4` | 蠶 | `web/tts-samples/edge/wan-lung/chars/8b92-caam4.mp3` | Edge TTS returned no audio for isolated 讒; the existing 蠶 clip has the same verified Jyutping. |
+| `kung-jan-dik-coeng-mei` | 擻 | `sau2` | 手 | `web/tts-samples/edge/chars/64fb-sau2.mp3` | Edge TTS returned no audio for isolated 擻; the existing 手 clip has the same verified Jyutping. |
