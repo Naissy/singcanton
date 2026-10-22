@@ -923,3 +923,5 @@ body.learning-page .credits-footer { background:transparent; border-color:var(--
 .learning-page[data-album="gwaan-ngo-daan-zi"] { --album-light-a: #e8f1e4; --album-light-b: #f4eddf; }
 
 .learning-page[data-album="dung-ce"] { --album-light-a: #e8edeb; --album-light-b: #f5e9e2; }
+
+.learning-page[data-album="gu-daan"] { --album-light-a: #e5edf8; --album-light-b: #f2eddf; }
