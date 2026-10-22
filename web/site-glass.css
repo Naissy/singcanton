@@ -903,3 +903,4 @@ body.learning-page .credits-footer { background:transparent; border-color:var(--
 .learning-page[data-album="san-dik-bat-zoi-coeng-zing-ming"] { --album-light-a: #e0e6de; --album-light-b: #e9e9e3; }
 .learning-page[data-album="jyu-ngo-mou-gwaan"] { --album-light-a: #dcebee; --album-light-b: #e2e8e6; }
 .learning-page[data-album="zing-sik-hoi-ci"] { --album-light-a: #f7e5d4; --album-light-b: #e9e7d8; }
+.learning-page[data-album="bui-bun"] { --album-light-a: #f3e1dd; --album-light-b: #e9e2e0; }
