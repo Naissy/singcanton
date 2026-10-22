@@ -905,3 +905,5 @@ body.learning-page .credits-footer { background:transparent; border-color:var(--
 .learning-page[data-album="zing-sik-hoi-ci"] { --album-light-a: #f7e5d4; --album-light-b: #e9e7d8; }
 .learning-page[data-album="bui-bun"] { --album-light-a: #f3e1dd; --album-light-b: #e9e2e0; }
 .learning-page[data-album="lau-jat-tin-jyu-nei-cyun-sik"] { --album-light-a: #e6e5df; --album-light-b: #eee7dd; }
+.learning-page[data-album="dei-kau-soeng-dik-zeoi-hau-jat-do-faa"] { --album-light-a: #f1ebdc; --album-light-b: #ece5d6; }
+.learning-page[data-album="zoi-gin-ning-zing-hoi"] { --album-light-a: #e0e9e8; --album-light-b: #e9e8e3; }
