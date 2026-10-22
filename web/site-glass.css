@@ -899,3 +899,4 @@ body.learning-page .credits-footer { background:transparent; border-color:var(--
 .learning-page[data-album="maa-lei-maan-on-liu"] { --album-light-a: #e0e9e8; --album-light-b: #e8ece8; }
 .learning-page[data-album="dai-ji-jan-gaak"] { --album-light-a: #dfe8e5; --album-light-b: #e9e3e0; }
 .learning-page[data-album="gaak-coeng-jau-ji"] { --album-light-a: #e4e6e7; --album-light-b: #e9e7e3; }
+.learning-page[data-album="cam-mut-sing-bun"] { --album-light-a: #e8e8e7; --album-light-b: #f0efed; }
