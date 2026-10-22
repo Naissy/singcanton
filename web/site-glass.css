@@ -912,3 +912,4 @@ body.learning-page .credits-footer { background:transparent; border-color:var(--
 .learning-page[data-album="sang-joek-bing-fo"] { --album-light-a: #f2e9e6; --album-light-b: #e9ebeb; }
 .learning-page[data-album="kung-jan-dik-coeng-mei"] { --album-light-a: #eee8ec; --album-light-b: #e9e5e9; }
 .learning-page[data-album="baak-jiu-je-hang-dik-sau-hang"] { --album-light-a: #f1e9df; --album-light-b: #eee7e3; }
+.learning-page[data-album="ze-go-zi-taai"] { --album-light-a: #e5edf0; --album-light-b: #f2e8e8; }
