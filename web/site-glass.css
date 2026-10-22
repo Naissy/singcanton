@@ -919,3 +919,5 @@ body.learning-page .credits-footer { background:transparent; border-color:var(--
 .learning-page[data-album="kmc"] { --album-light-a: #e4f2f6; --album-light-b: #f4eaf0; }
 
 .learning-page[data-album="seoi-nang-bei-hoi-lyun-oi-ze-si-cing"] { --album-light-a: #e5edf2; --album-light-b: #efedf3; }
+
+.learning-page[data-album="gwaan-ngo-daan-zi"] { --album-light-a: #e8f1e4; --album-light-b: #f4eddf; }
