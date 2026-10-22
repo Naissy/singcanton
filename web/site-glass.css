@@ -915,3 +915,5 @@ body.learning-page .credits-footer { background:transparent; border-color:var(--
 .learning-page[data-album="ze-go-zi-taai"] { --album-light-a: #e5edf0; --album-light-b: #f2e8e8; }
 
 .learning-page[data-album="siu-ceot-zau"] { --album-light-a: #e7f4fa; --album-light-b: #f8eef4; }
+
+.learning-page[data-album="kmc"] { --album-light-a: #e4f2f6; --album-light-b: #f4eaf0; }
