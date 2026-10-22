@@ -897,3 +897,5 @@ body.learning-page .credits-footer { background:transparent; border-color:var(--
 .learning-page[data-album="si-jyut-mat-jyu"] { --album-light-a: #e6e8e4; --album-light-b: #eee6df; }
 .learning-page[data-album="jau-nei-teng-ngo-dik-gu-si"] { --album-light-a: #eee5e8; --album-light-b: #e8e7e4; }
 .learning-page[data-album="maa-lei-maan-on-liu"] { --album-light-a: #e0e9e8; --album-light-b: #e8ece8; }
+.learning-page[data-album="dai-ji-jan-gaak"] { --album-light-a: #dfe8e5; --album-light-b: #e9e3e0; }
+.learning-page[data-album="gaak-coeng-jau-ji"] { --album-light-a: #e4e6e7; --album-light-b: #e9e7e3; }
