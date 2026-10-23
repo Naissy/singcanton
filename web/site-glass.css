@@ -925,3 +925,5 @@ body.learning-page .credits-footer { background:transparent; border-color:var(--
 .learning-page[data-album="dung-ce"] { --album-light-a: #e8edeb; --album-light-b: #f5e9e2; }
 
 .learning-page[data-album="gu-daan"] { --album-light-a: #e5edf8; --album-light-b: #f2eddf; }
+
+.learning-page[data-album="bat-ming-man-kwai-ding"] { --album-light-a: #e3f1eb; --album-light-b: #f7e4dc; }
