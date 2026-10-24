@@ -1,5 +1,10 @@
 (() => {
   'use strict';
+  if (typeof document !== 'undefined' && document.currentScript) {
+    const observability = document.createElement('script');
+    observability.src = new URL('../vercel-observability.js', document.currentScript.src);
+    document.head.appendChild(observability);
+  }
   const MOODS = {breakup:'失恋离别',romance:'浪漫情歌',inspire:'励志自信',nostalgia:'怀旧经典',life:'人生亲友'};
   const ERAS = {pre90:'80年代及以前','90s':'90年代','00s':'2000年代','10s':'2010年至今'};
   const DIFFICULTIES = {easy:'入门',medium:'进阶',hard:'挑战'};
@@ -132,6 +137,8 @@
     image.width = 240;
     image.height = 240;
     image.loading = eager ? 'eager' : 'lazy';
+    const hue = [...song.artist].reduce((sum,char) => (sum * 31 + char.codePointAt(0)) % 360,7);
+    wrap.style.setProperty('--cover-hue',hue);
     wrap.append(el('span','cover-initial',fallback[0]),image);
     image.addEventListener('error',() => {
       if (image.getAttribute('src') !== source) image.src = source;
@@ -174,7 +181,10 @@
     const title = el('a','card-title',song.title);
     title.href = `../song/${song.slug}/index.html`;
     title.lang = 'zh-HK';
-    const meta = el('div','card-meta',`${song.artist} · ${song.year}`);
+    const meta = el('div','card-meta');
+    const artistLink = el('a','',song.artist);
+    artistLink.href = window.SingCantonDiscovery.artistURL(song.artist);
+    meta.append(artistLink,` · ${song.year}`);
     meta.lang = 'zh-HK';
     box.append(artwork,title,meta);
     return box;
@@ -241,16 +251,21 @@
     songs.forEach(song => { const row = artists.get(song.artist) || {count:0,latest:song}; row.count++; if (song.year > row.latest.year) row.latest = song; artists.set(song.artist,row); });
     const topArtists = [...artists].sort((a,b) => b[1].count - a[1].count || b[1].latest.year - a[1].latest.year).slice(0,10);
     frame.append(section('热门歌手',topArtists.map(([artist,info],index) => {
-      const node = button('','artist-tile',() => setState({artist}));
+      const node = el('a','artist-tile');
+      node.href = window.SingCantonDiscovery.artistURL(artist);
+      node.dataset.artistName = artist;
       const sourceCover = artist === '吳雨霏' ? 'covers/fan-sau-jiu-han.webp' : info.latest.cover;
       const tileCover = {...info.latest,cover:ARTIST_TILE_COVERS[sourceCover] || sourceCover};
       node.append(cover(tileCover,index < 4,artist),el('strong','',artist),el('span','',`${info.count} 首`));
       return node;
     })));
-    frame.append(section('按年代',Object.entries(ERAS).map(([key,label]) => tile(label,songs.filter(song => eraForYear(song.year) === key).length,key,() => setState({era:key}))),'tiles'));
-    frame.append(section('按情绪',Object.entries(MOODS).map(([key,label]) => tile(label,songs.filter(song => song.mood === key).length,key,() => setState({mood:key}))),'tiles'));
-    const all = section('全部歌曲',songs.slice(0,12).map((song,index) => card(song,null,index < 4)), 'grid', `${songs.length} 首`);
-    all.append(button(`查看全部 ${songs.length} 首 →`,'view-all',() => setState({results:true})));
+    const discovery = el('div','discovery-home');
+    window.SingCantonDiscovery.home(discovery);
+    frame.append(discovery);
+    const all = section('全部歌曲',songs.slice(0,12).map((song,index) => card(song,null,index < 4)), 'grid');
+    const allLink = el('a','all-songs-link','全部歌曲');
+    allLink.href = '?view=grid';
+    all.querySelector('h2').replaceChildren(allLink);
     frame.append(all);
     return frame;
   }
@@ -292,9 +307,9 @@
     mobileToggle.setAttribute('aria-expanded',String(drawerOpen));
     mobileToggle.setAttribute('aria-controls','library-filters');
     const filtered = filterSongs(songs,state);
-    frame.append(el('h2','results-title',`筛选结果 ${filtered.length} 首`),chosen,mobileToggle,filters);
+    const hasFilters = Boolean(state.mood || state.era || state.artist || state.q || state.collection || (SHOW_DIFFICULTY && state.diff));
+    frame.append(el('h2','results-title',hasFilters ? '筛选结果' : '全部歌曲'),chosen,mobileToggle,filters);
     const toolbar = el('div','results-toolbar');
-    toolbar.append(el('span','',`${filtered.length} 首歌曲`));
     const sort = document.createElement('select'); sort.setAttribute('aria-label','排序');
     const sorts = [['default','默认排序'],['year_desc','年份：新到旧'],['year_asc','年份：旧到新']];
     if (SHOW_DIFFICULTY) sorts.push(['diff_asc','难度：易到难']);
@@ -334,8 +349,10 @@
     moodBar.replaceChildren(chip('全部',!state.mood,() => setState({mood:''})));
     for (const [value,label] of Object.entries(MOODS)) moodBar.append(chip(label,state.mood === value,() => setState({mood:state.mood === value ? '' : value}),value));
     intro.hidden = state.results;
+    moodBar.hidden = !state.results;
     app.replaceChildren(state.results ? results() : home());
     staticLinks.hidden = true;
+    if (!state.results) window.SingCantonDiscovery.fillArtistPortraits(app);
     window.applySongCardColors?.(app);
   }
   render();
