@@ -931,3 +931,5 @@ body.learning-page .credits-footer { background:transparent; border-color:var(--
 .learning-page[data-album="cat-dim-bun-zung-dik-joeng-gwong"] { --album-light-a: #e9e9e7; --album-light-b: #f5f2ef; }
 
 .learning-page[data-album="to-jin-zing"] { --album-light-a: #eef4de; --album-light-b: #f4f1e8; }
+
+.learning-page[data-album="naam-jan-zam-ho-ji"] { --album-light-a: #e5eaf2; --album-light-b: #f1f1f3; }
