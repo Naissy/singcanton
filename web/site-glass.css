@@ -937,3 +937,5 @@ body.learning-page .credits-footer { background:transparent; border-color:var(--
 .learning-page[data-album="je-laan-jan-zing"] { --album-light-a: #f3e9dc; --album-light-b: #ece6e1; }
 
 .learning-page[data-album="ceon-nei-leoi-hang-si-bun-zau"] { --album-light-a: #ede6df; --album-light-b: #f0ece6; }
+
+.learning-page[data-album="mei-loi-dik-go"] { --album-light-a: #e2eef2; --album-light-b: #eaf1f1; }
