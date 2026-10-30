@@ -939,3 +939,4 @@ body.learning-page .credits-footer { background:transparent; border-color:var(--
 .learning-page[data-album="ceon-nei-leoi-hang-si-bun-zau"] { --album-light-a: #ede6df; --album-light-b: #f0ece6; }
 
 .learning-page[data-album="mei-loi-dik-go"] { --album-light-a: #e2eef2; --album-light-b: #eaf1f1; }
+.learning-page[data-album="kung-siu-zi"] { --album-light-a: #f2e9d8; --album-light-b: #ede8e0; }
