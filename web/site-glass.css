@@ -951,3 +951,14 @@ body.learning-page .credits-footer { background:transparent; border-color:var(--
 .learning-page[data-album="nai-pou-saat"] { --album-light-a: #e5e9ed; --album-light-b: #f0ede7; }
 .learning-page[data-album="nei-dou-bat-zi-dou-zi-gei-jau-do-hou"] { --album-light-a: #e8ebe6; --album-light-b: #f1eee8; }
 .learning-page[data-album="zi-man-zi-daap"] { --album-light-a: #f3e8e2; --album-light-b: #f4eddc; }
+
+body[data-album="wu-zou-ji"] { --album-light-a: #e8e9e8; --album-light-b: #c8cbc9; }
+body[data-album="ceoi-bo-zuk-lau"] { --album-light-a: #edeff1; --album-light-b: #d4dbde; }
+body[data-album="cuk-sang"] { --album-light-a: #fafafa; --album-light-b: #f3f3f4; }
+body[data-album="zi-jiu-nei-bat-gaam-gaai"] { --album-light-a: #f2efeb; --album-light-b: #e0d9d0; }
+body[data-album="je-si-geng"] { --album-light-a: #e8eaeb; --album-light-b: #cacfcf; }
+body[data-album="ji-gu-duk-ming-ming"] { --album-light-a: #e9e7e3; --album-light-b: #ccc7bf; }
+body[data-album="wun-ngau-kei-jyu-gei"] { --album-light-a: #e5e6e6; --album-light-b: #c2c4c5; }
+body[data-album="wing-jyu-bok-si"] { --album-light-a: #edeff0; --album-light-b: #d5d9db; }
+body[data-album="oi-soeng-wo-oi-soeng-syun-bat-syun-tung-jam-zi"] { --album-light-a: #eef1f1; --album-light-b: #d7dede; }
+body[data-album="zau-syun-ngo-co-lau-baak-ceot"] { --album-light-a: #f0f0f0; --album-light-b: #dbdddc; }
