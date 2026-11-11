@@ -1,0 +1,2429 @@
+{
+  "slug": "jau-si-wong-fan",
+  "song": {
+    "id": "jau-si-wong-fan",
+    "title": "又是黃昏",
+    "artist": "Beyond",
+    "audioReady": true,
+    "ttsVoice": "WanLung",
+    "lines": [
+      {
+        "text": "街燈影輕吻我也不想記起",
+        "stanza": true,
+        "startSeconds": 28.97,
+        "units": [
+          {
+            "character": "街",
+            "jyutping": "gaai1",
+            "candidates": [
+              "gaai1"
+            ]
+          },
+          {
+            "character": "燈",
+            "jyutping": "dang1",
+            "candidates": [
+              "dang1"
+            ]
+          },
+          {
+            "character": "影",
+            "jyutping": "jing2",
+            "candidates": [
+              "jing2",
+              "jeng2"
+            ]
+          },
+          {
+            "character": "輕",
+            "jyutping": "heng1",
+            "candidates": [
+              "heng1",
+              "hing1",
+              "heng6"
+            ]
+          },
+          {
+            "character": "吻",
+            "jyutping": "man5",
+            "candidates": [
+              "man5"
+            ]
+          },
+          {
+            "character": "我",
+            "jyutping": "ngo5",
+            "candidates": [
+              "ngo5",
+              "o5"
+            ]
+          },
+          {
+            "character": "也",
+            "jyutping": "jaa5",
+            "candidates": [
+              "jaa5",
+              "jaa2",
+              "je1",
+              "jaa4",
+              "jaa6"
+            ]
+          },
+          {
+            "character": "不",
+            "jyutping": "bat1",
+            "candidates": [
+              "bat1",
+              "fau2",
+              "pei1"
+            ]
+          },
+          {
+            "character": "想",
+            "jyutping": "soeng2",
+            "candidates": [
+              "soeng2"
+            ]
+          },
+          {
+            "character": "記",
+            "jyutping": "gei3",
+            "candidates": [
+              "gei3"
+            ]
+          },
+          {
+            "character": "起",
+            "jyutping": "hei2",
+            "candidates": [
+              "hei2"
+            ]
+          }
+        ],
+        "spoken": "",
+        "note": ""
+      },
+      {
+        "text": "獨自在漫步我不知去向",
+        "stanza": false,
+        "startSeconds": 36.0,
+        "units": [
+          {
+            "character": "獨",
+            "jyutping": "duk6",
+            "candidates": [
+              "duk6"
+            ]
+          },
+          {
+            "character": "自",
+            "jyutping": "zi6",
+            "candidates": [
+              "zi6",
+              "zi2",
+              "gi6"
+            ]
+          },
+          {
+            "character": "在",
+            "jyutping": "zoi6",
+            "candidates": [
+              "zoi6",
+              "zoi2"
+            ]
+          },
+          {
+            "character": "漫",
+            "jyutping": "maan6",
+            "candidates": [
+              "maan6",
+              "maan4"
+            ]
+          },
+          {
+            "character": "步",
+            "jyutping": "bou6",
+            "candidates": [
+              "bou6",
+              "fau6"
+            ]
+          },
+          {
+            "character": "我",
+            "jyutping": "ngo5",
+            "candidates": [
+              "ngo5",
+              "o5"
+            ]
+          },
+          {
+            "character": "不",
+            "jyutping": "bat1",
+            "candidates": [
+              "bat1",
+              "fau2",
+              "pei1"
+            ]
+          },
+          {
+            "character": "知",
+            "jyutping": "zi1",
+            "candidates": [
+              "zi1",
+              "zi3"
+            ]
+          },
+          {
+            "character": "去",
+            "jyutping": "heoi3",
+            "candidates": [
+              "heoi3",
+              "heoi2"
+            ]
+          },
+          {
+            "character": "向",
+            "jyutping": "hoeng3",
+            "candidates": [
+              "hoeng3",
+              "hoeng2"
+            ]
+          }
+        ],
+        "spoken": "",
+        "note": ""
+      },
+      {
+        "text": "急速車輛擦過有一雙眼睛",
+        "stanza": false,
+        "startSeconds": 42.83,
+        "units": [
+          {
+            "character": "急",
+            "jyutping": "gap1",
+            "candidates": [
+              "gap1"
+            ]
+          },
+          {
+            "character": "速",
+            "jyutping": "cuk1",
+            "candidates": [
+              "cuk1"
+            ]
+          },
+          {
+            "character": "車",
+            "jyutping": "ce1",
+            "candidates": [
+              "ce1",
+              "geoi1"
+            ]
+          },
+          {
+            "character": "輛",
+            "jyutping": "loeng2",
+            "candidates": [
+              "loeng2",
+              "loeng6"
+            ]
+          },
+          {
+            "character": "擦",
+            "jyutping": "caat3",
+            "candidates": [
+              "caat3",
+              "caat2",
+              "caat4"
+            ]
+          },
+          {
+            "character": "過",
+            "jyutping": "gwo3",
+            "candidates": [
+              "gwo3",
+              "gwo1",
+              "go2",
+              "gwo2",
+              "go1",
+              "go3",
+              "go4"
+            ]
+          },
+          {
+            "character": "有",
+            "jyutping": "jau5",
+            "candidates": [
+              "jau5",
+              "jau6"
+            ]
+          },
+          {
+            "character": "一",
+            "jyutping": "jat1",
+            "candidates": [
+              "jat1"
+            ]
+          },
+          {
+            "character": "雙",
+            "jyutping": "soeng1",
+            "candidates": [
+              "soeng1",
+              "sung1"
+            ]
+          },
+          {
+            "character": "眼",
+            "jyutping": "ngaan5",
+            "candidates": [
+              "ngaan5",
+              "aan2",
+              "ngaam2",
+              "ngaan2",
+              "ngan2",
+              "aan5"
+            ]
+          },
+          {
+            "character": "睛",
+            "jyutping": "zing1",
+            "candidates": [
+              "zing1"
+            ]
+          }
+        ],
+        "spoken": "",
+        "note": ""
+      },
+      {
+        "text": "望着日落下遠方海角處",
+        "stanza": false,
+        "startSeconds": 49.81,
+        "units": [
+          {
+            "character": "望",
+            "jyutping": "mong6",
+            "candidates": [
+              "mong6",
+              "mong4",
+              "mong2"
+            ]
+          },
+          {
+            "character": "着",
+            "jyutping": "zoek6",
+            "candidates": [
+              "zoek6",
+              "zoek3",
+              "ziu1",
+              "zoek2",
+              "zoek4"
+            ]
+          },
+          {
+            "character": "日",
+            "jyutping": "jat6",
+            "candidates": [
+              "jat6",
+              "mik6",
+              "jat2"
+            ]
+          },
+          {
+            "character": "落",
+            "jyutping": "lok6",
+            "candidates": [
+              "lok6",
+              "lok1",
+              "laai3",
+              "laai6",
+              "lok2"
+            ]
+          },
+          {
+            "character": "下",
+            "jyutping": "haa6",
+            "candidates": [
+              "haa6",
+              "haa5",
+              "haa2",
+              "haa1"
+            ]
+          },
+          {
+            "character": "遠",
+            "jyutping": "jyun5",
+            "candidates": [
+              "jyun5",
+              "jyun6",
+              "jyun2"
+            ]
+          },
+          {
+            "character": "方",
+            "jyutping": "fong1",
+            "candidates": [
+              "fong1"
+            ]
+          },
+          {
+            "character": "海",
+            "jyutping": "hoi2",
+            "candidates": [
+              "hoi2"
+            ]
+          },
+          {
+            "character": "角",
+            "jyutping": "gok3",
+            "candidates": [
+              "gok3",
+              "gok2",
+              "luk6"
+            ]
+          },
+          {
+            "character": "處",
+            "jyutping": "cyu5",
+            "candidates": [
+              "cyu5",
+              "cyu3",
+              "cyu2",
+              "syu3",
+              "syu2"
+            ]
+          }
+        ],
+        "spoken": "",
+        "note": ""
+      },
+      {
+        "text": "此刻黃昏晚風輕沁",
+        "stanza": false,
+        "startSeconds": 56.71,
+        "units": [
+          {
+            "character": "此",
+            "jyutping": "ci2",
+            "candidates": [
+              "ci2"
+            ]
+          },
+          {
+            "character": "刻",
+            "jyutping": "haak1",
+            "candidates": [
+              "haak1",
+              "hak1"
+            ]
+          },
+          {
+            "character": "黃",
+            "jyutping": "wong4",
+            "candidates": [
+              "wong4",
+              "wong2"
+            ]
+          },
+          {
+            "character": "昏",
+            "jyutping": "fan1",
+            "candidates": [
+              "fan1",
+              "wan1"
+            ]
+          },
+          {
+            "character": "晚",
+            "jyutping": "maan5",
+            "candidates": [
+              "maan5",
+              "maan2",
+              "maan1",
+              "aa6"
+            ]
+          },
+          {
+            "character": "風",
+            "jyutping": "fung1",
+            "candidates": [
+              "fung1",
+              "fung3"
+            ]
+          },
+          {
+            "character": "輕",
+            "jyutping": "heng1",
+            "candidates": [
+              "heng1",
+              "hing1",
+              "heng6"
+            ]
+          },
+          {
+            "character": "沁",
+            "jyutping": "sam3",
+            "candidates": [
+              "sam3"
+            ]
+          }
+        ],
+        "spoken": "",
+        "note": ""
+      },
+      {
+        "text": "過去理想誰聽我講多一次",
+        "stanza": false,
+        "startSeconds": 63.98,
+        "units": [
+          {
+            "character": "過",
+            "jyutping": "gwo3",
+            "candidates": [
+              "gwo3",
+              "gwo1",
+              "go2",
+              "gwo2",
+              "go1",
+              "go3",
+              "go4"
+            ]
+          },
+          {
+            "character": "去",
+            "jyutping": "heoi3",
+            "candidates": [
+              "heoi3",
+              "heoi2"
+            ]
+          },
+          {
+            "character": "理",
+            "jyutping": "lei5",
+            "candidates": [
+              "lei5",
+              "lei1",
+              "lei4"
+            ]
+          },
+          {
+            "character": "想",
+            "jyutping": "soeng2",
+            "candidates": [
+              "soeng2"
+            ]
+          },
+          {
+            "character": "誰",
+            "jyutping": "seoi4",
+            "candidates": [
+              "seoi4",
+              "seoi2"
+            ]
+          },
+          {
+            "character": "聽",
+            "jyutping": "teng1",
+            "candidates": [
+              "teng1",
+              "ting3",
+              "ting1"
+            ]
+          },
+          {
+            "character": "我",
+            "jyutping": "ngo5",
+            "candidates": [
+              "ngo5",
+              "o5"
+            ]
+          },
+          {
+            "character": "講",
+            "jyutping": "gong2",
+            "candidates": [
+              "gong2"
+            ]
+          },
+          {
+            "character": "多",
+            "jyutping": "do1",
+            "candidates": [
+              "do1",
+              "doe1"
+            ]
+          },
+          {
+            "character": "一",
+            "jyutping": "jat1",
+            "candidates": [
+              "jat1"
+            ]
+          },
+          {
+            "character": "次",
+            "jyutping": "ci3",
+            "candidates": [
+              "ci3",
+              "ci1",
+              "zi1"
+            ]
+          }
+        ],
+        "spoken": "",
+        "note": ""
+      },
+      {
+        "text": "今天在等",
+        "stanza": false,
+        "startSeconds": 70.7,
+        "units": [
+          {
+            "character": "今",
+            "jyutping": "gam1",
+            "candidates": [
+              "gam1"
+            ]
+          },
+          {
+            "character": "天",
+            "jyutping": "tin1",
+            "candidates": [
+              "tin1"
+            ]
+          },
+          {
+            "character": "在",
+            "jyutping": "zoi6",
+            "candidates": [
+              "zoi6",
+              "zoi2"
+            ]
+          },
+          {
+            "character": "等",
+            "jyutping": "dang2",
+            "candidates": [
+              "dang2"
+            ]
+          }
+        ],
+        "spoken": "",
+        "note": ""
+      },
+      {
+        "text": "我看過都市的背面佈滿了誘惑",
+        "stanza": false,
+        "startSeconds": 74.15,
+        "units": [
+          {
+            "character": "我",
+            "jyutping": "ngo5",
+            "candidates": [
+              "ngo5",
+              "o5"
+            ]
+          },
+          {
+            "character": "看",
+            "jyutping": "hon3",
+            "candidates": [
+              "hon3",
+              "hon1"
+            ]
+          },
+          {
+            "character": "過",
+            "jyutping": "gwo3",
+            "candidates": [
+              "gwo3",
+              "gwo1",
+              "go2",
+              "gwo2",
+              "go1",
+              "go3",
+              "go4"
+            ]
+          },
+          {
+            "character": "都",
+            "jyutping": "dou1",
+            "candidates": [
+              "dou1"
+            ]
+          },
+          {
+            "character": "市",
+            "jyutping": "si5",
+            "candidates": [
+              "si5",
+              "si2",
+              "si6"
+            ]
+          },
+          {
+            "character": "的",
+            "jyutping": "dik1",
+            "candidates": [
+              "dik1"
+            ]
+          },
+          {
+            "character": "背",
+            "jyutping": "bui3",
+            "candidates": [
+              "bui3",
+              "bui6",
+              "bui2"
+            ]
+          },
+          {
+            "character": "面",
+            "jyutping": "min6",
+            "candidates": [
+              "min6",
+              "min2"
+            ]
+          },
+          {
+            "character": "佈",
+            "jyutping": "bou3",
+            "candidates": [
+              "bou3"
+            ]
+          },
+          {
+            "character": "滿",
+            "jyutping": "mun5",
+            "candidates": [
+              "mun5",
+              "mun6",
+              "mun2"
+            ]
+          },
+          {
+            "character": "了",
+            "jyutping": "liu5",
+            "candidates": [
+              "liu5",
+              "liu1",
+              "liu4",
+              "laa1",
+              "liu2"
+            ]
+          },
+          {
+            "character": "誘",
+            "jyutping": "jau5",
+            "candidates": [
+              "jau5"
+            ]
+          },
+          {
+            "character": "惑",
+            "jyutping": "waak6",
+            "candidates": [
+              "waak6"
+            ]
+          }
+        ],
+        "spoken": "",
+        "note": ""
+      },
+      {
+        "text": "我看透都市的裏面幻像已不再",
+        "stanza": false,
+        "startSeconds": 81.26,
+        "units": [
+          {
+            "character": "我",
+            "jyutping": "ngo5",
+            "candidates": [
+              "ngo5",
+              "o5"
+            ]
+          },
+          {
+            "character": "看",
+            "jyutping": "hon3",
+            "candidates": [
+              "hon3",
+              "hon1"
+            ]
+          },
+          {
+            "character": "透",
+            "jyutping": "tau3",
+            "candidates": [
+              "tau3",
+              "tau2",
+              "tau1"
+            ]
+          },
+          {
+            "character": "都",
+            "jyutping": "dou1",
+            "candidates": [
+              "dou1"
+            ]
+          },
+          {
+            "character": "市",
+            "jyutping": "si5",
+            "candidates": [
+              "si5",
+              "si2",
+              "si6"
+            ]
+          },
+          {
+            "character": "的",
+            "jyutping": "dik1",
+            "candidates": [
+              "dik1"
+            ]
+          },
+          {
+            "character": "裏",
+            "jyutping": "leoi5",
+            "candidates": [
+              "leoi5",
+              "lei5",
+              "lei1"
+            ]
+          },
+          {
+            "character": "面",
+            "jyutping": "min6",
+            "candidates": [
+              "min6",
+              "min2"
+            ]
+          },
+          {
+            "character": "幻",
+            "jyutping": "waan6",
+            "candidates": [
+              "waan6"
+            ]
+          },
+          {
+            "character": "像",
+            "jyutping": "zoeng6",
+            "candidates": [
+              "zoeng6"
+            ]
+          },
+          {
+            "character": "已",
+            "jyutping": "ji5",
+            "candidates": [
+              "ji5"
+            ]
+          },
+          {
+            "character": "不",
+            "jyutping": "bat1",
+            "candidates": [
+              "bat1",
+              "fau2",
+              "pei1"
+            ]
+          },
+          {
+            "character": "再",
+            "jyutping": "zoi3",
+            "candidates": [
+              "zoi3"
+            ]
+          }
+        ],
+        "spoken": "",
+        "note": ""
+      },
+      {
+        "text": "身邊夜霧迷矇有一絲記憶",
+        "stanza": false,
+        "startSeconds": 91.45,
+        "units": [
+          {
+            "character": "身",
+            "jyutping": "san1",
+            "candidates": [
+              "san1",
+              "gyun1",
+              "kin4",
+              "jyun4",
+              "saan1"
+            ]
+          },
+          {
+            "character": "邊",
+            "jyutping": "bin1",
+            "candidates": [
+              "bin1",
+              "bin6"
+            ]
+          },
+          {
+            "character": "夜",
+            "jyutping": "je6",
+            "candidates": [
+              "je6",
+              "je2"
+            ]
+          },
+          {
+            "character": "霧",
+            "jyutping": "mou6",
+            "candidates": [
+              "mou6"
+            ]
+          },
+          {
+            "character": "迷",
+            "jyutping": "mai4",
+            "candidates": [
+              "mai4"
+            ]
+          },
+          {
+            "character": "矇",
+            "jyutping": "mung4",
+            "candidates": [
+              "mung4",
+              "mung1"
+            ]
+          },
+          {
+            "character": "有",
+            "jyutping": "jau5",
+            "candidates": [
+              "jau5",
+              "jau6"
+            ]
+          },
+          {
+            "character": "一",
+            "jyutping": "jat1",
+            "candidates": [
+              "jat1"
+            ]
+          },
+          {
+            "character": "絲",
+            "jyutping": "si1",
+            "candidates": [
+              "si1"
+            ]
+          },
+          {
+            "character": "記",
+            "jyutping": "gei3",
+            "candidates": [
+              "gei3"
+            ]
+          },
+          {
+            "character": "憶",
+            "jyutping": "jik1",
+            "candidates": [
+              "jik1"
+            ]
+          }
+        ],
+        "spoken": "",
+        "note": ""
+      },
+      {
+        "text": "默默地踱步我不想放棄",
+        "stanza": false,
+        "startSeconds": 98.55,
+        "units": [
+          {
+            "character": "默",
+            "jyutping": "mak6",
+            "candidates": [
+              "mak6"
+            ]
+          },
+          {
+            "character": "默",
+            "jyutping": "mak6",
+            "candidates": [
+              "mak6"
+            ]
+          },
+          {
+            "character": "地",
+            "jyutping": "dei6",
+            "candidates": [
+              "dei6",
+              "deng6",
+              "dei2",
+              "di4"
+            ]
+          },
+          {
+            "character": "踱",
+            "jyutping": "dok6",
+            "candidates": [
+              "dok6"
+            ]
+          },
+          {
+            "character": "步",
+            "jyutping": "bou6",
+            "candidates": [
+              "bou6",
+              "fau6"
+            ]
+          },
+          {
+            "character": "我",
+            "jyutping": "ngo5",
+            "candidates": [
+              "ngo5",
+              "o5"
+            ]
+          },
+          {
+            "character": "不",
+            "jyutping": "bat1",
+            "candidates": [
+              "bat1",
+              "fau2",
+              "pei1"
+            ]
+          },
+          {
+            "character": "想",
+            "jyutping": "soeng2",
+            "candidates": [
+              "soeng2"
+            ]
+          },
+          {
+            "character": "放",
+            "jyutping": "fong3",
+            "candidates": [
+              "fong3",
+              "fong2"
+            ]
+          },
+          {
+            "character": "棄",
+            "jyutping": "hei3",
+            "candidates": [
+              "hei3",
+              "he3"
+            ]
+          }
+        ],
+        "spoken": "",
+        "note": ""
+      },
+      {
+        "text": "漆黑天空遠處有一顆碎星",
+        "stanza": false,
+        "startSeconds": 105.38,
+        "units": [
+          {
+            "character": "漆",
+            "jyutping": "cat1",
+            "candidates": [
+              "cat1",
+              "cit3"
+            ]
+          },
+          {
+            "character": "黑",
+            "jyutping": "hak1",
+            "candidates": [
+              "hak1",
+              "haak1"
+            ]
+          },
+          {
+            "character": "天",
+            "jyutping": "tin1",
+            "candidates": [
+              "tin1"
+            ]
+          },
+          {
+            "character": "空",
+            "jyutping": "hung1",
+            "candidates": [
+              "hung1",
+              "hung3"
+            ]
+          },
+          {
+            "character": "遠",
+            "jyutping": "jyun5",
+            "candidates": [
+              "jyun5",
+              "jyun6",
+              "jyun2"
+            ]
+          },
+          {
+            "character": "處",
+            "jyutping": "cyu3",
+            "candidates": [
+              "cyu3",
+              "cyu5",
+              "cyu2",
+              "syu3",
+              "syu2"
+            ]
+          },
+          {
+            "character": "有",
+            "jyutping": "jau5",
+            "candidates": [
+              "jau5",
+              "jau6"
+            ]
+          },
+          {
+            "character": "一",
+            "jyutping": "jat1",
+            "candidates": [
+              "jat1"
+            ]
+          },
+          {
+            "character": "顆",
+            "jyutping": "fo2",
+            "candidates": [
+              "fo2",
+              "fo3"
+            ]
+          },
+          {
+            "character": "碎",
+            "jyutping": "seoi3",
+            "candidates": [
+              "seoi3",
+              "seoi2"
+            ]
+          },
+          {
+            "character": "星",
+            "jyutping": "sing1",
+            "candidates": [
+              "sing1",
+              "seng1"
+            ]
+          }
+        ],
+        "spoken": "",
+        "note": ""
+      },
+      {
+        "text": "伴在月亮下彷彿早看過",
+        "stanza": false,
+        "startSeconds": 112.32,
+        "units": [
+          {
+            "character": "伴",
+            "jyutping": "bun6",
+            "candidates": [
+              "bun6",
+              "pun2",
+              "pun5",
+              "bun2",
+              "pun3"
+            ]
+          },
+          {
+            "character": "在",
+            "jyutping": "zoi6",
+            "candidates": [
+              "zoi6",
+              "zoi2"
+            ]
+          },
+          {
+            "character": "月",
+            "jyutping": "jyut6",
+            "candidates": [
+              "jyut6",
+              "jyut2"
+            ]
+          },
+          {
+            "character": "亮",
+            "jyutping": "loeng6",
+            "candidates": [
+              "loeng6"
+            ]
+          },
+          {
+            "character": "下",
+            "jyutping": "haa6",
+            "candidates": [
+              "haa6",
+              "haa5",
+              "haa2",
+              "haa1"
+            ]
+          },
+          {
+            "character": "彷",
+            "jyutping": "fong2",
+            "candidates": [
+              "fong2",
+              "pong4"
+            ]
+          },
+          {
+            "character": "彿",
+            "jyutping": "fat1",
+            "candidates": [
+              "fat1"
+            ]
+          },
+          {
+            "character": "早",
+            "jyutping": "zou2",
+            "candidates": [
+              "zou2"
+            ]
+          },
+          {
+            "character": "看",
+            "jyutping": "hon3",
+            "candidates": [
+              "hon3",
+              "hon1"
+            ]
+          },
+          {
+            "character": "過",
+            "jyutping": "gwo3",
+            "candidates": [
+              "gwo3",
+              "gwo1",
+              "go2",
+              "gwo2",
+              "go1",
+              "go3",
+              "go4"
+            ]
+          }
+        ],
+        "spoken": "",
+        "note": ""
+      },
+      {
+        "text": "此刻夜深晚風不再",
+        "stanza": false,
+        "startSeconds": 119.32,
+        "units": [
+          {
+            "character": "此",
+            "jyutping": "ci2",
+            "candidates": [
+              "ci2"
+            ]
+          },
+          {
+            "character": "刻",
+            "jyutping": "haak1",
+            "candidates": [
+              "haak1",
+              "hak1"
+            ]
+          },
+          {
+            "character": "夜",
+            "jyutping": "je6",
+            "candidates": [
+              "je6",
+              "je2"
+            ]
+          },
+          {
+            "character": "深",
+            "jyutping": "sam1",
+            "candidates": [
+              "sam1"
+            ]
+          },
+          {
+            "character": "晚",
+            "jyutping": "maan5",
+            "candidates": [
+              "maan5",
+              "maan2",
+              "maan1",
+              "aa6"
+            ]
+          },
+          {
+            "character": "風",
+            "jyutping": "fung1",
+            "candidates": [
+              "fung1",
+              "fung3"
+            ]
+          },
+          {
+            "character": "不",
+            "jyutping": "bat1",
+            "candidates": [
+              "bat1",
+              "fau2",
+              "pei1"
+            ]
+          },
+          {
+            "character": "再",
+            "jyutping": "zoi3",
+            "candidates": [
+              "zoi3"
+            ]
+          }
+        ],
+        "spoken": "",
+        "note": ""
+      },
+      {
+        "text": "過去理想誰聽我講多一次",
+        "stanza": false,
+        "startSeconds": 126.13,
+        "units": [
+          {
+            "character": "過",
+            "jyutping": "gwo3",
+            "candidates": [
+              "gwo3",
+              "gwo1",
+              "go2",
+              "gwo2",
+              "go1",
+              "go3",
+              "go4"
+            ]
+          },
+          {
+            "character": "去",
+            "jyutping": "heoi3",
+            "candidates": [
+              "heoi3",
+              "heoi2"
+            ]
+          },
+          {
+            "character": "理",
+            "jyutping": "lei5",
+            "candidates": [
+              "lei5",
+              "lei1",
+              "lei4"
+            ]
+          },
+          {
+            "character": "想",
+            "jyutping": "soeng2",
+            "candidates": [
+              "soeng2"
+            ]
+          },
+          {
+            "character": "誰",
+            "jyutping": "seoi4",
+            "candidates": [
+              "seoi4",
+              "seoi2"
+            ]
+          },
+          {
+            "character": "聽",
+            "jyutping": "teng1",
+            "candidates": [
+              "teng1",
+              "ting3",
+              "ting1"
+            ]
+          },
+          {
+            "character": "我",
+            "jyutping": "ngo5",
+            "candidates": [
+              "ngo5",
+              "o5"
+            ]
+          },
+          {
+            "character": "講",
+            "jyutping": "gong2",
+            "candidates": [
+              "gong2"
+            ]
+          },
+          {
+            "character": "多",
+            "jyutping": "do1",
+            "candidates": [
+              "do1",
+              "doe1"
+            ]
+          },
+          {
+            "character": "一",
+            "jyutping": "jat1",
+            "candidates": [
+              "jat1"
+            ]
+          },
+          {
+            "character": "次",
+            "jyutping": "ci3",
+            "candidates": [
+              "ci3",
+              "ci1",
+              "zi1"
+            ]
+          }
+        ],
+        "spoken": "",
+        "note": ""
+      },
+      {
+        "text": "今朝在等",
+        "stanza": false,
+        "startSeconds": 133.28,
+        "units": [
+          {
+            "character": "今",
+            "jyutping": "gam1",
+            "candidates": [
+              "gam1"
+            ]
+          },
+          {
+            "character": "朝",
+            "jyutping": "ziu1",
+            "candidates": [
+              "ziu1",
+              "ciu4",
+              "zyu1"
+            ]
+          },
+          {
+            "character": "在",
+            "jyutping": "zoi6",
+            "candidates": [
+              "zoi6",
+              "zoi2"
+            ]
+          },
+          {
+            "character": "等",
+            "jyutping": "dang2",
+            "candidates": [
+              "dang2"
+            ]
+          }
+        ],
+        "spoken": "",
+        "note": ""
+      },
+      {
+        "text": "我看過都市的背面佈滿了誘惑",
+        "stanza": false,
+        "startSeconds": 136.53,
+        "units": [
+          {
+            "character": "我",
+            "jyutping": "ngo5",
+            "candidates": [
+              "ngo5",
+              "o5"
+            ]
+          },
+          {
+            "character": "看",
+            "jyutping": "hon3",
+            "candidates": [
+              "hon3",
+              "hon1"
+            ]
+          },
+          {
+            "character": "過",
+            "jyutping": "gwo3",
+            "candidates": [
+              "gwo3",
+              "gwo1",
+              "go2",
+              "gwo2",
+              "go1",
+              "go3",
+              "go4"
+            ]
+          },
+          {
+            "character": "都",
+            "jyutping": "dou1",
+            "candidates": [
+              "dou1"
+            ]
+          },
+          {
+            "character": "市",
+            "jyutping": "si5",
+            "candidates": [
+              "si5",
+              "si2",
+              "si6"
+            ]
+          },
+          {
+            "character": "的",
+            "jyutping": "dik1",
+            "candidates": [
+              "dik1"
+            ]
+          },
+          {
+            "character": "背",
+            "jyutping": "bui3",
+            "candidates": [
+              "bui3",
+              "bui6",
+              "bui2"
+            ]
+          },
+          {
+            "character": "面",
+            "jyutping": "min6",
+            "candidates": [
+              "min6",
+              "min2"
+            ]
+          },
+          {
+            "character": "佈",
+            "jyutping": "bou3",
+            "candidates": [
+              "bou3"
+            ]
+          },
+          {
+            "character": "滿",
+            "jyutping": "mun5",
+            "candidates": [
+              "mun5",
+              "mun6",
+              "mun2"
+            ]
+          },
+          {
+            "character": "了",
+            "jyutping": "liu5",
+            "candidates": [
+              "liu5",
+              "liu1",
+              "liu4",
+              "laa1",
+              "liu2"
+            ]
+          },
+          {
+            "character": "誘",
+            "jyutping": "jau5",
+            "candidates": [
+              "jau5"
+            ]
+          },
+          {
+            "character": "惑",
+            "jyutping": "waak6",
+            "candidates": [
+              "waak6"
+            ]
+          }
+        ],
+        "spoken": "",
+        "note": ""
+      },
+      {
+        "text": "我看透都市的裏面幻像已不再",
+        "stanza": false,
+        "startSeconds": 143.7,
+        "units": [
+          {
+            "character": "我",
+            "jyutping": "ngo5",
+            "candidates": [
+              "ngo5",
+              "o5"
+            ]
+          },
+          {
+            "character": "看",
+            "jyutping": "hon3",
+            "candidates": [
+              "hon3",
+              "hon1"
+            ]
+          },
+          {
+            "character": "透",
+            "jyutping": "tau3",
+            "candidates": [
+              "tau3",
+              "tau2",
+              "tau1"
+            ]
+          },
+          {
+            "character": "都",
+            "jyutping": "dou1",
+            "candidates": [
+              "dou1"
+            ]
+          },
+          {
+            "character": "市",
+            "jyutping": "si5",
+            "candidates": [
+              "si5",
+              "si2",
+              "si6"
+            ]
+          },
+          {
+            "character": "的",
+            "jyutping": "dik1",
+            "candidates": [
+              "dik1"
+            ]
+          },
+          {
+            "character": "裏",
+            "jyutping": "leoi5",
+            "candidates": [
+              "leoi5",
+              "lei5",
+              "lei1"
+            ]
+          },
+          {
+            "character": "面",
+            "jyutping": "min6",
+            "candidates": [
+              "min6",
+              "min2"
+            ]
+          },
+          {
+            "character": "幻",
+            "jyutping": "waan6",
+            "candidates": [
+              "waan6"
+            ]
+          },
+          {
+            "character": "像",
+            "jyutping": "zoeng6",
+            "candidates": [
+              "zoeng6"
+            ]
+          },
+          {
+            "character": "已",
+            "jyutping": "ji5",
+            "candidates": [
+              "ji5"
+            ]
+          },
+          {
+            "character": "不",
+            "jyutping": "bat1",
+            "candidates": [
+              "bat1",
+              "fau2",
+              "pei1"
+            ]
+          },
+          {
+            "character": "再",
+            "jyutping": "zoi3",
+            "candidates": [
+              "zoi3"
+            ]
+          }
+        ],
+        "spoken": "",
+        "note": ""
+      },
+      {
+        "text": "我看過都市的背面佈滿了誘惑",
+        "stanza": false,
+        "startSeconds": 150.52,
+        "units": [
+          {
+            "character": "我",
+            "jyutping": "ngo5",
+            "candidates": [
+              "ngo5",
+              "o5"
+            ]
+          },
+          {
+            "character": "看",
+            "jyutping": "hon3",
+            "candidates": [
+              "hon3",
+              "hon1"
+            ]
+          },
+          {
+            "character": "過",
+            "jyutping": "gwo3",
+            "candidates": [
+              "gwo3",
+              "gwo1",
+              "go2",
+              "gwo2",
+              "go1",
+              "go3",
+              "go4"
+            ]
+          },
+          {
+            "character": "都",
+            "jyutping": "dou1",
+            "candidates": [
+              "dou1"
+            ]
+          },
+          {
+            "character": "市",
+            "jyutping": "si5",
+            "candidates": [
+              "si5",
+              "si2",
+              "si6"
+            ]
+          },
+          {
+            "character": "的",
+            "jyutping": "dik1",
+            "candidates": [
+              "dik1"
+            ]
+          },
+          {
+            "character": "背",
+            "jyutping": "bui3",
+            "candidates": [
+              "bui3",
+              "bui6",
+              "bui2"
+            ]
+          },
+          {
+            "character": "面",
+            "jyutping": "min6",
+            "candidates": [
+              "min6",
+              "min2"
+            ]
+          },
+          {
+            "character": "佈",
+            "jyutping": "bou3",
+            "candidates": [
+              "bou3"
+            ]
+          },
+          {
+            "character": "滿",
+            "jyutping": "mun5",
+            "candidates": [
+              "mun5",
+              "mun6",
+              "mun2"
+            ]
+          },
+          {
+            "character": "了",
+            "jyutping": "liu5",
+            "candidates": [
+              "liu5",
+              "liu1",
+              "liu4",
+              "laa1",
+              "liu2"
+            ]
+          },
+          {
+            "character": "誘",
+            "jyutping": "jau5",
+            "candidates": [
+              "jau5"
+            ]
+          },
+          {
+            "character": "惑",
+            "jyutping": "waak6",
+            "candidates": [
+              "waak6"
+            ]
+          }
+        ],
+        "spoken": "",
+        "note": ""
+      },
+      {
+        "text": "我看透都市的裏面幻像已不再",
+        "stanza": false,
+        "startSeconds": 157.53,
+        "units": [
+          {
+            "character": "我",
+            "jyutping": "ngo5",
+            "candidates": [
+              "ngo5",
+              "o5"
+            ]
+          },
+          {
+            "character": "看",
+            "jyutping": "hon3",
+            "candidates": [
+              "hon3",
+              "hon1"
+            ]
+          },
+          {
+            "character": "透",
+            "jyutping": "tau3",
+            "candidates": [
+              "tau3",
+              "tau2",
+              "tau1"
+            ]
+          },
+          {
+            "character": "都",
+            "jyutping": "dou1",
+            "candidates": [
+              "dou1"
+            ]
+          },
+          {
+            "character": "市",
+            "jyutping": "si5",
+            "candidates": [
+              "si5",
+              "si2",
+              "si6"
+            ]
+          },
+          {
+            "character": "的",
+            "jyutping": "dik1",
+            "candidates": [
+              "dik1"
+            ]
+          },
+          {
+            "character": "裏",
+            "jyutping": "leoi5",
+            "candidates": [
+              "leoi5",
+              "lei5",
+              "lei1"
+            ]
+          },
+          {
+            "character": "面",
+            "jyutping": "min6",
+            "candidates": [
+              "min6",
+              "min2"
+            ]
+          },
+          {
+            "character": "幻",
+            "jyutping": "waan6",
+            "candidates": [
+              "waan6"
+            ]
+          },
+          {
+            "character": "像",
+            "jyutping": "zoeng6",
+            "candidates": [
+              "zoeng6"
+            ]
+          },
+          {
+            "character": "已",
+            "jyutping": "ji5",
+            "candidates": [
+              "ji5"
+            ]
+          },
+          {
+            "character": "不",
+            "jyutping": "bat1",
+            "candidates": [
+              "bat1",
+              "fau2",
+              "pei1"
+            ]
+          },
+          {
+            "character": "再",
+            "jyutping": "zoi3",
+            "candidates": [
+              "zoi3"
+            ]
+          }
+        ],
+        "spoken": "",
+        "note": ""
+      },
+      {
+        "text": "我看過都市的背面佈滿了誘惑",
+        "stanza": true,
+        "startSeconds": 199.38,
+        "units": [
+          {
+            "character": "我",
+            "jyutping": "ngo5",
+            "candidates": [
+              "ngo5",
+              "o5"
+            ]
+          },
+          {
+            "character": "看",
+            "jyutping": "hon3",
+            "candidates": [
+              "hon3",
+              "hon1"
+            ]
+          },
+          {
+            "character": "過",
+            "jyutping": "gwo3",
+            "candidates": [
+              "gwo3",
+              "gwo1",
+              "go2",
+              "gwo2",
+              "go1",
+              "go3",
+              "go4"
+            ]
+          },
+          {
+            "character": "都",
+            "jyutping": "dou1",
+            "candidates": [
+              "dou1"
+            ]
+          },
+          {
+            "character": "市",
+            "jyutping": "si5",
+            "candidates": [
+              "si5",
+              "si2",
+              "si6"
+            ]
+          },
+          {
+            "character": "的",
+            "jyutping": "dik1",
+            "candidates": [
+              "dik1"
+            ]
+          },
+          {
+            "character": "背",
+            "jyutping": "bui3",
+            "candidates": [
+              "bui3",
+              "bui6",
+              "bui2"
+            ]
+          },
+          {
+            "character": "面",
+            "jyutping": "min6",
+            "candidates": [
+              "min6",
+              "min2"
+            ]
+          },
+          {
+            "character": "佈",
+            "jyutping": "bou3",
+            "candidates": [
+              "bou3"
+            ]
+          },
+          {
+            "character": "滿",
+            "jyutping": "mun5",
+            "candidates": [
+              "mun5",
+              "mun6",
+              "mun2"
+            ]
+          },
+          {
+            "character": "了",
+            "jyutping": "liu5",
+            "candidates": [
+              "liu5",
+              "liu1",
+              "liu4",
+              "laa1",
+              "liu2"
+            ]
+          },
+          {
+            "character": "誘",
+            "jyutping": "jau5",
+            "candidates": [
+              "jau5"
+            ]
+          },
+          {
+            "character": "惑",
+            "jyutping": "waak6",
+            "candidates": [
+              "waak6"
+            ]
+          }
+        ],
+        "spoken": "",
+        "note": ""
+      },
+      {
+        "text": "我看透都市的裏面幻像已不再",
+        "stanza": false,
+        "startSeconds": 206.27,
+        "units": [
+          {
+            "character": "我",
+            "jyutping": "ngo5",
+            "candidates": [
+              "ngo5",
+              "o5"
+            ]
+          },
+          {
+            "character": "看",
+            "jyutping": "hon3",
+            "candidates": [
+              "hon3",
+              "hon1"
+            ]
+          },
+          {
+            "character": "透",
+            "jyutping": "tau3",
+            "candidates": [
+              "tau3",
+              "tau2",
+              "tau1"
+            ]
+          },
+          {
+            "character": "都",
+            "jyutping": "dou1",
+            "candidates": [
+              "dou1"
+            ]
+          },
+          {
+            "character": "市",
+            "jyutping": "si5",
+            "candidates": [
+              "si5",
+              "si2",
+              "si6"
+            ]
+          },
+          {
+            "character": "的",
+            "jyutping": "dik1",
+            "candidates": [
+              "dik1"
+            ]
+          },
+          {
+            "character": "裏",
+            "jyutping": "leoi5",
+            "candidates": [
+              "leoi5",
+              "lei5",
+              "lei1"
+            ]
+          },
+          {
+            "character": "面",
+            "jyutping": "min6",
+            "candidates": [
+              "min6",
+              "min2"
+            ]
+          },
+          {
+            "character": "幻",
+            "jyutping": "waan6",
+            "candidates": [
+              "waan6"
+            ]
+          },
+          {
+            "character": "像",
+            "jyutping": "zoeng6",
+            "candidates": [
+              "zoeng6"
+            ]
+          },
+          {
+            "character": "已",
+            "jyutping": "ji5",
+            "candidates": [
+              "ji5"
+            ]
+          },
+          {
+            "character": "不",
+            "jyutping": "bat1",
+            "candidates": [
+              "bat1",
+              "fau2",
+              "pei1"
+            ]
+          },
+          {
+            "character": "再",
+            "jyutping": "zoi3",
+            "candidates": [
+              "zoi3"
+            ]
+          }
+        ],
+        "spoken": "",
+        "note": ""
+      },
+      {
+        "text": "我看過都市的背面佈滿了誘惑",
+        "stanza": false,
+        "startSeconds": 213.05,
+        "units": [
+          {
+            "character": "我",
+            "jyutping": "ngo5",
+            "candidates": [
+              "ngo5",
+              "o5"
+            ]
+          },
+          {
+            "character": "看",
+            "jyutping": "hon3",
+            "candidates": [
+              "hon3",
+              "hon1"
+            ]
+          },
+          {
+            "character": "過",
+            "jyutping": "gwo3",
+            "candidates": [
+              "gwo3",
+              "gwo1",
+              "go2",
+              "gwo2",
+              "go1",
+              "go3",
+              "go4"
+            ]
+          },
+          {
+            "character": "都",
+            "jyutping": "dou1",
+            "candidates": [
+              "dou1"
+            ]
+          },
+          {
+            "character": "市",
+            "jyutping": "si5",
+            "candidates": [
+              "si5",
+              "si2",
+              "si6"
+            ]
+          },
+          {
+            "character": "的",
+            "jyutping": "dik1",
+            "candidates": [
+              "dik1"
+            ]
+          },
+          {
+            "character": "背",
+            "jyutping": "bui3",
+            "candidates": [
+              "bui3",
+              "bui6",
+              "bui2"
+            ]
+          },
+          {
+            "character": "面",
+            "jyutping": "min6",
+            "candidates": [
+              "min6",
+              "min2"
+            ]
+          },
+          {
+            "character": "佈",
+            "jyutping": "bou3",
+            "candidates": [
+              "bou3"
+            ]
+          },
+          {
+            "character": "滿",
+            "jyutping": "mun5",
+            "candidates": [
+              "mun5",
+              "mun6",
+              "mun2"
+            ]
+          },
+          {
+            "character": "了",
+            "jyutping": "liu5",
+            "candidates": [
+              "liu5",
+              "liu1",
+              "liu4",
+              "laa1",
+              "liu2"
+            ]
+          },
+          {
+            "character": "誘",
+            "jyutping": "jau5",
+            "candidates": [
+              "jau5"
+            ]
+          },
+          {
+            "character": "惑",
+            "jyutping": "waak6",
+            "candidates": [
+              "waak6"
+            ]
+          }
+        ],
+        "spoken": "",
+        "note": ""
+      },
+      {
+        "text": "我看透都市的裏面幻像已不再",
+        "stanza": false,
+        "startSeconds": 220.19,
+        "units": [
+          {
+            "character": "我",
+            "jyutping": "ngo5",
+            "candidates": [
+              "ngo5",
+              "o5"
+            ]
+          },
+          {
+            "character": "看",
+            "jyutping": "hon3",
+            "candidates": [
+              "hon3",
+              "hon1"
+            ]
+          },
+          {
+            "character": "透",
+            "jyutping": "tau3",
+            "candidates": [
+              "tau3",
+              "tau2",
+              "tau1"
+            ]
+          },
+          {
+            "character": "都",
+            "jyutping": "dou1",
+            "candidates": [
+              "dou1"
+            ]
+          },
+          {
+            "character": "市",
+            "jyutping": "si5",
+            "candidates": [
+              "si5",
+              "si2",
+              "si6"
+            ]
+          },
+          {
+            "character": "的",
+            "jyutping": "dik1",
+            "candidates": [
+              "dik1"
+            ]
+          },
+          {
+            "character": "裏",
+            "jyutping": "leoi5",
+            "candidates": [
+              "leoi5",
+              "lei5",
+              "lei1"
+            ]
+          },
+          {
+            "character": "面",
+            "jyutping": "min6",
+            "candidates": [
+              "min6",
+              "min2"
+            ]
+          },
+          {
+            "character": "幻",
+            "jyutping": "waan6",
+            "candidates": [
+              "waan6"
+            ]
+          },
+          {
+            "character": "像",
+            "jyutping": "zoeng6",
+            "candidates": [
+              "zoeng6"
+            ]
+          },
+          {
+            "character": "已",
+            "jyutping": "ji5",
+            "candidates": [
+              "ji5"
+            ]
+          },
+          {
+            "character": "不",
+            "jyutping": "bat1",
+            "candidates": [
+              "bat1",
+              "fau2",
+              "pei1"
+            ]
+          },
+          {
+            "character": "再",
+            "jyutping": "zoi3",
+            "candidates": [
+              "zoi3"
+            ]
+          }
+        ],
+        "spoken": "",
+        "note": ""
+      }
+    ]
+  },
+  "dictionary": {
+    "entries": {},
+    "placements": [
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      []
+    ]
+  },
+  "library": {
+    "slug": "jau-si-wong-fan",
+    "title": "又是黃昏",
+    "artist": "Beyond",
+    "year": 1989,
+    "cover": "covers/jau-si-wong-fan.webp",
+    "mood": "life",
+    "difficulty": "medium",
+    "tags": [
+      "粵語流行"
+    ],
+    "added_at": "2026-11-11",
+    "search_key": "又是黃昏 Beyond jau6 si6 wong4 fan1"
+  },
+  "audio": {
+    "ready": true,
+    "voice": "WanLung",
+    "localSyllableRoot": "../../jyutping-audio/public/audio/",
+    "edgeRoot": "../../tts-samples/edge/wan-lung/"
+  },
+  "sources": [
+    {
+      "role": "lyrics",
+      "label": "LRCLIB",
+      "url": "https://lrclib.net/api/get/26952558"
+    },
+    {
+      "role": "album",
+      "label": "Apple Music",
+      "url": "https://music.apple.com/hk/album/%E5%8F%88%E6%98%AF%E9%BB%83%E6%98%8F/1443360043?i=1443360063&uo=4"
+    }
+  ],
+  "render": {
+    "variant": "standard",
+    "cssVersion": "20261111-queue",
+    "libraryIndex": 564,
+    "staticLinkHtml": "<a href=\"../song/jau-si-wong-fan/index.html\" lang=\"zh-HK\">又是黃昏 · Beyond</a>",
+    "albumUrl": "https://music.apple.com/hk/album/%E5%8F%88%E6%98%AF%E9%BB%83%E6%98%8F/1443360043?i=1443360063&uo=4",
+    "coverAlt": "Beyond《又是黃昏》唱片封面",
+    "noticeHtml": "<p class=\"notice\">歌詞來源：<a href=\"https://lrclib.net/api/get/26952558\" target=\"_blank\" rel=\"noopener noreferrer\">LRCLIB</a>；唱片資料：<a href=\"https://music.apple.com/hk/album/%E5%8F%88%E6%98%AF%E9%BB%83%E6%98%8F/1443360043?i=1443360063&amp;uo=4\" target=\"_blank\" rel=\"noopener noreferrer\">Apple Music</a>。</p>"
+  }
+}
