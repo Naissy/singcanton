@@ -1,0 +1,2930 @@
+{
+  "slug": "cardigan-nancy",
+  "song": {
+    "id": "cardigan-nancy",
+    "title": "Cardigan",
+    "artist": "歸綽嶢",
+    "audioReady": true,
+    "ttsVoice": "WanLung",
+    "lines": [
+      {
+        "text": "天涼 翻出了外套",
+        "stanza": true,
+        "startSeconds": 16.07,
+        "units": [
+          {
+            "character": "天",
+            "jyutping": "tin1",
+            "candidates": [
+              "tin1"
+            ]
+          },
+          {
+            "character": "涼",
+            "jyutping": "loeng4",
+            "candidates": [
+              "loeng4",
+              "loeng6",
+              "loeng2"
+            ]
+          },
+          {
+            "character": " ",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "翻",
+            "jyutping": "faan1",
+            "candidates": [
+              "faan1",
+              "faan2"
+            ]
+          },
+          {
+            "character": "出",
+            "jyutping": "ceot1",
+            "candidates": [
+              "ceot1",
+              "cet1",
+              "cyut1"
+            ]
+          },
+          {
+            "character": "了",
+            "jyutping": "liu5",
+            "candidates": [
+              "liu5",
+              "liu1",
+              "liu4",
+              "laa1",
+              "liu2"
+            ]
+          },
+          {
+            "character": "外",
+            "jyutping": "ngoi6",
+            "candidates": [
+              "ngoi6",
+              "ngoi2",
+              "oi2",
+              "oi6"
+            ]
+          },
+          {
+            "character": "套",
+            "jyutping": "tou3",
+            "candidates": [
+              "tou3",
+              "tou2"
+            ]
+          }
+        ],
+        "spoken": "天氣一涼，我就翻返件外套出嚟。",
+        "note": ""
+      },
+      {
+        "text": "夕照把都市拉長 美麗如海報",
+        "stanza": false,
+        "startSeconds": 22.96,
+        "units": [
+          {
+            "character": "夕",
+            "jyutping": "zik6",
+            "candidates": [
+              "zik6",
+              "zik2"
+            ]
+          },
+          {
+            "character": "照",
+            "jyutping": "ziu3",
+            "candidates": [
+              "ziu3"
+            ]
+          },
+          {
+            "character": "把",
+            "jyutping": "baa2",
+            "candidates": [
+              "baa2",
+              "baa3",
+              "paa4"
+            ]
+          },
+          {
+            "character": "都",
+            "jyutping": "dou1",
+            "candidates": [
+              "dou1"
+            ]
+          },
+          {
+            "character": "市",
+            "jyutping": "si5",
+            "candidates": [
+              "si5",
+              "si2",
+              "si6"
+            ]
+          },
+          {
+            "character": "拉",
+            "jyutping": "laai1",
+            "candidates": [
+              "laai1",
+              "laa1",
+              "laai6",
+              "laap6",
+              "laat6",
+              "laai4"
+            ]
+          },
+          {
+            "character": "長",
+            "jyutping": "coeng4",
+            "candidates": [
+              "coeng4",
+              "zoeng2",
+              "zoeng6",
+              "coeng2",
+              "coeng1"
+            ]
+          },
+          {
+            "character": " ",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "美",
+            "jyutping": "mei5",
+            "candidates": [
+              "mei5"
+            ]
+          },
+          {
+            "character": "麗",
+            "jyutping": "lai6",
+            "candidates": [
+              "lai6",
+              "lei4",
+              "lai4"
+            ]
+          },
+          {
+            "character": "如",
+            "jyutping": "jyu4",
+            "candidates": [
+              "jyu4"
+            ]
+          },
+          {
+            "character": "海",
+            "jyutping": "hoi2",
+            "candidates": [
+              "hoi2"
+            ]
+          },
+          {
+            "character": "報",
+            "jyutping": "bou3",
+            "candidates": [
+              "bou3",
+              "bou2",
+              "bou5"
+            ]
+          }
+        ],
+        "spoken": "夕陽將城入面嘅影拉得好長，靚到似一張海報。",
+        "note": ""
+      },
+      {
+        "text": "地鐵疏散了趕路人 樹蔭安置了白琵鷺",
+        "stanza": false,
+        "startSeconds": 30.45,
+        "units": [
+          {
+            "character": "地",
+            "jyutping": "dei6",
+            "candidates": [
+              "dei6",
+              "deng6",
+              "dei2",
+              "di4"
+            ]
+          },
+          {
+            "character": "鐵",
+            "jyutping": "tit3",
+            "candidates": [
+              "tit3"
+            ]
+          },
+          {
+            "character": "疏",
+            "jyutping": "so1",
+            "candidates": [
+              "so1",
+              "so3"
+            ]
+          },
+          {
+            "character": "散",
+            "jyutping": "saan3",
+            "candidates": [
+              "saan3",
+              "saan2",
+              "saan4"
+            ]
+          },
+          {
+            "character": "了",
+            "jyutping": "liu5",
+            "candidates": [
+              "liu5",
+              "liu1",
+              "liu4",
+              "laa1",
+              "liu2"
+            ]
+          },
+          {
+            "character": "趕",
+            "jyutping": "gon2",
+            "candidates": [
+              "gon2"
+            ]
+          },
+          {
+            "character": "路",
+            "jyutping": "lou6",
+            "candidates": [
+              "lou6",
+              "lou2",
+              "lou3"
+            ]
+          },
+          {
+            "character": "人",
+            "jyutping": "jan4",
+            "candidates": [
+              "jan4",
+              "jan2",
+              "jan1"
+            ]
+          },
+          {
+            "character": " ",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "樹",
+            "jyutping": "syu6",
+            "candidates": [
+              "syu6",
+              "syu3"
+            ]
+          },
+          {
+            "character": "蔭",
+            "jyutping": "jam3",
+            "candidates": [
+              "jam3",
+              "jam1"
+            ]
+          },
+          {
+            "character": "安",
+            "jyutping": "on1",
+            "candidates": [
+              "on1",
+              "ngon1"
+            ]
+          },
+          {
+            "character": "置",
+            "jyutping": "zi3",
+            "candidates": [
+              "zi3"
+            ]
+          },
+          {
+            "character": "了",
+            "jyutping": "liu5",
+            "candidates": [
+              "liu5",
+              "liu1",
+              "liu4",
+              "laa1",
+              "liu2"
+            ]
+          },
+          {
+            "character": "白",
+            "jyutping": "baak6",
+            "candidates": [
+              "baak6",
+              "baak2",
+              "baak3"
+            ]
+          },
+          {
+            "character": "琵",
+            "jyutping": "pei4",
+            "candidates": [
+              "pei4"
+            ]
+          },
+          {
+            "character": "鷺",
+            "jyutping": "lou6",
+            "candidates": [
+              "lou6"
+            ]
+          }
+        ],
+        "spoken": "搭地鐵嘅趕路人走散咗，啲白琵鷺就喺樹蔭下歇腳。",
+        "note": ""
+      },
+      {
+        "text": "還有海風吹過書本 還記得多麼好",
+        "stanza": false,
+        "startSeconds": 37.91,
+        "units": [
+          {
+            "character": "還",
+            "jyutping": "waan4",
+            "candidates": [
+              "waan4",
+              "syun4"
+            ]
+          },
+          {
+            "character": "有",
+            "jyutping": "jau5",
+            "candidates": [
+              "jau5",
+              "jau6"
+            ]
+          },
+          {
+            "character": "海",
+            "jyutping": "hoi2",
+            "candidates": [
+              "hoi2"
+            ]
+          },
+          {
+            "character": "風",
+            "jyutping": "fung1",
+            "candidates": [
+              "fung1",
+              "fung3"
+            ]
+          },
+          {
+            "character": "吹",
+            "jyutping": "ceoi1",
+            "candidates": [
+              "ceoi1",
+              "ceoi3"
+            ]
+          },
+          {
+            "character": "過",
+            "jyutping": "gwo3",
+            "candidates": [
+              "gwo3",
+              "gwo1",
+              "go2",
+              "gwo2",
+              "go1",
+              "go3",
+              "go4"
+            ]
+          },
+          {
+            "character": "書",
+            "jyutping": "syu1",
+            "candidates": [
+              "syu1"
+            ]
+          },
+          {
+            "character": "本",
+            "jyutping": "bun2",
+            "candidates": [
+              "bun2"
+            ]
+          },
+          {
+            "character": " ",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "還",
+            "jyutping": "waan4",
+            "candidates": [
+              "waan4",
+              "syun4"
+            ]
+          },
+          {
+            "character": "記",
+            "jyutping": "gei3",
+            "candidates": [
+              "gei3"
+            ]
+          },
+          {
+            "character": "得",
+            "jyutping": "dak1",
+            "candidates": [
+              "dak1",
+              "dat1"
+            ]
+          },
+          {
+            "character": "多",
+            "jyutping": "do1",
+            "candidates": [
+              "do1",
+              "doe1"
+            ]
+          },
+          {
+            "character": "麼",
+            "jyutping": "mo1",
+            "candidates": [
+              "mo1",
+              "maa1",
+              "mo5"
+            ]
+          },
+          {
+            "character": "好",
+            "jyutping": "hou2",
+            "candidates": [
+              "hou2",
+              "hou3"
+            ]
+          }
+        ],
+        "spoken": "仲記得嗰陣海風吹過本書，感覺真係幾好。",
+        "note": ""
+      },
+      {
+        "text": "失眠 打開了電腦",
+        "stanza": false,
+        "startSeconds": 46.17,
+        "units": [
+          {
+            "character": "失",
+            "jyutping": "sat1",
+            "candidates": [
+              "sat1",
+              "jat6"
+            ]
+          },
+          {
+            "character": "眠",
+            "jyutping": "min4",
+            "candidates": [
+              "min4"
+            ]
+          },
+          {
+            "character": " ",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "打",
+            "jyutping": "daa2",
+            "candidates": [
+              "daa2",
+              "daa1",
+              "ding2"
+            ]
+          },
+          {
+            "character": "開",
+            "jyutping": "hoi1",
+            "candidates": [
+              "hoi1"
+            ]
+          },
+          {
+            "character": "了",
+            "jyutping": "liu5",
+            "candidates": [
+              "liu5",
+              "liu1",
+              "liu4",
+              "laa1",
+              "liu2"
+            ]
+          },
+          {
+            "character": "電",
+            "jyutping": "din6",
+            "candidates": [
+              "din6"
+            ]
+          },
+          {
+            "character": "腦",
+            "jyutping": "nou5",
+            "candidates": [
+              "nou5",
+              "lou5"
+            ]
+          }
+        ],
+        "spoken": "夜晚瞓唔著，我開咗部電腦。",
+        "note": ""
+      },
+      {
+        "text": "為記憶起個主題 我突然想到",
+        "stanza": false,
+        "startSeconds": 53.22,
+        "units": [
+          {
+            "character": "為",
+            "jyutping": "wai6",
+            "candidates": [
+              "wai6",
+              "wai4",
+              "wai2"
+            ]
+          },
+          {
+            "character": "記",
+            "jyutping": "gei3",
+            "candidates": [
+              "gei3"
+            ]
+          },
+          {
+            "character": "憶",
+            "jyutping": "jik1",
+            "candidates": [
+              "jik1"
+            ]
+          },
+          {
+            "character": "起",
+            "jyutping": "hei2",
+            "candidates": [
+              "hei2"
+            ]
+          },
+          {
+            "character": "個",
+            "jyutping": "go3",
+            "candidates": [
+              "go3",
+              "go2",
+              "go6"
+            ]
+          },
+          {
+            "character": "主",
+            "jyutping": "zyu2",
+            "candidates": [
+              "zyu2"
+            ]
+          },
+          {
+            "character": "題",
+            "jyutping": "tai4",
+            "candidates": [
+              "tai4",
+              "tai2"
+            ]
+          },
+          {
+            "character": " ",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "我",
+            "jyutping": "ngo5",
+            "candidates": [
+              "ngo5",
+              "o5"
+            ]
+          },
+          {
+            "character": "突",
+            "jyutping": "dat6",
+            "candidates": [
+              "dat6",
+              "duk1"
+            ]
+          },
+          {
+            "character": "然",
+            "jyutping": "jin4",
+            "candidates": [
+              "jin4",
+              "jin2"
+            ]
+          },
+          {
+            "character": "想",
+            "jyutping": "soeng2",
+            "candidates": [
+              "soeng2"
+            ]
+          },
+          {
+            "character": "到",
+            "jyutping": "dou3",
+            "candidates": [
+              "dou3",
+              "dou2"
+            ]
+          }
+        ],
+        "spoken": "想為堆回憶搵個題目，忽然就諗到你。",
+        "note": ""
+      },
+      {
+        "text": "在照片裏你的面容是理想和情愫",
+        "stanza": false,
+        "startSeconds": 60.69,
+        "units": [
+          {
+            "character": "在",
+            "jyutping": "zoi6",
+            "candidates": [
+              "zoi6",
+              "zoi2"
+            ]
+          },
+          {
+            "character": "照",
+            "jyutping": "ziu3",
+            "candidates": [
+              "ziu3"
+            ]
+          },
+          {
+            "character": "片",
+            "jyutping": "pin2",
+            "candidates": [
+              "pin2",
+              "pin3",
+              "pin1"
+            ]
+          },
+          {
+            "character": "裏",
+            "jyutping": "leoi5",
+            "candidates": [
+              "leoi5",
+              "lei5",
+              "lei1"
+            ]
+          },
+          {
+            "character": "你",
+            "jyutping": "nei5",
+            "candidates": [
+              "nei5",
+              "lei5"
+            ]
+          },
+          {
+            "character": "的",
+            "jyutping": "dik1",
+            "candidates": [
+              "dik1"
+            ]
+          },
+          {
+            "character": "面",
+            "jyutping": "min6",
+            "candidates": [
+              "min6",
+              "min2"
+            ]
+          },
+          {
+            "character": "容",
+            "jyutping": "jung4",
+            "candidates": [
+              "jung4"
+            ]
+          },
+          {
+            "character": "是",
+            "jyutping": "si6",
+            "candidates": [
+              "si6",
+              "si2"
+            ]
+          },
+          {
+            "character": "理",
+            "jyutping": "lei5",
+            "candidates": [
+              "lei5",
+              "lei1",
+              "lei4"
+            ]
+          },
+          {
+            "character": "想",
+            "jyutping": "soeng2",
+            "candidates": [
+              "soeng2"
+            ]
+          },
+          {
+            "character": "和",
+            "jyutping": "wo4",
+            "candidates": [
+              "wo4",
+              "wo6",
+              "wu4",
+              "gwo3",
+              "wo2",
+              "wo1",
+              "go3"
+            ]
+          },
+          {
+            "character": "情",
+            "jyutping": "cing4",
+            "candidates": [
+              "cing4",
+              "cing2"
+            ]
+          },
+          {
+            "character": "愫",
+            "jyutping": "sou3",
+            "candidates": [
+              "sou3"
+            ]
+          }
+        ],
+        "spoken": "望返張相，你個樣令我諗起以前嘅理想，仲有嗰份好感。",
+        "note": ""
+      },
+      {
+        "text": "但我當天不察覺 揣摩不到",
+        "stanza": false,
+        "startSeconds": 68.13,
+        "units": [
+          {
+            "character": "但",
+            "jyutping": "daan6",
+            "candidates": [
+              "daan6"
+            ]
+          },
+          {
+            "character": "我",
+            "jyutping": "ngo5",
+            "candidates": [
+              "ngo5",
+              "o5"
+            ]
+          },
+          {
+            "character": "當",
+            "jyutping": "dong1",
+            "candidates": [
+              "dong1",
+              "dong3",
+              "dong6"
+            ]
+          },
+          {
+            "character": "天",
+            "jyutping": "tin1",
+            "candidates": [
+              "tin1"
+            ]
+          },
+          {
+            "character": "不",
+            "jyutping": "bat1",
+            "candidates": [
+              "bat1",
+              "fau2",
+              "pei1"
+            ]
+          },
+          {
+            "character": "察",
+            "jyutping": "caat3",
+            "candidates": [
+              "caat3"
+            ]
+          },
+          {
+            "character": "覺",
+            "jyutping": "gok3",
+            "candidates": [
+              "gok3",
+              "gaau3",
+              "gaau1",
+              "gaau4"
+            ]
+          },
+          {
+            "character": " ",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "揣",
+            "jyutping": "cyun2",
+            "candidates": [
+              "cyun2",
+              "ceoi2",
+              "caai1"
+            ]
+          },
+          {
+            "character": "摩",
+            "jyutping": "mo1",
+            "candidates": [
+              "mo1",
+              "mo4",
+              "maa1"
+            ]
+          },
+          {
+            "character": "不",
+            "jyutping": "bat1",
+            "candidates": [
+              "bat1",
+              "fau2",
+              "pei1"
+            ]
+          },
+          {
+            "character": "到",
+            "jyutping": "dou3",
+            "candidates": [
+              "dou3",
+              "dou2"
+            ]
+          }
+        ],
+        "spoken": "只係嗰陣我留意唔到，亦都估唔到係咩一回事。",
+        "note": ""
+      },
+      {
+        "text": "任我想和誰談天説地一世不醒來",
+        "stanza": false,
+        "startSeconds": 75.52,
+        "units": [
+          {
+            "character": "任",
+            "jyutping": "jam6",
+            "candidates": [
+              "jam6",
+              "jam4"
+            ]
+          },
+          {
+            "character": "我",
+            "jyutping": "ngo5",
+            "candidates": [
+              "ngo5",
+              "o5"
+            ]
+          },
+          {
+            "character": "想",
+            "jyutping": "soeng2",
+            "candidates": [
+              "soeng2"
+            ]
+          },
+          {
+            "character": "和",
+            "jyutping": "wo4",
+            "candidates": [
+              "wo4",
+              "wo6",
+              "wu4",
+              "gwo3",
+              "wo2",
+              "wo1",
+              "go3"
+            ]
+          },
+          {
+            "character": "誰",
+            "jyutping": "seoi4",
+            "candidates": [
+              "seoi4",
+              "seoi2"
+            ]
+          },
+          {
+            "character": "談",
+            "jyutping": "taam4",
+            "candidates": [
+              "taam4"
+            ]
+          },
+          {
+            "character": "天",
+            "jyutping": "tin1",
+            "candidates": [
+              "tin1"
+            ]
+          },
+          {
+            "character": "説",
+            "jyutping": "syut3",
+            "candidates": [
+              "syut3",
+              "seoi3",
+              "jyut6"
+            ]
+          },
+          {
+            "character": "地",
+            "jyutping": "dei6",
+            "candidates": [
+              "dei6",
+              "deng6",
+              "dei2",
+              "di4"
+            ]
+          },
+          {
+            "character": "一",
+            "jyutping": "jat1",
+            "candidates": [
+              "jat1"
+            ]
+          },
+          {
+            "character": "世",
+            "jyutping": "sai3",
+            "candidates": [
+              "sai3",
+              "sai2"
+            ]
+          },
+          {
+            "character": "不",
+            "jyutping": "bat1",
+            "candidates": [
+              "bat1",
+              "fau2",
+              "pei1"
+            ]
+          },
+          {
+            "character": "醒",
+            "jyutping": "seng2",
+            "candidates": [
+              "seng2",
+              "sing2",
+              "sing1"
+            ]
+          },
+          {
+            "character": "來",
+            "jyutping": "loi4",
+            "candidates": [
+              "loi4",
+              "lai4",
+              "loi6",
+              "lai2",
+              "loi2",
+              "lei4"
+            ]
+          }
+        ],
+        "spoken": "我一路諗，究竟想同邊個有講唔完嘅話，好似唔想由夢入面醒？",
+        "note": ""
+      },
+      {
+        "text": "黃葉尋找腳印 正飄過窗外",
+        "stanza": false,
+        "startSeconds": 82.87,
+        "units": [
+          {
+            "character": "黃",
+            "jyutping": "wong4",
+            "candidates": [
+              "wong4",
+              "wong2"
+            ]
+          },
+          {
+            "character": "葉",
+            "jyutping": "jip6",
+            "candidates": [
+              "jip6",
+              "sip3",
+              "jip2"
+            ]
+          },
+          {
+            "character": "尋",
+            "jyutping": "cam4",
+            "candidates": [
+              "cam4"
+            ]
+          },
+          {
+            "character": "找",
+            "jyutping": "zaau2",
+            "candidates": [
+              "zaau2"
+            ]
+          },
+          {
+            "character": "腳",
+            "jyutping": "goek3",
+            "candidates": [
+              "goek3",
+              "gok3",
+              "goek2",
+              "goek4"
+            ]
+          },
+          {
+            "character": "印",
+            "jyutping": "jan3",
+            "candidates": [
+              "jan3",
+              "ngan3",
+              "an3"
+            ]
+          },
+          {
+            "character": " ",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "正",
+            "jyutping": "zing3",
+            "candidates": [
+              "zing3",
+              "zeng3",
+              "zing1"
+            ]
+          },
+          {
+            "character": "飄",
+            "jyutping": "piu1",
+            "candidates": [
+              "piu1"
+            ]
+          },
+          {
+            "character": "過",
+            "jyutping": "gwo3",
+            "candidates": [
+              "gwo3",
+              "gwo1",
+              "go2",
+              "gwo2",
+              "go1",
+              "go3",
+              "go4"
+            ]
+          },
+          {
+            "character": "窗",
+            "jyutping": "coeng1",
+            "candidates": [
+              "coeng1"
+            ]
+          },
+          {
+            "character": "外",
+            "jyutping": "ngoi6",
+            "candidates": [
+              "ngoi6",
+              "ngoi2",
+              "oi2",
+              "oi6"
+            ]
+          }
+        ],
+        "spoken": "啲黃葉喺窗外飄過，好似去搵以前留下嘅腳印。",
+        "note": ""
+      },
+      {
+        "text": "太緊張 未意會暑假就跑了沒連載",
+        "stanza": false,
+        "startSeconds": 90.49,
+        "units": [
+          {
+            "character": "太",
+            "jyutping": "taai3",
+            "candidates": [
+              "taai3",
+              "taai2"
+            ]
+          },
+          {
+            "character": "緊",
+            "jyutping": "gan2",
+            "candidates": [
+              "gan2"
+            ]
+          },
+          {
+            "character": "張",
+            "jyutping": "zoeng1",
+            "candidates": [
+              "zoeng1",
+              "zoeng3"
+            ]
+          },
+          {
+            "character": " ",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "未",
+            "jyutping": "mei6",
+            "candidates": [
+              "mei6"
+            ]
+          },
+          {
+            "character": "意",
+            "jyutping": "ji3",
+            "candidates": [
+              "ji3",
+              "ji2",
+              "ji1"
+            ]
+          },
+          {
+            "character": "會",
+            "jyutping": "wui6",
+            "candidates": [
+              "wui6",
+              "wui5",
+              "wui2",
+              "wui3",
+              "kui2",
+              "kui3",
+              "kwui2"
+            ]
+          },
+          {
+            "character": "暑",
+            "jyutping": "syu2",
+            "candidates": [
+              "syu2"
+            ]
+          },
+          {
+            "character": "假",
+            "jyutping": "gaa3",
+            "candidates": [
+              "gaa3",
+              "gaa2",
+              "gaa1",
+              "haa4"
+            ]
+          },
+          {
+            "character": "就",
+            "jyutping": "zau6",
+            "candidates": [
+              "zau6"
+            ]
+          },
+          {
+            "character": "跑",
+            "jyutping": "paau2",
+            "candidates": [
+              "paau2",
+              "paau4"
+            ]
+          },
+          {
+            "character": "了",
+            "jyutping": "liu5",
+            "candidates": [
+              "liu5",
+              "liu1",
+              "liu4",
+              "laa1",
+              "liu2"
+            ]
+          },
+          {
+            "character": "沒",
+            "jyutping": "mut6",
+            "candidates": [
+              "mut6",
+              "mei6"
+            ]
+          },
+          {
+            "character": "連",
+            "jyutping": "lin4",
+            "candidates": [
+              "lin4",
+              "lin1"
+            ]
+          },
+          {
+            "character": "載",
+            "jyutping": "zoi3",
+            "candidates": [
+              "zoi3",
+              "zoi2",
+              "zoi6"
+            ]
+          }
+        ],
+        "spoken": "嗰陣淨係識緊張，未醒覺暑假一完就冇下文。",
+        "note": ""
+      },
+      {
+        "text": "怪甚麼心花會貿然盛開",
+        "stanza": false,
+        "startSeconds": 98.1,
+        "units": [
+          {
+            "character": "怪",
+            "jyutping": "gwaai3",
+            "candidates": [
+              "gwaai3",
+              "gwaai2",
+              "gwai3"
+            ]
+          },
+          {
+            "character": "甚",
+            "jyutping": "sam6",
+            "candidates": [
+              "sam6",
+              "sap6"
+            ]
+          },
+          {
+            "character": "麼",
+            "jyutping": "mo1",
+            "candidates": [
+              "mo1",
+              "maa1",
+              "mo5"
+            ]
+          },
+          {
+            "character": "心",
+            "jyutping": "sam1",
+            "candidates": [
+              "sam1",
+              "san1"
+            ]
+          },
+          {
+            "character": "花",
+            "jyutping": "faa1",
+            "candidates": [
+              "faa1",
+              "faa2",
+              "faa3"
+            ]
+          },
+          {
+            "character": "會",
+            "jyutping": "wui2",
+            "candidates": [
+              "wui2",
+              "wui5",
+              "wui6",
+              "wui3",
+              "kui2",
+              "kui3",
+              "kwui2"
+            ]
+          },
+          {
+            "character": "貿",
+            "jyutping": "mau6",
+            "candidates": [
+              "mau6"
+            ]
+          },
+          {
+            "character": "然",
+            "jyutping": "jin4",
+            "candidates": [
+              "jin4",
+              "jin2"
+            ]
+          },
+          {
+            "character": "盛",
+            "jyutping": "sing6",
+            "candidates": [
+              "sing6",
+              "sing4",
+              "sing2"
+            ]
+          },
+          {
+            "character": "開",
+            "jyutping": "hoi1",
+            "candidates": [
+              "hoi1"
+            ]
+          }
+        ],
+        "spoken": "心裏面忽然開花噉鍾意上一個人，冇咩好怪。",
+        "note": ""
+      },
+      {
+        "text": "How are you?",
+        "stanza": false,
+        "startSeconds": 104.61,
+        "units": [
+          {
+            "character": "H",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "o",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "w",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": " ",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "a",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "r",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "e",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": " ",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "y",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "o",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "u",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "?",
+            "jyutping": "",
+            "candidates": []
+          }
+        ],
+        "spoken": "咁耐冇見，你過成點呀？",
+        "note": ""
+      },
+      {
+        "text": "當年穿好了外套",
+        "stanza": false,
+        "startSeconds": 121.52,
+        "units": [
+          {
+            "character": "當",
+            "jyutping": "dong1",
+            "candidates": [
+              "dong1",
+              "dong3",
+              "dong6"
+            ]
+          },
+          {
+            "character": "年",
+            "jyutping": "nin4",
+            "candidates": [
+              "nin4",
+              "lin2",
+              "nin2",
+              "lin4"
+            ]
+          },
+          {
+            "character": "穿",
+            "jyutping": "cyun1",
+            "candidates": [
+              "cyun1"
+            ]
+          },
+          {
+            "character": "好",
+            "jyutping": "hou2",
+            "candidates": [
+              "hou2",
+              "hou3"
+            ]
+          },
+          {
+            "character": "了",
+            "jyutping": "liu5",
+            "candidates": [
+              "liu5",
+              "liu1",
+              "liu4",
+              "laa1",
+              "liu2"
+            ]
+          },
+          {
+            "character": "外",
+            "jyutping": "ngoi6",
+            "candidates": [
+              "ngoi6",
+              "ngoi2",
+              "oi2",
+              "oi6"
+            ]
+          },
+          {
+            "character": "套",
+            "jyutping": "tou3",
+            "candidates": [
+              "tou3",
+              "tou2"
+            ]
+          }
+        ],
+        "spoken": "諗返嗰年，我著好咗件外套。",
+        "note": ""
+      },
+      {
+        "text": "校舍終於也開門 你踏前傾訴",
+        "stanza": false,
+        "startSeconds": 128.42,
+        "units": [
+          {
+            "character": "校",
+            "jyutping": "haau6",
+            "candidates": [
+              "haau6",
+              "gaau3"
+            ]
+          },
+          {
+            "character": "舍",
+            "jyutping": "se3",
+            "candidates": [
+              "se3",
+              "se5",
+              "se2"
+            ]
+          },
+          {
+            "character": "終",
+            "jyutping": "zung1",
+            "candidates": [
+              "zung1"
+            ]
+          },
+          {
+            "character": "於",
+            "jyutping": "jyu1",
+            "candidates": [
+              "jyu1",
+              "wu1",
+              "jyu4"
+            ]
+          },
+          {
+            "character": "也",
+            "jyutping": "jaa5",
+            "candidates": [
+              "jaa5",
+              "jaa2",
+              "je1",
+              "jaa4",
+              "jaa6"
+            ]
+          },
+          {
+            "character": "開",
+            "jyutping": "hoi1",
+            "candidates": [
+              "hoi1"
+            ]
+          },
+          {
+            "character": "門",
+            "jyutping": "mun4",
+            "candidates": [
+              "mun4",
+              "mun2"
+            ]
+          },
+          {
+            "character": " ",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "你",
+            "jyutping": "nei5",
+            "candidates": [
+              "nei5",
+              "lei5"
+            ]
+          },
+          {
+            "character": "踏",
+            "jyutping": "daap6",
+            "candidates": [
+              "daap6",
+              "daap3"
+            ]
+          },
+          {
+            "character": "前",
+            "jyutping": "cin4",
+            "candidates": [
+              "cin4"
+            ]
+          },
+          {
+            "character": "傾",
+            "jyutping": "king1",
+            "candidates": [
+              "king1"
+            ]
+          },
+          {
+            "character": "訴",
+            "jyutping": "sou3",
+            "candidates": [
+              "sou3"
+            ]
+          }
+        ],
+        "spoken": "學校終於開門，你行前一步，有嘢想同我講。",
+        "note": ""
+      },
+      {
+        "text": "伴我走曠課的路途 鬧笑話無煩惱",
+        "stanza": false,
+        "startSeconds": 136.0,
+        "units": [
+          {
+            "character": "伴",
+            "jyutping": "bun6",
+            "candidates": [
+              "bun6",
+              "pun2",
+              "pun5",
+              "bun2",
+              "pun3"
+            ]
+          },
+          {
+            "character": "我",
+            "jyutping": "ngo5",
+            "candidates": [
+              "ngo5",
+              "o5"
+            ]
+          },
+          {
+            "character": "走",
+            "jyutping": "zau2",
+            "candidates": [
+              "zau2"
+            ]
+          },
+          {
+            "character": "曠",
+            "jyutping": "kwong3",
+            "candidates": [
+              "kwong3",
+              "kong3"
+            ]
+          },
+          {
+            "character": "課",
+            "jyutping": "fo3",
+            "candidates": [
+              "fo3"
+            ]
+          },
+          {
+            "character": "的",
+            "jyutping": "dik1",
+            "candidates": [
+              "dik1"
+            ]
+          },
+          {
+            "character": "路",
+            "jyutping": "lou6",
+            "candidates": [
+              "lou6",
+              "lou2",
+              "lou3"
+            ]
+          },
+          {
+            "character": "途",
+            "jyutping": "tou4",
+            "candidates": [
+              "tou4"
+            ]
+          },
+          {
+            "character": " ",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "鬧",
+            "jyutping": "naau6",
+            "candidates": [
+              "naau6",
+              "laau6"
+            ]
+          },
+          {
+            "character": "笑",
+            "jyutping": "siu3",
+            "candidates": [
+              "siu3",
+              "siu2"
+            ]
+          },
+          {
+            "character": "話",
+            "jyutping": "waa2",
+            "candidates": [
+              "waa2",
+              "waa6",
+              "waa3",
+              "waa5"
+            ]
+          },
+          {
+            "character": "無",
+            "jyutping": "mou4",
+            "candidates": [
+              "mou4",
+              "mo4",
+              "mou5"
+            ]
+          },
+          {
+            "character": "煩",
+            "jyutping": "faan4",
+            "candidates": [
+              "faan4"
+            ]
+          },
+          {
+            "character": "惱",
+            "jyutping": "nou5",
+            "candidates": [
+              "nou5",
+              "naau1",
+              "lou5"
+            ]
+          }
+        ],
+        "spoken": "你陪我行過逃課嗰條路，一齊鬧笑話，嗰陣冇咩煩惱。",
+        "note": ""
+      },
+      {
+        "text": "傻到將衫鈕扣錯 東歪西倒",
+        "stanza": false,
+        "startSeconds": 143.79,
+        "units": [
+          {
+            "character": "傻",
+            "jyutping": "so4",
+            "candidates": [
+              "so4",
+              "so2"
+            ]
+          },
+          {
+            "character": "到",
+            "jyutping": "dou3",
+            "candidates": [
+              "dou3",
+              "dou2"
+            ]
+          },
+          {
+            "character": "將",
+            "jyutping": "zoeng1",
+            "candidates": [
+              "zoeng1",
+              "zoeng3",
+              "coeng1"
+            ]
+          },
+          {
+            "character": "衫",
+            "jyutping": "saam1",
+            "candidates": [
+              "saam1"
+            ]
+          },
+          {
+            "character": "鈕",
+            "jyutping": "nau2",
+            "candidates": [
+              "nau2",
+              "nau5",
+              "lau2"
+            ]
+          },
+          {
+            "character": "扣",
+            "jyutping": "kau3",
+            "candidates": [
+              "kau3",
+              "kau2"
+            ]
+          },
+          {
+            "character": "錯",
+            "jyutping": "co3",
+            "candidates": [
+              "co3",
+              "cok3",
+              "cou3",
+              "laap6"
+            ]
+          },
+          {
+            "character": " ",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "東",
+            "jyutping": "dung1",
+            "candidates": [
+              "dung1",
+              "dong1"
+            ]
+          },
+          {
+            "character": "歪",
+            "jyutping": "waai1",
+            "candidates": [
+              "waai1",
+              "me2"
+            ]
+          },
+          {
+            "character": "西",
+            "jyutping": "sai1",
+            "candidates": [
+              "sai1"
+            ]
+          },
+          {
+            "character": "倒",
+            "jyutping": "dou2",
+            "candidates": [
+              "dou2",
+              "dou3"
+            ]
+          }
+        ],
+        "spoken": "傻到連衫鈕都扣錯，件衫左歪右斜。",
+        "note": ""
+      },
+      {
+        "text": "任我想和誰談天説地一世不醒來",
+        "stanza": false,
+        "startSeconds": 150.67,
+        "units": [
+          {
+            "character": "任",
+            "jyutping": "jam6",
+            "candidates": [
+              "jam6",
+              "jam4"
+            ]
+          },
+          {
+            "character": "我",
+            "jyutping": "ngo5",
+            "candidates": [
+              "ngo5",
+              "o5"
+            ]
+          },
+          {
+            "character": "想",
+            "jyutping": "soeng2",
+            "candidates": [
+              "soeng2"
+            ]
+          },
+          {
+            "character": "和",
+            "jyutping": "wo4",
+            "candidates": [
+              "wo4",
+              "wo6",
+              "wu4",
+              "gwo3",
+              "wo2",
+              "wo1",
+              "go3"
+            ]
+          },
+          {
+            "character": "誰",
+            "jyutping": "seoi4",
+            "candidates": [
+              "seoi4",
+              "seoi2"
+            ]
+          },
+          {
+            "character": "談",
+            "jyutping": "taam4",
+            "candidates": [
+              "taam4"
+            ]
+          },
+          {
+            "character": "天",
+            "jyutping": "tin1",
+            "candidates": [
+              "tin1"
+            ]
+          },
+          {
+            "character": "説",
+            "jyutping": "syut3",
+            "candidates": [
+              "syut3",
+              "seoi3",
+              "jyut6"
+            ]
+          },
+          {
+            "character": "地",
+            "jyutping": "dei6",
+            "candidates": [
+              "dei6",
+              "deng6",
+              "dei2",
+              "di4"
+            ]
+          },
+          {
+            "character": "一",
+            "jyutping": "jat1",
+            "candidates": [
+              "jat1"
+            ]
+          },
+          {
+            "character": "世",
+            "jyutping": "sai3",
+            "candidates": [
+              "sai3",
+              "sai2"
+            ]
+          },
+          {
+            "character": "不",
+            "jyutping": "bat1",
+            "candidates": [
+              "bat1",
+              "fau2",
+              "pei1"
+            ]
+          },
+          {
+            "character": "醒",
+            "jyutping": "seng2",
+            "candidates": [
+              "seng2",
+              "sing2",
+              "sing1"
+            ]
+          },
+          {
+            "character": "來",
+            "jyutping": "loi4",
+            "candidates": [
+              "loi4",
+              "lai4",
+              "loi6",
+              "lai2",
+              "loi2",
+              "lei4"
+            ]
+          }
+        ],
+        "spoken": "我一路諗，究竟想同邊個有講唔完嘅話，好似唔想由夢入面醒？",
+        "note": ""
+      },
+      {
+        "text": "黃葉尋找腳印 正飄過窗外",
+        "stanza": false,
+        "startSeconds": 158.47,
+        "units": [
+          {
+            "character": "黃",
+            "jyutping": "wong4",
+            "candidates": [
+              "wong4",
+              "wong2"
+            ]
+          },
+          {
+            "character": "葉",
+            "jyutping": "jip6",
+            "candidates": [
+              "jip6",
+              "sip3",
+              "jip2"
+            ]
+          },
+          {
+            "character": "尋",
+            "jyutping": "cam4",
+            "candidates": [
+              "cam4"
+            ]
+          },
+          {
+            "character": "找",
+            "jyutping": "zaau2",
+            "candidates": [
+              "zaau2"
+            ]
+          },
+          {
+            "character": "腳",
+            "jyutping": "goek3",
+            "candidates": [
+              "goek3",
+              "gok3",
+              "goek2",
+              "goek4"
+            ]
+          },
+          {
+            "character": "印",
+            "jyutping": "jan3",
+            "candidates": [
+              "jan3",
+              "ngan3",
+              "an3"
+            ]
+          },
+          {
+            "character": " ",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "正",
+            "jyutping": "zing3",
+            "candidates": [
+              "zing3",
+              "zeng3",
+              "zing1"
+            ]
+          },
+          {
+            "character": "飄",
+            "jyutping": "piu1",
+            "candidates": [
+              "piu1"
+            ]
+          },
+          {
+            "character": "過",
+            "jyutping": "gwo3",
+            "candidates": [
+              "gwo3",
+              "gwo1",
+              "go2",
+              "gwo2",
+              "go1",
+              "go3",
+              "go4"
+            ]
+          },
+          {
+            "character": "窗",
+            "jyutping": "coeng1",
+            "candidates": [
+              "coeng1"
+            ]
+          },
+          {
+            "character": "外",
+            "jyutping": "ngoi6",
+            "candidates": [
+              "ngoi6",
+              "ngoi2",
+              "oi2",
+              "oi6"
+            ]
+          }
+        ],
+        "spoken": "啲黃葉喺窗外飄過，好似去搵以前留下嘅腳印。",
+        "note": ""
+      },
+      {
+        "text": "太緊張 未意會暑假就跑了沒連載",
+        "stanza": false,
+        "startSeconds": 166.04,
+        "units": [
+          {
+            "character": "太",
+            "jyutping": "taai3",
+            "candidates": [
+              "taai3",
+              "taai2"
+            ]
+          },
+          {
+            "character": "緊",
+            "jyutping": "gan2",
+            "candidates": [
+              "gan2"
+            ]
+          },
+          {
+            "character": "張",
+            "jyutping": "zoeng1",
+            "candidates": [
+              "zoeng1",
+              "zoeng3"
+            ]
+          },
+          {
+            "character": " ",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "未",
+            "jyutping": "mei6",
+            "candidates": [
+              "mei6"
+            ]
+          },
+          {
+            "character": "意",
+            "jyutping": "ji3",
+            "candidates": [
+              "ji3",
+              "ji2",
+              "ji1"
+            ]
+          },
+          {
+            "character": "會",
+            "jyutping": "wui6",
+            "candidates": [
+              "wui6",
+              "wui5",
+              "wui2",
+              "wui3",
+              "kui2",
+              "kui3",
+              "kwui2"
+            ]
+          },
+          {
+            "character": "暑",
+            "jyutping": "syu2",
+            "candidates": [
+              "syu2"
+            ]
+          },
+          {
+            "character": "假",
+            "jyutping": "gaa3",
+            "candidates": [
+              "gaa3",
+              "gaa2",
+              "gaa1",
+              "haa4"
+            ]
+          },
+          {
+            "character": "就",
+            "jyutping": "zau6",
+            "candidates": [
+              "zau6"
+            ]
+          },
+          {
+            "character": "跑",
+            "jyutping": "paau2",
+            "candidates": [
+              "paau2",
+              "paau4"
+            ]
+          },
+          {
+            "character": "了",
+            "jyutping": "liu5",
+            "candidates": [
+              "liu5",
+              "liu1",
+              "liu4",
+              "laa1",
+              "liu2"
+            ]
+          },
+          {
+            "character": "沒",
+            "jyutping": "mut6",
+            "candidates": [
+              "mut6",
+              "mei6"
+            ]
+          },
+          {
+            "character": "連",
+            "jyutping": "lin4",
+            "candidates": [
+              "lin4",
+              "lin1"
+            ]
+          },
+          {
+            "character": "載",
+            "jyutping": "zoi3",
+            "candidates": [
+              "zoi3",
+              "zoi2",
+              "zoi6"
+            ]
+          }
+        ],
+        "spoken": "嗰陣淨係識緊張，未醒覺暑假一完就冇下文。",
+        "note": ""
+      },
+      {
+        "text": "怪甚麼心花會貿然盛開",
+        "stanza": false,
+        "startSeconds": 173.51,
+        "units": [
+          {
+            "character": "怪",
+            "jyutping": "gwaai3",
+            "candidates": [
+              "gwaai3",
+              "gwaai2",
+              "gwai3"
+            ]
+          },
+          {
+            "character": "甚",
+            "jyutping": "sam6",
+            "candidates": [
+              "sam6",
+              "sap6"
+            ]
+          },
+          {
+            "character": "麼",
+            "jyutping": "mo1",
+            "candidates": [
+              "mo1",
+              "maa1",
+              "mo5"
+            ]
+          },
+          {
+            "character": "心",
+            "jyutping": "sam1",
+            "candidates": [
+              "sam1",
+              "san1"
+            ]
+          },
+          {
+            "character": "花",
+            "jyutping": "faa1",
+            "candidates": [
+              "faa1",
+              "faa2",
+              "faa3"
+            ]
+          },
+          {
+            "character": "會",
+            "jyutping": "wui2",
+            "candidates": [
+              "wui2",
+              "wui5",
+              "wui6",
+              "wui3",
+              "kui2",
+              "kui3",
+              "kwui2"
+            ]
+          },
+          {
+            "character": "貿",
+            "jyutping": "mau6",
+            "candidates": [
+              "mau6"
+            ]
+          },
+          {
+            "character": "然",
+            "jyutping": "jin4",
+            "candidates": [
+              "jin4",
+              "jin2"
+            ]
+          },
+          {
+            "character": "盛",
+            "jyutping": "sing6",
+            "candidates": [
+              "sing6",
+              "sing4",
+              "sing2"
+            ]
+          },
+          {
+            "character": "開",
+            "jyutping": "hoi1",
+            "candidates": [
+              "hoi1"
+            ]
+          }
+        ],
+        "spoken": "心裏面忽然開花噉鍾意上一個人，冇咩好怪。",
+        "note": ""
+      },
+      {
+        "text": "任我想和誰回憶往事一世不出來",
+        "stanza": false,
+        "startSeconds": 181.17,
+        "units": [
+          {
+            "character": "任",
+            "jyutping": "jam6",
+            "candidates": [
+              "jam6",
+              "jam4"
+            ]
+          },
+          {
+            "character": "我",
+            "jyutping": "ngo5",
+            "candidates": [
+              "ngo5",
+              "o5"
+            ]
+          },
+          {
+            "character": "想",
+            "jyutping": "soeng2",
+            "candidates": [
+              "soeng2"
+            ]
+          },
+          {
+            "character": "和",
+            "jyutping": "wo4",
+            "candidates": [
+              "wo4",
+              "wo6",
+              "wu4",
+              "gwo3",
+              "wo2",
+              "wo1",
+              "go3"
+            ]
+          },
+          {
+            "character": "誰",
+            "jyutping": "seoi4",
+            "candidates": [
+              "seoi4",
+              "seoi2"
+            ]
+          },
+          {
+            "character": "回",
+            "jyutping": "wui4",
+            "candidates": [
+              "wui4",
+              "wui2",
+              "wui6"
+            ]
+          },
+          {
+            "character": "憶",
+            "jyutping": "jik1",
+            "candidates": [
+              "jik1"
+            ]
+          },
+          {
+            "character": "往",
+            "jyutping": "wong5",
+            "candidates": [
+              "wong5"
+            ]
+          },
+          {
+            "character": "事",
+            "jyutping": "si6",
+            "candidates": [
+              "si6",
+              "si2"
+            ]
+          },
+          {
+            "character": "一",
+            "jyutping": "jat1",
+            "candidates": [
+              "jat1"
+            ]
+          },
+          {
+            "character": "世",
+            "jyutping": "sai3",
+            "candidates": [
+              "sai3",
+              "sai2"
+            ]
+          },
+          {
+            "character": "不",
+            "jyutping": "bat1",
+            "candidates": [
+              "bat1",
+              "fau2",
+              "pei1"
+            ]
+          },
+          {
+            "character": "出",
+            "jyutping": "ceot1",
+            "candidates": [
+              "ceot1",
+              "cet1",
+              "cyut1"
+            ]
+          },
+          {
+            "character": "來",
+            "jyutping": "loi4",
+            "candidates": [
+              "loi4",
+              "lai4",
+              "loi6",
+              "lai2",
+              "loi2",
+              "lei4"
+            ]
+          }
+        ],
+        "spoken": "我想同邊個一路講返以前，講到唔捨得由嗰堆回憶行返出嚟？",
+        "note": ""
+      },
+      {
+        "text": "黃葉才飄遠了卻鋪滿心內",
+        "stanza": false,
+        "startSeconds": 188.61,
+        "units": [
+          {
+            "character": "黃",
+            "jyutping": "wong4",
+            "candidates": [
+              "wong4",
+              "wong2"
+            ]
+          },
+          {
+            "character": "葉",
+            "jyutping": "jip6",
+            "candidates": [
+              "jip6",
+              "sip3",
+              "jip2"
+            ]
+          },
+          {
+            "character": "才",
+            "jyutping": "coi4",
+            "candidates": [
+              "coi4",
+              "coi2"
+            ]
+          },
+          {
+            "character": "飄",
+            "jyutping": "piu1",
+            "candidates": [
+              "piu1"
+            ]
+          },
+          {
+            "character": "遠",
+            "jyutping": "jyun5",
+            "candidates": [
+              "jyun5",
+              "jyun6",
+              "jyun2"
+            ]
+          },
+          {
+            "character": "了",
+            "jyutping": "liu5",
+            "candidates": [
+              "liu5",
+              "liu1",
+              "liu4",
+              "laa1",
+              "liu2"
+            ]
+          },
+          {
+            "character": "卻",
+            "jyutping": "koek3",
+            "candidates": [
+              "koek3"
+            ]
+          },
+          {
+            "character": "鋪",
+            "jyutping": "pou1",
+            "candidates": [
+              "pou1",
+              "pou2",
+              "pou3"
+            ]
+          },
+          {
+            "character": "滿",
+            "jyutping": "mun5",
+            "candidates": [
+              "mun5",
+              "mun6",
+              "mun2"
+            ]
+          },
+          {
+            "character": "心",
+            "jyutping": "sam1",
+            "candidates": [
+              "sam1",
+              "san1"
+            ]
+          },
+          {
+            "character": "內",
+            "jyutping": "noi6",
+            "candidates": [
+              "noi6",
+              "naap6",
+              "noi2",
+              "si1",
+              "noi3",
+              "laap6",
+              "loi6"
+            ]
+          }
+        ],
+        "spoken": "啲黃葉明明飄遠咗，但心裏面好似鋪滿晒。",
+        "note": ""
+      },
+      {
+        "text": "又着好外套後 一切陌生了沒憐愛",
+        "stanza": false,
+        "startSeconds": 196.02,
+        "units": [
+          {
+            "character": "又",
+            "jyutping": "jau6",
+            "candidates": [
+              "jau6"
+            ]
+          },
+          {
+            "character": "着",
+            "jyutping": "zoek3",
+            "candidates": [
+              "zoek3",
+              "zoek6",
+              "ziu1",
+              "zoek2",
+              "zoek4"
+            ]
+          },
+          {
+            "character": "好",
+            "jyutping": "hou2",
+            "candidates": [
+              "hou2",
+              "hou3"
+            ]
+          },
+          {
+            "character": "外",
+            "jyutping": "ngoi6",
+            "candidates": [
+              "ngoi6",
+              "ngoi2",
+              "oi2",
+              "oi6"
+            ]
+          },
+          {
+            "character": "套",
+            "jyutping": "tou3",
+            "candidates": [
+              "tou3",
+              "tou2"
+            ]
+          },
+          {
+            "character": "後",
+            "jyutping": "hau6",
+            "candidates": [
+              "hau6",
+              "hau2"
+            ]
+          },
+          {
+            "character": " ",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "一",
+            "jyutping": "jat1",
+            "candidates": [
+              "jat1"
+            ]
+          },
+          {
+            "character": "切",
+            "jyutping": "cai3",
+            "candidates": [
+              "cai3",
+              "cit3",
+              "cit1"
+            ]
+          },
+          {
+            "character": "陌",
+            "jyutping": "mak6",
+            "candidates": [
+              "mak6",
+              "maak6"
+            ]
+          },
+          {
+            "character": "生",
+            "jyutping": "sang1",
+            "candidates": [
+              "sang1",
+              "saang1",
+              "saang4"
+            ]
+          },
+          {
+            "character": "了",
+            "jyutping": "liu5",
+            "candidates": [
+              "liu5",
+              "liu1",
+              "liu4",
+              "laa1",
+              "liu2"
+            ]
+          },
+          {
+            "character": "沒",
+            "jyutping": "mut6",
+            "candidates": [
+              "mut6",
+              "mei6"
+            ]
+          },
+          {
+            "character": "憐",
+            "jyutping": "lin4",
+            "candidates": [
+              "lin4"
+            ]
+          },
+          {
+            "character": "愛",
+            "jyutping": "oi3",
+            "candidates": [
+              "oi3",
+              "ngoi3"
+            ]
+          }
+        ],
+        "spoken": "再著返件外套，一切已經變得陌生，嗰份溫柔都走咗。",
+        "note": ""
+      },
+      {
+        "text": "有甚麼風景會萬年未改",
+        "stanza": false,
+        "startSeconds": 203.54,
+        "units": [
+          {
+            "character": "有",
+            "jyutping": "jau5",
+            "candidates": [
+              "jau5",
+              "jau6"
+            ]
+          },
+          {
+            "character": "甚",
+            "jyutping": "sam6",
+            "candidates": [
+              "sam6",
+              "sap6"
+            ]
+          },
+          {
+            "character": "麼",
+            "jyutping": "mo1",
+            "candidates": [
+              "mo1",
+              "maa1",
+              "mo5"
+            ]
+          },
+          {
+            "character": "風",
+            "jyutping": "fung1",
+            "candidates": [
+              "fung1",
+              "fung3"
+            ]
+          },
+          {
+            "character": "景",
+            "jyutping": "ging2",
+            "candidates": [
+              "ging2",
+              "jing2"
+            ]
+          },
+          {
+            "character": "會",
+            "jyutping": "wui5",
+            "candidates": [
+              "wui5",
+              "wui6",
+              "wui2",
+              "wui3",
+              "kui2",
+              "kui3",
+              "kwui2"
+            ]
+          },
+          {
+            "character": "萬",
+            "jyutping": "maan6",
+            "candidates": [
+              "maan6",
+              "maak6"
+            ]
+          },
+          {
+            "character": "年",
+            "jyutping": "nin4",
+            "candidates": [
+              "nin4",
+              "lin2",
+              "nin2",
+              "lin4"
+            ]
+          },
+          {
+            "character": "未",
+            "jyutping": "mei6",
+            "candidates": [
+              "mei6"
+            ]
+          },
+          {
+            "character": "改",
+            "jyutping": "goi2",
+            "candidates": [
+              "goi2"
+            ]
+          }
+        ],
+        "spoken": "有邊種風景真係可以過一萬年都一模一樣？",
+        "note": ""
+      },
+      {
+        "text": "Where are you?",
+        "stanza": false,
+        "startSeconds": 210.34,
+        "units": [
+          {
+            "character": "W",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "h",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "e",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "r",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "e",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": " ",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "a",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "r",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "e",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": " ",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "y",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "o",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "u",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "?",
+            "jyutping": "",
+            "candidates": []
+          }
+        ],
+        "spoken": "而家嘅你，究竟去咗邊度？",
+        "note": ""
+      }
+    ]
+  },
+  "dictionary": {
+    "entries": {},
+    "placements": [
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      []
+    ]
+  },
+  "library": {
+    "slug": "cardigan-nancy",
+    "title": "Cardigan",
+    "artist": "歸綽嶢",
+    "year": 2024,
+    "cover": "covers/cardigan-nancy.webp",
+    "mood": "romance",
+    "difficulty": "medium",
+    "tags": [
+      "粵語流行"
+    ],
+    "added_at": "2026-11-11",
+    "search_key": "Cardigan 歸綽嶢 "
+  },
+  "audio": {
+    "ready": true,
+    "voice": "WanLung",
+    "localSyllableRoot": "../../jyutping-audio/public/audio/",
+    "edgeRoot": "../../tts-samples/edge/wan-lung/"
+  },
+  "sources": [
+    {
+      "role": "lyrics",
+      "label": "LRCLIB",
+      "url": "https://lrclib.net/api/get/31393249"
+    },
+    {
+      "role": "album",
+      "label": "Apple Music",
+      "url": "https://music.apple.com/hk/album/cardigan/1777358167?i=1777358168&uo=4"
+    }
+  ],
+  "render": {
+    "variant": "standard",
+    "cssVersion": "20261111-queue",
+    "libraryIndex": 1117,
+    "staticLinkHtml": "<a href=\"../song/cardigan-nancy/index.html\" lang=\"zh-HK\">Cardigan · 歸綽嶢</a>",
+    "albumUrl": "https://music.apple.com/hk/album/cardigan/1777358167?i=1777358168&uo=4",
+    "coverAlt": "歸綽嶢《Cardigan》唱片封面",
+    "noticeHtml": "<p class=\"notice\">歌詞來源：<a href=\"https://lrclib.net/api/get/31393249\" target=\"_blank\" rel=\"noopener noreferrer\">LRCLIB</a>；唱片資料：<a href=\"https://music.apple.com/hk/album/cardigan/1777358167?i=1777358168&amp;uo=4\" target=\"_blank\" rel=\"noopener noreferrer\">Apple Music</a>。</p>"
+  }
+}
