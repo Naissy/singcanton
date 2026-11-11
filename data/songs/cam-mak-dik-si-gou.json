@@ -1,0 +1,2479 @@
+{
+  "slug": "cam-mak-dik-si-gou",
+  "song": {
+    "id": "cam-mak-dik-si-gou",
+    "title": "沉默的士高",
+    "artist": "王菀之",
+    "audioReady": true,
+    "ttsVoice": "WanLung",
+    "lines": [
+      {
+        "text": "暗角玩樂",
+        "stanza": true,
+        "startSeconds": 16.75,
+        "units": [
+          {
+            "character": "暗",
+            "jyutping": "am3",
+            "candidates": [
+              "am3",
+              "ngam3",
+              "am1",
+              "am2",
+              "ngam2",
+              "ngam1"
+            ]
+          },
+          {
+            "character": "角",
+            "jyutping": "gok3",
+            "candidates": [
+              "gok3",
+              "gok2",
+              "luk6"
+            ]
+          },
+          {
+            "character": "玩",
+            "jyutping": "waan2",
+            "candidates": [
+              "waan2",
+              "wun6",
+              "waan4",
+              "wun2"
+            ]
+          },
+          {
+            "character": "樂",
+            "jyutping": "lok6",
+            "candidates": [
+              "lok6",
+              "ngok6",
+              "ngaau6",
+              "lok3",
+              "aau4",
+              "ngaau4",
+              "aau6",
+              "ok6"
+            ]
+          }
+        ],
+        "spoken": "匿喺暗暗哋嘅角落，自己搵嘢玩。",
+        "note": ""
+      },
+      {
+        "text": "誰亦不必察覺",
+        "stanza": false,
+        "startSeconds": 19.38,
+        "units": [
+          {
+            "character": "誰",
+            "jyutping": "seoi4",
+            "candidates": [
+              "seoi4",
+              "seoi2"
+            ]
+          },
+          {
+            "character": "亦",
+            "jyutping": "jik6",
+            "candidates": [
+              "jik6"
+            ]
+          },
+          {
+            "character": "不",
+            "jyutping": "bat1",
+            "candidates": [
+              "bat1",
+              "fau2",
+              "pei1"
+            ]
+          },
+          {
+            "character": "必",
+            "jyutping": "bit1",
+            "candidates": [
+              "bit1"
+            ]
+          },
+          {
+            "character": "察",
+            "jyutping": "caat3",
+            "candidates": [
+              "caat3"
+            ]
+          },
+          {
+            "character": "覺",
+            "jyutping": "gok3",
+            "candidates": [
+              "gok3",
+              "gaau3",
+              "gaau1",
+              "gaau4"
+            ]
+          }
+        ],
+        "spoken": "唔使特登畀其他人察覺。",
+        "note": ""
+      },
+      {
+        "text": "橫豎我手機有天國",
+        "stanza": false,
+        "startSeconds": 26.22,
+        "units": [
+          {
+            "character": "橫",
+            "jyutping": "waang4",
+            "candidates": [
+              "waang4",
+              "gwong1",
+              "waang1",
+              "waang6",
+              "kei4"
+            ]
+          },
+          {
+            "character": "豎",
+            "jyutping": "syu6",
+            "candidates": [
+              "syu6"
+            ]
+          },
+          {
+            "character": "我",
+            "jyutping": "ngo5",
+            "candidates": [
+              "ngo5",
+              "o5"
+            ]
+          },
+          {
+            "character": "手",
+            "jyutping": "sau2",
+            "candidates": [
+              "sau2",
+              "sau5"
+            ]
+          },
+          {
+            "character": "機",
+            "jyutping": "gei1",
+            "candidates": [
+              "gei1"
+            ]
+          },
+          {
+            "character": "有",
+            "jyutping": "jau5",
+            "candidates": [
+              "jau5",
+              "jau6"
+            ]
+          },
+          {
+            "character": "天",
+            "jyutping": "tin1",
+            "candidates": [
+              "tin1"
+            ]
+          },
+          {
+            "character": "國",
+            "jyutping": "gwok3",
+            "candidates": [
+              "gwok3",
+              "gok3",
+              "kwok3"
+            ]
+          }
+        ],
+        "spoken": "反正我部手機入面，就有自己嘅小天地。",
+        "note": ""
+      },
+      {
+        "text": "約了寂寞",
+        "stanza": true,
+        "startSeconds": 50.42,
+        "units": [
+          {
+            "character": "約",
+            "jyutping": "joek3",
+            "candidates": [
+              "joek3",
+              "wok6"
+            ]
+          },
+          {
+            "character": "了",
+            "jyutping": "liu5",
+            "candidates": [
+              "liu5",
+              "liu1",
+              "liu4",
+              "laa1",
+              "liu2"
+            ]
+          },
+          {
+            "character": "寂",
+            "jyutping": "zik6",
+            "candidates": [
+              "zik6"
+            ]
+          },
+          {
+            "character": "寞",
+            "jyutping": "mok6",
+            "candidates": [
+              "mok6"
+            ]
+          }
+        ],
+        "spoken": "今晚好似只約咗寂寞陪我。",
+        "note": ""
+      },
+      {
+        "text": "嘈雜中走鋼索",
+        "stanza": false,
+        "startSeconds": 53.02,
+        "units": [
+          {
+            "character": "嘈",
+            "jyutping": "cou4",
+            "candidates": [
+              "cou4"
+            ]
+          },
+          {
+            "character": "雜",
+            "jyutping": "zaap6",
+            "candidates": [
+              "zaap6",
+              "zaap2"
+            ]
+          },
+          {
+            "character": "中",
+            "jyutping": "zung1",
+            "candidates": [
+              "zung1",
+              "zung3"
+            ]
+          },
+          {
+            "character": "走",
+            "jyutping": "zau2",
+            "candidates": [
+              "zau2"
+            ]
+          },
+          {
+            "character": "鋼",
+            "jyutping": "gong3",
+            "candidates": [
+              "gong3",
+              "gong1"
+            ]
+          },
+          {
+            "character": "索",
+            "jyutping": "sok3",
+            "candidates": [
+              "sok3",
+              "saak3",
+              "suk3"
+            ]
+          }
+        ],
+        "spoken": "喺周圍吵吵鬧鬧入面，小心翼翼咁行，好似踩住鋼線。",
+        "note": ""
+      },
+      {
+        "text": "忘掉我 聲音已乾涸",
+        "stanza": false,
+        "startSeconds": 59.95,
+        "units": [
+          {
+            "character": "忘",
+            "jyutping": "mong4",
+            "candidates": [
+              "mong4",
+              "mong6"
+            ]
+          },
+          {
+            "character": "掉",
+            "jyutping": "diu6",
+            "candidates": [
+              "diu6",
+              "deu6",
+              "zaau6",
+              "diu2",
+              "tiu2",
+              "tiu4"
+            ]
+          },
+          {
+            "character": "我",
+            "jyutping": "ngo5",
+            "candidates": [
+              "ngo5",
+              "o5"
+            ]
+          },
+          {
+            "character": " ",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "聲",
+            "jyutping": "sing1",
+            "candidates": [
+              "sing1",
+              "seng1",
+              "sau4"
+            ]
+          },
+          {
+            "character": "音",
+            "jyutping": "jam1",
+            "candidates": [
+              "jam1"
+            ]
+          },
+          {
+            "character": "已",
+            "jyutping": "ji5",
+            "candidates": [
+              "ji5"
+            ]
+          },
+          {
+            "character": "乾",
+            "jyutping": "gon1",
+            "candidates": [
+              "gon1",
+              "kin4"
+            ]
+          },
+          {
+            "character": "涸",
+            "jyutping": "kok3",
+            "candidates": [
+              "kok3",
+              "hok6"
+            ]
+          }
+        ],
+        "spoken": "由得人哋忘記我，我把聲好似乾到再出唔到。",
+        "note": ""
+      },
+      {
+        "text": "好",
+        "stanza": true,
+        "startSeconds": 84.66,
+        "units": [
+          {
+            "character": "好",
+            "jyutping": "hou2",
+            "candidates": [
+              "hou2",
+              "hou3"
+            ]
+          }
+        ],
+        "spoken": "好啦，就噉接受而家咁。",
+        "note": ""
+      },
+      {
+        "text": "沉默的光也好",
+        "stanza": false,
+        "startSeconds": 85.33,
+        "units": [
+          {
+            "character": "沉",
+            "jyutping": "cam4",
+            "candidates": [
+              "cam4",
+              "zam6"
+            ]
+          },
+          {
+            "character": "默",
+            "jyutping": "mak6",
+            "candidates": [
+              "mak6"
+            ]
+          },
+          {
+            "character": "的",
+            "jyutping": "dik1",
+            "candidates": [
+              "dik1"
+            ]
+          },
+          {
+            "character": "光",
+            "jyutping": "gwong1",
+            "candidates": [
+              "gwong1",
+              "gong1",
+              "gwong4"
+            ]
+          },
+          {
+            "character": "也",
+            "jyutping": "jaa5",
+            "candidates": [
+              "jaa5",
+              "jaa2",
+              "je1",
+              "jaa4",
+              "jaa6"
+            ]
+          },
+          {
+            "character": "好",
+            "jyutping": "hou2",
+            "candidates": [
+              "hou2",
+              "hou3"
+            ]
+          }
+        ],
+        "spoken": "就算啲光冇聲，照住我都得。",
+        "note": ""
+      },
+      {
+        "text": "沉默的影也好",
+        "stanza": false,
+        "startSeconds": 87.42,
+        "units": [
+          {
+            "character": "沉",
+            "jyutping": "cam4",
+            "candidates": [
+              "cam4",
+              "zam6"
+            ]
+          },
+          {
+            "character": "默",
+            "jyutping": "mak6",
+            "candidates": [
+              "mak6"
+            ]
+          },
+          {
+            "character": "的",
+            "jyutping": "dik1",
+            "candidates": [
+              "dik1"
+            ]
+          },
+          {
+            "character": "影",
+            "jyutping": "jing2",
+            "candidates": [
+              "jing2",
+              "jeng2"
+            ]
+          },
+          {
+            "character": "也",
+            "jyutping": "jaa5",
+            "candidates": [
+              "jaa5",
+              "jaa2",
+              "je1",
+              "jaa4",
+              "jaa6"
+            ]
+          },
+          {
+            "character": "好",
+            "jyutping": "hou2",
+            "candidates": [
+              "hou2",
+              "hou3"
+            ]
+          }
+        ],
+        "spoken": "就算得返一個靜靜嘅影都得。",
+        "note": ""
+      },
+      {
+        "text": "都能起舞",
+        "stanza": false,
+        "startSeconds": 90.84,
+        "units": [
+          {
+            "character": "都",
+            "jyutping": "dou1",
+            "candidates": [
+              "dou1"
+            ]
+          },
+          {
+            "character": "能",
+            "jyutping": "nang4",
+            "candidates": [
+              "nang4",
+              "toi4",
+              "noi6",
+              "lan1",
+              "lang1",
+              "lan4",
+              "lang4",
+              "leng4"
+            ]
+          },
+          {
+            "character": "起",
+            "jyutping": "hei2",
+            "candidates": [
+              "hei2"
+            ]
+          },
+          {
+            "character": "舞",
+            "jyutping": "mou5",
+            "candidates": [
+              "mou5"
+            ]
+          }
+        ],
+        "spoken": "我自己照樣可以跳起舞。",
+        "note": ""
+      },
+      {
+        "text": "好",
+        "stanza": false,
+        "startSeconds": 92.92,
+        "units": [
+          {
+            "character": "好",
+            "jyutping": "hou2",
+            "candidates": [
+              "hou2",
+              "hou3"
+            ]
+          }
+        ],
+        "spoken": "好啦，就噉接受而家咁。",
+        "note": ""
+      },
+      {
+        "text": "沉默的歌也好",
+        "stanza": false,
+        "startSeconds": 93.87,
+        "units": [
+          {
+            "character": "沉",
+            "jyutping": "cam4",
+            "candidates": [
+              "cam4",
+              "zam6"
+            ]
+          },
+          {
+            "character": "默",
+            "jyutping": "mak6",
+            "candidates": [
+              "mak6"
+            ]
+          },
+          {
+            "character": "的",
+            "jyutping": "dik1",
+            "candidates": [
+              "dik1"
+            ]
+          },
+          {
+            "character": "歌",
+            "jyutping": "go1",
+            "candidates": [
+              "go1"
+            ]
+          },
+          {
+            "character": "也",
+            "jyutping": "jaa5",
+            "candidates": [
+              "jaa5",
+              "jaa2",
+              "je1",
+              "jaa4",
+              "jaa6"
+            ]
+          },
+          {
+            "character": "好",
+            "jyutping": "hou2",
+            "candidates": [
+              "hou2",
+              "hou3"
+            ]
+          }
+        ],
+        "spoken": "一首靜靜哋、唔出聲嘅歌都得。",
+        "note": ""
+      },
+      {
+        "text": "沉默的酒也好",
+        "stanza": false,
+        "startSeconds": 95.82,
+        "units": [
+          {
+            "character": "沉",
+            "jyutping": "cam4",
+            "candidates": [
+              "cam4",
+              "zam6"
+            ]
+          },
+          {
+            "character": "默",
+            "jyutping": "mak6",
+            "candidates": [
+              "mak6"
+            ]
+          },
+          {
+            "character": "的",
+            "jyutping": "dik1",
+            "candidates": [
+              "dik1"
+            ]
+          },
+          {
+            "character": "酒",
+            "jyutping": "zau2",
+            "candidates": [
+              "zau2"
+            ]
+          },
+          {
+            "character": "也",
+            "jyutping": "jaa5",
+            "candidates": [
+              "jaa5",
+              "jaa2",
+              "je1",
+              "jaa4",
+              "jaa6"
+            ]
+          },
+          {
+            "character": "好",
+            "jyutping": "hou2",
+            "candidates": [
+              "hou2",
+              "hou3"
+            ]
+          }
+        ],
+        "spoken": "一杯冇人陪住飲嘅酒都得。",
+        "note": ""
+      },
+      {
+        "text": "不用擁抱",
+        "stanza": false,
+        "startSeconds": 99.33,
+        "units": [
+          {
+            "character": "不",
+            "jyutping": "bat1",
+            "candidates": [
+              "bat1",
+              "fau2",
+              "pei1"
+            ]
+          },
+          {
+            "character": "用",
+            "jyutping": "jung6",
+            "candidates": [
+              "jung6",
+              "jung2"
+            ]
+          },
+          {
+            "character": "擁",
+            "jyutping": "jung2",
+            "candidates": [
+              "jung2",
+              "ung2"
+            ]
+          },
+          {
+            "character": "抱",
+            "jyutping": "pou5",
+            "candidates": [
+              "pou5",
+              "paau1",
+              "bou6"
+            ]
+          }
+        ],
+        "spoken": "唔一定要有人攬住我。",
+        "note": ""
+      },
+      {
+        "text": "是誰用聲帶去換兩腿?",
+        "stanza": true,
+        "startSeconds": 119.23,
+        "units": [
+          {
+            "character": "是",
+            "jyutping": "si6",
+            "candidates": [
+              "si6",
+              "si2"
+            ]
+          },
+          {
+            "character": "誰",
+            "jyutping": "seoi4",
+            "candidates": [
+              "seoi4",
+              "seoi2"
+            ]
+          },
+          {
+            "character": "用",
+            "jyutping": "jung6",
+            "candidates": [
+              "jung6",
+              "jung2"
+            ]
+          },
+          {
+            "character": "聲",
+            "jyutping": "seng1",
+            "candidates": [
+              "seng1",
+              "sing1",
+              "sau4"
+            ]
+          },
+          {
+            "character": "帶",
+            "jyutping": "daai2",
+            "candidates": [
+              "daai2",
+              "daai3",
+              "dai3"
+            ]
+          },
+          {
+            "character": "去",
+            "jyutping": "heoi3",
+            "candidates": [
+              "heoi3",
+              "heoi2"
+            ]
+          },
+          {
+            "character": "換",
+            "jyutping": "wun6",
+            "candidates": [
+              "wun6"
+            ]
+          },
+          {
+            "character": "兩",
+            "jyutping": "loeng5",
+            "candidates": [
+              "loeng5",
+              "loeng2",
+              "loeng6",
+              "loeng4"
+            ]
+          },
+          {
+            "character": "腿",
+            "jyutping": "teoi2",
+            "candidates": [
+              "teoi2"
+            ]
+          },
+          {
+            "character": "?",
+            "jyutping": "",
+            "candidates": []
+          }
+        ],
+        "spoken": "邊個好似用咗自己把聲，換到一對淨係想跳舞嘅腳？",
+        "note": ""
+      },
+      {
+        "text": "吃冷漠大",
+        "stanza": true,
+        "startSeconds": 136.68,
+        "units": [
+          {
+            "character": "吃",
+            "jyutping": "hek3",
+            "candidates": [
+              "hek3",
+              "gat1",
+              "hat1",
+              "jaak3",
+              "gat6"
+            ]
+          },
+          {
+            "character": "冷",
+            "jyutping": "laang5",
+            "candidates": [
+              "laang5",
+              "laang1",
+              "lang1"
+            ]
+          },
+          {
+            "character": "漠",
+            "jyutping": "mok6",
+            "candidates": [
+              "mok6"
+            ]
+          },
+          {
+            "character": "大",
+            "jyutping": "daai6",
+            "candidates": [
+              "daai6",
+              "taai3",
+              "daai2",
+              "daai1"
+            ]
+          }
+        ],
+        "spoken": "由細到大，好似淨係食住人哋嘅冷淡長大。",
+        "note": ""
+      },
+      {
+        "text": "隨地展開結界",
+        "stanza": false,
+        "startSeconds": 139.46,
+        "units": [
+          {
+            "character": "隨",
+            "jyutping": "ceoi4",
+            "candidates": [
+              "ceoi4"
+            ]
+          },
+          {
+            "character": "地",
+            "jyutping": "dei6",
+            "candidates": [
+              "dei6",
+              "deng6",
+              "dei2",
+              "di4"
+            ]
+          },
+          {
+            "character": "展",
+            "jyutping": "zin2",
+            "candidates": [
+              "zin2"
+            ]
+          },
+          {
+            "character": "開",
+            "jyutping": "hoi1",
+            "candidates": [
+              "hoi1"
+            ]
+          },
+          {
+            "character": "結",
+            "jyutping": "git3",
+            "candidates": [
+              "git3",
+              "lit3",
+              "gai1",
+              "gai3",
+              "git6"
+            ]
+          },
+          {
+            "character": "界",
+            "jyutping": "gaai3",
+            "candidates": [
+              "gaai3"
+            ]
+          }
+        ],
+        "spoken": "去到邊度，都同外面隔開一層。",
+        "note": ""
+      },
+      {
+        "text": "無謂社交 只惹不快",
+        "stanza": false,
+        "startSeconds": 146.2,
+        "units": [
+          {
+            "character": "無",
+            "jyutping": "mou4",
+            "candidates": [
+              "mou4",
+              "mo4",
+              "mou5"
+            ]
+          },
+          {
+            "character": "謂",
+            "jyutping": "wai6",
+            "candidates": [
+              "wai6"
+            ]
+          },
+          {
+            "character": "社",
+            "jyutping": "se5",
+            "candidates": [
+              "se5",
+              "se6"
+            ]
+          },
+          {
+            "character": "交",
+            "jyutping": "gaau1",
+            "candidates": [
+              "gaau1",
+              "kaau1"
+            ]
+          },
+          {
+            "character": " ",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "只",
+            "jyutping": "zi2",
+            "candidates": [
+              "zi2",
+              "zek3",
+              "zi1",
+              "kei4"
+            ]
+          },
+          {
+            "character": "惹",
+            "jyutping": "je5",
+            "candidates": [
+              "je5"
+            ]
+          },
+          {
+            "character": "不",
+            "jyutping": "bat1",
+            "candidates": [
+              "bat1",
+              "fau2",
+              "pei1"
+            ]
+          },
+          {
+            "character": "快",
+            "jyutping": "faai3",
+            "candidates": [
+              "faai3",
+              "faai2",
+              "faai1"
+            ]
+          }
+        ],
+        "spoken": "唔想勉強同人應酬，免得最後兩邊都唔開心。",
+        "note": ""
+      },
+      {
+        "text": "好",
+        "stanza": false,
+        "startSeconds": 154.04,
+        "units": [
+          {
+            "character": "好",
+            "jyutping": "hou2",
+            "candidates": [
+              "hou2",
+              "hou3"
+            ]
+          }
+        ],
+        "spoken": "好啦，就噉接受而家咁。",
+        "note": ""
+      },
+      {
+        "text": "沉默的光也好",
+        "stanza": false,
+        "startSeconds": 154.1,
+        "units": [
+          {
+            "character": "沉",
+            "jyutping": "cam4",
+            "candidates": [
+              "cam4",
+              "zam6"
+            ]
+          },
+          {
+            "character": "默",
+            "jyutping": "mak6",
+            "candidates": [
+              "mak6"
+            ]
+          },
+          {
+            "character": "的",
+            "jyutping": "dik1",
+            "candidates": [
+              "dik1"
+            ]
+          },
+          {
+            "character": "光",
+            "jyutping": "gwong1",
+            "candidates": [
+              "gwong1",
+              "gong1",
+              "gwong4"
+            ]
+          },
+          {
+            "character": "也",
+            "jyutping": "jaa5",
+            "candidates": [
+              "jaa5",
+              "jaa2",
+              "je1",
+              "jaa4",
+              "jaa6"
+            ]
+          },
+          {
+            "character": "好",
+            "jyutping": "hou2",
+            "candidates": [
+              "hou2",
+              "hou3"
+            ]
+          }
+        ],
+        "spoken": "就算啲光冇聲，照住我都得。",
+        "note": ""
+      },
+      {
+        "text": "沉默的影也好",
+        "stanza": false,
+        "startSeconds": 156.98,
+        "units": [
+          {
+            "character": "沉",
+            "jyutping": "cam4",
+            "candidates": [
+              "cam4",
+              "zam6"
+            ]
+          },
+          {
+            "character": "默",
+            "jyutping": "mak6",
+            "candidates": [
+              "mak6"
+            ]
+          },
+          {
+            "character": "的",
+            "jyutping": "dik1",
+            "candidates": [
+              "dik1"
+            ]
+          },
+          {
+            "character": "影",
+            "jyutping": "jing2",
+            "candidates": [
+              "jing2",
+              "jeng2"
+            ]
+          },
+          {
+            "character": "也",
+            "jyutping": "jaa5",
+            "candidates": [
+              "jaa5",
+              "jaa2",
+              "je1",
+              "jaa4",
+              "jaa6"
+            ]
+          },
+          {
+            "character": "好",
+            "jyutping": "hou2",
+            "candidates": [
+              "hou2",
+              "hou3"
+            ]
+          }
+        ],
+        "spoken": "就算得返一個靜靜嘅影都得。",
+        "note": ""
+      },
+      {
+        "text": "都能起舞",
+        "stanza": false,
+        "startSeconds": 160.48,
+        "units": [
+          {
+            "character": "都",
+            "jyutping": "dou1",
+            "candidates": [
+              "dou1"
+            ]
+          },
+          {
+            "character": "能",
+            "jyutping": "nang4",
+            "candidates": [
+              "nang4",
+              "toi4",
+              "noi6",
+              "lan1",
+              "lang1",
+              "lan4",
+              "lang4",
+              "leng4"
+            ]
+          },
+          {
+            "character": "起",
+            "jyutping": "hei2",
+            "candidates": [
+              "hei2"
+            ]
+          },
+          {
+            "character": "舞",
+            "jyutping": "mou5",
+            "candidates": [
+              "mou5"
+            ]
+          }
+        ],
+        "spoken": "我自己照樣可以跳起舞。",
+        "note": ""
+      },
+      {
+        "text": "好",
+        "stanza": false,
+        "startSeconds": 162.58,
+        "units": [
+          {
+            "character": "好",
+            "jyutping": "hou2",
+            "candidates": [
+              "hou2",
+              "hou3"
+            ]
+          }
+        ],
+        "spoken": "好啦，就噉接受而家咁。",
+        "note": ""
+      },
+      {
+        "text": "沉默的歌也好",
+        "stanza": false,
+        "startSeconds": 163.3,
+        "units": [
+          {
+            "character": "沉",
+            "jyutping": "cam4",
+            "candidates": [
+              "cam4",
+              "zam6"
+            ]
+          },
+          {
+            "character": "默",
+            "jyutping": "mak6",
+            "candidates": [
+              "mak6"
+            ]
+          },
+          {
+            "character": "的",
+            "jyutping": "dik1",
+            "candidates": [
+              "dik1"
+            ]
+          },
+          {
+            "character": "歌",
+            "jyutping": "go1",
+            "candidates": [
+              "go1"
+            ]
+          },
+          {
+            "character": "也",
+            "jyutping": "jaa5",
+            "candidates": [
+              "jaa5",
+              "jaa2",
+              "je1",
+              "jaa4",
+              "jaa6"
+            ]
+          },
+          {
+            "character": "好",
+            "jyutping": "hou2",
+            "candidates": [
+              "hou2",
+              "hou3"
+            ]
+          }
+        ],
+        "spoken": "一首靜靜哋、唔出聲嘅歌都得。",
+        "note": ""
+      },
+      {
+        "text": "沉默的酒也好",
+        "stanza": false,
+        "startSeconds": 165.43,
+        "units": [
+          {
+            "character": "沉",
+            "jyutping": "cam4",
+            "candidates": [
+              "cam4",
+              "zam6"
+            ]
+          },
+          {
+            "character": "默",
+            "jyutping": "mak6",
+            "candidates": [
+              "mak6"
+            ]
+          },
+          {
+            "character": "的",
+            "jyutping": "dik1",
+            "candidates": [
+              "dik1"
+            ]
+          },
+          {
+            "character": "酒",
+            "jyutping": "zau2",
+            "candidates": [
+              "zau2"
+            ]
+          },
+          {
+            "character": "也",
+            "jyutping": "jaa5",
+            "candidates": [
+              "jaa5",
+              "jaa2",
+              "je1",
+              "jaa4",
+              "jaa6"
+            ]
+          },
+          {
+            "character": "好",
+            "jyutping": "hou2",
+            "candidates": [
+              "hou2",
+              "hou3"
+            ]
+          }
+        ],
+        "spoken": "一杯冇人陪住飲嘅酒都得。",
+        "note": ""
+      },
+      {
+        "text": "不用擁抱",
+        "stanza": false,
+        "startSeconds": 168.88,
+        "units": [
+          {
+            "character": "不",
+            "jyutping": "bat1",
+            "candidates": [
+              "bat1",
+              "fau2",
+              "pei1"
+            ]
+          },
+          {
+            "character": "用",
+            "jyutping": "jung6",
+            "candidates": [
+              "jung6",
+              "jung2"
+            ]
+          },
+          {
+            "character": "擁",
+            "jyutping": "jung2",
+            "candidates": [
+              "jung2",
+              "ung2"
+            ]
+          },
+          {
+            "character": "抱",
+            "jyutping": "pou5",
+            "candidates": [
+              "pou5",
+              "paau1",
+              "bou6"
+            ]
+          }
+        ],
+        "spoken": "唔一定要有人攬住我。",
+        "note": ""
+      },
+      {
+        "text": "好",
+        "stanza": false,
+        "startSeconds": 170.87,
+        "units": [
+          {
+            "character": "好",
+            "jyutping": "hou2",
+            "candidates": [
+              "hou2",
+              "hou3"
+            ]
+          }
+        ],
+        "spoken": "好啦，就噉接受而家咁。",
+        "note": ""
+      },
+      {
+        "text": "沉默的街也好",
+        "stanza": false,
+        "startSeconds": 171.76,
+        "units": [
+          {
+            "character": "沉",
+            "jyutping": "cam4",
+            "candidates": [
+              "cam4",
+              "zam6"
+            ]
+          },
+          {
+            "character": "默",
+            "jyutping": "mak6",
+            "candidates": [
+              "mak6"
+            ]
+          },
+          {
+            "character": "的",
+            "jyutping": "dik1",
+            "candidates": [
+              "dik1"
+            ]
+          },
+          {
+            "character": "街",
+            "jyutping": "gaai1",
+            "candidates": [
+              "gaai1"
+            ]
+          },
+          {
+            "character": "也",
+            "jyutping": "jaa5",
+            "candidates": [
+              "jaa5",
+              "jaa2",
+              "je1",
+              "jaa4",
+              "jaa6"
+            ]
+          },
+          {
+            "character": "好",
+            "jyutping": "hou2",
+            "candidates": [
+              "hou2",
+              "hou3"
+            ]
+          }
+        ],
+        "spoken": "條街靜晒，冇人行過都可以。",
+        "note": ""
+      },
+      {
+        "text": "沉默的家也好",
+        "stanza": false,
+        "startSeconds": 173.82,
+        "units": [
+          {
+            "character": "沉",
+            "jyutping": "cam4",
+            "candidates": [
+              "cam4",
+              "zam6"
+            ]
+          },
+          {
+            "character": "默",
+            "jyutping": "mak6",
+            "candidates": [
+              "mak6"
+            ]
+          },
+          {
+            "character": "的",
+            "jyutping": "dik1",
+            "candidates": [
+              "dik1"
+            ]
+          },
+          {
+            "character": "家",
+            "jyutping": "gaa1",
+            "candidates": [
+              "gaa1",
+              "gu1",
+              "ze1",
+              "gwu1",
+              "gaa3",
+              "gaa4",
+              "gaa6"
+            ]
+          },
+          {
+            "character": "也",
+            "jyutping": "jaa5",
+            "candidates": [
+              "jaa5",
+              "jaa2",
+              "je1",
+              "jaa4",
+              "jaa6"
+            ]
+          },
+          {
+            "character": "好",
+            "jyutping": "hou2",
+            "candidates": [
+              "hou2",
+              "hou3"
+            ]
+          }
+        ],
+        "spoken": "屋企得返安靜，都可以照樣過。",
+        "note": ""
+      },
+      {
+        "text": "只剩單數",
+        "stanza": false,
+        "startSeconds": 177.25,
+        "units": [
+          {
+            "character": "只",
+            "jyutping": "zi2",
+            "candidates": [
+              "zi2",
+              "zek3",
+              "zi1",
+              "kei4"
+            ]
+          },
+          {
+            "character": "剩",
+            "jyutping": "sing6",
+            "candidates": [
+              "sing6",
+              "zing6"
+            ]
+          },
+          {
+            "character": "單",
+            "jyutping": "daan1",
+            "candidates": [
+              "daan1",
+              "sim4",
+              "sin4",
+              "sin6"
+            ]
+          },
+          {
+            "character": "數",
+            "jyutping": "sou3",
+            "candidates": [
+              "sou3",
+              "sou2",
+              "sok3",
+              "cuk1"
+            ]
+          }
+        ],
+        "spoken": "成個畫面，只剩低自己一個。",
+        "note": ""
+      },
+      {
+        "text": "好",
+        "stanza": false,
+        "startSeconds": 179.32,
+        "units": [
+          {
+            "character": "好",
+            "jyutping": "hou2",
+            "candidates": [
+              "hou2",
+              "hou3"
+            ]
+          }
+        ],
+        "spoken": "好啦，就噉接受而家咁。",
+        "note": ""
+      },
+      {
+        "text": "沉默的生也好",
+        "stanza": false,
+        "startSeconds": 180.18,
+        "units": [
+          {
+            "character": "沉",
+            "jyutping": "cam4",
+            "candidates": [
+              "cam4",
+              "zam6"
+            ]
+          },
+          {
+            "character": "默",
+            "jyutping": "mak6",
+            "candidates": [
+              "mak6"
+            ]
+          },
+          {
+            "character": "的",
+            "jyutping": "dik1",
+            "candidates": [
+              "dik1"
+            ]
+          },
+          {
+            "character": "生",
+            "jyutping": "saang1",
+            "candidates": [
+              "saang1",
+              "sang1",
+              "saang4"
+            ]
+          },
+          {
+            "character": "也",
+            "jyutping": "jaa5",
+            "candidates": [
+              "jaa5",
+              "jaa2",
+              "je1",
+              "jaa4",
+              "jaa6"
+            ]
+          },
+          {
+            "character": "好",
+            "jyutping": "hou2",
+            "candidates": [
+              "hou2",
+              "hou3"
+            ]
+          }
+        ],
+        "spoken": "安安靜靜噉活住，都可以。",
+        "note": ""
+      },
+      {
+        "text": "沉默的死也好",
+        "stanza": false,
+        "startSeconds": 182.22,
+        "units": [
+          {
+            "character": "沉",
+            "jyutping": "cam4",
+            "candidates": [
+              "cam4",
+              "zam6"
+            ]
+          },
+          {
+            "character": "默",
+            "jyutping": "mak6",
+            "candidates": [
+              "mak6"
+            ]
+          },
+          {
+            "character": "的",
+            "jyutping": "dik1",
+            "candidates": [
+              "dik1"
+            ]
+          },
+          {
+            "character": "死",
+            "jyutping": "sei2",
+            "candidates": [
+              "sei2",
+              "si2",
+              "sei1"
+            ]
+          },
+          {
+            "character": "也",
+            "jyutping": "jaa5",
+            "candidates": [
+              "jaa5",
+              "jaa2",
+              "je1",
+              "jaa4",
+              "jaa6"
+            ]
+          },
+          {
+            "character": "好",
+            "jyutping": "hou2",
+            "candidates": [
+              "hou2",
+              "hou3"
+            ]
+          }
+        ],
+        "spoken": "連死嗰陣靜靜哋，歌入面都照樣接受。",
+        "note": ""
+      },
+      {
+        "text": "好",
+        "stanza": false,
+        "startSeconds": 185.76,
+        "units": [
+          {
+            "character": "好",
+            "jyutping": "hou2",
+            "candidates": [
+              "hou2",
+              "hou3"
+            ]
+          }
+        ],
+        "spoken": "好啦，就噉接受而家咁。",
+        "note": ""
+      },
+      {
+        "text": "沉默的光也好",
+        "stanza": false,
+        "startSeconds": 186.48,
+        "units": [
+          {
+            "character": "沉",
+            "jyutping": "cam4",
+            "candidates": [
+              "cam4",
+              "zam6"
+            ]
+          },
+          {
+            "character": "默",
+            "jyutping": "mak6",
+            "candidates": [
+              "mak6"
+            ]
+          },
+          {
+            "character": "的",
+            "jyutping": "dik1",
+            "candidates": [
+              "dik1"
+            ]
+          },
+          {
+            "character": "光",
+            "jyutping": "gwong1",
+            "candidates": [
+              "gwong1",
+              "gong1",
+              "gwong4"
+            ]
+          },
+          {
+            "character": "也",
+            "jyutping": "jaa5",
+            "candidates": [
+              "jaa5",
+              "jaa2",
+              "je1",
+              "jaa4",
+              "jaa6"
+            ]
+          },
+          {
+            "character": "好",
+            "jyutping": "hou2",
+            "candidates": [
+              "hou2",
+              "hou3"
+            ]
+          }
+        ],
+        "spoken": "就算啲光冇聲，照住我都得。",
+        "note": ""
+      },
+      {
+        "text": "沉默的影也好",
+        "stanza": false,
+        "startSeconds": 188.53,
+        "units": [
+          {
+            "character": "沉",
+            "jyutping": "cam4",
+            "candidates": [
+              "cam4",
+              "zam6"
+            ]
+          },
+          {
+            "character": "默",
+            "jyutping": "mak6",
+            "candidates": [
+              "mak6"
+            ]
+          },
+          {
+            "character": "的",
+            "jyutping": "dik1",
+            "candidates": [
+              "dik1"
+            ]
+          },
+          {
+            "character": "影",
+            "jyutping": "jing2",
+            "candidates": [
+              "jing2",
+              "jeng2"
+            ]
+          },
+          {
+            "character": "也",
+            "jyutping": "jaa5",
+            "candidates": [
+              "jaa5",
+              "jaa2",
+              "je1",
+              "jaa4",
+              "jaa6"
+            ]
+          },
+          {
+            "character": "好",
+            "jyutping": "hou2",
+            "candidates": [
+              "hou2",
+              "hou3"
+            ]
+          }
+        ],
+        "spoken": "就算得返一個靜靜嘅影都得。",
+        "note": ""
+      },
+      {
+        "text": "都能起舞",
+        "stanza": false,
+        "startSeconds": 191.99,
+        "units": [
+          {
+            "character": "都",
+            "jyutping": "dou1",
+            "candidates": [
+              "dou1"
+            ]
+          },
+          {
+            "character": "能",
+            "jyutping": "nang4",
+            "candidates": [
+              "nang4",
+              "toi4",
+              "noi6",
+              "lan1",
+              "lang1",
+              "lan4",
+              "lang4",
+              "leng4"
+            ]
+          },
+          {
+            "character": "起",
+            "jyutping": "hei2",
+            "candidates": [
+              "hei2"
+            ]
+          },
+          {
+            "character": "舞",
+            "jyutping": "mou5",
+            "candidates": [
+              "mou5"
+            ]
+          }
+        ],
+        "spoken": "我自己照樣可以跳起舞。",
+        "note": ""
+      },
+      {
+        "text": "好",
+        "stanza": false,
+        "startSeconds": 194.15,
+        "units": [
+          {
+            "character": "好",
+            "jyutping": "hou2",
+            "candidates": [
+              "hou2",
+              "hou3"
+            ]
+          }
+        ],
+        "spoken": "好啦，就噉接受而家咁。",
+        "note": ""
+      },
+      {
+        "text": "沉默的歌也好",
+        "stanza": false,
+        "startSeconds": 194.97,
+        "units": [
+          {
+            "character": "沉",
+            "jyutping": "cam4",
+            "candidates": [
+              "cam4",
+              "zam6"
+            ]
+          },
+          {
+            "character": "默",
+            "jyutping": "mak6",
+            "candidates": [
+              "mak6"
+            ]
+          },
+          {
+            "character": "的",
+            "jyutping": "dik1",
+            "candidates": [
+              "dik1"
+            ]
+          },
+          {
+            "character": "歌",
+            "jyutping": "go1",
+            "candidates": [
+              "go1"
+            ]
+          },
+          {
+            "character": "也",
+            "jyutping": "jaa5",
+            "candidates": [
+              "jaa5",
+              "jaa2",
+              "je1",
+              "jaa4",
+              "jaa6"
+            ]
+          },
+          {
+            "character": "好",
+            "jyutping": "hou2",
+            "candidates": [
+              "hou2",
+              "hou3"
+            ]
+          }
+        ],
+        "spoken": "一首靜靜哋、唔出聲嘅歌都得。",
+        "note": ""
+      },
+      {
+        "text": "沉默的酒也好",
+        "stanza": false,
+        "startSeconds": 196.91,
+        "units": [
+          {
+            "character": "沉",
+            "jyutping": "cam4",
+            "candidates": [
+              "cam4",
+              "zam6"
+            ]
+          },
+          {
+            "character": "默",
+            "jyutping": "mak6",
+            "candidates": [
+              "mak6"
+            ]
+          },
+          {
+            "character": "的",
+            "jyutping": "dik1",
+            "candidates": [
+              "dik1"
+            ]
+          },
+          {
+            "character": "酒",
+            "jyutping": "zau2",
+            "candidates": [
+              "zau2"
+            ]
+          },
+          {
+            "character": "也",
+            "jyutping": "jaa5",
+            "candidates": [
+              "jaa5",
+              "jaa2",
+              "je1",
+              "jaa4",
+              "jaa6"
+            ]
+          },
+          {
+            "character": "好",
+            "jyutping": "hou2",
+            "candidates": [
+              "hou2",
+              "hou3"
+            ]
+          }
+        ],
+        "spoken": "一杯冇人陪住飲嘅酒都得。",
+        "note": ""
+      },
+      {
+        "text": "不用擁抱",
+        "stanza": false,
+        "startSeconds": 200.38,
+        "units": [
+          {
+            "character": "不",
+            "jyutping": "bat1",
+            "candidates": [
+              "bat1",
+              "fau2",
+              "pei1"
+            ]
+          },
+          {
+            "character": "用",
+            "jyutping": "jung6",
+            "candidates": [
+              "jung6",
+              "jung2"
+            ]
+          },
+          {
+            "character": "擁",
+            "jyutping": "jung2",
+            "candidates": [
+              "jung2",
+              "ung2"
+            ]
+          },
+          {
+            "character": "抱",
+            "jyutping": "pou5",
+            "candidates": [
+              "pou5",
+              "paau1",
+              "bou6"
+            ]
+          }
+        ],
+        "spoken": "唔一定要有人攬住我。",
+        "note": ""
+      },
+      {
+        "text": "好",
+        "stanza": false,
+        "startSeconds": 202.57,
+        "units": [
+          {
+            "character": "好",
+            "jyutping": "hou2",
+            "candidates": [
+              "hou2",
+              "hou3"
+            ]
+          }
+        ],
+        "spoken": "好啦，就噉接受而家咁。",
+        "note": ""
+      },
+      {
+        "text": "沉默的街也好",
+        "stanza": false,
+        "startSeconds": 203.39,
+        "units": [
+          {
+            "character": "沉",
+            "jyutping": "cam4",
+            "candidates": [
+              "cam4",
+              "zam6"
+            ]
+          },
+          {
+            "character": "默",
+            "jyutping": "mak6",
+            "candidates": [
+              "mak6"
+            ]
+          },
+          {
+            "character": "的",
+            "jyutping": "dik1",
+            "candidates": [
+              "dik1"
+            ]
+          },
+          {
+            "character": "街",
+            "jyutping": "gaai1",
+            "candidates": [
+              "gaai1"
+            ]
+          },
+          {
+            "character": "也",
+            "jyutping": "jaa5",
+            "candidates": [
+              "jaa5",
+              "jaa2",
+              "je1",
+              "jaa4",
+              "jaa6"
+            ]
+          },
+          {
+            "character": "好",
+            "jyutping": "hou2",
+            "candidates": [
+              "hou2",
+              "hou3"
+            ]
+          }
+        ],
+        "spoken": "條街靜晒，冇人行過都可以。",
+        "note": ""
+      },
+      {
+        "text": "沉默的家也好",
+        "stanza": false,
+        "startSeconds": 205.42,
+        "units": [
+          {
+            "character": "沉",
+            "jyutping": "cam4",
+            "candidates": [
+              "cam4",
+              "zam6"
+            ]
+          },
+          {
+            "character": "默",
+            "jyutping": "mak6",
+            "candidates": [
+              "mak6"
+            ]
+          },
+          {
+            "character": "的",
+            "jyutping": "dik1",
+            "candidates": [
+              "dik1"
+            ]
+          },
+          {
+            "character": "家",
+            "jyutping": "gaa1",
+            "candidates": [
+              "gaa1",
+              "gu1",
+              "ze1",
+              "gwu1",
+              "gaa3",
+              "gaa4",
+              "gaa6"
+            ]
+          },
+          {
+            "character": "也",
+            "jyutping": "jaa5",
+            "candidates": [
+              "jaa5",
+              "jaa2",
+              "je1",
+              "jaa4",
+              "jaa6"
+            ]
+          },
+          {
+            "character": "好",
+            "jyutping": "hou2",
+            "candidates": [
+              "hou2",
+              "hou3"
+            ]
+          }
+        ],
+        "spoken": "屋企得返安靜，都可以照樣過。",
+        "note": ""
+      },
+      {
+        "text": "只剩單數",
+        "stanza": false,
+        "startSeconds": 208.81,
+        "units": [
+          {
+            "character": "只",
+            "jyutping": "zi2",
+            "candidates": [
+              "zi2",
+              "zek3",
+              "zi1",
+              "kei4"
+            ]
+          },
+          {
+            "character": "剩",
+            "jyutping": "sing6",
+            "candidates": [
+              "sing6",
+              "zing6"
+            ]
+          },
+          {
+            "character": "單",
+            "jyutping": "daan1",
+            "candidates": [
+              "daan1",
+              "sim4",
+              "sin4",
+              "sin6"
+            ]
+          },
+          {
+            "character": "數",
+            "jyutping": "sou3",
+            "candidates": [
+              "sou3",
+              "sou2",
+              "sok3",
+              "cuk1"
+            ]
+          }
+        ],
+        "spoken": "成個畫面，只剩低自己一個。",
+        "note": ""
+      },
+      {
+        "text": "好",
+        "stanza": false,
+        "startSeconds": 210.92,
+        "units": [
+          {
+            "character": "好",
+            "jyutping": "hou2",
+            "candidates": [
+              "hou2",
+              "hou3"
+            ]
+          }
+        ],
+        "spoken": "好啦，就噉接受而家咁。",
+        "note": ""
+      },
+      {
+        "text": "人類消失也好",
+        "stanza": false,
+        "startSeconds": 211.89,
+        "units": [
+          {
+            "character": "人",
+            "jyutping": "jan4",
+            "candidates": [
+              "jan4",
+              "jan2",
+              "jan1"
+            ]
+          },
+          {
+            "character": "類",
+            "jyutping": "leoi6",
+            "candidates": [
+              "leoi6",
+              "leoi2"
+            ]
+          },
+          {
+            "character": "消",
+            "jyutping": "siu1",
+            "candidates": [
+              "siu1"
+            ]
+          },
+          {
+            "character": "失",
+            "jyutping": "sat1",
+            "candidates": [
+              "sat1",
+              "jat6"
+            ]
+          },
+          {
+            "character": "也",
+            "jyutping": "jaa5",
+            "candidates": [
+              "jaa5",
+              "jaa2",
+              "je1",
+              "jaa4",
+              "jaa6"
+            ]
+          },
+          {
+            "character": "好",
+            "jyutping": "hou2",
+            "candidates": [
+              "hou2",
+              "hou3"
+            ]
+          }
+        ],
+        "spoken": "就算人類全都消失。",
+        "note": ""
+      },
+      {
+        "text": "時代崩解也好",
+        "stanza": false,
+        "startSeconds": 213.86,
+        "units": [
+          {
+            "character": "時",
+            "jyutping": "si4",
+            "candidates": [
+              "si4",
+              "si2"
+            ]
+          },
+          {
+            "character": "代",
+            "jyutping": "doi6",
+            "candidates": [
+              "doi6"
+            ]
+          },
+          {
+            "character": "崩",
+            "jyutping": "bang1",
+            "candidates": [
+              "bang1"
+            ]
+          },
+          {
+            "character": "解",
+            "jyutping": "gaai2",
+            "candidates": [
+              "gaai2",
+              "gaai3",
+              "haai6",
+              "haai5"
+            ]
+          },
+          {
+            "character": "也",
+            "jyutping": "jaa5",
+            "candidates": [
+              "jaa5",
+              "jaa2",
+              "je1",
+              "jaa4",
+              "jaa6"
+            ]
+          },
+          {
+            "character": "好",
+            "jyutping": "hou2",
+            "candidates": [
+              "hou2",
+              "hou3"
+            ]
+          }
+        ],
+        "spoken": "就算而家呢個時代散晒。",
+        "note": ""
+      },
+      {
+        "text": "都可起舞",
+        "stanza": false,
+        "startSeconds": 217.72,
+        "units": [
+          {
+            "character": "都",
+            "jyutping": "dou1",
+            "candidates": [
+              "dou1"
+            ]
+          },
+          {
+            "character": "可",
+            "jyutping": "ho2",
+            "candidates": [
+              "ho2",
+              "hak1",
+              "ko1"
+            ]
+          },
+          {
+            "character": "起",
+            "jyutping": "hei2",
+            "candidates": [
+              "hei2"
+            ]
+          },
+          {
+            "character": "舞",
+            "jyutping": "mou5",
+            "candidates": [
+              "mou5"
+            ]
+          }
+        ],
+        "spoken": "喺歌入面，我都仲可以照樣起舞。",
+        "note": ""
+      }
+    ]
+  },
+  "dictionary": {
+    "entries": {},
+    "placements": [
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      []
+    ]
+  },
+  "library": {
+    "slug": "cam-mak-dik-si-gou",
+    "title": "沉默的士高",
+    "artist": "王菀之",
+    "year": 2018,
+    "cover": "covers/cam-mak-dik-si-gou.webp",
+    "mood": "life",
+    "difficulty": "medium",
+    "tags": [
+      "粵語流行"
+    ],
+    "added_at": "2026-11-11",
+    "search_key": "沉默的士高 王菀之 cam4 mak6 dik1 si2 gou1"
+  },
+  "audio": {
+    "ready": true,
+    "voice": "WanLung",
+    "localSyllableRoot": "../../jyutping-audio/public/audio/",
+    "edgeRoot": "../../tts-samples/edge/wan-lung/"
+  },
+  "sources": [
+    {
+      "role": "lyrics",
+      "label": "LRCLIB",
+      "url": "https://lrclib.net/api/get/37869884"
+    },
+    {
+      "role": "album",
+      "label": "Apple Music",
+      "url": "https://music.apple.com/hk/album/%E6%B2%89%E9%BB%98%E7%9A%84%E5%A3%AB%E9%AB%98/1407263217?i=1407264004&uo=4"
+    }
+  ],
+  "render": {
+    "variant": "standard",
+    "cssVersion": "20261111-queue",
+    "libraryIndex": 1379,
+    "staticLinkHtml": "<a href=\"../song/cam-mak-dik-si-gou/index.html\" lang=\"zh-HK\">沉默的士高 · 王菀之</a>",
+    "albumUrl": "https://music.apple.com/hk/album/%E6%B2%89%E9%BB%98%E7%9A%84%E5%A3%AB%E9%AB%98/1407263217?i=1407264004&uo=4",
+    "coverAlt": "王菀之《沉默的士高》唱片封面",
+    "noticeHtml": "<p class=\"notice\">歌詞來源：<a href=\"https://lrclib.net/api/get/37869884\" target=\"_blank\" rel=\"noopener noreferrer\">LRCLIB</a>；唱片資料：<a href=\"https://music.apple.com/hk/album/%E6%B2%89%E9%BB%98%E7%9A%84%E5%A3%AB%E9%AB%98/1407263217?i=1407264004&amp;uo=4\" target=\"_blank\" rel=\"noopener noreferrer\">Apple Music</a>。</p>"
+  }
+}
