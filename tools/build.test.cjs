@@ -36,6 +36,15 @@ test('rebuild recreates byte-identical song pages and library in a separate outp
   }
 });
 
+test('a song version keeps its study page and shares one catalog entry', () => {
+  const catalog = JSON.parse(fs.readFileSync(path.join(root, 'web/songs/songs.json'), 'utf8'));
+  assert.ok(catalog.some(song => song.slug === 'sai-jat'));
+  assert.ok(!catalog.some(song => song.slug === 'sai-jat-2'));
+  const readPage = slug => fs.readFileSync(path.join(root, 'web/song', slug, 'index.html'), 'utf8');
+  assert.ok(readPage('sai-jat').includes('href="../sai-jat-2/index.html"'));
+  assert.ok(readPage('sai-jat-2').includes('href="../sai-jat/index.html"'));
+});
+
 test('a new song JSON generates its page and library entry without writing deployed files', () => {
   const scratch = fs.mkdtempSync(path.join(os.tmpdir(), 'singcanton-new-'));
   const data = path.join(scratch, 'data');
@@ -45,7 +54,7 @@ test('a new song JSON generates its page and library entry without writing deplo
     const source = path.join(root, 'data/songs');
     for (const name of fs.readdirSync(source)) fs.symlinkSync(path.join(source, name), path.join(data, name));
     const original = JSON.parse(fs.readFileSync(path.join(source, 'aa-mun.json'), 'utf8'));
-    const nextLibraryIndex = fs.readdirSync(source).filter(name => name.endsWith('.json')).length;
+    const nextLibraryIndex = JSON.parse(fs.readFileSync(path.join(root, 'web/songs/songs.json'), 'utf8')).length;
     const fresh = structuredClone(original);
     fresh.slug = 'generator-test-song';
     fresh.song.id = fresh.slug;

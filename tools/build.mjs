@@ -65,7 +65,10 @@ for (const item of songs) {
   requireValue(library?.slug === slug, `Library slug mismatch: ${slug}`);
   requireValue(library.title === song?.title && library.artist === song?.artist, `Library title/artist mismatch: ${slug}`);
   requireValue(audio?.ready === Boolean(song?.audioReady) && audio?.voice === (song?.ttsVoice || null), `Audio metadata mismatch: ${slug}`);
-  requireValue(song && dictionary && render && Number.isInteger(render.libraryIndex), `Missing song fields: ${slug}`);
+  requireValue(song && dictionary && render, `Missing song fields: ${slug}`);
+  requireValue(render.catalogVersionOf === undefined
+    ? Number.isInteger(render.libraryIndex)
+    : !Object.hasOwn(render, 'libraryIndex'), `Invalid catalog position: ${slug}`);
   if (render.shell) for (const key of ['beforeDictionary', 'between', 'afterSong'])
     requireValue(typeof render.shell[key] === 'string', `Missing ${key}: ${slug}`);
   requireValue(typeof render.staticLinkHtml === 'string', `Missing static link: ${slug}`);
@@ -77,7 +80,14 @@ for (const item of songs) {
 }
 requireValue(!only || seen.has(only), `Unknown slug: ${only}`);
 
-const ordered = [...songs].sort((a, b) => a.render.libraryIndex - b.render.libraryIndex);
+const catalogSongs = songs.filter(item => item.render.catalogVersionOf === undefined);
+const catalogSlugs = new Set(catalogSongs.map(item => item.slug));
+for (const {slug, render} of songs) {
+  if (render.catalogVersionOf !== undefined) {
+    requireValue(catalogSlugs.has(render.catalogVersionOf), `Invalid catalog song for version: ${slug}`);
+  }
+}
+const ordered = catalogSongs.sort((a, b) => a.render.libraryIndex - b.render.libraryIndex);
 requireValue(ordered.every((item, index) => item.render.libraryIndex === index), 'Invalid library order');
 const template = fs.readFileSync(path.join(root, 'tools/templates/library.html'), 'utf8');
 const collections = JSON.parse(fs.readFileSync(path.join(root, 'data/collections.json'), 'utf8'));
