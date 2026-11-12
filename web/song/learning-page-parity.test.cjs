@@ -24,10 +24,11 @@ test('every song uses the shared full-song player and has its audio assets', () 
     }
     if (!song.audioReady) continue;
     const edgeRoot = path.join(siteRoot, 'tts-samples/edge', song.ttsVoice === 'WanLung' ? 'wan-lung' : '');
+    const recordingFolder = song.edgeAudioPrefix || song.id || slug;
     song.lines.forEach((line, index) => {
       const name = `${String(index + 1).padStart(2, '0')}.mp3`;
-      assert.ok(fs.existsSync(path.join(edgeRoot, song.id || slug, 'lines', name)), `${slug}: missing line ${name}`);
-      if (line.spoken) assert.ok(fs.existsSync(path.join(edgeRoot, song.id || slug, 'spoken', name)), `${slug}: missing spoken ${name}`);
+      assert.ok(fs.existsSync(path.join(edgeRoot, recordingFolder, 'lines', name)), `${slug}: missing line ${name}`);
+      if (line.spoken) assert.ok(fs.existsSync(path.join(edgeRoot, recordingFolder, 'spoken', name)), `${slug}: missing spoken ${name}`);
     });
   }
 });

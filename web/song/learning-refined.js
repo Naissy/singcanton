@@ -377,8 +377,7 @@
     let url;
     let unitIndex = queue.unit;
     if (microsoft || !line.units?.some(unit => unit.jyutping)) {
-      const voiceRoot = song.ttsVoice === 'WanLung' ? '../../tts-samples/edge/wan-lung/' : '../../tts-samples/edge/';
-      url = voiceRoot + (song.id || document.body.dataset.album) + '/lines/' + String(queue.line + 1).padStart(2, '0') + '.mp3';
+      url = window.songLearningApi.recordedAudioUrl(queue.line + 1);
     } else {
       while (queue.unit < line.units.length && !line.units[queue.unit].jyutping) queue.unit++;
       if (queue.unit >= line.units.length) { queue.line++; queue.unit = 0; playNext(); return; }

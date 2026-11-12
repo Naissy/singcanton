@@ -24,6 +24,10 @@
   const tones = {'1':'高平','2':'高升','3':'中平','4':'低降','5':'低升','6':'低平'};
   const edgeVoice = song.ttsVoice === 'WanLung' ? 'WanLung' : 'HiuGaai';
   const edgeRoot = edgeVoice === 'WanLung' ? '../../tts-samples/edge/wan-lung/' : '../../tts-samples/edge/';
+  const edgeSongFolder = (song.edgeAudioPrefix || song.id).replace(/\/$/, '');
+  function recordedAudioUrl(number, mode = 'lines') {
+    return `${edgeRoot}${edgeSongFolder}/${mode}/${String(number).padStart(2, '0')}.mp3`;
+  }
   let source = 'local';
   let playId = 0;
   let clearWordReading = null;
@@ -123,7 +127,7 @@
     }
   }
   function playEdgeLine(number, line, chars, englishFallback = false) {
-    stop(); clip=getClip(edgeRoot+song.id+'/lines/'+String(number).padStart(2,'0')+'.mp3'); clip.currentTime=0;
+    stop(); clip=getClip(recordedAudioUrl(number)); clip.currentTime=0;
     const request=playId;
     clip.onended=clearReading; clip.onerror=clearReading;
     clip.playbackRate=englishFallback||!line.units.some(unit=>unit.jyutping)?1:(window.songSlowMode?.4:.55);
@@ -134,7 +138,7 @@
     clip.play().then(()=>status('')).catch(()=>status('无法播放「'+unit.character+'」的微软录音。'));
   }
   function playEdgeSpoken(number) {
-    stop(); clip=getClip(edgeRoot+song.id+'/spoken/'+String(number).padStart(2,'0')+'.mp3'); clip.currentTime=0;
+    stop(); clip=getClip(recordedAudioUrl(number, 'spoken')); clip.currentTime=0;
     clip.playbackRate=window.songSlowMode?.4:.55;
     clip.play().then(()=>status('正在播放第 '+number+' 句的粤语口语说法。')).catch(()=>status('无法播放这句粤语口语说法。'));
   }
@@ -256,7 +260,7 @@
   render();setSource('local');
   window.songPlayer={stop, togglePause(){if(clip && !clip.paused){clip.pause();return false;}if(clip?.paused && clip.currentTime>0){clip.play();return true;}if('speechSynthesis' in window){if(speechSynthesis.paused){speechSynthesis.resume();return true;}speechSynthesis.pause();return false;}return false;}};
   window.songLearningApi = {
-    song, dictionary, makeCharacters, showDictionary, openWord, playWord, stop,
+    song, dictionary, makeCharacters, showDictionary, openWord, playWord, stop, recordedAudioUrl,
     playLine(index, chars) {
       const line = song.lines[index];
       if (line) return source === 'local' ? playLocalSyllableLine(index + 1, line, chars) : playEdgeLine(index + 1, line, chars);
