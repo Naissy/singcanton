@@ -22,6 +22,38 @@
       : palette[[...label].reduce((sum, char) => sum + char.codePointAt(0), 0) % palette.length];
   });
   toolbar.remove();
+  const fontKey = 'singcanton-lyric-font';
+  const fontControl = document.createElement('div');
+  fontControl.className = 'lyric-font-control';
+  fontControl.setAttribute('role', 'group');
+  fontControl.setAttribute('aria-label', '歌词字体');
+  const fontLabel = document.createElement('span');
+  fontLabel.textContent = '字体';
+  fontControl.append(fontLabel);
+  const fontButtons = ['song', 'kai'].map((font, index) => {
+    const button = document.createElement('button');
+    button.type = 'button';
+    button.textContent = ['宋体', '楷体'][index];
+    button.dataset.lyricFontOption = font;
+    button.addEventListener('click', () => {
+      setLyricFont(font);
+      try { localStorage.setItem(fontKey, font); } catch { /* The font can still be changed. */ }
+    });
+    fontControl.append(button);
+    return button;
+  });
+  function setLyricFont(font) {
+    const selectedFont = font === 'kai' ? 'kai' : 'song';
+    document.body.dataset.lyricFont = selectedFont;
+    fontButtons.forEach(button => button.setAttribute('aria-pressed', String(button.dataset.lyricFontOption === selectedFont)));
+  }
+  let savedFont = 'song';
+  try { savedFont = localStorage.getItem(fontKey); } catch { /* Use Songti when storage is unavailable. */ }
+  setLyricFont(savedFont);
+  const songTags = hero.querySelector('.tags');
+  if (songTags) songTags.after(fontControl);
+  else hero.append(fontControl);
+  window.addEventListener('storage', event => { if (event.key === fontKey) setLyricFont(event.newValue); });
   const {song, playLine, playReadings} = window.songLearningApi;
   let activeDictionary = null;
   const simplifiedTags = new Map([['動詞','动词'],['語素','语素'],['名詞','名词'],['形容詞','形容词'],['詞綴','词缀'],['量詞','量词'],['副詞','副词'],['介詞','介词'],['代詞','代词'],['連詞','连词'],['助詞','助词'],['數詞','数词'],['區別詞','区别词'],['語句','语句'],['書面語','书面语']]);
@@ -49,18 +81,27 @@
     return button;
   };
   const dictionaryScriptBase = document.currentScript.src;
-  let dictionaryExtrasRequested = false;
+  const dictionaryExtraStates = new Map();
   const refreshOpenDictionary = () => {
     if (activeDictionary && $('word-dialog')?.open) window.renderDictionaryDetails(...activeDictionary);
   };
   function loadDictionaryExtras() {
-    if (dictionaryExtrasRequested) return;
-    dictionaryExtrasRequested = true;
     for (const file of ['wordshk-cards.js', 'mandarin-glosses.js']) {
       if (file === 'wordshk-cards.js' && window.singcantonWordshkCards) continue;
+      if (dictionaryExtraStates.has(file)) continue;
       const script = document.createElement('script');
       script.src = new URL(file, dictionaryScriptBase).href;
-      script.onload = refreshOpenDictionary;
+      dictionaryExtraStates.set(file, 'loading');
+      script.onload = () => {
+        dictionaryExtraStates.set(file, 'loaded');
+        refreshOpenDictionary();
+      };
+      script.onerror = () => {
+        dictionaryExtraStates.delete(file);
+        script.remove();
+        const status = $('status');
+        if (status) status.textContent = '词卡补充资料加载失败，请再次打开词卡重试。';
+      };
       document.head.append(script);
     }
   }

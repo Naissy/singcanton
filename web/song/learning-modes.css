@@ -12,7 +12,7 @@
 .learning-page .learning-current{min-height:160px;padding:25px 0!important}
 .learning-page .learning-current .full-characters{--lyric-cell:58px;justify-content:center;row-gap:12px}
 .learning-page .learning-current .han,.learning-page .learning-current .word-han{font-size:36px!important}
-.learning-page .learning-current .jp{font-size:15px!important;color:var(--g-text,#0a7a5a)!important}
+.learning-page .learning-current .jp{font-size:15px!important}
 .learning-page .learning-spoken{margin:8px 0 24px;padding:12px 18px;border-left:3px solid var(--g,#0f9d73);background:var(--soft,#e8f6ef)}
 .learning-page .learning-spoken strong,.learning-page .learning-related strong{color:var(--g-text,#0a7a5a);font-size:13px}
 .learning-page .learning-spoken p{margin:8px 0 10px;color:var(--ink,#0d3550);font-size:20px;line-height:1.6}

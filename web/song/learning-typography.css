@@ -1,0 +1,155 @@
+/* Shared lyric typography; the existing song layout and controls stay in place. */
+.learning-page {
+  --lyric-song-font:"Songti TC","Songti SC","Noto Serif TC","Noto Serif SC","PMingLiU","SimSun",serif;
+  --lyric-kai-font:"Adobe Kaiti Std","Kaiti TC","Kaiti SC","KaiTi","STKaiti",serif;
+  --lyric-font:var(--lyric-song-font);
+  --lyric-tone-1:#b93713;
+  --lyric-tone-2:#865800;
+  --lyric-tone-3:#347019;
+  --lyric-tone-4:#08679c;
+  --lyric-tone-5:#6843b5;
+  --lyric-tone-6:#b42e64;
+}
+.learning-page[data-lyric-font="kai"] { --lyric-font:var(--lyric-kai-font); }
+.learning-page[data-theme="night"] {
+  --lyric-tone-1:#ffad91;
+  --lyric-tone-2:#e9c164;
+  --lyric-tone-3:#a1d77c;
+  --lyric-tone-4:#83cefa;
+  --lyric-tone-5:#c5adff;
+  --lyric-tone-6:#ffa9cb;
+}
+body.learning-page .hero h1,
+body.learning-page .full-lyrics .han,
+body.learning-page .full-lyrics .word-han { font-family:var(--lyric-font); }
+body.learning-page .full-lyrics .han,
+body.learning-page .full-lyrics .word-han { font-weight:400; font-size:var(--lyric-han-size,var(--song-lyric-size)); }
+/* The demo uses 42px cells. Fit longer sentences to their own available width. */
+body.learning-page .full-characters {
+  container-type:inline-size;
+  --lyric-cell:min(42px,calc((100cqw - 4px) / var(--lyric-units,1)));
+  --lyric-han-size:min(var(--song-lyric-size,27px),calc(var(--lyric-cell) * .65));
+  --lyric-jp-size:min(var(--song-jyutping-size,13px),calc(var(--lyric-cell) * .28));
+  flex-wrap:nowrap;
+  gap:0;
+  overflow:visible;
+}
+body.learning-page .full-characters > .char,
+body.learning-page .full-characters > .word-group,
+body.learning-page .full-characters .word-cell,
+body.learning-page .full-characters > .latin-line,
+body.learning-page .full-characters > .lyric-inline-text { flex-shrink:0; }
+body.learning-page .full-characters .word-group { gap:0; }
+body.learning-page .full-characters > .lyric-gap { width:calc(var(--lyric-cell) * 10 / 42); min-width:0; padding:0; }
+body.learning-page .full-characters > .lyric-punctuation {
+  width:calc(var(--lyric-cell) / 3);
+  min-width:0;
+  padding:0 0 12px;
+  align-self:flex-end;
+  font-family:var(--lyric-font);
+  font-size:calc(var(--lyric-cell) * .4);
+}
+body.learning-page .full-characters .latin-line,
+body.learning-page .full-characters .lyric-inline-text {
+  width:calc(var(--lyric-cell) * var(--lyric-run-units));
+  min-width:0;
+  white-space:pre;
+  overflow-wrap:normal;
+  align-self:flex-end;
+  padding-bottom:12px;
+  line-height:1.35;
+  font-size:min(19px,calc(var(--lyric-cell) * .5));
+}
+body.learning-page .learning-current .full-characters {
+  --lyric-cell:min(58px,calc((100cqw - 4px) / var(--lyric-units,1)));
+  --lyric-han-size:min(36px,calc(var(--lyric-cell) * .63));
+  --lyric-jp-size:min(15px,calc(var(--lyric-cell) * .28));
+  justify-content:center;
+}
+body.learning-page .learning-current .han,
+body.learning-page .learning-current .word-han { font-size:var(--lyric-han-size)!important; }
+body.learning-page .learning-current .jp { font-size:var(--lyric-jp-size)!important; }
+/* Both the complete lyrics and sentence practice use these colored readings. */
+body.learning-page .full-characters ruby.char .jp {
+  font-family:Georgia,"Times New Roman",serif;
+  font-style:italic;
+  font-weight:400;
+  font-size:var(--lyric-jp-size);
+  color:var(--muted);
+  text-decoration-color:color-mix(in srgb,var(--lyric-tone-color,var(--muted)) 45%,transparent);
+}
+body.learning-page .full-characters ruby.char .jp sup {
+  color:var(--lyric-tone-color);
+  font-size:.7em;
+  font-style:normal;
+  line-height:0;
+  margin-left:1px;
+}
+body.learning-page .full-characters ruby.char .jp:is(:hover,:focus-visible,.is-reading) { color:var(--jyutping-action); }
+.learning-page [data-lyric-tone="1"] { --lyric-tone-color:var(--lyric-tone-1); }
+.learning-page [data-lyric-tone="2"] { --lyric-tone-color:var(--lyric-tone-2); }
+.learning-page [data-lyric-tone="3"] { --lyric-tone-color:var(--lyric-tone-3); }
+.learning-page [data-lyric-tone="4"] { --lyric-tone-color:var(--lyric-tone-4); }
+.learning-page [data-lyric-tone="5"] { --lyric-tone-color:var(--lyric-tone-5); }
+.learning-page [data-lyric-tone="6"] { --lyric-tone-color:var(--lyric-tone-6); }
+.learning-page .lyric-tone {
+  display:block;
+  width:min(36px,calc(var(--lyric-cell) * 6 / 7));
+  max-width:100%;
+  height:24px;
+  margin:0 auto 2px;
+  color:var(--lyric-tone-color);
+  pointer-events:none;
+}
+.learning-page .lyric-tone path { fill:none; stroke:currentColor; stroke-width:2.7; stroke-linecap:round; }
+/* Keep the existing row buttons aligned with the lyrics below the new tone line. */
+body.learning-page .full-row:has(.lyric-tone) .full-actions { margin-top:46px; }
+body.learning-page .full-row:has(.lyric-tone) .daily-button { margin-top:41px; }
+body.learning-page .full-actions { min-width:44px; }
+body.learning-page .full-row .daily-button {
+  display:grid;
+  place-items:center;
+  width:44px;
+  min-width:44px;
+  height:44px;
+  padding:0;
+  font-size:18px;
+}
+body.learning-page .daily-button::before { content:none; }
+.learning-page .lyric-font-control {
+  display:flex;
+  align-items:center;
+  flex-wrap:wrap;
+  gap:4px;
+  margin-top:12px;
+  color:var(--muted);
+  font-size:12px;
+}
+.learning-page .lyric-font-control > span { margin-right:6px; }
+.learning-page .lyric-font-control button {
+  min-width:52px;
+  min-height:36px;
+  padding:4px 10px;
+  border:1px solid transparent;
+  border-radius:8px;
+  background:transparent;
+  color:var(--muted);
+  font-size:13px;
+  cursor:pointer;
+}
+.learning-page .lyric-font-control button[aria-pressed="true"] { background:var(--soft); border-color:var(--border); color:var(--accent); }
+.learning-page .lyric-font-control button:focus-visible { outline:2px solid var(--accent); outline-offset:2px; }
+.learning-page .lyric-font-control button[data-lyric-font-option="song"] { font-family:var(--lyric-song-font); }
+.learning-page .lyric-font-control button[data-lyric-font-option="kai"] { font-family:var(--lyric-kai-font); }
+@media (max-width:900px) {
+  body.learning-page .full-characters { --lyric-cell:min(38px,calc((100cqw - 4px) / var(--lyric-units,1))); }
+  body.learning-page .learning-current .full-characters {
+    --lyric-cell:min(46px,calc((100cqw - 4px) / var(--lyric-units,1)));
+    --lyric-han-size:min(30px,calc(var(--lyric-cell) * .66));
+    --lyric-jp-size:min(12px,calc(var(--lyric-cell) * .28));
+  }
+  body.learning-page .full-row:has(.lyric-tone) .full-actions { margin-top:47px; }
+  body.learning-page .full-row:has(.lyric-tone) .daily-button { margin-top:43px; }
+  .learning-page .lyric-font-control { margin-top:8px; }
+  .learning-page .lyric-font-control button { min-height:40px; }
+}
