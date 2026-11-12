@@ -376,16 +376,21 @@
   const modesScript = document.createElement('script');
   modesScript.src = new URL('learning-modes.js', learningScript).href;
   document.body.append(modesScript);
+  const navigationScript = document.createElement('script');
+  navigationScript.src = new URL('../navigation-progress.js', document.currentScript.src).href;
+  document.head.append(navigationScript);
 })();
-if (!window.__singcantonProgressLoading) {
-  window.__singcantonProgressLoading = true;
-  const progressScript = document.createElement('script');
-  progressScript.src = '../../progress.js';
-  document.head.append(progressScript);
-}
+
 if (!window.__singcantonScriptSwitcherLoading) {
   window.__singcantonScriptSwitcherLoading = true;
   const switcherScript = document.createElement('script');
   switcherScript.src = '../../script-switcher.js';
   document.head.append(switcherScript);
+}
+
+if (!window.__singcantonProgressLoading) {
+  window.__singcantonProgressLoading = true;
+  const progressScript = document.createElement('script');
+  progressScript.src = '../../progress.js';
+  document.head.append(progressScript);
 }
