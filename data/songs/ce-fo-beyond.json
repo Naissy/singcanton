@@ -1,0 +1,1249 @@
+{
+  "slug": "ce-fo-beyond",
+  "song": {
+    "id": "ce-fo-beyond",
+    "title": "扯火",
+    "artist": "Beyond",
+    "audioReady": true,
+    "ttsVoice": "WanLung",
+    "lines": [
+      {
+        "text": "窮途末路 斷箭亂舞",
+        "stanza": true,
+        "units": [
+          {
+            "character": "窮",
+            "jyutping": "kung4",
+            "candidates": [
+              "kung4"
+            ]
+          },
+          {
+            "character": "途",
+            "jyutping": "tou4",
+            "candidates": [
+              "tou4"
+            ]
+          },
+          {
+            "character": "末",
+            "jyutping": "mut6",
+            "candidates": [
+              "mut6",
+              "mo1",
+              "mut2"
+            ]
+          },
+          {
+            "character": "路",
+            "jyutping": "lou6",
+            "candidates": [
+              "lou6",
+              "lou2",
+              "lou3"
+            ]
+          },
+          {
+            "character": " ",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "斷",
+            "jyutping": "tyun5",
+            "candidates": [
+              "tyun5",
+              "dyun6",
+              "dyun3",
+              "dyun5"
+            ]
+          },
+          {
+            "character": "箭",
+            "jyutping": "zin3",
+            "candidates": [
+              "zin3"
+            ]
+          },
+          {
+            "character": "亂",
+            "jyutping": "lyun6",
+            "candidates": [
+              "lyun6",
+              "lyun2",
+              "lyun1"
+            ]
+          },
+          {
+            "character": "舞",
+            "jyutping": "mou5",
+            "candidates": [
+              "mou5"
+            ]
+          }
+        ],
+        "spoken": "我行到一條冇出路嘅路，四周好似有折斷嘅箭亂飛。",
+        "note": ""
+      },
+      {
+        "text": "重重問號 佔據命數",
+        "stanza": false,
+        "units": [
+          {
+            "character": "重",
+            "jyutping": "cung4",
+            "candidates": [
+              "cung4",
+              "cung5",
+              "zung6",
+              "cung6"
+            ]
+          },
+          {
+            "character": "重",
+            "jyutping": "cung4",
+            "candidates": [
+              "cung4",
+              "cung5",
+              "zung6",
+              "cung6"
+            ]
+          },
+          {
+            "character": "問",
+            "jyutping": "man6",
+            "candidates": [
+              "man6"
+            ]
+          },
+          {
+            "character": "號",
+            "jyutping": "hou6",
+            "candidates": [
+              "hou6",
+              "hou4",
+              "hou2"
+            ]
+          },
+          {
+            "character": " ",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "佔",
+            "jyutping": "zim3",
+            "candidates": [
+              "zim3",
+              "cim1",
+              "zim1"
+            ]
+          },
+          {
+            "character": "據",
+            "jyutping": "geoi3",
+            "candidates": [
+              "geoi3"
+            ]
+          },
+          {
+            "character": "命",
+            "jyutping": "ming6",
+            "candidates": [
+              "ming6",
+              "meng6",
+              "meng2"
+            ]
+          },
+          {
+            "character": "數",
+            "jyutping": "sou3",
+            "candidates": [
+              "sou3",
+              "sou2",
+              "sok3",
+              "cuk1"
+            ]
+          }
+        ],
+        "spoken": "命運上有一個又一個問題，擠到我諗唔到其他嘢。",
+        "note": ""
+      },
+      {
+        "text": "把我出賣心中清楚",
+        "stanza": false,
+        "units": [
+          {
+            "character": "把",
+            "jyutping": "baa2",
+            "candidates": [
+              "baa2",
+              "baa3",
+              "paa4"
+            ]
+          },
+          {
+            "character": "我",
+            "jyutping": "ngo5",
+            "candidates": [
+              "ngo5",
+              "o5"
+            ]
+          },
+          {
+            "character": "出",
+            "jyutping": "ceot1",
+            "candidates": [
+              "ceot1",
+              "cet1",
+              "cyut1"
+            ]
+          },
+          {
+            "character": "賣",
+            "jyutping": "maai6",
+            "candidates": [
+              "maai6",
+              "juk6",
+              "maai2"
+            ]
+          },
+          {
+            "character": "心",
+            "jyutping": "sam1",
+            "candidates": [
+              "sam1",
+              "san1"
+            ]
+          },
+          {
+            "character": "中",
+            "jyutping": "zung1",
+            "candidates": [
+              "zung1",
+              "zung3"
+            ]
+          },
+          {
+            "character": "清",
+            "jyutping": "cing1",
+            "candidates": [
+              "cing1",
+              "ceng1"
+            ]
+          },
+          {
+            "character": "楚",
+            "jyutping": "co2",
+            "candidates": [
+              "co2"
+            ]
+          }
+        ],
+        "spoken": "你出賣咗我，我個心好清楚。",
+        "note": ""
+      },
+      {
+        "text": "一切都已經不追究",
+        "stanza": false,
+        "units": [
+          {
+            "character": "一",
+            "jyutping": "jat1",
+            "candidates": [
+              "jat1"
+            ]
+          },
+          {
+            "character": "切",
+            "jyutping": "cai3",
+            "candidates": [
+              "cai3",
+              "cit3",
+              "cit1"
+            ]
+          },
+          {
+            "character": "都",
+            "jyutping": "dou1",
+            "candidates": [
+              "dou1"
+            ]
+          },
+          {
+            "character": "已",
+            "jyutping": "ji5",
+            "candidates": [
+              "ji5"
+            ]
+          },
+          {
+            "character": "經",
+            "jyutping": "ging1",
+            "candidates": [
+              "ging1",
+              "gaang1"
+            ]
+          },
+          {
+            "character": "不",
+            "jyutping": "bat1",
+            "candidates": [
+              "bat1",
+              "fau2",
+              "pei1"
+            ]
+          },
+          {
+            "character": "追",
+            "jyutping": "zeoi1",
+            "candidates": [
+              "zeoi1",
+              "deoi1"
+            ]
+          },
+          {
+            "character": "究",
+            "jyutping": "gau3",
+            "candidates": [
+              "gau3",
+              "gau2"
+            ]
+          }
+        ],
+        "spoken": "我本來已經決定唔再追究以前嗰啲事。",
+        "note": ""
+      },
+      {
+        "text": "千百種道理的需索",
+        "stanza": false,
+        "units": [
+          {
+            "character": "千",
+            "jyutping": "cin1",
+            "candidates": [
+              "cin1"
+            ]
+          },
+          {
+            "character": "百",
+            "jyutping": "baak3",
+            "candidates": [
+              "baak3",
+              "mak6"
+            ]
+          },
+          {
+            "character": "種",
+            "jyutping": "zung2",
+            "candidates": [
+              "zung2",
+              "zung3"
+            ]
+          },
+          {
+            "character": "道",
+            "jyutping": "dou6",
+            "candidates": [
+              "dou6",
+              "dou3",
+              "dou2"
+            ]
+          },
+          {
+            "character": "理",
+            "jyutping": "lei5",
+            "candidates": [
+              "lei5",
+              "lei1",
+              "lei4"
+            ]
+          },
+          {
+            "character": "的",
+            "jyutping": "dik1",
+            "candidates": [
+              "dik1"
+            ]
+          },
+          {
+            "character": "需",
+            "jyutping": "seoi1",
+            "candidates": [
+              "seoi1"
+            ]
+          },
+          {
+            "character": "索",
+            "jyutping": "sok3",
+            "candidates": [
+              "sok3",
+              "saak3",
+              "suk3"
+            ]
+          }
+        ],
+        "spoken": "但偏偏有好多套道理，不停伸手向人要求更多。",
+        "note": ""
+      },
+      {
+        "text": "欺騙的始終可識破",
+        "stanza": false,
+        "units": [
+          {
+            "character": "欺",
+            "jyutping": "hei1",
+            "candidates": [
+              "hei1"
+            ]
+          },
+          {
+            "character": "騙",
+            "jyutping": "pin3",
+            "candidates": [
+              "pin3"
+            ]
+          },
+          {
+            "character": "的",
+            "jyutping": "dik1",
+            "candidates": [
+              "dik1"
+            ]
+          },
+          {
+            "character": "始",
+            "jyutping": "ci2",
+            "candidates": [
+              "ci2"
+            ]
+          },
+          {
+            "character": "終",
+            "jyutping": "zung1",
+            "candidates": [
+              "zung1"
+            ]
+          },
+          {
+            "character": "可",
+            "jyutping": "ho2",
+            "candidates": [
+              "ho2",
+              "hak1",
+              "ko1"
+            ]
+          },
+          {
+            "character": "識",
+            "jyutping": "sik1",
+            "candidates": [
+              "sik1",
+              "zi3"
+            ]
+          },
+          {
+            "character": "破",
+            "jyutping": "po3",
+            "candidates": [
+              "po3"
+            ]
+          }
+        ],
+        "spoken": "用嚟呃人嘅招數，始終有一日會畀人睇穿。",
+        "note": ""
+      },
+      {
+        "text": "已扯火",
+        "stanza": false,
+        "units": [
+          {
+            "character": "已",
+            "jyutping": "ji5",
+            "candidates": [
+              "ji5"
+            ]
+          },
+          {
+            "character": "扯",
+            "jyutping": "ce2",
+            "candidates": [
+              "ce2"
+            ]
+          },
+          {
+            "character": "火",
+            "jyutping": "fo2",
+            "candidates": [
+              "fo2"
+            ]
+          }
+        ],
+        "spoken": "我而家已經嬲到着火。",
+        "note": ""
+      },
+      {
+        "text": "(怎可以廢物當寶)",
+        "stanza": false,
+        "units": [
+          {
+            "character": "(",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "怎",
+            "jyutping": "zam2",
+            "candidates": [
+              "zam2",
+              "dim2",
+              "zaam2"
+            ]
+          },
+          {
+            "character": "可",
+            "jyutping": "ho2",
+            "candidates": [
+              "ho2",
+              "hak1",
+              "ko1"
+            ]
+          },
+          {
+            "character": "以",
+            "jyutping": "ji5",
+            "candidates": [
+              "ji5"
+            ]
+          },
+          {
+            "character": "廢",
+            "jyutping": "fai3",
+            "candidates": [
+              "fai3"
+            ]
+          },
+          {
+            "character": "物",
+            "jyutping": "mat6",
+            "candidates": [
+              "mat6",
+              "mat2"
+            ]
+          },
+          {
+            "character": "當",
+            "jyutping": "dong1",
+            "candidates": [
+              "dong1",
+              "dong3",
+              "dong6"
+            ]
+          },
+          {
+            "character": "寶",
+            "jyutping": "bou2",
+            "candidates": [
+              "bou2",
+              "bo2",
+              "bou4"
+            ]
+          },
+          {
+            "character": ")",
+            "jyutping": "",
+            "candidates": []
+          }
+        ],
+        "spoken": "佢反問，點可以將一啲冇價值嘅嘢當成寶？",
+        "note": ""
+      },
+      {
+        "text": "我對你問罪 我要你認罪",
+        "stanza": false,
+        "units": [
+          {
+            "character": "我",
+            "jyutping": "ngo5",
+            "candidates": [
+              "ngo5",
+              "o5"
+            ]
+          },
+          {
+            "character": "對",
+            "jyutping": "deoi3",
+            "candidates": [
+              "deoi3",
+              "deoi2"
+            ]
+          },
+          {
+            "character": "你",
+            "jyutping": "nei5",
+            "candidates": [
+              "nei5",
+              "lei5"
+            ]
+          },
+          {
+            "character": "問",
+            "jyutping": "man6",
+            "candidates": [
+              "man6"
+            ]
+          },
+          {
+            "character": "罪",
+            "jyutping": "zeoi6",
+            "candidates": [
+              "zeoi6"
+            ]
+          },
+          {
+            "character": " ",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "我",
+            "jyutping": "ngo5",
+            "candidates": [
+              "ngo5",
+              "o5"
+            ]
+          },
+          {
+            "character": "要",
+            "jyutping": "jiu3",
+            "candidates": [
+              "jiu3",
+              "jiu2",
+              "jiu1"
+            ]
+          },
+          {
+            "character": "你",
+            "jyutping": "nei5",
+            "candidates": [
+              "nei5",
+              "lei5"
+            ]
+          },
+          {
+            "character": "認",
+            "jyutping": "jing6",
+            "candidates": [
+              "jing6",
+              "jing2",
+              "jan6"
+            ]
+          },
+          {
+            "character": "罪",
+            "jyutping": "zeoi6",
+            "candidates": [
+              "zeoi6"
+            ]
+          }
+        ],
+        "spoken": "我而家向你追問做過乜，要求你承認自己有錯。",
+        "note": ""
+      },
+      {
+        "text": "我要你贖罪 你卻說我不對",
+        "stanza": false,
+        "units": [
+          {
+            "character": "我",
+            "jyutping": "ngo5",
+            "candidates": [
+              "ngo5",
+              "o5"
+            ]
+          },
+          {
+            "character": "要",
+            "jyutping": "jiu3",
+            "candidates": [
+              "jiu3",
+              "jiu2",
+              "jiu1"
+            ]
+          },
+          {
+            "character": "你",
+            "jyutping": "nei5",
+            "candidates": [
+              "nei5",
+              "lei5"
+            ]
+          },
+          {
+            "character": "贖",
+            "jyutping": "suk6",
+            "candidates": [
+              "suk6",
+              "zuk6"
+            ]
+          },
+          {
+            "character": "罪",
+            "jyutping": "zeoi6",
+            "candidates": [
+              "zeoi6"
+            ]
+          },
+          {
+            "character": " ",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "你",
+            "jyutping": "nei5",
+            "candidates": [
+              "nei5",
+              "lei5"
+            ]
+          },
+          {
+            "character": "卻",
+            "jyutping": "koek3",
+            "candidates": [
+              "koek3"
+            ]
+          },
+          {
+            "character": "說",
+            "jyutping": "syut3",
+            "candidates": [
+              "syut3",
+              "seoi3",
+              "jyut6"
+            ]
+          },
+          {
+            "character": "我",
+            "jyutping": "ngo5",
+            "candidates": [
+              "ngo5",
+              "o5"
+            ]
+          },
+          {
+            "character": "不",
+            "jyutping": "bat1",
+            "candidates": [
+              "bat1",
+              "fau2",
+              "pei1"
+            ]
+          },
+          {
+            "character": "對",
+            "jyutping": "deoi3",
+            "candidates": [
+              "deoi3",
+              "deoi2"
+            ]
+          }
+        ],
+        "spoken": "我想你為自己做過嘅事補過，但你反而話係我唔啱。",
+        "note": ""
+      },
+      {
+        "text": "(tell me what you want)",
+        "stanza": false,
+        "units": [
+          {
+            "character": "(",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "t",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "e",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "l",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "l",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": " ",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "m",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "e",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": " ",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "w",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "h",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "a",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "t",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": " ",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "y",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "o",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "u",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": " ",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "w",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "a",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "n",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "t",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": ")",
+            "jyutping": "",
+            "candidates": []
+          }
+        ],
+        "spoken": "佢用英文追問對方，到底你想要乜嘢？",
+        "note": ""
+      },
+      {
+        "text": "你說我不對 卻說我不對",
+        "stanza": false,
+        "units": [
+          {
+            "character": "你",
+            "jyutping": "nei5",
+            "candidates": [
+              "nei5",
+              "lei5"
+            ]
+          },
+          {
+            "character": "說",
+            "jyutping": "syut3",
+            "candidates": [
+              "syut3",
+              "seoi3",
+              "jyut6"
+            ]
+          },
+          {
+            "character": "我",
+            "jyutping": "ngo5",
+            "candidates": [
+              "ngo5",
+              "o5"
+            ]
+          },
+          {
+            "character": "不",
+            "jyutping": "bat1",
+            "candidates": [
+              "bat1",
+              "fau2",
+              "pei1"
+            ]
+          },
+          {
+            "character": "對",
+            "jyutping": "deoi3",
+            "candidates": [
+              "deoi3",
+              "deoi2"
+            ]
+          },
+          {
+            "character": " ",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "卻",
+            "jyutping": "koek3",
+            "candidates": [
+              "koek3"
+            ]
+          },
+          {
+            "character": "說",
+            "jyutping": "syut3",
+            "candidates": [
+              "syut3",
+              "seoi3",
+              "jyut6"
+            ]
+          },
+          {
+            "character": "我",
+            "jyutping": "ngo5",
+            "candidates": [
+              "ngo5",
+              "o5"
+            ]
+          },
+          {
+            "character": "不",
+            "jyutping": "bat1",
+            "candidates": [
+              "bat1",
+              "fau2",
+              "pei1"
+            ]
+          },
+          {
+            "character": "對",
+            "jyutping": "deoi3",
+            "candidates": [
+              "deoi3",
+              "deoi2"
+            ]
+          }
+        ],
+        "spoken": "你不停倒轉件事嚟講，一再話做錯嘅人係我。",
+        "note": ""
+      },
+      {
+        "text": "你說我不對",
+        "stanza": false,
+        "units": [
+          {
+            "character": "你",
+            "jyutping": "nei5",
+            "candidates": [
+              "nei5",
+              "lei5"
+            ]
+          },
+          {
+            "character": "說",
+            "jyutping": "syut3",
+            "candidates": [
+              "syut3",
+              "seoi3",
+              "jyut6"
+            ]
+          },
+          {
+            "character": "我",
+            "jyutping": "ngo5",
+            "candidates": [
+              "ngo5",
+              "o5"
+            ]
+          },
+          {
+            "character": "不",
+            "jyutping": "bat1",
+            "candidates": [
+              "bat1",
+              "fau2",
+              "pei1"
+            ]
+          },
+          {
+            "character": "對",
+            "jyutping": "deoi3",
+            "candidates": [
+              "deoi3",
+              "deoi2"
+            ]
+          }
+        ],
+        "spoken": "你最後仍然淨係話我唔啱。",
+        "note": ""
+      },
+      {
+        "text": "尋求舊路 放棄用腦",
+        "stanza": false,
+        "units": [
+          {
+            "character": "尋",
+            "jyutping": "cam4",
+            "candidates": [
+              "cam4"
+            ]
+          },
+          {
+            "character": "求",
+            "jyutping": "kau4",
+            "candidates": [
+              "kau4"
+            ]
+          },
+          {
+            "character": "舊",
+            "jyutping": "gau6",
+            "candidates": [
+              "gau6"
+            ]
+          },
+          {
+            "character": "路",
+            "jyutping": "lou6",
+            "candidates": [
+              "lou6",
+              "lou2",
+              "lou3"
+            ]
+          },
+          {
+            "character": " ",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "放",
+            "jyutping": "fong3",
+            "candidates": [
+              "fong3",
+              "fong2"
+            ]
+          },
+          {
+            "character": "棄",
+            "jyutping": "hei3",
+            "candidates": [
+              "hei3",
+              "he3"
+            ]
+          },
+          {
+            "character": "用",
+            "jyutping": "jung6",
+            "candidates": [
+              "jung6",
+              "jung2"
+            ]
+          },
+          {
+            "character": "腦",
+            "jyutping": "nou5",
+            "candidates": [
+              "nou5",
+              "lou5"
+            ]
+          }
+        ],
+        "spoken": "繼續跟返條舊路，就好似放棄用自己個腦判斷。",
+        "note": ""
+      },
+      {
+        "text": "長期墮落 強笑面孔",
+        "stanza": false,
+        "units": [
+          {
+            "character": "長",
+            "jyutping": "coeng4",
+            "candidates": [
+              "coeng4",
+              "zoeng2",
+              "zoeng6",
+              "coeng2",
+              "coeng1"
+            ]
+          },
+          {
+            "character": "期",
+            "jyutping": "kei4",
+            "candidates": [
+              "kei4",
+              "gei1"
+            ]
+          },
+          {
+            "character": "墮",
+            "jyutping": "do6",
+            "candidates": [
+              "do6",
+              "fai1",
+              "doe3",
+              "doe6"
+            ]
+          },
+          {
+            "character": "落",
+            "jyutping": "lok6",
+            "candidates": [
+              "lok6",
+              "lok1",
+              "laai3",
+              "laai6",
+              "lok2"
+            ]
+          },
+          {
+            "character": " ",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "強",
+            "jyutping": "koeng4",
+            "candidates": [
+              "koeng4",
+              "koeng5",
+              "koeng3",
+              "goeng6",
+              "koeng2"
+            ]
+          },
+          {
+            "character": "笑",
+            "jyutping": "siu3",
+            "candidates": [
+              "siu3",
+              "siu2"
+            ]
+          },
+          {
+            "character": "面",
+            "jyutping": "min6",
+            "candidates": [
+              "min6",
+              "min2"
+            ]
+          },
+          {
+            "character": "孔",
+            "jyutping": "hung2",
+            "candidates": [
+              "hung2"
+            ]
+          }
+        ],
+        "spoken": "一路任由自己跌落去，面上仍然要勉強扮笑。",
+        "note": ""
+      }
+    ]
+  },
+  "dictionary": {
+    "entries": {},
+    "placements": [
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      []
+    ]
+  },
+  "library": {
+    "slug": "ce-fo-beyond",
+    "title": "扯火",
+    "artist": "Beyond",
+    "year": 1999,
+    "cover": "covers/ce-fo-beyond.webp",
+    "mood": "life",
+    "difficulty": "medium",
+    "tags": [
+      "粵語流行"
+    ],
+    "added_at": "2026-11-12",
+    "search_key": "扯火 Beyond ce2 fo2"
+  },
+  "audio": {
+    "ready": true,
+    "voice": "WanLung",
+    "localSyllableRoot": "../../jyutping-audio/public/audio/",
+    "edgeRoot": "../../tts-samples/edge/wan-lung/"
+  },
+  "sources": [
+    {
+      "role": "lyrics",
+      "label": "LRCLIB",
+      "url": "https://lrclib.net/api/get/13780871"
+    },
+    {
+      "role": "album",
+      "label": "Apple Music",
+      "url": "https://music.apple.com/hk/album/%E6%89%AF%E7%81%AB/821468934?i=821468959&uo=4"
+    }
+  ],
+  "render": {
+    "variant": "standard",
+    "cssVersion": "20261112-local-cache",
+    "libraryIndex": 1850,
+    "staticLinkHtml": "<a href=\"../song/ce-fo-beyond/index.html\" lang=\"zh-HK\">扯火 · Beyond</a>",
+    "albumUrl": "https://music.apple.com/hk/album/%E6%89%AF%E7%81%AB/821468934?i=821468959&uo=4",
+    "coverAlt": "Beyond《扯火》唱片封面",
+    "noticeHtml": "<p class=\"notice\">歌詞來源：<a href=\"https://lrclib.net/api/get/13780871\" target=\"_blank\" rel=\"noopener noreferrer\">LRCLIB</a>；唱片資料：<a href=\"https://music.apple.com/hk/album/%E6%89%AF%E7%81%AB/821468934?i=821468959&amp;uo=4\" target=\"_blank\" rel=\"noopener noreferrer\">Apple Music</a>。</p>"
+  }
+}
