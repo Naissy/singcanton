@@ -9,6 +9,22 @@
   stylesheet.href = new URL('script-switcher.css', base).href;
   document.head.append(stylesheet);
 
+  const headerStyle = document.createElement('link');
+  headerStyle.rel = 'stylesheet';
+  headerStyle.href = new URL('site-header.css', base).href;
+  document.head.append(headerStyle);
+  const headerReady = new Promise(resolve => {
+    const headerScript = document.createElement('script');
+    headerScript.src = new URL('site-header.js', base).href;
+    headerScript.onload = () => {
+      if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', resolve, { once: true });
+      else resolve();
+    };
+    // Keep the original navigation and script switcher usable on load failure.
+    headerScript.onerror = resolve;
+    document.head.append(headerScript);
+  });
+
   const key = 'singcanton-script';
   let mode = 'simplified';
   try { mode = localStorage.getItem(key) === 'traditional' ? 'traditional' : 'simplified'; } catch (_) {}
@@ -17,7 +33,7 @@
 
   const library = document.createElement('script');
   library.src = new URL('opencc.full.js', base).href;
-  library.onload = initialize;
+  library.onload = () => headerReady.then(initialize);
   document.head.append(library);
 
   function initialize() {
@@ -64,7 +80,7 @@
       if (node.nodeValue !== rendered) node.nodeValue = rendered;
     }
 
-    const nav = document.querySelector('.library-nav, .top .nav');
+    const nav = document.querySelector('.site-header-inner, .library-nav, .top .nav');
     let buttons = [];
     if (nav) {
       const group = document.createElement('div');
