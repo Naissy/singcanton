@@ -12,15 +12,15 @@ test('喜欢你：点击荡、多、冰分别打开自己的字词卡', () => {
   const lineIndex = song.lines.findIndex(line => line.text === '随处荡多冰冷');
   assert.notEqual(lineIndex, -1);
 
-  assert.match(html, /<script src="\.\.\/learning\.js\?v=microsoft-timing-1"><\/script>/);
+  assert.match(html, /<script src="\.\.\/learning\.js(?:\?v=[^"]+)?"><\/script>/);
   const source = fs.readFileSync(path.join(__dirname, 'learning.js'), 'utf8');
   const start = source.indexOf('function makeCharacters(');
   const end = source.indexOf('function render(){', start);
   assert.ok(start >= 0 && end > start);
-  const makeNode = tag => ({ tag, children: [], dataset: {}, append(...nodes) { this.children.push(...nodes); }, setAttribute() {} });
+  const makeNode = tag => ({ tag, children: [], dataset: {}, style: {setProperty() {}}, append(...nodes) { this.children.push(...nodes); }, setAttribute() {} });
   const calls = [];
   const context = {
-    document: { createElement: makeNode },
+    document: { createElement: makeNode, createElementNS: (_, tag) => makeNode(tag) },
     dictionary,
     makeButton: (label, className, action) => ({ ...makeNode('button'), label, className, action }),
     playPronunciation() {},
@@ -48,10 +48,10 @@ test('共享歌曲脚本：单字按钮使用自己的索引', () => {
   const start = source.indexOf('function makeCharacters(');
   const end = source.indexOf('function render(){', start);
   assert.ok(start >= 0 && end > start);
-  const makeNode = tag => ({ tag, children: [], dataset: {}, append(...nodes) { this.children.push(...nodes); }, setAttribute() {} });
+  const makeNode = tag => ({ tag, children: [], dataset: {}, style: {setProperty() {}}, append(...nodes) { this.children.push(...nodes); }, setAttribute() {} });
   const calls = [];
   const context = {
-    document: { createElement: makeNode },
+    document: { createElement: makeNode, createElementNS: (_, tag) => makeNode(tag) },
     dictionary: { placements: [[]] },
     makeButton: (label, className, action) => ({ ...makeNode('button'), label, className, action }),
     playPronunciation() {},

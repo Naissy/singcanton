@@ -6,6 +6,35 @@ const vm = require('node:vm');
 
 const unitsOf = text => Array.from(text, character => ({character, jyutping: ''}));
 
+test('音节索引加载期间连续点读，只播放最后一次选择', async () => {
+  const source = fs.readFileSync(path.join(__dirname, 'learning.js'), 'utf8');
+  const code = source.slice(source.indexOf('function syllablePath('), source.indexOf('function makeButton('));
+  let ready;
+  const played = [];
+  const context = {
+    window: {}, edgeVoice: 'WanLung', edgeDirectory: new URL('https://example.test/audio/'), URL,
+    playId: 0, clearWordReading: null, clip: null, status() {},
+    microsoftSyllablesReady: new Promise(resolve => { ready = resolve; }),
+    stop() { context.playId++; context.clearWordReading?.(); context.clearWordReading = null; },
+    Audio: class {
+      play() { played.push({src: this.src, rate: this.playbackRate}); this.onplaying?.(); return Promise.resolve(); }
+    },
+  };
+  const run = vm.runInNewContext(code + '\n({playReadings})', context);
+  const oldMarks = [], newMarks = [];
+  const first = run.playReadings(['si1'], index => oldMarks.push(index));
+  const second = run.playReadings(['si2'], index => newMarks.push(index));
+  assert.equal(played.length, 0);
+  context.window.singcantonMicrosoftSyllables = {si1: {WanLung: 'si1.mp3'}, si2: {WanLung: 'si2.mp3'}};
+  ready();
+  await Promise.all([first, second]);
+  assert.deepEqual(played, [{src: 'https://example.test/audio/si2.mp3', rate: 1}]);
+  assert.deepEqual(oldMarks, [-1]);
+  assert.deepEqual(newMarks, [0]);
+  context.clip.onended();
+  assert.deepEqual(newMarks, [0, -1]);
+});
+
 test('录音中的静音不会提前点亮汉字或英文', async () => {
   const {recordedCues, cueAt} = await import('./recorded-timing.mjs');
   const samples = new Float32Array(1200);

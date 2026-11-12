@@ -3,6 +3,10 @@
   const observability = document.createElement('script');
   observability.src = new URL('../vercel-observability.js', document.currentScript.src);
   document.head.appendChild(observability);
+  const typographyStyle = document.createElement('link');
+  typographyStyle.rel = 'stylesheet';
+  typographyStyle.href = new URL('learning-typography.css', document.currentScript.src).href;
+  document.head.append(typographyStyle);
   const song = JSON.parse(document.getElementById('song-data').textContent);
   const dictionary = JSON.parse(document.getElementById('dictionary-data').textContent);
   const $ = id => document.getElementById(id);
@@ -30,6 +34,12 @@
     return `${edgeRoot}${edgeSongFolder}/${mode}/${String(number).padStart(2, '0')}.mp3${version}`;
   }
   const learningScript = document.currentScript.src;
+  const microsoftSyllablesReady = window.singcantonMicrosoftSyllables ? Promise.resolve() : new Promise(resolve => {
+    const script = document.createElement('script');
+    script.src = new URL('microsoft-syllables.js', learningScript).href;
+    script.onload = script.onerror = resolve;
+    document.head.append(script);
+  });
   const edgeDirectory = new URL('../tts-samples/edge/', learningScript);
   const cueCache = new Map();
   let timingModule;
@@ -150,10 +160,12 @@
     const matches = window.singcantonMicrosoftSyllables?.[reading];
     return matches?.[edgeVoice] || matches?.WanLung || matches?.HiuGaai;
   }
-  function playReadings(readings, onUnit) {
+  async function playReadings(readings, onUnit) {
     stop();
     clearWordReading = () => onUnit?.(-1);
     const request = playId;
+    await microsoftSyllablesReady;
+    if (request !== playId) return;
     const finish = () => {
       if (request !== playId) return;
       clearWordReading?.();
@@ -202,11 +214,15 @@
       unit.candidates.forEach(candidate=>choices.append(makeButton('▶ '+candidate,'action',()=>playReadings([candidate]))));
       definitions.append(choices);
     }
-    $('dialog-context').textContent='所在歌词：'+line.text;
+    $('dialog-context').textContent='所在歌词：'+line.text+(line.meaning?'。本句意思：'+line.meaning:'');
     window.renderDictionaryDetails?.(term,reading,line,entry);
     $('word-dialog').showModal();
   }
-  function playPronunciation(unit, index, chars) {
+  async function playPronunciation(unit, index, chars) {
+    stop();
+    const request = playId;
+    await microsoftSyllablesReady;
+    if (request !== playId) return;
     const reading = unit.jyutping || unit.candidates[0];
     if (chars && !syllablePath(reading)) {
       playEdgeLine(index + 1, song.lines[index], chars, {onStart: () => status('此处暂无微软单字录音，正在播放原句。')});
@@ -230,11 +246,44 @@
   }
   function makeCharacters(line,index) {
     const chars=document.createElement('div'); chars.className='characters'; const phrases=dictionary.placements[index];
+    const unitWeight = unit => unit.jyutping || /\p{Script=Han}/u.test(unit.character) ? 1
+      : /[\p{Script=Latin}\p{N}'’]/u.test(unit.character) ? .55 : /^\s+$/.test(unit.character) ? 10 / 42 : 14 / 42;
+    chars.style.setProperty('--lyric-units', Math.max(1, line.units.reduce((sum, unit) => sum + unitWeight(unit), 0)));
+    function makeReading(unit, unitIndex, cell) {
+      const reading = unit.jyutping || unit.candidates[0] || '待校订';
+      const rt = document.createElement('rt');
+      const jp = makeButton(reading, 'jp', () => playPronunciation(unit, index, chars));
+      jp.dataset.readingIndex = unitIndex;
+      jp.setAttribute('aria-label', '听 ' + unit.character + ' ' + reading + ' 的微软粤语发音');
+      const match = /^([a-z]+)([1-6])$/i.exec(reading);
+      if (match) {
+        const tone = Number(match[2]);
+        const pitches = [[5,5],[3,5],[3,3],[2,1],[2,3],[2,2]][tone - 1];
+        const checked = /[ptk]$/i.test(match[1]);
+        const y = pitch => 34 - (pitch - 1) * 7;
+        const svg = document.createElementNS('http://www.w3.org/2000/svg', 'svg');
+        svg.setAttribute('class', 'lyric-tone');
+        svg.setAttribute('viewBox', '0 0 60 40');
+        svg.setAttribute('aria-hidden', 'true');
+        svg.setAttribute('focusable', 'false');
+        const contour = document.createElementNS('http://www.w3.org/2000/svg', 'path');
+        contour.setAttribute('d', `M${checked ? 22 : 14} ${y(pitches[0])} L${checked ? 38 : 46} ${y(pitches[1])}`);
+        svg.append(contour);
+        cell.dataset.lyricTone = match[2];
+        const number = document.createElement('sup');
+        number.textContent = match[2];
+        jp.textContent = match[1];
+        jp.append(number);
+        rt.append(svg);
+      }
+      rt.append(jp);
+      return rt;
+    }
     for(let i=0;i<line.units.length;) {
       const phrase=phrases.find(([start])=>start===i);
       if(phrase){
         const [start,length,term]=phrase; const group=document.createElement('div');group.className='word-group';
-        line.units.slice(start,start+length).forEach((unit,offset)=>{const cell=document.createElement('ruby');cell.className='char word-cell';const han=makeButton(unit.character,'word-han',()=>showDictionary(line,index,start));han.dataset.readingIndex=start+offset;han.setAttribute('aria-label','查看词语 '+term+' 的词卡');const rt=document.createElement('rt');const jp=makeButton(unit.jyutping||unit.candidates[0]||'待校订','jp',()=>playPronunciation(unit,index,chars));jp.dataset.readingIndex=start+offset;jp.setAttribute('aria-label','听 '+unit.character+' 的微软粤语发音');rt.append(jp);cell.append(han,rt);group.append(cell);});chars.append(group);i+=length;continue;
+        line.units.slice(start,start+length).forEach((unit,offset)=>{const cell=document.createElement('ruby');cell.className='char word-cell';const han=makeButton(unit.character,'word-han',()=>showDictionary(line,index,start));han.dataset.readingIndex=start+offset;han.setAttribute('aria-label','查看词语 '+term+' 的词卡');cell.append(han,makeReading(unit,start+offset,cell));group.append(cell);});chars.append(group);i+=length;continue;
       }
       const unit = line.units[i];
       if (!unit.jyutping && !/\p{Script=Han}/u.test(unit.character)) {
@@ -246,9 +295,8 @@
           run += line.units[i++].character;
         }
         const text = document.createElement('span');
-        text.className = 'latin-line';
-        text.style.whiteSpace = 'pre-wrap';
-        text.style.minWidth = '0';
+        text.className = word ? 'latin-line' : 'lyric-inline-text';
+        text.style.setProperty('--lyric-run-units', line.units.slice(start, i).reduce((sum, part) => sum + unitWeight(part), 0));
         text.textContent = run;
         if (word) {
           text.dataset.readingIndex = start;
@@ -257,7 +305,7 @@
         chars.append(text);
         continue;
       }
-      const unitIndex=i;const cell=document.createElement('ruby');cell.className='char';const jp=makeButton(unit.jyutping||unit.candidates[0]||'待校订','jp',()=>playPronunciation(unit,index,chars));jp.dataset.readingIndex=unitIndex;jp.setAttribute('aria-label','听 '+unit.character+' 的微软粤语发音');const han=makeButton(unit.character,'han',()=>showDictionary(line,index,unitIndex));han.dataset.readingIndex=unitIndex;han.setAttribute('aria-label','查看 '+unit.character+' 的字词卡片');const rt=document.createElement('rt');rt.append(jp);cell.append(han,rt);chars.append(cell);i++;
+      const unitIndex=i;const cell=document.createElement('ruby');cell.className='char';const han=makeButton(unit.character,'han',()=>showDictionary(line,index,unitIndex));han.dataset.readingIndex=unitIndex;han.setAttribute('aria-label','查看 '+unit.character+' 的字词卡片');cell.append(han,makeReading(unit,unitIndex,cell));chars.append(cell);i++;
     }
     return chars;
   }
@@ -271,11 +319,16 @@
       const body=document.createElement('p');body.textContent=line.spoken||'这句的日常说法还没有经过校订。';if(!line.spoken)body.className='daily-unavailable';
       daily.append(title,body);if(line.note){const note=document.createElement('small');note.textContent=line.note;daily.append(note);}
       if(line.spoken){const play=makeButton('▶ 朗读日常说法','action',()=>playEdgeSpoken(index+1));daily.append(play);}
-      const dailyButton=makeButton('日常用语','daily-button',()=>{daily.hidden=!daily.hidden;dailyButton.setAttribute('aria-expanded',String(!daily.hidden));});dailyButton.setAttribute('aria-expanded','false');dailyButton.setAttribute('aria-controls',daily.id);
+      const dailyButton=makeButton('','daily-button',()=>{daily.hidden=!daily.hidden;dailyButton.setAttribute('aria-expanded',String(!daily.hidden));});dailyButton.setAttribute('aria-label','日常用语');dailyButton.title='日常用语';dailyButton.setAttribute('aria-expanded','false');dailyButton.setAttribute('aria-controls',daily.id);
+      const dailyIcon=document.createElement('span');dailyIcon.textContent='🗣';dailyIcon.setAttribute('aria-hidden','true');dailyButton.append(dailyIcon);
       controls.append(listen);row.append(controls,chars);if(line.spoken)row.append(dailyButton);item.append(row);if(line.spoken)item.append(daily);fragment.append(item);
     });
     full.append(fragment);
   }
+  $('source-local')?.remove();
+  $('source-microsoft')?.remove();
+  $('audio-content').removeAttribute('aria-labelledby');
+  $('audio-content').setAttribute('aria-label', '歌曲学习内容');
   $('toggle-jp')?.remove();
   document.body.classList.remove('hide-jp');
   const themeButtons=[...document.querySelectorAll('[data-theme-option]')];function setTheme(theme){if(!themeButtons.some(b=>b.dataset.themeOption===theme))return;document.body.dataset.theme=theme;themeButtons.forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.themeOption===theme)));}
