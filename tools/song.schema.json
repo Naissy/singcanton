@@ -24,6 +24,7 @@
         "title": {"type": "string", "minLength": 1},
         "artist": {"type": "string", "minLength": 1},
         "audioReady": {"type": "boolean"},
+        "recordedAudioVersion": {"type": "string", "minLength": 1},
         "ttsVoice": {"enum": ["HiuGaai", "WanLung"]},
         "lines": {"type": "array", "minItems": 1, "items": {"$ref": "#/definitions/line"}}
       },
@@ -39,6 +40,22 @@
         "spoken": {"type": "string"},
         "note": {"type": "string"},
         "startSeconds": {"type": "number", "minimum": 0},
+        "recordedWordTimings": {
+          "description": "Microsoft word timings as [first unit, exclusive end unit, start seconds, end seconds].",
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "array",
+            "minItems": 4,
+            "maxItems": 4,
+            "items": [
+              {"type": "integer", "minimum": 0},
+              {"type": "integer", "minimum": 1},
+              {"type": "number", "minimum": 0},
+              {"type": "number", "minimum": 0}
+            ]
+          }
+        },
         "meaning": {"type": "string"}
       },
       "additionalProperties": false
