@@ -74,7 +74,7 @@ test('播放速度变化时按录音时间高亮，暂停或停止时清理回�
     frames.clear();
     pending.forEach(callback => callback());
   }
-  assert.equal(audio.playbackRate, 1);
+  assert.equal(audio.playbackRate, .8);
   frame(.2);
   assert.equal(nodes[0].classList.has('is-reading'), true);
   context.window.songSlowMode = true;

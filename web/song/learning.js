@@ -57,7 +57,7 @@
     currentLine = null;
   }
   function rate() {
-    return window.songSlowMode ? .4 : 1;
+    return window.songSlowMode ? .4 : .8;
   }
   function timing() {
     return timingModule ||= import(new URL('recorded-timing.mjs', learningScript).href);
