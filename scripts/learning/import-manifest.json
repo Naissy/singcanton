@@ -1,0 +1,16 @@
+{
+  "source_id": "learner-v2",
+  "source_url": "https://github.com/lyhjeremy/cantonese-learner-v2/blob/9d0dcbc071236ee79a7ccab736c3067b3c72c2c0/frontend/data/conversations.json",
+  "revision": "9d0dcbc071236ee79a7ccab736c3067b3c72c2c0",
+  "upstream_git_blob_sha1": "8cb6d92593e6f73757265ebaadfb116befaf432c",
+  "fixture_sha256": "c62e71c0c6f3e895d590c07521028cbbc25af9eee914e090dcf34efc4ac4b529",
+  "transform": "Full snapshot: import all 8 categories, 96 scenarios and 982 sentences; preserve upstream IDs, text and character readings; exclude third-party audio from application content.",
+  "scope": "all",
+  "expected_counts": {
+    "categories": 8,
+    "lessons": 96,
+    "dialogue_lines": 982
+  },
+  "verified_at": "2026-11-12",
+  "latest_file_commit": "b05d087deff97dd0c49a14d857160b624544e19c"
+}

@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="robots" content="noindex">
+  <title>粤语课堂 · 粤唱粤识 SingCanton</title>
+  <meta name="description" content="情景对话、分类词汇与粤拼六声，支持逐句点读和录音练习。">
+  <link rel="icon" href="../favicon.png">
+  <link rel="stylesheet" href="../songs/library.css">
+  <link rel="stylesheet" href="learning.css">
+  <link rel="stylesheet" href="chat.css">
+  <script src="../opencc.full.js" defer></script>
+  <script type="module" src="app.mjs"></script>
+</head>
+<body class="learning-page">
+  <a class="skip-link" href="#content">跳到课程内容</a>
+  <header class="course-header"><div class="course-container course-nav">
+    <a class="course-brand" href="../songs/" aria-label="粤唱粤识，返回歌曲库"><img src="../logo.png" width="165" height="49" alt="粤唱粤识 SingCanton"></a>
+    <nav class="learning-tabs" role="tablist" aria-label="学习内容">
+      <a id="tab-scenarios" role="tab" href="#scenarios" aria-controls="content" aria-selected="true">情景对话</a>
+      <a id="tab-vocabulary" role="tab" href="#vocabulary" aria-controls="content" aria-selected="false" tabindex="-1">分类词汇</a>
+      <a id="tab-jyutping" role="tab" href="#jyutping" aria-controls="content" aria-selected="false" tabindex="-1">粤拼课堂</a>
+    </nav>
+    <a class="saved-link" href="#saved"><span aria-hidden="true">♡</span> 我的收藏</a>
+  </div></header>
+  <main class="course-container learning-main">
+    <p id="global-status" role="status" aria-live="polite"></p>
+    <section id="content" role="tabpanel" aria-labelledby="tab-scenarios" tabindex="0"><p>正在读取课程…</p></section>
+    <noscript>请开启 JavaScript 以使用逐字点读和录音练习。</noscript>
+  </main>
+  <footer class="course-container learning-footer"><a href="#sources">来源与许可</a><span>对话选自 Jeremy Lee 的开源语料；参考音为设备粤语语音。收藏与场景进度保存在本机。</span></footer>
+</body>
+</html>
