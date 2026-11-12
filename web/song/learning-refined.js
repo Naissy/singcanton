@@ -21,71 +21,30 @@
       : /懷舊|怀旧|經典|经典|復古|复古|年代|回憶|回忆/.test(label) ? 'nostalgia'
       : palette[[...label].reduce((sum, char) => sum + char.codePointAt(0), 0) % palette.length];
   });
-  const unavailable = $('source-microsoft');
-  if (unavailable?.disabled) unavailable.hidden = true;
-  const tabs = toolbar.querySelector('.source-tabs');
-  if (tabs) {
-    const label = tabs.previousElementSibling;
-    if (label?.tagName === 'STRONG') label.remove();
-    if (unavailable && !unavailable.hidden && !unavailable.disabled) {
-      const voiceSwitch = document.createElement('div');
-      voiceSwitch.className = 'voice-switch';
-      voiceSwitch.setAttribute('aria-label', '选择发音版本');
-      voiceSwitch.append(tabs);
-      hero.append(voiceSwitch);
-    } else tabs.hidden = true;
-  }
   toolbar.remove();
-  const raw = $('song-data')?.textContent;
-  let song = null;
-  try { song = JSON.parse(raw); } catch { /* The ordinary sentence buttons remain available. */ }
+  const {song, playLine, playReadings} = window.songLearningApi;
   let activeDictionary = null;
   const simplifiedTags = new Map([['動詞','动词'],['語素','语素'],['名詞','名词'],['形容詞','形容词'],['詞綴','词缀'],['量詞','量词'],['副詞','副词'],['介詞','介词'],['代詞','代词'],['連詞','连词'],['助詞','助词'],['數詞','数词'],['區別詞','区别词'],['語句','语句'],['書面語','书面语']]);
-  const dictionaryAudio = new Audio();
-  let dictionaryPlayback = 0;
   let activeReadingButton = null;
   const syllablesIn = reading => (reading.split('/')[0].match(/[a-z]+[1-6]/gi) || []);
-  const stopDictionaryReading = () => {
-    dictionaryPlayback++;
-    dictionaryAudio.pause();
-    dictionaryAudio.onended = null;
-    dictionaryAudio.onerror = null;
-    activeReadingButton?.classList.remove('is-playing');
-    activeReadingButton = null;
-  };
-  $('word-dialog')?.addEventListener('close', stopDictionaryReading);
+  $('word-dialog')?.addEventListener('close', () => {
+    if (activeReadingButton) window.songPlayer.stop();
+  });
   const readingButton = (reading, label) => {
     const button = document.createElement('button');
     button.type = 'button';
     button.className = 'dict-reading';
     button.textContent = reading;
     button.lang = 'yue-Latn';
-    button.title = '播放本地粤拼音节录音';
+    button.title = '播放微软粤语录音';
     button.setAttribute('aria-label', `点读${label}的粤拼 ${reading}`);
     button.addEventListener('click', () => {
       const syllables = syllablesIn(reading);
       if (!syllables.length) return;
-      window.songPlayer?.stop();
-      stopDictionaryReading();
-      const request = dictionaryPlayback;
-      activeReadingButton = button;
-      button.classList.add('is-playing');
-      const playNext = index => {
-        if (request !== dictionaryPlayback) return;
-        if (index === syllables.length) { stopDictionaryReading(); return; }
-        dictionaryAudio.src = new URL(`../jyutping-audio/public/audio/${syllables[index]}.mp3`, dictionaryScriptBase).href;
-        dictionaryAudio.currentTime = 0;
-        dictionaryAudio.playbackRate = window.songSlowMode ? .75 : 1;
-        dictionaryAudio.onended = () => playNext(index + 1);
-        dictionaryAudio.onerror = () => {
-          if (request !== dictionaryPlayback) return;
-          stopDictionaryReading();
-          const status = $('status');
-          if (status) status.textContent = `音节 ${syllables[index]} 暂无本地录音。`;
-        };
-        dictionaryAudio.play().catch(() => dictionaryAudio.onerror?.());
-      };
-      playNext(0);
+      playReadings(syllables, index => {
+        button.classList.toggle('is-playing', index >= 0);
+        activeReadingButton = index >= 0 ? button : null;
+      });
     });
     return button;
   };
@@ -318,96 +277,51 @@
     if (scroll) lines[selected].scrollIntoView({behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'instant' : 'smooth', block: 'start'});
   }
   lines.forEach((item, i) => item.addEventListener('click', () => { selected = i; }));
-  const observer = new MutationObserver(() => {
-    const current = lines.findIndex(item => item.querySelector('.is-reading'));
-    if (current < 0) {
-      if (!queue) lines.forEach(item => { if (item.classList.contains('is-playing')) item.classList.remove('is-playing'); });
-      return;
-    }
-    lines.forEach((item, i) => { if (item.classList.contains('is-playing') !== (i === current)) item.classList.toggle('is-playing', i === current); });
-    if (current !== selected) select(current);
-  });
-  observer.observe($('full-lines'), {subtree:true, attributes:true, attributeFilter:['class']});
   const bar = document.createElement('nav');
   bar.className = 'reading-bar';
   bar.setAttribute('aria-label', '歌词播放控制');
   const make = (text, name, action) => { const button = document.createElement('button'); button.type = 'button'; button.textContent = text; button.dataset.control = name; button.addEventListener('click', action); bar.append(button); return button; };
   let queue = null;
   let slow = false;
-  const all = make('▶ 整首', 'all', () => queue ? stopQueue() : startQueue());
+  const all = make('▶ 整首', 'all', () => {
+    if (!queue) startQueue();
+    else if (all.textContent === '▶ 继续') {
+      if (window.songPlayer.togglePause()) all.textContent = '■ 停止';
+    } else stopQueue();
+  });
   const slowButton = make('慢速', 'slow', () => {
     slow = !slow;
     window.songSlowMode = slow;
     slowButton.setAttribute('aria-pressed', String(slow));
-    if (queue?.audio) queue.audio.playbackRate = rate();
+    window.songPlayer.setRate();
   });
   document.body.append(bar);
   slowButton.setAttribute('aria-pressed', 'false');
-  function rate() {
-    const microsoft = $('source-microsoft')?.getAttribute('aria-selected') === 'true';
-    return microsoft ? (slow ? .4 : .55) : (slow ? .75 : 1.08);
-  }
-  function stopQueue() {
+  function stopQueue(stopPlayback = true) {
     if (!queue) return;
-    queue.audio?.pause();
-    clearInterval(queue.highlightTimer);
-    queue.audio = null;
     queue = null;
     all.textContent = '▶ 整首';
-    lines.forEach(item => {
-      item.classList.remove('is-playing');
-      item.querySelectorAll('.is-reading').forEach(node => node.classList.remove('is-reading'));
-    });
+    if (stopPlayback) window.songPlayer.stop();
   }
   function startQueue() {
-    if (!song?.lines?.length) return;
-    window.songPlayer?.stop?.();
-    stopQueue();
-    queue = {line:0, unit:0, audio:null};
-    all.textContent = 'Ⅱ 暂停';
+    if (!song.lines.length) return;
+    queue = {index: 0};
+    all.textContent = '■ 停止';
     playNext();
   }
   function playNext() {
-    if (!queue) return;
-    if (queue.line >= song.lines.length) { stopQueue(); return; }
-    const item = lines[queue.line];
-    const line = song.lines[queue.line];
-    if (!item || !line) { stopQueue(); return; }
-    const microsoft = $('source-microsoft')?.getAttribute('aria-selected') === 'true';
-    let url;
-    let unitIndex = queue.unit;
-    if (microsoft || !line.units?.some(unit => unit.jyutping)) {
-      url = window.songLearningApi.recordedAudioUrl(queue.line + 1);
-    } else {
-      while (queue.unit < line.units.length && !line.units[queue.unit].jyutping) queue.unit++;
-      if (queue.unit >= line.units.length) { queue.line++; queue.unit = 0; playNext(); return; }
-      unitIndex = queue.unit;
-      url = '../../jyutping-audio/public/audio/' + line.units[queue.unit].jyutping + '.mp3';
-    }
-    lines.forEach(other => { if (other.classList.contains('is-playing') !== (other === item)) other.classList.toggle('is-playing', other === item); });
-    item.querySelectorAll('.is-reading').forEach(node => node.classList.remove('is-reading'));
-    item.querySelectorAll('[data-reading-index="' + unitIndex + '"]').forEach(node => node.classList.add('is-reading'));
-    select(queue.line);
-    clearInterval(queue.highlightTimer);
-    const audio = new Audio(url);
-    queue.audio = audio;
-    audio.playbackRate = rate();
-    if (microsoft && line.units?.length) {
-      queue.highlightTimer = setInterval(() => {
-        if (!queue || queue.audio !== audio || !Number.isFinite(audio.duration) || audio.duration <= 0) return;
-        const index = Math.min(line.units.length - 1, Math.floor(audio.currentTime / audio.duration * line.units.length));
-        item.querySelectorAll('.is-reading').forEach(node => node.classList.remove('is-reading'));
-        item.querySelectorAll('[data-reading-index="' + index + '"]').forEach(node => node.classList.add('is-reading'));
-      }, 120);
-    }
-    audio.onended = () => {
-      if (!queue || queue.audio !== audio) return;
-      if (microsoft || !line.units?.some(unit => unit.jyutping)) { queue.line++; queue.unit = 0; }
-      else queue.unit++;
-      playNext();
-    };
-    audio.onerror = () => { if (queue?.audio === audio) stopQueue(); };
-    audio.play().catch(stopQueue);
+    const active = queue;
+    if (!active || active.index >= lines.length) { stopQueue(false); return; }
+    playLine(active.index, lines[active.index].querySelector('.full-characters'), {
+      onStart: () => select(active.index, false),
+      onEnd: () => {
+        if (queue !== active) return;
+        active.index++;
+        playNext();
+      },
+      onError: () => stopQueue(false),
+      onCancel: () => stopQueue(false),
+    });
   }
   all.setAttribute('aria-label', '连续播放整首歌词的学习发音');
   document.addEventListener('keydown', event => {
@@ -418,15 +332,15 @@
     if (event.key === 'ArrowUp') { event.preventDefault(); select(selected - 1); }
     if (event.code === 'Space') {
       event.preventDefault();
-      if (queue) {
-        if (queue.audio?.paused) { queue.audio.play(); all.textContent = 'Ⅱ 暂停'; }
-        else { queue.audio?.pause(); all.textContent = '▶ 继续'; }
-      } else if (lines.some(item => item.classList.contains('is-playing'))) window.songPlayer?.togglePause?.();
+      if (queue || lines.some(item => item.classList.contains('is-playing'))) {
+        const playing = window.songPlayer.togglePause();
+        if (queue) all.textContent = playing ? '■ 停止' : '▶ 继续';
+      }
       else lines[selected]?.querySelector('.full-listen')?.click();
     }
   });
   $('full-lines').addEventListener('click', event => {
-    if (event.target.closest('.full-listen,.jp,.han,.word-han')) stopQueue();
+    if (event.target.closest('.han,.word-han')) stopQueue();
   }, true);
   const popTimers = new WeakMap();
   $('full-lines').addEventListener('click', event => {
@@ -438,9 +352,7 @@
     jyutping.classList.add('jp-pop');
     popTimers.set(jyutping, setTimeout(() => jyutping.classList.remove('jp-pop'), 300));
   });
-  $('source-local')?.addEventListener('click', stopQueue);
-  $('source-microsoft')?.addEventListener('click', stopQueue);
-  window.addEventListener('pagehide', stopQueue);
+  window.addEventListener('pagehide', () => window.songPlayer.stop());
 })();
 if (!window.__singcantonProgressLoading) {
   window.__singcantonProgressLoading = true;

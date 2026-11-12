@@ -14,15 +14,11 @@ test('every song uses the shared full-song player and has its audio assets', () 
     const data = page.match(/<script id="song-data" type="application\/json">(.*?)<\/script>/);
     if (!data) continue;
     const song = JSON.parse(data[1]);
-    assert.ok(page.includes('href="../learning-refined.css"'), `${slug}: missing player CSS`);
-    assert.ok(page.includes('src="../learning-refined.js"'), `${slug}: missing full-song player`);
-    for (const line of song.lines) {
-      for (const unit of line.units) {
-        if (!unit.jyutping) continue;
-        assert.ok(fs.existsSync(path.join(siteRoot, 'jyutping-audio/public/audio', `${unit.jyutping}.mp3`)), `${slug}: missing ${unit.jyutping}.mp3`);
-      }
-    }
-    if (!song.audioReady) continue;
+    assert.match(page, /href="\.\.\/learning-refined\.css\?v=microsoft-timing-1"/, slug);
+    assert.match(page, /src="\.\.\/learning-refined\.js\?v=microsoft-timing-1"/, slug);
+    assert.match(page, /src="\.\.\/microsoft-syllables\.js\?v=1"/, slug);
+    assert.doesNotMatch(page, /source-local|syllable-onsets\.js|本地版/, slug);
+    assert.equal(song.audioReady, true, slug);
     const edgeRoot = path.join(siteRoot, 'tts-samples/edge', song.ttsVoice === 'WanLung' ? 'wan-lung' : '');
     const recordingFolder = song.edgeAudioPrefix || song.id || slug;
     song.lines.forEach((line, index) => {

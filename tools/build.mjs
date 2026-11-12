@@ -36,6 +36,19 @@ function escapeHtml(value) {
   return String(value).replaceAll('&', '&amp;').replaceAll('"', '&quot;').replaceAll('<', '&lt;').replaceAll('>', '&gt;');
 }
 
+function updateLegacyPlayback(html) {
+  return html
+    .replace(/<strong>发音版本<\/strong>\s*<div class="source-tabs"[^>]*>.*?<\/div>/s, '')
+    .replace('<div id="audio-content" role="tabpanel" aria-labelledby="source-local">', '<div id="audio-content">')
+    .replace(/<p id="source-note" class="source-note">.*?<\/p>/s, '<p id="source-note" class="source-note">微软粤语朗读</p>')
+    .replace(/<script src="\.\.\/syllable-onsets\.js[^"]*"><\/script>/, '<script src="../microsoft-syllables.js?v=1"></script>')
+    .replace(/<script src="\.\.\/learning\.js[^"]*"><\/script>/, '<script src="../learning.js?v=microsoft-timing-1"></script>')
+    .replace('<script src="../learning-refined.js">', '<script src="../learning-refined.js?v=microsoft-timing-1">')
+    .replace('href="../learning-refined.css"', 'href="../learning-refined.css?v=microsoft-timing-1"')
+    .replace('选择发音版本后，点粤拼听当前版本的单字发音', '点粤拼听单字发音')
+    .replace('微软合成单字可能读错多音字；学习目标读音时请对照本地版的粤拼音节录音。', '个别多音字请结合整句发音学习。');
+}
+
 function standardPage(item) {
   const {slug, song, dictionary, library, render} = item;
   requireValue(render?.variant === 'standard', `Missing shell or standard variant: ${slug}`);
@@ -74,8 +87,10 @@ for (const item of songs) {
   requireValue(typeof render.staticLinkHtml === 'string', `Missing static link: ${slug}`);
   requireValue(render.staticLinkHtml.includes(`../song/${slug}/index.html`), `Static link slug mismatch: ${slug}`);
   if (only && slug !== only) continue;
-  const html = render.shell ? render.shell.beforeDictionary + encoded(dictionary, render.dictionaryJsonRaw, `${slug} dictionary`) +
-    render.shell.between + encoded(song, render.songJsonRaw, `${slug} song`) + render.shell.afterSong : standardPage(item);
+  const html = render.shell ? updateLegacyPlayback(
+    render.shell.beforeDictionary + encoded(dictionary, render.dictionaryJsonRaw, `${slug} dictionary`) +
+    render.shell.between + encoded(song, render.songJsonRaw, `${slug} song`) + render.shell.afterSong
+  ) : standardPage(item);
   outputs.push([path.join(output, 'song', slug, 'index.html'), html]);
 }
 requireValue(!only || seen.has(only), `Unknown slug: ${only}`);

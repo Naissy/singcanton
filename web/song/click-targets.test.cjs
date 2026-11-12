@@ -12,7 +12,7 @@ test('喜欢你：点击荡、多、冰分别打开自己的字词卡', () => {
   const lineIndex = song.lines.findIndex(line => line.text === '随处荡多冰冷');
   assert.notEqual(lineIndex, -1);
 
-  assert.match(html, /<script src="\.\.\/learning\.js"><\/script>/);
+  assert.match(html, /<script src="\.\.\/learning\.js\?v=microsoft-timing-1"><\/script>/);
   const source = fs.readFileSync(path.join(__dirname, 'learning.js'), 'utf8');
   const start = source.indexOf('function makeCharacters(');
   const end = source.indexOf('function render(){', start);
