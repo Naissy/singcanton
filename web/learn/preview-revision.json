@@ -1,0 +1,28 @@
+{
+  "revision": "f896cc679c920513f55d73ed28fab06b91bd0a2aa6e4aad45799963364a71738",
+  "branch": "codex/course-release-20261112-f896cc67",
+  "baseCommit": "7c97e76feca5c39cd54e4e2609093498489a5e9a",
+  "files": {
+    "web/learn/app.mjs": "8eef79bb1d283d3b1feda6688c4b501e4d2ed312c2c6d97af5cb3ef2d911798b",
+    "web/learn/audio.mjs": "36b4c9de8e492373e654dedf8c5dff3d00fbf2d84aa398b4d46af696e78fd64d",
+    "web/learn/chat.css": "a69f47b5148f6389f6ddcc1239f9591eeb2ff5f7f6b2ae9200863391a85f6fc6",
+    "web/learn/core.mjs": "377dda418f1c7b090d826ce95167ca08abe31d9f6cf4b5bd78acc199a468111d",
+    "web/learn/data/content.json": "1429a92dba67166bacf3fdd5a571f86162de3c624c1d61ce4dbed3145c21809d",
+    "web/learn/data/sources.json": "c77a694182c6c3fad210bfa995cdde91f3a9cf5312989591485f2c16ef3c1bc0",
+    "web/learn/index.html": "5e7836c40bc5e384d4d670d5dfaf1356deabb831b8173bee26d9ccbb03af58b3",
+    "web/learn/learning.css": "9440139b86f4d926cad1c4ee547fb22757dabf7697d7f5e349de8d5b5b0491d1",
+    "web/learn/licenses/cantonese-learner-v2.txt": "fdb0a77d12731f37bb42104664b875f52ec1fa46585ccf6743050904d7abadde",
+    "web/learn/presentation.mjs": "6db6b65e64243a8a791c51c9968651d727bcf6bf3ece59219edf321c16d11fc3",
+    "web/learn/recorder.mjs": "64ded6b4291690742863d60c94c8aa505250a34c52cfbfebde2af69598155ca2",
+    "web/learn/scene-progress.mjs": "4845c98c6e5bf076c35bc1fbf538df9898ed9b809eb3b252b887616d5029388d",
+    "web/learn/sequence.mjs": "3ba5ff88e1c02a20c9fbbc8e51c00a07dd1992d3d8042f949424a5d56b43c4c6",
+    "web/site-header.js": "4a72963927cd42ab299c72138a0468b3277b2c5e19b0e31a38bb8a569b85ff9e",
+    "web/site-header.css": "5c9659119d13d4a056cf5421efc7154c79e38f84e5ad23de96a7038e3b7d777b",
+    "web/songs/library.css": "fc65b276c7222e65cabf2fafc15b1da0ba9a16fcdc73c71c78ec2b5f5dd0bd69",
+    "web/vercel.json": "8820325686cf237bb1889b5ef9cc576fb332550a9bccb4630e06a7f165a9b9b1",
+    "web/opencc.full.js": "a2e6f9f5ffa73beb6b52c6963519fc53a813b7b30b1f24a3634a7927e8f58156",
+    "web/opencc.LICENSE": "b135352d91152b58b2a30b2b4ef629e8dce37e917f0d9e711684b37d3e6ca50c",
+    "web/favicon.png": "25355b7567d774321761d3a37bc88dbb2ac5701af9e503cebfc77a78a7d87211",
+    "web/logo.png": "8d38ee76f747b9a4443c7fcda6a79a70bb603344176ce8490935e9a3525ad53c"
+  }
+}
