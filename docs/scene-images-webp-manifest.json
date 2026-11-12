@@ -1,0 +1,2283 @@
+{
+  "version": 1,
+  "encoder": "cwebp",
+  "quality": 76,
+  "method": 6,
+  "sharp_yuv": true,
+  "source_collection": "hong-kong-clear-blocks-96-v1",
+  "categories": [
+    {
+      "id": "scene-dining",
+      "kind": "scenario",
+      "title": "饮饮食食",
+      "count": 12
+    },
+    {
+      "id": "scene-transport",
+      "kind": "scenario",
+      "title": "出行交通",
+      "count": 12
+    },
+    {
+      "id": "scene-shopping",
+      "kind": "scenario",
+      "title": "购物",
+      "count": 12
+    },
+    {
+      "id": "scene-social",
+      "kind": "scenario",
+      "title": "社交聊天",
+      "count": 12
+    },
+    {
+      "id": "scene-office",
+      "kind": "scenario",
+      "title": "上班日常",
+      "count": 12
+    },
+    {
+      "id": "scene-finance",
+      "kind": "scenario",
+      "title": "金融投资",
+      "count": 12
+    },
+    {
+      "id": "scene-home",
+      "kind": "scenario",
+      "title": "家居生活",
+      "count": 12
+    },
+    {
+      "id": "scene-health",
+      "kind": "scenario",
+      "title": "健康天气",
+      "count": 12
+    }
+  ],
+  "stats": {
+    "scenes": 96,
+    "variants": 192,
+    "previous_960_bytes": 6839246,
+    "optimized_bytes": {
+      "480": 1376522,
+      "960": 3282298
+    },
+    "reduction_960_percent": 52.0,
+    "average_480_bytes": 14339,
+    "average_960_bytes": 34191,
+    "all_source_hashes_valid": true,
+    "all_dimensions_valid": true,
+    "browser_test": "Not run"
+  },
+  "images": [
+    {
+      "id": "cha-chaan-teng",
+      "title": "茶餐厅吃早餐",
+      "category_id": "scene-dining",
+      "source_png_sha256": "e9e14e74b240f649b138218d2e552bf6fb2c1166fec5e255f3cfea72743106d9",
+      "previous_webp_bytes": 70270,
+      "variants": [
+        {
+          "path": "webp/480/cha-chaan-teng.webp",
+          "width": 480,
+          "height": 320,
+          "bytes": 15640,
+          "sha256": "e969e8eb23c38bb3c8d9fe230d6edde063e27f99e6321c91c0a16d2ce92a0dc6"
+        },
+        {
+          "path": "webp/960/cha-chaan-teng.webp",
+          "width": 960,
+          "height": 640,
+          "bytes": 36024,
+          "sha256": "d05b7fd5339872efce7b49e6324571c57228f58443910e493ccde6a19634d1fa"
+        }
+      ]
+    },
+    {
+      "id": "dim-sum",
+      "title": "和朋友饮茶",
+      "category_id": "scene-dining",
+      "source_png_sha256": "188e9f7cda91201b18c707f91f3af0dea216c5e4abc821d0d43a7c13167c7f58",
+      "previous_webp_bytes": 65362,
+      "variants": [
+        {
+          "path": "webp/480/dim-sum.webp",
+          "width": 480,
+          "height": 320,
+          "bytes": 13784,
+          "sha256": "b0c49f8e60210dbdf09e0bf294f40a3d0722f0dd9bb53142073f8e38fc534257"
+        },
+        {
+          "path": "webp/960/dim-sum.webp",
+          "width": 960,
+          "height": 640,
+          "bytes": 31754,
+          "sha256": "478ba7e8d7e5094662d77df490d5ccca1d2e3b3805e631521100df7e13beeef8"
+        }
+      ]
+    },
+    {
+      "id": "dinner-booking",
+      "title": "订位和吃晚饭",
+      "category_id": "scene-dining",
+      "source_png_sha256": "a4d0647545563e5fdca6ab851d8f51bff855d711218bf0c41bdae92f279a2adf",
+      "previous_webp_bytes": 67922,
+      "variants": [
+        {
+          "path": "webp/480/dinner-booking.webp",
+          "width": 480,
+          "height": 320,
+          "bytes": 14196,
+          "sha256": "270efb9492a9e0bb84c7603949d87c342fbc068d729eab7404d158819632a907"
+        },
+        {
+          "path": "webp/960/dinner-booking.webp",
+          "width": 960,
+          "height": 640,
+          "bytes": 33956,
+          "sha256": "67cab0482f2a5ffd4dabbc68d113033dec20fb6f1c353fade508928d7b5f8337"
+        }
+      ]
+    },
+    {
+      "id": "bubble-tea",
+      "title": "买杯珍珠奶茶",
+      "category_id": "scene-dining",
+      "source_png_sha256": "47f539e7883634c66fa550e2babb094caedba3fa97c0650667ea5cc0593f3ca8",
+      "previous_webp_bytes": 61354,
+      "variants": [
+        {
+          "path": "webp/480/bubble-tea.webp",
+          "width": 480,
+          "height": 320,
+          "bytes": 11588,
+          "sha256": "5baac3770dc9a8008e3bbb15eacac1dd91d8f9b0fec2d78ea25030a6c3420881"
+        },
+        {
+          "path": "webp/960/bubble-tea.webp",
+          "width": 960,
+          "height": 640,
+          "bytes": 27646,
+          "sha256": "1de8b724f14edae2ac7d8fbb7af199fe65185b61c70a096088eb99e32db658c2"
+        }
+      ]
+    },
+    {
+      "id": "takeaway",
+      "title": "叫外卖",
+      "category_id": "scene-dining",
+      "source_png_sha256": "27a9a32a14c9fedea062430bd6fff06b38f1c9a89f5d1b253154161ed8f907d0",
+      "previous_webp_bytes": 78106,
+      "variants": [
+        {
+          "path": "webp/480/takeaway.webp",
+          "width": 480,
+          "height": 320,
+          "bytes": 16744,
+          "sha256": "601e7a28cc248fd51441df80c0d5671313c103e5d6b00f4bb5a3b4cd3f1cd6b1"
+        },
+        {
+          "path": "webp/960/takeaway.webp",
+          "width": 960,
+          "height": 640,
+          "bytes": 39078,
+          "sha256": "a1aa7b205968c80c449a6290b32f0b5e3f95b62120850ab775117c6905df2f59"
+        }
+      ]
+    },
+    {
+      "id": "hotpot-night",
+      "title": "同朋友打边炉",
+      "category_id": "scene-dining",
+      "source_png_sha256": "6832daf6a5ba34a533ba81759e7ea567437f472745c8ad9afbf59a21eba0a114",
+      "previous_webp_bytes": 84342,
+      "variants": [
+        {
+          "path": "webp/480/hotpot-night.webp",
+          "width": 480,
+          "height": 320,
+          "bytes": 17646,
+          "sha256": "ca1c321689ec21b1ea2ae4277c33dbd2b664f0aadde8b4358e72fcb57b98e892"
+        },
+        {
+          "path": "webp/960/hotpot-night.webp",
+          "width": 960,
+          "height": 640,
+          "bytes": 42572,
+          "sha256": "fe2b72f98d58c2912222531e8aecab38a8b3ea1b4b3e86378c003142c939e6c7"
+        }
+      ]
+    },
+    {
+      "id": "siu-mei-shop",
+      "title": "烧味铺买饭",
+      "category_id": "scene-dining",
+      "source_png_sha256": "11d7d11c958ae8b126d9dfa8577874389c62015250545ab28b21f1e603d35ea0",
+      "previous_webp_bytes": 75250,
+      "variants": [
+        {
+          "path": "webp/480/siu-mei-shop.webp",
+          "width": 480,
+          "height": 320,
+          "bytes": 17076,
+          "sha256": "783ad0f6320a20e2f6b82bf5ec46207564d596a9fb39224d0a0ebc74a115b4c4"
+        },
+        {
+          "path": "webp/960/siu-mei-shop.webp",
+          "width": 960,
+          "height": 640,
+          "bytes": 38734,
+          "sha256": "e3e0539d0eb4ec3454fc905f3562f51ea04903217c530990d11e0a07234bbc2d"
+        }
+      ]
+    },
+    {
+      "id": "dessert-shop",
+      "title": "去糖水铺",
+      "category_id": "scene-dining",
+      "source_png_sha256": "ab05fc48ec898028513ef8901dcf86bfcf94dbe035d2954aff9abb01c0c60c96",
+      "previous_webp_bytes": 66892,
+      "variants": [
+        {
+          "path": "webp/480/dessert-shop.webp",
+          "width": 480,
+          "height": 320,
+          "bytes": 13766,
+          "sha256": "55e4cfaf716170523518ad7718b7f73a8a8c776a848d03ed4190481f8b5cd844"
+        },
+        {
+          "path": "webp/960/dessert-shop.webp",
+          "width": 960,
+          "height": 640,
+          "bytes": 33026,
+          "sha256": "9a513a1f4643791dd1efb3545f2ac9c2f72b27b2dc6ac6c5c039a2eade909e0c"
+        }
+      ]
+    },
+    {
+      "id": "coffee-shop",
+      "title": "咖啡店点餐",
+      "category_id": "scene-dining",
+      "source_png_sha256": "a2c167feb14f46e3ba7bee642a4765f5eacb148e7f971f01f259622a92637dc1",
+      "previous_webp_bytes": 71664,
+      "variants": [
+        {
+          "path": "webp/480/coffee-shop.webp",
+          "width": 480,
+          "height": 320,
+          "bytes": 14360,
+          "sha256": "16d6d12b098877853a607582d6f9e4fb85250ea52afab04b32bb0e95671feeea"
+        },
+        {
+          "path": "webp/960/coffee-shop.webp",
+          "width": 960,
+          "height": 640,
+          "bytes": 34178,
+          "sha256": "322713c03f1c807c4d44d85bb1081f4bcdefd2f13e261af65b96a871ae92abe2"
+        }
+      ]
+    },
+    {
+      "id": "wrong-order",
+      "title": "上错菜了",
+      "category_id": "scene-dining",
+      "source_png_sha256": "bd277e29955c4a3a78a19c263530cdd5f99548d02002bbda0262f1dd9e1e1113",
+      "previous_webp_bytes": 63526,
+      "variants": [
+        {
+          "path": "webp/480/wrong-order.webp",
+          "width": 480,
+          "height": 320,
+          "bytes": 13028,
+          "sha256": "b69e80a26a53037103712b10c99fc782b49c54a1bc6a78c93d4d9c382cfededb"
+        },
+        {
+          "path": "webp/960/wrong-order.webp",
+          "width": 960,
+          "height": 640,
+          "bytes": 30938,
+          "sha256": "5d14d2fb4d74ab7b11610d6a1d9829095ccfc0d3644247e265d91008e5814d68"
+        }
+      ]
+    },
+    {
+      "id": "splitting-bill",
+      "title": "AA制埋单",
+      "category_id": "scene-dining",
+      "source_png_sha256": "5a762fc35136618794e615c77c5cd7de50ae610c5de0d65c30be6b40b564ded1",
+      "previous_webp_bytes": 72384,
+      "variants": [
+        {
+          "path": "webp/480/splitting-bill.webp",
+          "width": 480,
+          "height": 320,
+          "bytes": 14576,
+          "sha256": "59e8a5620e4de65c853836ca7ece6557d52713978b444f822821783f8a492249"
+        },
+        {
+          "path": "webp/960/splitting-bill.webp",
+          "width": 960,
+          "height": 640,
+          "bytes": 33754,
+          "sha256": "ab16eb7f6ff259e26bc4f932379e43fd00f41b9501f01124863fc263aaeb3d63"
+        }
+      ]
+    },
+    {
+      "id": "street-food",
+      "title": "街边小食",
+      "category_id": "scene-dining",
+      "source_png_sha256": "87115cdccb2a9056237bb3c5298a9afc4bd86ae0668e76e6df846247a0ac441f",
+      "previous_webp_bytes": 88474,
+      "variants": [
+        {
+          "path": "webp/480/street-food.webp",
+          "width": 480,
+          "height": 320,
+          "bytes": 16358,
+          "sha256": "b7063ace864c804014463e3a3a8f4b71dc7aea948d01b0bf853f09d37100662d"
+        },
+        {
+          "path": "webp/960/street-food.webp",
+          "width": 960,
+          "height": 640,
+          "bytes": 41608,
+          "sha256": "d45f2d4683daf4df4fe93e722354f14b720e05a7be0c8aa6a820f885eb81594c"
+        }
+      ]
+    },
+    {
+      "id": "taxi",
+      "title": "搭出租车",
+      "category_id": "scene-transport",
+      "source_png_sha256": "4f9cf99c7a14925fdb9901aafc7ba7ec7b2e1d5ebcb3283b14355cc99c09b64f",
+      "previous_webp_bytes": 79946,
+      "variants": [
+        {
+          "path": "webp/480/taxi.webp",
+          "width": 480,
+          "height": 320,
+          "bytes": 16782,
+          "sha256": "5d1c2019531ad82333685ce14830dfefebb596a46e65d1774c2adee40a032c17"
+        },
+        {
+          "path": "webp/960/taxi.webp",
+          "width": 960,
+          "height": 640,
+          "bytes": 39978,
+          "sha256": "4a58aba9539f8aee703ccfa86bc2c73e0582099426ee680e002062f9f86907e9"
+        }
+      ]
+    },
+    {
+      "id": "mtr",
+      "title": "搭港铁问路",
+      "category_id": "scene-transport",
+      "source_png_sha256": "8ec70058622dbb648886871832750d5f00abf321ec6a19981d425b72a3da9b4d",
+      "previous_webp_bytes": 91820,
+      "variants": [
+        {
+          "path": "webp/480/mtr.webp",
+          "width": 480,
+          "height": 320,
+          "bytes": 17620,
+          "sha256": "90cdba5ad80000e7bfdfa6578fd420889f468a60a8bd83f45fa7604a4c367a71"
+        },
+        {
+          "path": "webp/960/mtr.webp",
+          "width": 960,
+          "height": 640,
+          "bytes": 46150,
+          "sha256": "e8d5814abdc57333c06be4f5d8eb5dd28bcac89225864b4e61709a3de9942d9f"
+        }
+      ]
+    },
+    {
+      "id": "minibus",
+      "title": "搭小巴",
+      "category_id": "scene-transport",
+      "source_png_sha256": "205fd38dce57f82a982401cc67314071d1c3bea8f6a4f54911ed32128923d857",
+      "previous_webp_bytes": 78216,
+      "variants": [
+        {
+          "path": "webp/480/minibus.webp",
+          "width": 480,
+          "height": 320,
+          "bytes": 17518,
+          "sha256": "123cb1fa3a43dfc2a48ca70fe5ddad3d3fcc67072ecf13be9868fc4b261de91d"
+        },
+        {
+          "path": "webp/960/minibus.webp",
+          "width": 960,
+          "height": 640,
+          "bytes": 40468,
+          "sha256": "f98ca90e3c6bdc05dd943ebfdd2af4c3feb3d3ae7376af001cd514d2ac3fbbf9"
+        }
+      ]
+    },
+    {
+      "id": "directions",
+      "title": "问路",
+      "category_id": "scene-transport",
+      "source_png_sha256": "f2c52d6cd50614a8de9d1a6c1f668187acc7cd54ed72f8afb020f62cb61953c3",
+      "previous_webp_bytes": 78774,
+      "variants": [
+        {
+          "path": "webp/480/directions.webp",
+          "width": 480,
+          "height": 320,
+          "bytes": 16782,
+          "sha256": "d752c33cfd8d5cd514972ad19735cfcf5296cf1ad92bce9b4bb5faf87c142d2a"
+        },
+        {
+          "path": "webp/960/directions.webp",
+          "width": 960,
+          "height": 640,
+          "bytes": 39066,
+          "sha256": "148f82d42bf92afb14bb1dd608b41515ed6424e60b3d8b205d5137ce49f4e467"
+        }
+      ]
+    },
+    {
+      "id": "airport",
+      "title": "机场快线和预办登机",
+      "category_id": "scene-transport",
+      "source_png_sha256": "f411c0ac6b5c0dacf36dd1ddaddf2661e7e338bda6dd6b06584b94eb47aeafbb",
+      "previous_webp_bytes": 74196,
+      "variants": [
+        {
+          "path": "webp/480/airport.webp",
+          "width": 480,
+          "height": 320,
+          "bytes": 12786,
+          "sha256": "054c952a9be004cb04974ea1250dc6a3fdb7c12a761db3a4cd46deff4d02dbad"
+        },
+        {
+          "path": "webp/960/airport.webp",
+          "width": 960,
+          "height": 640,
+          "bytes": 30360,
+          "sha256": "917483a577f90c312395e03a282837c42da8f3682f56257025dbd2aef3c670e6"
+        }
+      ]
+    },
+    {
+      "id": "bus-octopus",
+      "title": "搭巴士拍八达通",
+      "category_id": "scene-transport",
+      "source_png_sha256": "66c55cd4380126db49501f9f72a36fc7628ae6b2c639ec85669fe4f2d18f10cd",
+      "previous_webp_bytes": 79582,
+      "variants": [
+        {
+          "path": "webp/480/bus-octopus.webp",
+          "width": 480,
+          "height": 320,
+          "bytes": 17430,
+          "sha256": "26413da18d58737ee8ff0827c758a428edc083da183e17f46e1a153f112cbb7c"
+        },
+        {
+          "path": "webp/960/bus-octopus.webp",
+          "width": 960,
+          "height": 640,
+          "bytes": 41062,
+          "sha256": "b0cc3ee8442a9bc9388c9be4d9b635875dd442c1b98bb744f3c72b3fb2e187eb"
+        }
+      ]
+    },
+    {
+      "id": "star-ferry",
+      "title": "搭天星小轮过海",
+      "category_id": "scene-transport",
+      "source_png_sha256": "073ac0ad21f6e46e17880d405b1b44c823b6f1ac2839ad3ee442bf608785a788",
+      "previous_webp_bytes": 88582,
+      "variants": [
+        {
+          "path": "webp/480/star-ferry.webp",
+          "width": 480,
+          "height": 320,
+          "bytes": 19238,
+          "sha256": "b3267408a534cf95c867a5e200902c17f10eef50e3fc68272fd1e559e18f1dfa"
+        },
+        {
+          "path": "webp/960/star-ferry.webp",
+          "width": 960,
+          "height": 640,
+          "bytes": 46162,
+          "sha256": "57a57b3ecbcd8fcf6d6ecfb5999ef11387f214754375b7d6dfe660a1c3711dd0"
+        }
+      ]
+    },
+    {
+      "id": "ding-ding-tram",
+      "title": "搭叮叮电车",
+      "category_id": "scene-transport",
+      "source_png_sha256": "b8106483a9d0992cc588d083213afad4b4f52fab74f3a9fa9be941fe0d6d32a6",
+      "previous_webp_bytes": 84500,
+      "variants": [
+        {
+          "path": "webp/480/ding-ding-tram.webp",
+          "width": 480,
+          "height": 320,
+          "bytes": 18518,
+          "sha256": "a3b2c6d3180966cd6d95d63c4417e16141502a5c337053786e98d8c62942a74a"
+        },
+        {
+          "path": "webp/960/ding-ding-tram.webp",
+          "width": 960,
+          "height": 640,
+          "bytes": 43598,
+          "sha256": "55dea041f2981bbaddbf2fa81b2317760cfe4b5de720db3535bbebaf3f0adf3f"
+        }
+      ]
+    },
+    {
+      "id": "ride-hailing",
+      "title": "用手机叫车",
+      "category_id": "scene-transport",
+      "source_png_sha256": "b8fa5dc874d32a3f26657abed546c0365755aca609ead40707f5462a1a1aad7e",
+      "previous_webp_bytes": 92656,
+      "variants": [
+        {
+          "path": "webp/480/ride-hailing.webp",
+          "width": 480,
+          "height": 320,
+          "bytes": 17404,
+          "sha256": "0b5a6286b2d9e4b87c41e88599c7066b4aa09028e0e87cb188ab380f133e63ec"
+        },
+        {
+          "path": "webp/960/ride-hailing.webp",
+          "width": 960,
+          "height": 640,
+          "bytes": 43244,
+          "sha256": "812c5ba39ad12b8b00fb77dad3b6d3e480e0946f877d19947398b5cc0084c6f6"
+        }
+      ]
+    },
+    {
+      "id": "last-train",
+      "title": "赶尾班车",
+      "category_id": "scene-transport",
+      "source_png_sha256": "b1635fb70aed0a5ab973f55bec00f98e31a184f534ae02c57c70fa83c40bfa98",
+      "previous_webp_bytes": 77230,
+      "variants": [
+        {
+          "path": "webp/480/last-train.webp",
+          "width": 480,
+          "height": 320,
+          "bytes": 15884,
+          "sha256": "82e0ac528cce9eaf5c5bfab27e3cb9fe4c72c84f2ee79d3e12a8a078795522fe"
+        },
+        {
+          "path": "webp/960/last-train.webp",
+          "width": 960,
+          "height": 640,
+          "bytes": 36672,
+          "sha256": "4690f11106a291fa2e4ac054130395307a22a9ae703a17ea70b2c469d5921d72"
+        }
+      ]
+    },
+    {
+      "id": "luggage-transfer",
+      "title": "拖行李转车",
+      "category_id": "scene-transport",
+      "source_png_sha256": "377bc068e207a6523bfa0494673c4d5af1e9d70bc3df7d1dd41da57358b21d79",
+      "previous_webp_bytes": 75686,
+      "variants": [
+        {
+          "path": "webp/480/luggage-transfer.webp",
+          "width": 480,
+          "height": 320,
+          "bytes": 13968,
+          "sha256": "dbc751a90ab64096f2658931366d2b1d2f0d07eec44b1a6928948d3b251e8d5b"
+        },
+        {
+          "path": "webp/960/luggage-transfer.webp",
+          "width": 960,
+          "height": 640,
+          "bytes": 34456,
+          "sha256": "04d021906e3de5913709a235ee1fea34f2efdb3d121bc9f78187eae9b080d37c"
+        }
+      ]
+    },
+    {
+      "id": "shenzhen-coach",
+      "title": "搭直通巴士去深圳",
+      "category_id": "scene-transport",
+      "source_png_sha256": "c8b5460350d6f5bac2aa487687f7af9829f5895b58792c3a0db4abca9a8063e4",
+      "previous_webp_bytes": 71040,
+      "variants": [
+        {
+          "path": "webp/480/shenzhen-coach.webp",
+          "width": 480,
+          "height": 320,
+          "bytes": 14646,
+          "sha256": "f10a5ee2e0c56a9c9d4266a3557aeaaf7b16a7c47bdbc0e4f92019054d7f8d5e"
+        },
+        {
+          "path": "webp/960/shenzhen-coach.webp",
+          "width": 960,
+          "height": 640,
+          "bytes": 34220,
+          "sha256": "74e314e837d96887a01bace0344b9e6c042fb1c7c570584bc16cd8e92073f9a9"
+        }
+      ]
+    },
+    {
+      "id": "market",
+      "title": "街市买东西",
+      "category_id": "scene-shopping",
+      "source_png_sha256": "e26c4dd5fb7126e407f52ac940d26870fd840efb2bbc500ba9a92b6af7cfad6e",
+      "previous_webp_bytes": 87462,
+      "variants": [
+        {
+          "path": "webp/480/market.webp",
+          "width": 480,
+          "height": 320,
+          "bytes": 17050,
+          "sha256": "51611ba1a1ac912f50b159c81bdeb25f12ee167f6c0207e9e32537c4d7adca9c"
+        },
+        {
+          "path": "webp/960/market.webp",
+          "width": 960,
+          "height": 640,
+          "bytes": 43974,
+          "sha256": "7b4d8f6f1d587d7b95829c8999145f44db641dda549b3f5c55fee2410454f103"
+        }
+      ]
+    },
+    {
+      "id": "supermarket",
+      "title": "超级市场买东西",
+      "category_id": "scene-shopping",
+      "source_png_sha256": "3b881c41ed7b989a957be246ad9c6646cdf88ccd9b11f548929542a2c4a0e653",
+      "previous_webp_bytes": 57012,
+      "variants": [
+        {
+          "path": "webp/480/supermarket.webp",
+          "width": 480,
+          "height": 320,
+          "bytes": 12436,
+          "sha256": "cb5c36fba2f51f161a39ac64591af224b36737fd67ac587d3728b909890e1538"
+        },
+        {
+          "path": "webp/960/supermarket.webp",
+          "width": 960,
+          "height": 640,
+          "bytes": 28340,
+          "sha256": "fe3d588244c6549fcda1c540e5d65dac9472611ec59b927e47d13b7e003132a4"
+        }
+      ]
+    },
+    {
+      "id": "clothes",
+      "title": "买衣服",
+      "category_id": "scene-shopping",
+      "source_png_sha256": "1caa41bc9759a5edec916d065bcb33934013f377dfc69c872b2bc942801dae59",
+      "previous_webp_bytes": 60030,
+      "variants": [
+        {
+          "path": "webp/480/clothes.webp",
+          "width": 480,
+          "height": 320,
+          "bytes": 13054,
+          "sha256": "4bf3087774cad43b0697bdbc1c10c937e44be84d22f499f801385443df4e3b07"
+        },
+        {
+          "path": "webp/960/clothes.webp",
+          "width": 960,
+          "height": 640,
+          "bytes": 30126,
+          "sha256": "9489b31a30f3ca75447a60a542ffa5e694401fe742afcecdb92e0a8d108be590"
+        }
+      ]
+    },
+    {
+      "id": "electronics",
+      "title": "买新手机",
+      "category_id": "scene-shopping",
+      "source_png_sha256": "3919bd395b07974b02ea8a6617213232b66472bb5d1979ac9c4b1a5b7a4a153e",
+      "previous_webp_bytes": 80768,
+      "variants": [
+        {
+          "path": "webp/480/electronics.webp",
+          "width": 480,
+          "height": 320,
+          "bytes": 14394,
+          "sha256": "1a6c0658942755dca12ddd839c43126934ebc495077221f894049207129458ce"
+        },
+        {
+          "path": "webp/960/electronics.webp",
+          "width": 960,
+          "height": 640,
+          "bytes": 34452,
+          "sha256": "b65bd782a4ec4e825bc7af7b60c5c932c1ddee28d014921dd988f1d439362840"
+        }
+      ]
+    },
+    {
+      "id": "pharmacy-shop",
+      "title": "个人护理店买东西",
+      "category_id": "scene-shopping",
+      "source_png_sha256": "01b721aa58fe4c404a59f109d6a2cd8caec2d545712a7f60f9aa5a34b88df867",
+      "previous_webp_bytes": 50652,
+      "variants": [
+        {
+          "path": "webp/480/pharmacy-shop.webp",
+          "width": 480,
+          "height": 320,
+          "bytes": 10994,
+          "sha256": "01216157e02a54d4b97cdf1ae367384a693a7aded5443c9c6bf520981256cebf"
+        },
+        {
+          "path": "webp/960/pharmacy-shop.webp",
+          "width": 960,
+          "height": 640,
+          "bytes": 25756,
+          "sha256": "ab2af227dab8da712a3b2a6309fef44843e324acb431fec31dc69f88b780e7cf"
+        }
+      ]
+    },
+    {
+      "id": "buying-shoes",
+      "title": "买对波鞋",
+      "category_id": "scene-shopping",
+      "source_png_sha256": "c23037230631b1442a5d736846e6eb457dc07fec271990f215a5c70b882cd6dd",
+      "previous_webp_bytes": 54040,
+      "variants": [
+        {
+          "path": "webp/480/buying-shoes.webp",
+          "width": 480,
+          "height": 320,
+          "bytes": 11714,
+          "sha256": "75bc7c8d0af26c3cdafedb7b6d581d10185137f09831c34738456bd7404c10f3"
+        },
+        {
+          "path": "webp/960/buying-shoes.webp",
+          "width": 960,
+          "height": 640,
+          "bytes": 26828,
+          "sha256": "11df42b930e028a877b97b37898da1d7fbb95cf96a06df311fa833687840ba2a"
+        }
+      ]
+    },
+    {
+      "id": "bookshop",
+      "title": "逛书店",
+      "category_id": "scene-shopping",
+      "source_png_sha256": "e6d0958792646a782cee14d9217a3c0ea2b0e86d371ed1b63c0930213c6e4368",
+      "previous_webp_bytes": 85830,
+      "variants": [
+        {
+          "path": "webp/480/bookshop.webp",
+          "width": 480,
+          "height": 320,
+          "bytes": 16760,
+          "sha256": "19d1ce6a1bc4529f92c7c165975e517fcffde1bc8a128423fdd4f38e0bd56056"
+        },
+        {
+          "path": "webp/960/bookshop.webp",
+          "width": 960,
+          "height": 640,
+          "bytes": 41554,
+          "sha256": "9cbbacdb71cc1654a2a26ca2ae51861261f325bb3540c56d686c5fd5c6c4651e"
+        }
+      ]
+    },
+    {
+      "id": "return-exchange",
+      "title": "退换衣服",
+      "category_id": "scene-shopping",
+      "source_png_sha256": "b3bc863a51fb7a1438d8436e10c1a2da12e82847a00033ab69264b7759cba8b2",
+      "previous_webp_bytes": 60964,
+      "variants": [
+        {
+          "path": "webp/480/return-exchange.webp",
+          "width": 480,
+          "height": 320,
+          "bytes": 12264,
+          "sha256": "e2b1a0ab7304cff8ad48e3d813b7fb39f424b8a01faa4a85ab07983127c97d16"
+        },
+        {
+          "path": "webp/960/return-exchange.webp",
+          "width": 960,
+          "height": 640,
+          "bytes": 28266,
+          "sha256": "1fb9f13952ea157a0d5841abe073205318e8ba290189cd88de096bc17959f449"
+        }
+      ]
+    },
+    {
+      "id": "flower-market",
+      "title": "行年宵花市",
+      "category_id": "scene-shopping",
+      "source_png_sha256": "7ff43aa4a0a91e796a0baba0cbaa5783ebe0a3d64ed573d7999a75732887ac36",
+      "previous_webp_bytes": 97976,
+      "variants": [
+        {
+          "path": "webp/480/flower-market.webp",
+          "width": 480,
+          "height": 320,
+          "bytes": 20480,
+          "sha256": "da7260ee7c07b3997942302ae0e84ccf54ed0696a15f5d6ddebb74c41e0b0d79"
+        },
+        {
+          "path": "webp/960/flower-market.webp",
+          "width": 960,
+          "height": 640,
+          "bytes": 49806,
+          "sha256": "f9be229a01d6e23d7f3fc6aeadfd24c5c4b67415edfe12327017df42b3598104"
+        }
+      ]
+    },
+    {
+      "id": "carousell-meetup",
+      "title": "Carousell面交",
+      "category_id": "scene-shopping",
+      "source_png_sha256": "1cbe692d4270ad3edc539f818eb5044e62b510c27d4db3c270337351acc402f4",
+      "previous_webp_bytes": 81512,
+      "variants": [
+        {
+          "path": "webp/480/carousell-meetup.webp",
+          "width": 480,
+          "height": 320,
+          "bytes": 17388,
+          "sha256": "6c9c809de1fd26d181922a768d3e5b06e3ff1b6f24a674de85ac0af0edf853c9"
+        },
+        {
+          "path": "webp/960/carousell-meetup.webp",
+          "width": 960,
+          "height": 640,
+          "bytes": 40562,
+          "sha256": "870e3322b240c5fa55d36ef6cd0a1872965e1c8bf750197d0a06a24e99c9d4da"
+        }
+      ]
+    },
+    {
+      "id": "optician-glasses",
+      "title": "配眼镜",
+      "category_id": "scene-shopping",
+      "source_png_sha256": "dac807cf2be1f306b7ba01289f05e16f76691a3d2affd6d9ddf553fd45e42f7d",
+      "previous_webp_bytes": 74914,
+      "variants": [
+        {
+          "path": "webp/480/optician-glasses.webp",
+          "width": 480,
+          "height": 320,
+          "bytes": 13206,
+          "sha256": "50b4676bf1ce0115caeadfae0cb4bc7104c117ab6af5fbe284f4becc5f8315db"
+        },
+        {
+          "path": "webp/960/optician-glasses.webp",
+          "width": 960,
+          "height": 640,
+          "bytes": 32462,
+          "sha256": "a16420d554e15f15068ca929e1f3ef9b500d48bcc00312512ef45f9c7707b14a"
+        }
+      ]
+    },
+    {
+      "id": "ladies-market",
+      "title": "女人街讲价",
+      "category_id": "scene-shopping",
+      "source_png_sha256": "0a974dfd926fdfc5cb1483f636790dfa0231a6446869a8cde1dd2f85510eb7a1",
+      "previous_webp_bytes": 80100,
+      "variants": [
+        {
+          "path": "webp/480/ladies-market.webp",
+          "width": 480,
+          "height": 320,
+          "bytes": 16464,
+          "sha256": "6da3d18dd6ce057b1f54dee4d0e39667ada1e9a6751fbafbeaad2c88ae857ce6"
+        },
+        {
+          "path": "webp/960/ladies-market.webp",
+          "width": 960,
+          "height": 640,
+          "bytes": 38978,
+          "sha256": "047ce86ce6b76d1bebef69a2582ff167b7dd6c2a3bde270e8f3c0571b4012d99"
+        }
+      ]
+    },
+    {
+      "id": "greetings",
+      "title": "打招呼和自我介绍",
+      "category_id": "scene-social",
+      "source_png_sha256": "9470dab42f495454a43a17983b89a7301901810b7393e5528d41bf060e3a51a5",
+      "previous_webp_bytes": 77614,
+      "variants": [
+        {
+          "path": "webp/480/greetings.webp",
+          "width": 480,
+          "height": 320,
+          "bytes": 14908,
+          "sha256": "27d9b5390c337c908069119785dbb304678fafbfb4142d4a7117ee3cc76da0e5"
+        },
+        {
+          "path": "webp/960/greetings.webp",
+          "width": 960,
+          "height": 640,
+          "bytes": 36802,
+          "sha256": "24ea609918a6affac4d1d95aec610152fb131b4dc8efc82d4948f6fef171ea76"
+        }
+      ]
+    },
+    {
+      "id": "weather-smalltalk",
+      "title": "聊聊天气",
+      "category_id": "scene-social",
+      "source_png_sha256": "628b8f77a87e055d1ee8413753e554ae0da23d9b645c83a8e0046b01983271f0",
+      "previous_webp_bytes": 94684,
+      "variants": [
+        {
+          "path": "webp/480/weather-smalltalk.webp",
+          "width": 480,
+          "height": 320,
+          "bytes": 17080,
+          "sha256": "da9ed57ec92e0ce0d6fc2b12d6f81ec49ce4dcb892ca84f07e6d7af69dfc9701"
+        },
+        {
+          "path": "webp/960/weather-smalltalk.webp",
+          "width": 960,
+          "height": 640,
+          "bytes": 44472,
+          "sha256": "32ffcdcfbe2b3b831356f6dd50fba88e182706211b94f39ea69acfd3715699f7"
+        }
+      ]
+    },
+    {
+      "id": "weekend-plans",
+      "title": "和朋友约周末",
+      "category_id": "scene-social",
+      "source_png_sha256": "bdf208cba12ed1524ffab5d721921b6e25bfd339c65aeb13c8f5e9d1d061157e",
+      "previous_webp_bytes": 84050,
+      "variants": [
+        {
+          "path": "webp/480/weekend-plans.webp",
+          "width": 480,
+          "height": 320,
+          "bytes": 17792,
+          "sha256": "c115d176b5c55626051ce6b49623837521fdd221f47890537c775bd6ba07270d"
+        },
+        {
+          "path": "webp/960/weekend-plans.webp",
+          "width": 960,
+          "height": 640,
+          "bytes": 42838,
+          "sha256": "d6871f8bd8f14d66bf3bc9481f860c6761b9f39e92b1680d36d86eba265e2536"
+        }
+      ]
+    },
+    {
+      "id": "after-work-drinks",
+      "title": "下班喝一杯",
+      "category_id": "scene-social",
+      "source_png_sha256": "f5a27be2268a86be3050216088a6c4b2c185212fd48fae88f6272d64e8f347d7",
+      "previous_webp_bytes": 75990,
+      "variants": [
+        {
+          "path": "webp/480/after-work-drinks.webp",
+          "width": 480,
+          "height": 320,
+          "bytes": 13324,
+          "sha256": "a198a4109ff42ec5d4271a6788f15801d283349427823ffa9e53b4e624f0042b"
+        },
+        {
+          "path": "webp/960/after-work-drinks.webp",
+          "width": 960,
+          "height": 640,
+          "bytes": 31642,
+          "sha256": "1bd182e5940e35b84912a36781b4f46818da8063f035da925af2f07a52e3e14f"
+        }
+      ]
+    },
+    {
+      "id": "hiking",
+      "title": "约去远足",
+      "category_id": "scene-social",
+      "source_png_sha256": "b47f57cbb158f3836f447e340aa521f20b4caa3a62bdb09050b1c705f9987dcb",
+      "previous_webp_bytes": 100052,
+      "variants": [
+        {
+          "path": "webp/480/hiking.webp",
+          "width": 480,
+          "height": 320,
+          "bytes": 21298,
+          "sha256": "1e0070657f10bf671b3f1969a9c607ed29f117ade98694b2c852a29f68a06f00"
+        },
+        {
+          "path": "webp/960/hiking.webp",
+          "width": 960,
+          "height": 640,
+          "bytes": 54092,
+          "sha256": "337748d6ae17e07e473aace1c934784f7a6ac04ea6a40d177c802cd0364ac687"
+        }
+      ]
+    },
+    {
+      "id": "meeting-new-baby",
+      "title": "探望初生宝宝",
+      "category_id": "scene-social",
+      "source_png_sha256": "051cf6e624c2c500d37702bce3973379d46dc10a3dc1cdc3d34a02feee1e734c",
+      "previous_webp_bytes": 61320,
+      "variants": [
+        {
+          "path": "webp/480/meeting-new-baby.webp",
+          "width": 480,
+          "height": 320,
+          "bytes": 11980,
+          "sha256": "e27c5d97dd4b0d28b24cfc3c2e7e038269e525fd4d5dcf7c197a57f33bb3790a"
+        },
+        {
+          "path": "webp/960/meeting-new-baby.webp",
+          "width": 960,
+          "height": 640,
+          "bytes": 29076,
+          "sha256": "d2091529fd9bb2b130663f7ff75b8e91d299d87cde83c37a19421a1427db8384"
+        }
+      ]
+    },
+    {
+      "id": "mid-autumn-visit",
+      "title": "中秋探亲",
+      "category_id": "scene-social",
+      "source_png_sha256": "8e37f534d580e673fb50dd8000cea435970b8482581a96ed88ba3dbb5fbe0e63",
+      "previous_webp_bytes": 72170,
+      "variants": [
+        {
+          "path": "webp/480/mid-autumn-visit.webp",
+          "width": 480,
+          "height": 320,
+          "bytes": 15192,
+          "sha256": "d8072d6b9aabefae6734ecb256160b6fbbc5f91a6bb8a5acdcfbc36481a1cc49"
+        },
+        {
+          "path": "webp/960/mid-autumn-visit.webp",
+          "width": 960,
+          "height": 640,
+          "bytes": 35338,
+          "sha256": "d7ed3641f6f41c45d6e85c20d47454c9bb925168bb02dd706970893ffc435403"
+        }
+      ]
+    },
+    {
+      "id": "birthday-dinner-plans",
+      "title": "筹备生日惊喜",
+      "category_id": "scene-social",
+      "source_png_sha256": "00adb97dd4b1d2eebac755a7b9933c96d8a5e1fc1d65e4778096c78ff5e336f8",
+      "previous_webp_bytes": 73982,
+      "variants": [
+        {
+          "path": "webp/480/birthday-dinner-plans.webp",
+          "width": 480,
+          "height": 320,
+          "bytes": 14652,
+          "sha256": "d1d42fa67b2902bc5aef5229aa9909f758cfe80be89d2c5798f750aaf93b4a3d"
+        },
+        {
+          "path": "webp/960/birthday-dinner-plans.webp",
+          "width": 960,
+          "height": 640,
+          "bytes": 35624,
+          "sha256": "8f05921d1b56a0e8418c85c6cf05a62efce2a18b3ef8b28d93424c3edca421cd"
+        }
+      ]
+    },
+    {
+      "id": "karaoke-night",
+      "title": "唱K之夜",
+      "category_id": "scene-social",
+      "source_png_sha256": "c0b118b3631808fed32ca98b7a658989133e6e327a8d16a66c219e22eefd7c47",
+      "previous_webp_bytes": 61658,
+      "variants": [
+        {
+          "path": "webp/480/karaoke-night.webp",
+          "width": 480,
+          "height": 320,
+          "bytes": 12242,
+          "sha256": "a334a46d4ab18be7f7e1ace743116a8c1d33a8956693bc11cb69aadaca6a2cfa"
+        },
+        {
+          "path": "webp/960/karaoke-night.webp",
+          "width": 960,
+          "height": 640,
+          "bytes": 28442,
+          "sha256": "9dad33f785925c584af668c3298c5e4fba85c45240b2e14584796fc44ce65978"
+        }
+      ]
+    },
+    {
+      "id": "old-classmate",
+      "title": "偶遇老同学",
+      "category_id": "scene-social",
+      "source_png_sha256": "5311add07ae0909240fa89bae4354b1824c05a0a49a5c7127af5868d021a4483",
+      "previous_webp_bytes": 90136,
+      "variants": [
+        {
+          "path": "webp/480/old-classmate.webp",
+          "width": 480,
+          "height": 320,
+          "bytes": 18648,
+          "sha256": "469da36ffde0d365ca5522b4d2fd64f95260541bb691212c344b9c87da7e24a5"
+        },
+        {
+          "path": "webp/960/old-classmate.webp",
+          "width": 960,
+          "height": 640,
+          "bytes": 45084,
+          "sha256": "16fbb0993969925250113c10dcd7a56a027cbd4cadd07d2715ff21426b7c0a2d"
+        }
+      ]
+    },
+    {
+      "id": "football-banter",
+      "title": "波经吹水",
+      "category_id": "scene-social",
+      "source_png_sha256": "30ded297493b325d10552f869a4508363442edd88ee3a1f80baab5f8bffb8cb0",
+      "previous_webp_bytes": 70474,
+      "variants": [
+        {
+          "path": "webp/480/football-banter.webp",
+          "width": 480,
+          "height": 320,
+          "bytes": 15140,
+          "sha256": "0a288346f7d82b1076f755055e676c2cb327f507fb0eab57e87fce8aa92c7c25"
+        },
+        {
+          "path": "webp/960/football-banter.webp",
+          "width": 960,
+          "height": 640,
+          "bytes": 35356,
+          "sha256": "da1ed3c189eacde1fdb41dddb4aeacf523c261a679233f137b78c6ac8be53e5f"
+        }
+      ]
+    },
+    {
+      "id": "wedding-banquet-invite",
+      "title": "派喜帖请饮",
+      "category_id": "scene-social",
+      "source_png_sha256": "93abace5733377c1e06cbdbe248bd31b441f46b840711c0b1e975652c3df628b",
+      "previous_webp_bytes": 54204,
+      "variants": [
+        {
+          "path": "webp/480/wedding-banquet-invite.webp",
+          "width": 480,
+          "height": 320,
+          "bytes": 11318,
+          "sha256": "7c8e6efdd546bbd1b1da730fcecda9603825670ba4c7ca76e2ed2fbdeb507782"
+        },
+        {
+          "path": "webp/960/wedding-banquet-invite.webp",
+          "width": 960,
+          "height": 640,
+          "bytes": 26830,
+          "sha256": "69a656b27ebae3aecbebae2eab0030ca971200ecc4ab371f14fabbb71207b5d4"
+        }
+      ]
+    },
+    {
+      "id": "office-small-talk",
+      "title": "办公室聊天",
+      "category_id": "scene-office",
+      "source_png_sha256": "07e68e8bf1a50f9383973e8e5ae91c2202faa64dbd7ae9290169b9110d79e930",
+      "previous_webp_bytes": 61592,
+      "variants": [
+        {
+          "path": "webp/480/office-small-talk.webp",
+          "width": 480,
+          "height": 320,
+          "bytes": 13046,
+          "sha256": "e30cf69a40aa7cb63fac41ad2d62c9313f3867a4b155191f8427adaaec04fb8b"
+        },
+        {
+          "path": "webp/960/office-small-talk.webp",
+          "width": 960,
+          "height": 640,
+          "bytes": 30110,
+          "sha256": "3491a3755f13244f18ac8f454f8a472eb2ee3c6f5ac1fbd2f8caf285b8cfdfe9"
+        }
+      ]
+    },
+    {
+      "id": "meetings",
+      "title": "开会和约时间",
+      "category_id": "scene-office",
+      "source_png_sha256": "64433343c047161d869749a05bc52ea94cd26c02f84d4258fcb3af2ded2f334d",
+      "previous_webp_bytes": 65632,
+      "variants": [
+        {
+          "path": "webp/480/meetings.webp",
+          "width": 480,
+          "height": 320,
+          "bytes": 12726,
+          "sha256": "e4b12ec7f34b5a4bcae39fd0aa5f0c844aa62ee9d24023b06ad275d3524f219a"
+        },
+        {
+          "path": "webp/960/meetings.webp",
+          "width": 960,
+          "height": 640,
+          "bytes": 30648,
+          "sha256": "3c646405b33b2a43986bb22d8da90d887af52fc4a9f93d9837d4273e8da3d3f1"
+        }
+      ]
+    },
+    {
+      "id": "asking-for-help",
+      "title": "请同事帮忙",
+      "category_id": "scene-office",
+      "source_png_sha256": "bacd5bd68645014e66bbff4e769f97047620daf605e7d5c1a0fa66e11c9e67eb",
+      "previous_webp_bytes": 61832,
+      "variants": [
+        {
+          "path": "webp/480/asking-for-help.webp",
+          "width": 480,
+          "height": 320,
+          "bytes": 13484,
+          "sha256": "c604a1a6b01529cea4dd2b5f5ea086a8af8fb6fdc3e879883ae13a81b49cd629"
+        },
+        {
+          "path": "webp/960/asking-for-help.webp",
+          "width": 960,
+          "height": 640,
+          "bytes": 32240,
+          "sha256": "6e5b5a8f1e94aeec7e9ff1b4a5f91805e870500ce7e6337b523c911385825b45"
+        }
+      ]
+    },
+    {
+      "id": "sick-leave",
+      "title": "请病假",
+      "category_id": "scene-office",
+      "source_png_sha256": "e80376dc6ea5818561920625ca8ddaae7f2ab9260b138a3bc9e429ffdcac8cac",
+      "previous_webp_bytes": 56398,
+      "variants": [
+        {
+          "path": "webp/480/sick-leave.webp",
+          "width": 480,
+          "height": 320,
+          "bytes": 11534,
+          "sha256": "3d902c4d5c97ba17431cbaa80ebb48dc69431d6bed63150a0de60f2e27446a10"
+        },
+        {
+          "path": "webp/960/sick-leave.webp",
+          "width": 960,
+          "height": 640,
+          "bytes": 27958,
+          "sha256": "7952f3cf9153fff023fcd2064898caa58e5bb4c939fd6bc2fc0289e1c59a3620"
+        }
+      ]
+    },
+    {
+      "id": "team-lunch",
+      "title": "同事一起订午饭",
+      "category_id": "scene-office",
+      "source_png_sha256": "03a6d47836708cf94ab808a8cb38351d2e69032f95dcfd4260600eb5b15bd080",
+      "previous_webp_bytes": 83662,
+      "variants": [
+        {
+          "path": "webp/480/team-lunch.webp",
+          "width": 480,
+          "height": 320,
+          "bytes": 15976,
+          "sha256": "f66a4c9c9335d24d7a7ce1f65dc9a61de619a7f593670cbce5d0833e52d6c9ea"
+        },
+        {
+          "path": "webp/960/team-lunch.webp",
+          "width": 960,
+          "height": 640,
+          "bytes": 39126,
+          "sha256": "9e9f316de2a310ba78177b0006ee660e140fc2281a8e332cf4a7da5d3b43f8c0"
+        }
+      ]
+    },
+    {
+      "id": "first-day-intro",
+      "title": "上班第一天",
+      "category_id": "scene-office",
+      "source_png_sha256": "921216e1dd11d90340ab5809c71b16c854c974f0a6e38fed7574938af4555a10",
+      "previous_webp_bytes": 68102,
+      "variants": [
+        {
+          "path": "webp/480/first-day-intro.webp",
+          "width": 480,
+          "height": 320,
+          "bytes": 14372,
+          "sha256": "885c878925550780e2a5b092a49d8c5502afd609a3950b30064dcef98d52e1f7"
+        },
+        {
+          "path": "webp/960/first-day-intro.webp",
+          "width": 960,
+          "height": 640,
+          "bytes": 33772,
+          "sha256": "60d96eea5bc3b3073745867d8702b1480736186f0c87f85e1f839777c60135f8"
+        }
+      ]
+    },
+    {
+      "id": "video-call-trouble",
+      "title": "视像会议出问题",
+      "category_id": "scene-office",
+      "source_png_sha256": "57afad121735b95384474cc86ee274e13ee1378c6cfa8c9a999825a7ddd11e49",
+      "previous_webp_bytes": 52214,
+      "variants": [
+        {
+          "path": "webp/480/video-call-trouble.webp",
+          "width": 480,
+          "height": 320,
+          "bytes": 11362,
+          "sha256": "f47ff7494957d0433b4b583488490affe0ea1841142abd48101076f8389da782"
+        },
+        {
+          "path": "webp/960/video-call-trouble.webp",
+          "width": 960,
+          "height": 640,
+          "bytes": 26578,
+          "sha256": "e711fec99cf2e78cf396713433ba581751c75fbf0f8c62b0abc62ae8074a2c7a"
+        }
+      ]
+    },
+    {
+      "id": "annual-leave-request",
+      "title": "申请年假",
+      "category_id": "scene-office",
+      "source_png_sha256": "2f2f07d79e12496bafa49b454180f8d05f15e2998bff0c0fb248768a7005aa94",
+      "previous_webp_bytes": 69138,
+      "variants": [
+        {
+          "path": "webp/480/annual-leave-request.webp",
+          "width": 480,
+          "height": 320,
+          "bytes": 13992,
+          "sha256": "d41ceb93bf5e0a2acaae0a1299bbf71c8b12c488ca7ff2154738ddd44f57aa8a"
+        },
+        {
+          "path": "webp/960/annual-leave-request.webp",
+          "width": 960,
+          "height": 640,
+          "bytes": 31734,
+          "sha256": "9da4adf80f03f6e17c36bf3000b748a57f025922a85c1d259559e0159fcfe7b4"
+        }
+      ]
+    },
+    {
+      "id": "deck-feedback",
+      "title": "简报意见",
+      "category_id": "scene-office",
+      "source_png_sha256": "765be9cbc71138b8ffe6c55e0484c1aa38bb134d93a752dad742203eca38d919",
+      "previous_webp_bytes": 60040,
+      "variants": [
+        {
+          "path": "webp/480/deck-feedback.webp",
+          "width": 480,
+          "height": 320,
+          "bytes": 12432,
+          "sha256": "ca7f628b56ace4905cae990f34659492191a16a082f5f5b1c8738873600982cc"
+        },
+        {
+          "path": "webp/960/deck-feedback.webp",
+          "width": 960,
+          "height": 640,
+          "bytes": 28410,
+          "sha256": "0ff06b3e5868551192f219377b625bd9e64f0eae00433fedf48dace614ce88ea"
+        }
+      ]
+    },
+    {
+      "id": "printer-it-trouble",
+      "title": "打印机坏了",
+      "category_id": "scene-office",
+      "source_png_sha256": "842a6c4708c6898885154830a8cb283f3d5146168019cffe3edc27ae383c4d5e",
+      "previous_webp_bytes": 60188,
+      "variants": [
+        {
+          "path": "webp/480/printer-it-trouble.webp",
+          "width": 480,
+          "height": 320,
+          "bytes": 12272,
+          "sha256": "8697bcab3c9bf55642615a6051b76b459731cf50d8e3277ecf5cd30776f20905"
+        },
+        {
+          "path": "webp/960/printer-it-trouble.webp",
+          "width": 960,
+          "height": 640,
+          "bytes": 28422,
+          "sha256": "f93c62623528f08407e263ae4e4e40069e7256239ce0082f12abe0c7e56a191b"
+        }
+      ]
+    },
+    {
+      "id": "farewell-gathering",
+      "title": "同事欢送会",
+      "category_id": "scene-office",
+      "source_png_sha256": "168b83bb28192d70c05ad19a0939c2af9fe48179dd899f678f0a9cd80fd79263",
+      "previous_webp_bytes": 66952,
+      "variants": [
+        {
+          "path": "webp/480/farewell-gathering.webp",
+          "width": 480,
+          "height": 320,
+          "bytes": 11822,
+          "sha256": "53c7c8ebcde2db1a5ef231312d1416fe254a4425647760a97d9a9a1c752c7cac"
+        },
+        {
+          "path": "webp/960/farewell-gathering.webp",
+          "width": 960,
+          "height": 640,
+          "bytes": 28302,
+          "sha256": "181bcd674ebcf37471b788d1e108a3d6bf6c7fa41ab58d902e834739ead323ba"
+        }
+      ]
+    },
+    {
+      "id": "overtime-deadline",
+      "title": "加班赶死线",
+      "category_id": "scene-office",
+      "source_png_sha256": "f13993c79aca040184ecf10ed361463f3bae6eba82b2137cfc6da90ac420f38e",
+      "previous_webp_bytes": 79012,
+      "variants": [
+        {
+          "path": "webp/480/overtime-deadline.webp",
+          "width": 480,
+          "height": 320,
+          "bytes": 16562,
+          "sha256": "95ec6800f1ce23641bbe4f0cdf8508365335f24da5c3728823cb0865f863ec11"
+        },
+        {
+          "path": "webp/960/overtime-deadline.webp",
+          "width": 960,
+          "height": 640,
+          "bytes": 38356,
+          "sha256": "71ce3dd0420d5f9d05d64337100564bcf1aab1f058d0b29d357dbba07b36f08e"
+        }
+      ]
+    },
+    {
+      "id": "portfolio-review",
+      "title": "谈业绩和投资",
+      "category_id": "scene-finance",
+      "source_png_sha256": "e1a3ea8674c6d2b7cb8641de564c01dee2b9764c801301ba08f9f6067affff45",
+      "previous_webp_bytes": 70574,
+      "variants": [
+        {
+          "path": "webp/480/portfolio-review.webp",
+          "width": 480,
+          "height": 320,
+          "bytes": 13406,
+          "sha256": "79d681f006742830f8b4d26ba695cf8ccac6c6d3c4ffca17b09fd7b2aac069ea"
+        },
+        {
+          "path": "webp/960/portfolio-review.webp",
+          "width": 960,
+          "height": 640,
+          "bytes": 31540,
+          "sha256": "879f23844d9aa305f7cf8c9344909ee1236bf7f205b3f76b0eb532941b74773f"
+        }
+      ]
+    },
+    {
+      "id": "market-chat",
+      "title": "聊今天行情",
+      "category_id": "scene-finance",
+      "source_png_sha256": "b2d45c1d411a1b15131c0ceb2cec9c331ccbbab93e5e372c41130cfa62f9a0c7",
+      "previous_webp_bytes": 66506,
+      "variants": [
+        {
+          "path": "webp/480/market-chat.webp",
+          "width": 480,
+          "height": 320,
+          "bytes": 12662,
+          "sha256": "168528b69d975a7fa1881c225ad1d53d73d1e28d66d8bcf7b74153cdf8868f6b"
+        },
+        {
+          "path": "webp/960/market-chat.webp",
+          "width": 960,
+          "height": 640,
+          "bytes": 29676,
+          "sha256": "f03421bfadaeed96c7375bce3e8397b779e6e171e12dec680d6c124f84531d16"
+        }
+      ]
+    },
+    {
+      "id": "management-meeting",
+      "title": "和管理层开会",
+      "category_id": "scene-finance",
+      "source_png_sha256": "a9bf34952e35b4611204bc4adfcd20664d2c66d458361bc4aa08fe1954249372",
+      "previous_webp_bytes": 73176,
+      "variants": [
+        {
+          "path": "webp/480/management-meeting.webp",
+          "width": 480,
+          "height": 320,
+          "bytes": 14444,
+          "sha256": "599fc0ee80c3af98059a0ecd3af6eaacfd258965221519f7a4f03783c0b6ac28"
+        },
+        {
+          "path": "webp/960/management-meeting.webp",
+          "width": 960,
+          "height": 640,
+          "bytes": 33092,
+          "sha256": "e5a7189dc94823660f0b6531ab5a34dd41f9c1d8623ba1e5d372b1a1a373b20b"
+        }
+      ]
+    },
+    {
+      "id": "bank-account",
+      "title": "去银行开户",
+      "category_id": "scene-finance",
+      "source_png_sha256": "b0429e0b3e6189adfe3bb2667da41dab25a6c37c03f91e6e02d813fea32c4723",
+      "previous_webp_bytes": 61568,
+      "variants": [
+        {
+          "path": "webp/480/bank-account.webp",
+          "width": 480,
+          "height": 320,
+          "bytes": 13176,
+          "sha256": "1739fb0a0898f1d76dfac8ffeb968f8170e74400b627f3922ae886d11f383605"
+        },
+        {
+          "path": "webp/960/bank-account.webp",
+          "width": 960,
+          "height": 640,
+          "bytes": 30080,
+          "sha256": "8563ff5f578afc37fc2f20bd62d092da9a98e507197c4d9e931f3bce1f08f64f"
+        }
+      ]
+    },
+    {
+      "id": "deal-negotiation",
+      "title": "电话谈交易",
+      "category_id": "scene-finance",
+      "source_png_sha256": "c1db4e8837d867dd2b9fa1680d0c0eda8bfc91bdb5c651cd70f0051d87c711b9",
+      "previous_webp_bytes": 79732,
+      "variants": [
+        {
+          "path": "webp/480/deal-negotiation.webp",
+          "width": 480,
+          "height": 320,
+          "bytes": 15392,
+          "sha256": "5662d97497f26e2d5784f3dd1790463ab760d1146112813fab9610a9e1e399c4"
+        },
+        {
+          "path": "webp/960/deal-negotiation.webp",
+          "width": 960,
+          "height": 640,
+          "bytes": 35692,
+          "sha256": "411af7853935d178bf9e2d11f1feec41a390892a5b82a3dc0ca521a9b0ec5d22"
+        }
+      ]
+    },
+    {
+      "id": "due-diligence-visit",
+      "title": "尽职调查实地考察",
+      "category_id": "scene-finance",
+      "source_png_sha256": "2286a2c50bc6412e6247495799542b141547f59973533b950380ff6b3ebd4cca",
+      "previous_webp_bytes": 81308,
+      "variants": [
+        {
+          "path": "webp/480/due-diligence-visit.webp",
+          "width": 480,
+          "height": 320,
+          "bytes": 18334,
+          "sha256": "70daf8d8dda42adeb508b6c5dd11b0502fca6a4c91c91a9521357ab04f67a169"
+        },
+        {
+          "path": "webp/960/due-diligence-visit.webp",
+          "width": 960,
+          "height": 640,
+          "bytes": 41464,
+          "sha256": "b46ea8168656f6106df214024f4a4f7b94533f1dcf69d66840c09347ffb622a0"
+        }
+      ]
+    },
+    {
+      "id": "earnings-call-debrief",
+      "title": "业绩电话会议检讨",
+      "category_id": "scene-finance",
+      "source_png_sha256": "851509e9cf0e5a42020c72d4db0f7f7f3f9395658f714d614ce64bae52c4fac2",
+      "previous_webp_bytes": 58606,
+      "variants": [
+        {
+          "path": "webp/480/earnings-call-debrief.webp",
+          "width": 480,
+          "height": 320,
+          "bytes": 11570,
+          "sha256": "1abfbb7efdd88b8b8e7626b9cfcb1d8f78e057b5775539bcd7f1b0ea6c77e06b"
+        },
+        {
+          "path": "webp/960/earnings-call-debrief.webp",
+          "width": 960,
+          "height": 640,
+          "bytes": 26116,
+          "sha256": "30ccfcfdf4c367fc85c548da4075e707b7b5c0fe067c60bb201471105438fc60"
+        }
+      ]
+    },
+    {
+      "id": "mortgage-enquiry",
+      "title": "查询按揭",
+      "category_id": "scene-finance",
+      "source_png_sha256": "7758204af75a9601ff1894f89f80c7ab8a34109573d4062f6bbf0f2413ac335c",
+      "previous_webp_bytes": 63110,
+      "variants": [
+        {
+          "path": "webp/480/mortgage-enquiry.webp",
+          "width": 480,
+          "height": 320,
+          "bytes": 14192,
+          "sha256": "c8a653633ff7dd941e266f100ec7cf42efb148d2d1bd0c0d44c861d2cc32e072"
+        },
+        {
+          "path": "webp/960/mortgage-enquiry.webp",
+          "width": 960,
+          "height": 640,
+          "bytes": 32402,
+          "sha256": "6b34f10c1b612b62dcb0f6e9d3653ccbbfb7f0d63978e9305bdde88e7ab50d3d"
+        }
+      ]
+    },
+    {
+      "id": "expense-claims",
+      "title": "申请报销",
+      "category_id": "scene-finance",
+      "source_png_sha256": "8e44db1d146ee40e86d86671d7180d71127b4c2de491392a7ea7d998e892033c",
+      "previous_webp_bytes": 70160,
+      "variants": [
+        {
+          "path": "webp/480/expense-claims.webp",
+          "width": 480,
+          "height": 320,
+          "bytes": 14556,
+          "sha256": "a7659078400349c0dcb47e5c1dad0b47884f3cf7c89eac367e3b1059e72fe1f1"
+        },
+        {
+          "path": "webp/960/expense-claims.webp",
+          "width": 960,
+          "height": 640,
+          "bytes": 34138,
+          "sha256": "2243d1cdcac792e72dc28d71a690cfa2ea2de956a61c9bff1b2d51a468e5c3a4"
+        }
+      ]
+    },
+    {
+      "id": "ipo-lunch-chat",
+      "title": "午饭聊新股",
+      "category_id": "scene-finance",
+      "source_png_sha256": "6e7815c0bedcae08fe721331c6d4a6cd0654abf00418f7df9573c7e38bb6985e",
+      "previous_webp_bytes": 81268,
+      "variants": [
+        {
+          "path": "webp/480/ipo-lunch-chat.webp",
+          "width": 480,
+          "height": 320,
+          "bytes": 16244,
+          "sha256": "910ce83319d12369950793593c45c7d54f1c508cd0318366c5763cd87d7e5ab8"
+        },
+        {
+          "path": "webp/960/ipo-lunch-chat.webp",
+          "width": 960,
+          "height": 640,
+          "bytes": 39254,
+          "sha256": "a37c132e30e0123642570c2e46c0a443da75915cead46d47616ed5b237daec65"
+        }
+      ]
+    },
+    {
+      "id": "auditor-meeting",
+      "title": "与核数师开会",
+      "category_id": "scene-finance",
+      "source_png_sha256": "3d91b1d7c235d00579854201d94a2641cf60268d23a272c91a6b08ca461eee6a",
+      "previous_webp_bytes": 64376,
+      "variants": [
+        {
+          "path": "webp/480/auditor-meeting.webp",
+          "width": 480,
+          "height": 320,
+          "bytes": 12288,
+          "sha256": "f4a6882b238b0cafe60e4b0861bba5ab7dce967548865006fbcc197cd3c26f5f"
+        },
+        {
+          "path": "webp/960/auditor-meeting.webp",
+          "width": 960,
+          "height": 640,
+          "bytes": 29530,
+          "sha256": "72095980ceb2b49eee94edd92c54e9ea3f28460052dfc0d41b1344d9d36a91e2"
+        }
+      ]
+    },
+    {
+      "id": "currency-remittance",
+      "title": "兑换外币及汇款",
+      "category_id": "scene-finance",
+      "source_png_sha256": "9b4466a0ecfd8bf10893e7556c7a7fe04f4f9571549d97442fe32d3861bc0727",
+      "previous_webp_bytes": 72094,
+      "variants": [
+        {
+          "path": "webp/480/currency-remittance.webp",
+          "width": 480,
+          "height": 320,
+          "bytes": 12084,
+          "sha256": "41b99f10da6ebbbe280b7fdfe1fe78464bf5637fdd7b99007a77c5da0db98fd1"
+        },
+        {
+          "path": "webp/960/currency-remittance.webp",
+          "width": 960,
+          "height": 640,
+          "bytes": 30074,
+          "sha256": "0ac8168f6f54d5ecb5299fbb7adc43919b218978f98f285a312adf0b19b761ad"
+        }
+      ]
+    },
+    {
+      "id": "flat-viewing",
+      "title": "看楼租房",
+      "category_id": "scene-home",
+      "source_png_sha256": "74cf7d9aeb9e2967d6857b7d11de6913e3402231ca5e66d44c442b3ca20010b9",
+      "previous_webp_bytes": 78214,
+      "variants": [
+        {
+          "path": "webp/480/flat-viewing.webp",
+          "width": 480,
+          "height": 320,
+          "bytes": 16042,
+          "sha256": "162c37a290246305abff4b8421c822430593cb00a438a4b873891da23c08a3ee"
+        },
+        {
+          "path": "webp/960/flat-viewing.webp",
+          "width": 960,
+          "height": 640,
+          "bytes": 37806,
+          "sha256": "c325ce75823cdb748b3d02526e4989f945c3d4c8b3c5a5b9c7297da0d21bfb1b"
+        }
+      ]
+    },
+    {
+      "id": "management-office",
+      "title": "去管理处",
+      "category_id": "scene-home",
+      "source_png_sha256": "76c257c29b40635591b8bed41de276de675ebc4f5b45a0a4e41b05fbaa54f52d",
+      "previous_webp_bytes": 70924,
+      "variants": [
+        {
+          "path": "webp/480/management-office.webp",
+          "width": 480,
+          "height": 320,
+          "bytes": 13838,
+          "sha256": "84aa9276127f7ae6793eec9c9c2c7851c678e4bf0003b3cf57d619350085792b"
+        },
+        {
+          "path": "webp/960/management-office.webp",
+          "width": 960,
+          "height": 640,
+          "bytes": 34766,
+          "sha256": "c3f73c0ea6f595e9f555621d4da631edd404bc49f47ad4db7f4d8f327d67a91b"
+        }
+      ]
+    },
+    {
+      "id": "repairs",
+      "title": "找师傅修东西",
+      "category_id": "scene-home",
+      "source_png_sha256": "2726a269a772bbc7ea52a242b5f1937224fe6c72f8427b088195c4d5cc8b3c69",
+      "previous_webp_bytes": 77676,
+      "variants": [
+        {
+          "path": "webp/480/repairs.webp",
+          "width": 480,
+          "height": 320,
+          "bytes": 15218,
+          "sha256": "2266b24d08d6b1a6fa103b9533a21fcc0dfc826eb482947cf6089268a71486cf"
+        },
+        {
+          "path": "webp/960/repairs.webp",
+          "width": 960,
+          "height": 640,
+          "bytes": 36096,
+          "sha256": "a07721c323c32118320f5d01fdf36429420aefe170a1c9d4c6a1873f8af0943a"
+        }
+      ]
+    },
+    {
+      "id": "haircut",
+      "title": "剪头发",
+      "category_id": "scene-home",
+      "source_png_sha256": "ff0e6a9f407d6771bfae5185a420995bde0011df368bc66a35326e6df35908f3",
+      "previous_webp_bytes": 60692,
+      "variants": [
+        {
+          "path": "webp/480/haircut.webp",
+          "width": 480,
+          "height": 320,
+          "bytes": 12932,
+          "sha256": "5124317e0e35a37f1cdb9bdfb5c6f2f97b6cf0b362443f2b81ad2ea343bac74f"
+        },
+        {
+          "path": "webp/960/haircut.webp",
+          "width": 960,
+          "height": 640,
+          "bytes": 30922,
+          "sha256": "b4e3bffc92273bb250809a72f6d1a6068961672d6ec3e972e9ca6f8434a7c747"
+        }
+      ]
+    },
+    {
+      "id": "moving-day",
+      "title": "搬屋大日子",
+      "category_id": "scene-home",
+      "source_png_sha256": "6d514c7f039d3dbdb266a2fc0847b01cd611ac920f19f009de81eea01dd128b8",
+      "previous_webp_bytes": 77236,
+      "variants": [
+        {
+          "path": "webp/480/moving-day.webp",
+          "width": 480,
+          "height": 320,
+          "bytes": 15434,
+          "sha256": "133f079f8b9edd3706eb41d43e5773c2f3089e79bbbadcb9ca78672c65151ba5"
+        },
+        {
+          "path": "webp/960/moving-day.webp",
+          "width": 960,
+          "height": 640,
+          "bytes": 36960,
+          "sha256": "6f0071171c11c3a74bf3352105c77a18fa3d74908ea625ead58bd3b8316f6f21"
+        }
+      ]
+    },
+    {
+      "id": "furniture-shopping",
+      "title": "买张新梳化",
+      "category_id": "scene-home",
+      "source_png_sha256": "9e7796b3d290cb3f5710c97947d0683bf3cb7c33c7283754df25410612aa2846",
+      "previous_webp_bytes": 71650,
+      "variants": [
+        {
+          "path": "webp/480/furniture-shopping.webp",
+          "width": 480,
+          "height": 320,
+          "bytes": 10558,
+          "sha256": "c6430b1be3c87a219fff12ce9eb6bd38ae9d43d3e9ac76726fb5f5b3bc7126e2"
+        },
+        {
+          "path": "webp/960/furniture-shopping.webp",
+          "width": 960,
+          "height": 640,
+          "bytes": 27192,
+          "sha256": "319b85683c201f8878e42d3ba1d93d57d113a7f3e2d901dab9585a0f1e4fe5fd"
+        }
+      ]
+    },
+    {
+      "id": "broadband-installation",
+      "title": "安装宽频上网",
+      "category_id": "scene-home",
+      "source_png_sha256": "1016864acb2080096710aed944e7be2977ed43545947cd1f302931560e82f31f",
+      "previous_webp_bytes": 71084,
+      "variants": [
+        {
+          "path": "webp/480/broadband-installation.webp",
+          "width": 480,
+          "height": 320,
+          "bytes": 13816,
+          "sha256": "61f8651ddb7f8bd0cce07c4d08f7a1e18f734b1a7618bd233ab0992911e02250"
+        },
+        {
+          "path": "webp/960/broadband-installation.webp",
+          "width": 960,
+          "height": 640,
+          "bytes": 32852,
+          "sha256": "18d8da4f35d85095249f924bc51989cfc2bbaca8c46532fce292d8fc281a52d9"
+        }
+      ]
+    },
+    {
+      "id": "laundry-shop",
+      "title": "去洗衣铺",
+      "category_id": "scene-home",
+      "source_png_sha256": "186906a6c84f7a2cb493a02f60d1266fdc9850ce4859242f1ab51247e0c55fc9",
+      "previous_webp_bytes": 61872,
+      "variants": [
+        {
+          "path": "webp/480/laundry-shop.webp",
+          "width": 480,
+          "height": 320,
+          "bytes": 12422,
+          "sha256": "6de9393f1140a4914a7ab52d4c5fac75a1bb61596bfae8daa761dfa002563afe"
+        },
+        {
+          "path": "webp/960/laundry-shop.webp",
+          "width": 960,
+          "height": 640,
+          "bytes": 28188,
+          "sha256": "c6c3a02018b773ce20f49c90161a3ebcea1e82926eb95ba7fd354bd02d596b96"
+        }
+      ]
+    },
+    {
+      "id": "noisy-neighbour",
+      "title": "楼上太嘈啦",
+      "category_id": "scene-home",
+      "source_png_sha256": "78655d12e70d86b8a428adb6ba5296cfbabe4f0ef17e613fefb4553ead2f75e9",
+      "previous_webp_bytes": 68704,
+      "variants": [
+        {
+          "path": "webp/480/noisy-neighbour.webp",
+          "width": 480,
+          "height": 320,
+          "bytes": 13962,
+          "sha256": "88cce0a7c1c13150742975de37403550ed450058489434c475db9f61f4c36676"
+        },
+        {
+          "path": "webp/960/noisy-neighbour.webp",
+          "width": 960,
+          "height": 640,
+          "bytes": 33272,
+          "sha256": "77f682996e7e9b8da0bc14ba2516bdb69553f1e84b6529f8bfecd1e2a8db028d"
+        }
+      ]
+    },
+    {
+      "id": "part-time-cleaner",
+      "title": "请个钟点姐姐",
+      "category_id": "scene-home",
+      "source_png_sha256": "7fe02721bf2c5de2e6be82c94d4a066488b94118cf4ffe2a3ef0b249a8cdf285",
+      "previous_webp_bytes": 58086,
+      "variants": [
+        {
+          "path": "webp/480/part-time-cleaner.webp",
+          "width": 480,
+          "height": 320,
+          "bytes": 12008,
+          "sha256": "5b3b2b77c5214b42a60e817dc092318465275850e74cc2d75cce152d14cba4df"
+        },
+        {
+          "path": "webp/960/part-time-cleaner.webp",
+          "width": 960,
+          "height": 640,
+          "bytes": 29110,
+          "sha256": "c81feb6fa2ea84ac84da31cce7038b58d6b34d8c0867998b9ae971e2b52194c4"
+        }
+      ]
+    },
+    {
+      "id": "locksmith-lockout",
+      "title": "锁匠救命记",
+      "category_id": "scene-home",
+      "source_png_sha256": "c055eb3e0b7fc311f719bb6eed90dbeba7555db7840272ae9fb429d0ab43bb97",
+      "previous_webp_bytes": 73566,
+      "variants": [
+        {
+          "path": "webp/480/locksmith-lockout.webp",
+          "width": 480,
+          "height": 320,
+          "bytes": 13582,
+          "sha256": "6dda1a91cd10492649314ed7fa456f04501bfe55e2563c15cd2c82d940a01fd0"
+        },
+        {
+          "path": "webp/960/locksmith-lockout.webp",
+          "width": 960,
+          "height": 640,
+          "bytes": 32296,
+          "sha256": "6d4f1ca600bc8984b4b066bd3928a27309696d9ebc331a55fdf2cc18c0156e8a"
+        }
+      ]
+    },
+    {
+      "id": "pest-control",
+      "title": "灭虫师傅上门",
+      "category_id": "scene-home",
+      "source_png_sha256": "45163a2b03c4f121d379c6bbeb60069c2368feea82b569afee30be2e61667203",
+      "previous_webp_bytes": 67668,
+      "variants": [
+        {
+          "path": "webp/480/pest-control.webp",
+          "width": 480,
+          "height": 320,
+          "bytes": 12630,
+          "sha256": "66b62ad043af664682544b167b3c682ecbcaa9022c476b34b0d174f78fa17722"
+        },
+        {
+          "path": "webp/960/pest-control.webp",
+          "width": 960,
+          "height": 640,
+          "bytes": 31112,
+          "sha256": "be8b559f0f0171c74e70e819b6829377831b1972c8163e43786b277b158c151a"
+        }
+      ]
+    },
+    {
+      "id": "doctor",
+      "title": "看医生",
+      "category_id": "scene-health",
+      "source_png_sha256": "1ed392890b960436b65cacbd913533f4b7b4ad53da4da08588b2b5e7e461a3e0",
+      "previous_webp_bytes": 72862,
+      "variants": [
+        {
+          "path": "webp/480/doctor.webp",
+          "width": 480,
+          "height": 320,
+          "bytes": 14220,
+          "sha256": "af201140df746ac9a707b5d16e312e54e3a74550e4eaf0eaf63ad8a507cb4603"
+        },
+        {
+          "path": "webp/960/doctor.webp",
+          "width": 960,
+          "height": 640,
+          "bytes": 34818,
+          "sha256": "6014dfb43254ec27dcc99ac522477a91c10942d732326fac1c247a55c77acea6"
+        }
+      ]
+    },
+    {
+      "id": "pharmacy-medicine",
+      "title": "药房买药",
+      "category_id": "scene-health",
+      "source_png_sha256": "01ab35b23f180906ed137bb16247f3904a7975882145daffd5aca536069887eb",
+      "previous_webp_bytes": 70420,
+      "variants": [
+        {
+          "path": "webp/480/pharmacy-medicine.webp",
+          "width": 480,
+          "height": 320,
+          "bytes": 14148,
+          "sha256": "391a9491486c7b8e1fbce5d4d483b7fbca1c7d20f0099d99438e3cd39462eaf7"
+        },
+        {
+          "path": "webp/960/pharmacy-medicine.webp",
+          "width": 960,
+          "height": 640,
+          "bytes": 32656,
+          "sha256": "a8ce8f4a38d15a6875efd3fb3866fb30c758d49bf2d24f90008392fd0732b413"
+        }
+      ]
+    },
+    {
+      "id": "unwell-at-work",
+      "title": "上班不舒服",
+      "category_id": "scene-health",
+      "source_png_sha256": "79815e104e5f8d65692fab29aeb45fa2408085d2f81cc29d2fcb41510c1e76c3",
+      "previous_webp_bytes": 55644,
+      "variants": [
+        {
+          "path": "webp/480/unwell-at-work.webp",
+          "width": 480,
+          "height": 320,
+          "bytes": 11712,
+          "sha256": "38e2db7b9b767f7b45ff189014c18dc842bbabc9e7f91808788381f2df4b6668"
+        },
+        {
+          "path": "webp/960/unwell-at-work.webp",
+          "width": 960,
+          "height": 640,
+          "bytes": 27264,
+          "sha256": "0da7ded24795cb5b5227bafae592118abc75b52916db6e3a8e6c846c17fb285a"
+        }
+      ]
+    },
+    {
+      "id": "typhoon",
+      "title": "台风八号风球",
+      "category_id": "scene-health",
+      "source_png_sha256": "b89b0c458e0e8692ed0d49ce5282d42d1496c9c4aa937dd045a799b1372f5a6a",
+      "previous_webp_bytes": 88630,
+      "variants": [
+        {
+          "path": "webp/480/typhoon.webp",
+          "width": 480,
+          "height": 320,
+          "bytes": 17032,
+          "sha256": "a3fef31ea04298397873ea428147ea2e4ad2fa9b11519350ffa22d4627f33a2c"
+        },
+        {
+          "path": "webp/960/typhoon.webp",
+          "width": 960,
+          "height": 640,
+          "bytes": 43580,
+          "sha256": "0f9c66423012ac8d445ca90360c5d9e7b6449343551efdb1322dca0e0ddace4e"
+        }
+      ]
+    },
+    {
+      "id": "dentist",
+      "title": "睇牙医",
+      "category_id": "scene-health",
+      "source_png_sha256": "14be0d6483ebcfb674ed106d7669fb91aa1d00cf427cb59b6ee454f5004b2e92",
+      "previous_webp_bytes": 53162,
+      "variants": [
+        {
+          "path": "webp/480/dentist.webp",
+          "width": 480,
+          "height": 320,
+          "bytes": 11872,
+          "sha256": "a7fbf02ceb454421f08f53f4663f7864027f6cc03513a44c4e0dc25134d15214"
+        },
+        {
+          "path": "webp/960/dentist.webp",
+          "width": 960,
+          "height": 640,
+          "bytes": 26652,
+          "sha256": "64ecc7a93d7e4d68548ba5e03816248eeae1aef44b0394c617e3d940bfeba1ad"
+        }
+      ]
+    },
+    {
+      "id": "eye-test",
+      "title": "验眼配眼镜",
+      "category_id": "scene-health",
+      "source_png_sha256": "af5d9abd782c5392e922341eb17d2d172a472a3cc2c341fa9d0323c632e6a0e0",
+      "previous_webp_bytes": 56670,
+      "variants": [
+        {
+          "path": "webp/480/eye-test.webp",
+          "width": 480,
+          "height": 320,
+          "bytes": 10486,
+          "sha256": "2a9ca325087bbb5467acad0693c9280c2b37ec98fe6a842cc04f90700b24da18"
+        },
+        {
+          "path": "webp/960/eye-test.webp",
+          "width": 960,
+          "height": 640,
+          "bytes": 24718,
+          "sha256": "e4d687e84f96742da476c23f9d21fa939e7e734fac676d236e770e7ce04703b1"
+        }
+      ]
+    },
+    {
+      "id": "physio-back-pain",
+      "title": "腰痛做物理治疗",
+      "category_id": "scene-health",
+      "source_png_sha256": "4990b7f05e450c08f80b9822c26d81fabe845ea9344128a97c814b09b0eff40f",
+      "previous_webp_bytes": 50146,
+      "variants": [
+        {
+          "path": "webp/480/physio-back-pain.webp",
+          "width": 480,
+          "height": 320,
+          "bytes": 10242,
+          "sha256": "2b6361a6e09be7ec5e1c02d87d42293c71131ac86913715619064cb73004246f"
+        },
+        {
+          "path": "webp/960/physio-back-pain.webp",
+          "width": 960,
+          "height": 640,
+          "bytes": 24690,
+          "sha256": "840b0849f2fcb2b9495609c766bb9625efb1b1ce8cb7558eef4f08610f49660e"
+        }
+      ]
+    },
+    {
+      "id": "flu-vaccination",
+      "title": "预约打流感针",
+      "category_id": "scene-health",
+      "source_png_sha256": "5b1a5ad78f7d55c5502aed9259d2c310622d0b40f7c36ae6628a0ce8602f8309",
+      "previous_webp_bytes": 58262,
+      "variants": [
+        {
+          "path": "webp/480/flu-vaccination.webp",
+          "width": 480,
+          "height": 320,
+          "bytes": 11442,
+          "sha256": "0e5a5e0e106253e3c84efea0aecd3602bcde90c0b6714639df11012689ff7e48"
+        },
+        {
+          "path": "webp/960/flu-vaccination.webp",
+          "width": 960,
+          "height": 640,
+          "bytes": 26598,
+          "sha256": "a1153bc858f06314d327207a4df5f4c5823f43b0526cac525994ab2d3a6e4247"
+        }
+      ]
+    },
+    {
+      "id": "chinese-medicine",
+      "title": "睇中医饮凉茶",
+      "category_id": "scene-health",
+      "source_png_sha256": "0a53ea4708359d4baef6c39d6d35892d9be1af4c9d347ab94ae5328516249022",
+      "previous_webp_bytes": 78158,
+      "variants": [
+        {
+          "path": "webp/480/chinese-medicine.webp",
+          "width": 480,
+          "height": 320,
+          "bytes": 13884,
+          "sha256": "9b0dd47d8136d6f2a844e0e516c4612f549c2a4618f4fc96c6b6b047a4777f95"
+        },
+        {
+          "path": "webp/960/chinese-medicine.webp",
+          "width": 960,
+          "height": 640,
+          "bytes": 36480,
+          "sha256": "97e1a3f778f0d9f2489174b9ee72f1a2137b8e0fdbb306883648982b1be919f4"
+        }
+      ]
+    },
+    {
+      "id": "emergency-room",
+      "title": "去急症室",
+      "category_id": "scene-health",
+      "source_png_sha256": "edae08535d34bbc3a2d7e03f24dc4182bcf66e99039aa5435b81031d49f80cf4",
+      "previous_webp_bytes": 56016,
+      "variants": [
+        {
+          "path": "webp/480/emergency-room.webp",
+          "width": 480,
+          "height": 320,
+          "bytes": 11072,
+          "sha256": "3d0b02edc3dc5a3fffaaa2bff49208e991eca095053a0ecd0561e5050314dc63"
+        },
+        {
+          "path": "webp/960/emergency-room.webp",
+          "width": 960,
+          "height": 640,
+          "bytes": 25896,
+          "sha256": "c9c70995a081c58e31bef1d30aa7713788c689d6ea6424e9fa952a17eca69766"
+        }
+      ]
+    },
+    {
+      "id": "reschedule-appointment",
+      "title": "改复诊时间",
+      "category_id": "scene-health",
+      "source_png_sha256": "48dd932aa2a625ce8a86099b11d9f30defb88eca6462e72a63a9ae3328a2ff51",
+      "previous_webp_bytes": 47060,
+      "variants": [
+        {
+          "path": "webp/480/reschedule-appointment.webp",
+          "width": 480,
+          "height": 320,
+          "bytes": 10118,
+          "sha256": "0b85cb282707147a7539709f53585a43ac2639af575fb32f3e87bf2ef630d98f"
+        },
+        {
+          "path": "webp/960/reschedule-appointment.webp",
+          "width": 960,
+          "height": 640,
+          "bytes": 23588,
+          "sha256": "1ab74d4fe02cc3aa716832f1f5a443616aa07df6c958fbdafc8a80db5af34ed9"
+        }
+      ]
+    },
+    {
+      "id": "gym-first-workout",
+      "title": "健身室初体验",
+      "category_id": "scene-health",
+      "source_png_sha256": "06bdf419a50ad39ad20c696f9e1758beb63f36b58a322003009215ed5ba95088",
+      "previous_webp_bytes": 62236,
+      "variants": [
+        {
+          "path": "webp/480/gym-first-workout.webp",
+          "width": 480,
+          "height": 320,
+          "bytes": 12808,
+          "sha256": "e9f6fd68d0d820b6b46e876d3d5581da2a15cfecc2c8f938be641deac34a3b47"
+        },
+        {
+          "path": "webp/960/gym-first-workout.webp",
+          "width": 960,
+          "height": 640,
+          "bytes": 30668,
+          "sha256": "09793f18e67780204a61775f24f772416f228562b55ba2d7714da67da5391745"
+        }
+      ]
+    }
+  ]
+}

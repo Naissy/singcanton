@@ -14,7 +14,7 @@
     header.dataset.siteHeader = '';
     header.innerHTML = `<div class="site-header-inner">
       <a class="site-header-brand" aria-label="粤唱粤识，返回首页"><img width="165" height="49" alt="粤唱粤识 SingCanton"></a>
-      <nav class="site-header-links" aria-label="网站导航"><a data-header-artists>歌手档案</a></nav>
+      <nav class="site-header-links" aria-label="网站导航"><a data-header-artists>歌手档案</a><a data-header-learn>粤语课堂</a></nav>
       <form class="site-header-search-form" role="search" method="get"><input class="site-header-search" type="search" name="q" placeholder="搜索歌名、歌手…" aria-label="搜索歌名、歌手"></form>
     </div>`;
     header.querySelector('.site-header-brand').href = base.href;
@@ -22,6 +22,9 @@
     const artists = header.querySelector('[data-header-artists]');
     artists.href = new URL('artists/', base).href;
     if (location.pathname.startsWith(new URL('artists/', base).pathname)) artists.setAttribute('aria-current', 'page');
+    const learn = header.querySelector('[data-header-learn]');
+    learn.href = new URL('learn/', base).href;
+    if (location.pathname.startsWith(new URL('learn/', base).pathname)) learn.setAttribute('aria-current', 'page');
     const form = header.querySelector('form');
     form.action = new URL('songs/', base).href;
     if (librarySearch) {
