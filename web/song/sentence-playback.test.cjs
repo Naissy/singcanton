@@ -62,7 +62,7 @@ test('播放速度变化时按录音时间高亮，暂停或停止时清理回�
     requestAnimationFrame(fn) { frames.set(++frameId, fn); return frameId; },
     cancelAnimationFrame(id) { frames.delete(id); },
   };
-  const run = vm.runInNewContext(code + '\n({playEdgeLine, stop})', context);
+  const run = vm.runInNewContext(code + '\n({playEdgeLine, stop, rate})', context);
   const chars = {closest: () => item, querySelectorAll: () => nodes};
   const line = {units: unitsOf('你好'), recordedWordTimings: [[0, 1, .1, .3], [1, 2, .5, .8]]};
   let cancelled = 0;
@@ -74,9 +74,12 @@ test('播放速度变化时按录音时间高亮，暂停或停止时清理回�
     frames.clear();
     pending.forEach(callback => callback());
   }
+  assert.equal(audio.playbackRate, 1);
   frame(.2);
   assert.equal(nodes[0].classList.has('is-reading'), true);
-  audio.playbackRate = .4;
+  context.window.songSlowMode = true;
+  audio.playbackRate = run.rate();
+  assert.equal(audio.playbackRate, .4);
   frame(.55);
   assert.equal(nodes[0].classList.has('is-reading'), false);
   assert.equal(nodes[1].classList.has('is-reading'), true);
