@@ -21,7 +21,7 @@
 }
 body.learning-page .hero h1,
 body.learning-page .full-lyrics .han,
-body.learning-page .full-lyrics .word-han { font-family:var(--lyric-font); }
+body.learning-page .full-lyrics .word-han { font-family:var(--lyric-font)!important; }
 body.learning-page .full-lyrics .han,
 body.learning-page .full-lyrics .word-han { font-weight:400; font-size:var(--lyric-han-size,var(--song-lyric-size)); }
 /* The demo uses 42px cells. Fit longer sentences to their own available width. */

@@ -3,6 +3,7 @@ import {createRecorder} from './recorder.mjs';
 import {createSpeaker} from './audio.mjs';
 import {createSequence} from './sequence.mjs';
 import {createSceneProgress} from './scene-progress.mjs';
+import {createToneAnnotation} from './tone-annotation.mjs';
 import {SCENE_IMAGES} from './scene-images.mjs';
 import {INITIAL_GROUPS,filterScenes,reviewSummary,matchesVocabulary,vocabularyGloss,previewLine,readVocabularyQuery,vocabularyURL} from './presentation.mjs';
 const $=id=>document.getElementById(id),host=$('content');
@@ -34,7 +35,7 @@ function units(record,{interactive=true,compact=false}={}){
     if(!unit.jyutping){row.append(el('span',unit.character,'punctuation'));continue;}
     const cell=interactive?button('',()=>{if(record.lesson_id)progress.visit(record.lesson_id,record.id);playReference(unit.character);},'unit'):el('span',undefined,'unit');
     if(interactive)cell.setAttribute('aria-label',`${unit.character}，${unit.jyutping}，播放设备粤语`);
-    const flagged=record.review.issues?.some(issue=>issue.index===index);if(flagged){cell.classList.add('reading-review');cell.title='上游入声标注，待人工确认';}const ruby=el('ruby',unit.character);ruby.append(el('rt',unit.jyutping+(flagged?'*':'')));cell.append(ruby);row.append(cell);
+    const flagged=record.review.issues?.some(issue=>issue.index===index);if(flagged){cell.classList.add('reading-review');cell.title='上游入声标注，待人工确认';}const ruby=el('ruby',unit.character);ruby.append(createToneAnnotation(document,unit.jyutping,{flagged}));cell.append(ruby);row.append(cell);
   }
   return row;
 }
@@ -92,7 +93,7 @@ function mountPractice(record,{parent=host,compact=false,onBusy=()=>{}}={}){
   cleanupPractice();stopSound();$('practice')?.remove();
   const panel=el('section',undefined,'practice');panel.id='practice';panel.setAttribute('aria-label','录音跟读');panel.tabIndex=-1;
   panel.append(el('h2',compact?'跟读这句':'跟读练习'));
-  if(!compact)panel.append(el('blockquote',record.text),el('p',record.jyutping,'muted'));
+  if(!compact)panel.append(units(record));
   panel.append(el('p',`参考音为系统粤语合成。${compact?'切换句子会清除当前录音和转写。':'录音仅留在当前页面。'}转写文字用于内容比较，不是发音或声调评分。`,'muted'));
   const controls=el('div',undefined,'actions'),reference=button('听参考音',()=>{stopSequence();playback.pause();void speaker.speak(record.text);});
   const start=button('开始录音',()=>{
