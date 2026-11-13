@@ -4,6 +4,7 @@ import {createSpeaker} from './audio.mjs';
 import {createSequence} from './sequence.mjs';
 import {createSceneProgress} from './scene-progress.mjs';
 import {createToneAnnotation} from './tone-annotation.mjs';
+import {initCourseFontControls} from './font-control.mjs';
 import {SCENE_IMAGES} from './scene-images.mjs';
 import {INITIAL_GROUPS,filterScenes,reviewSummary,matchesVocabulary,vocabularyGloss,previewLine,readVocabularyQuery,vocabularyURL} from './presentation.mjs';
 const $=id=>document.getElementById(id),host=$('content');
@@ -15,6 +16,7 @@ const playReference=text=>{stopSequence();pausePractice();return speaker.speak(t
 let favorites,sceneFavorites,storage;
 try{storage=localStorage;favorites=createFavorites(storage);favorites.read();}catch{status('本机收藏暂不可用；课程与跟读仍可使用。');}
 try{sceneFavorites=createFavorites(storage,'singcanton:learning:v1:scene-favorites');sceneFavorites.read();}catch{sceneFavorites=null;}
+initCourseFontControls(document,storage);
 let converter;
 const simplify=text=>{if(!converter&&window.OpenCC)converter=window.OpenCC.Converter({from:'hk',to:'cn'});return converter?converter(text):text;};
 function el(tag,text,className){const e=document.createElement(tag);if(text!==undefined)e.textContent=text;if(className)e.className=className;return e;}
@@ -35,7 +37,7 @@ function units(record,{interactive=true,compact=false}={}){
     if(!unit.jyutping){row.append(el('span',unit.character,'punctuation'));continue;}
     const cell=interactive?button('',()=>{if(record.lesson_id)progress.visit(record.lesson_id,record.id);playReference(unit.character);},'unit'):el('span',undefined,'unit');
     if(interactive)cell.setAttribute('aria-label',`${unit.character}，${unit.jyutping}，播放设备粤语`);
-    const flagged=record.review.issues?.some(issue=>issue.index===index);if(flagged){cell.classList.add('reading-review');cell.title='上游入声标注，待人工确认';}const ruby=el('ruby',unit.character);ruby.append(createToneAnnotation(document,unit.jyutping,{flagged}));cell.append(ruby);row.append(cell);
+    const flagged=record.review.issues?.some(issue=>issue.index===index);if(flagged){cell.classList.add('reading-review');cell.title='上游入声标注，待人工确认';}const ruby=el('ruby');ruby.append(el('span',unit.character,'course-han'),createToneAnnotation(document,unit.jyutping,{flagged}));cell.append(ruby);row.append(cell);
   }
   return row;
 }

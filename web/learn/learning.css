@@ -18,6 +18,16 @@
 .learning-page button:hover,.action-link:hover{background:var(--cream)}.learning-page button:disabled{opacity:.55;cursor:not-allowed}
 .learning-page .primary{background:var(--g-text);color:var(--surface);border-color:var(--g-text);font-weight:700}.learning-page .primary:hover{background:var(--ink);border-color:var(--ink)}
 .learning-page :focus-visible{outline:2px solid var(--g);outline-offset:2px}.actions{display:flex;align-items:center;flex-wrap:wrap;gap:8px;margin-top:12px}
+/* The course and song pages share the same saved Han font preference. */
+.learning-page{--course-song-font:"Songti TC","Songti SC","Noto Serif TC","Noto Serif SC","PMingLiU","SimSun",serif;--course-kai-font:"Adobe Kaiti Std","Kaiti TC","Kaiti SC","KaiTi","STKaiti",serif;--course-font:var(--course-song-font)}
+.learning-page[data-lyric-font="kai"]{--course-font:var(--course-kai-font)}
+.learning-page .course-han,.learning-page .units .punctuation{font-family:var(--course-font);font-weight:400}
+.course-font-control{display:flex;align-items:center;justify-content:flex-end;gap:4px;margin:0 0 8px;color:var(--sub);font-size:12px}
+.course-font-control>span{margin-right:6px}
+.learning-page .course-font-control button{min-width:52px;min-height:36px;padding:4px 10px;border-color:transparent;border-radius:8px;background:transparent;color:var(--sub);font-size:13px}
+.learning-page .course-font-control button[aria-pressed="true"]{background:var(--g-soft);border-color:var(--line);color:var(--g-text)}
+.learning-page [data-course-font-option="song"]{font-family:var(--course-song-font)}
+.learning-page [data-course-font-option="kai"]{font-family:var(--course-kai-font)}
 .eyebrow{font-size:12px;font-weight:700;letter-spacing:.1em;color:var(--g-text);margin:0}.featured-scene{background:var(--cream);border-radius:16px;padding:20px;display:grid;gap:7px}.featured-scene h2{font-size:23px}.featured-scene .actions{margin-top:5px}.scene-meta{font-size:12.5px;color:var(--sub);margin:0}
 .group-heading{display:flex;align-items:baseline;gap:12px;margin:28px 0 0;padding-bottom:9px;border-bottom:1px solid var(--ink)}.group-heading h2{font-size:17px}.group-heading span{font-size:13px;color:var(--sub)}
 .scene-row{position:relative;display:grid;grid-template-columns:44px minmax(0,1fr) 44px;align-items:center;gap:14px;border-bottom:1px solid var(--line);padding:15px 4px}.scene-row:hover{background:var(--cream)}.scene-icon{width:44px;height:44px;border-radius:12px;display:grid;place-items:center;font-size:20px;font-weight:700;background:hsl(var(--scene-hue) 55% 92%);color:hsl(var(--scene-hue) 55% 26%)}
