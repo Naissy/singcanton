@@ -1,0 +1,6387 @@
+{
+  "slug": "oi-nei-do-nei-can-hiu-dung",
+  "song": {
+    "id": "oi-nei-do-nei-can-hiu-dung",
+    "title": "愛你(躲你)",
+    "artist": "陳曉東",
+    "audioReady": true,
+    "ttsVoice": "WanLung",
+    "lines": [
+      {
+        "text": "靜靜地你從身邊走過",
+        "stanza": true,
+        "units": [
+          {
+            "character": "靜",
+            "jyutping": "zing6",
+            "candidates": [
+              "zing6",
+              "zing2"
+            ]
+          },
+          {
+            "character": "靜",
+            "jyutping": "zing2",
+            "candidates": [
+              "zing2",
+              "zing6"
+            ]
+          },
+          {
+            "character": "地",
+            "jyutping": "dei6",
+            "candidates": [
+              "dei6",
+              "deng6",
+              "dei2",
+              "di4"
+            ]
+          },
+          {
+            "character": "你",
+            "jyutping": "nei5",
+            "candidates": [
+              "nei5",
+              "lei5"
+            ]
+          },
+          {
+            "character": "從",
+            "jyutping": "cung4",
+            "candidates": [
+              "cung4",
+              "sung1",
+              "zung6",
+              "cung1",
+              "zung1",
+              "zung3"
+            ]
+          },
+          {
+            "character": "身",
+            "jyutping": "san1",
+            "candidates": [
+              "san1",
+              "gyun1",
+              "kin4",
+              "jyun4",
+              "saan1"
+            ]
+          },
+          {
+            "character": "邊",
+            "jyutping": "bin1",
+            "candidates": [
+              "bin1",
+              "bin6"
+            ]
+          },
+          {
+            "character": "走",
+            "jyutping": "zau2",
+            "candidates": [
+              "zau2"
+            ]
+          },
+          {
+            "character": "過",
+            "jyutping": "gwo3",
+            "candidates": [
+              "gwo3",
+              "gwo1",
+              "go2",
+              "gwo2",
+              "go1",
+              "go3",
+              "go4"
+            ]
+          }
+        ],
+        "spoken": "你冇出聲，靜靜噉喺我身邊行過。",
+        "note": "",
+        "recordedWordTimings": [
+          [
+            0,
+            1,
+            0.1,
+            0.375
+          ],
+          [
+            1,
+            2,
+            0.375,
+            0.5625
+          ],
+          [
+            2,
+            3,
+            0.5625,
+            0.725
+          ],
+          [
+            3,
+            4,
+            0.725,
+            0.9125
+          ],
+          [
+            4,
+            5,
+            0.9125,
+            1.1125
+          ],
+          [
+            5,
+            7,
+            1.1125,
+            1.5625
+          ],
+          [
+            7,
+            8,
+            1.5625,
+            1.75
+          ],
+          [
+            8,
+            9,
+            1.75,
+            2.1125
+          ]
+        ]
+      },
+      {
+        "text": "命運驟至 某感覺在流入我的軀殼",
+        "stanza": false,
+        "units": [
+          {
+            "character": "命",
+            "jyutping": "ming6",
+            "candidates": [
+              "ming6",
+              "meng6",
+              "meng2"
+            ]
+          },
+          {
+            "character": "運",
+            "jyutping": "wan6",
+            "candidates": [
+              "wan6"
+            ]
+          },
+          {
+            "character": "驟",
+            "jyutping": "zaau6",
+            "candidates": [
+              "zaau6",
+              "zau6"
+            ]
+          },
+          {
+            "character": "至",
+            "jyutping": "zi3",
+            "candidates": [
+              "zi3"
+            ]
+          },
+          {
+            "character": " ",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "某",
+            "jyutping": "mau5",
+            "candidates": [
+              "mau5"
+            ]
+          },
+          {
+            "character": "感",
+            "jyutping": "gam2",
+            "candidates": [
+              "gam2"
+            ]
+          },
+          {
+            "character": "覺",
+            "jyutping": "gok3",
+            "candidates": [
+              "gok3",
+              "gaau3",
+              "gaau1",
+              "gaau4"
+            ]
+          },
+          {
+            "character": "在",
+            "jyutping": "zoi6",
+            "candidates": [
+              "zoi6",
+              "zoi2"
+            ]
+          },
+          {
+            "character": "流",
+            "jyutping": "lau4",
+            "candidates": [
+              "lau4",
+              "lau2"
+            ]
+          },
+          {
+            "character": "入",
+            "jyutping": "jap6",
+            "candidates": [
+              "jap6"
+            ]
+          },
+          {
+            "character": "我",
+            "jyutping": "ngo5",
+            "candidates": [
+              "ngo5",
+              "o5"
+            ]
+          },
+          {
+            "character": "的",
+            "jyutping": "dik1",
+            "candidates": [
+              "dik1"
+            ]
+          },
+          {
+            "character": "軀",
+            "jyutping": "keoi1",
+            "candidates": [
+              "keoi1"
+            ]
+          },
+          {
+            "character": "殼",
+            "jyutping": "hok3",
+            "candidates": [
+              "hok3",
+              "hok2"
+            ]
+          }
+        ],
+        "spoken": "命運突然殺到，有種講唔出嘅感覺湧入我身體。",
+        "note": "",
+        "recordedWordTimings": [
+          [
+            0,
+            2,
+            0.1,
+            0.5375
+          ],
+          [
+            2,
+            3,
+            0.5375,
+            0.7
+          ],
+          [
+            3,
+            4,
+            0.7,
+            0.875
+          ],
+          [
+            5,
+            6,
+            0.875,
+            1.075
+          ],
+          [
+            6,
+            8,
+            1.075,
+            1.475
+          ],
+          [
+            8,
+            9,
+            1.475,
+            1.6625
+          ],
+          [
+            9,
+            11,
+            1.6625,
+            2.025
+          ],
+          [
+            11,
+            12,
+            2.025,
+            2.2
+          ],
+          [
+            12,
+            13,
+            2.2,
+            2.325
+          ],
+          [
+            13,
+            15,
+            2.325,
+            2.825
+          ]
+        ]
+      },
+      {
+        "text": "段段日記留起種種感覺",
+        "stanza": false,
+        "units": [
+          {
+            "character": "段",
+            "jyutping": "dyun6",
+            "candidates": [
+              "dyun6"
+            ]
+          },
+          {
+            "character": "段",
+            "jyutping": "dyun6",
+            "candidates": [
+              "dyun6"
+            ]
+          },
+          {
+            "character": "日",
+            "jyutping": "jat6",
+            "candidates": [
+              "jat6",
+              "mik6",
+              "jat2"
+            ]
+          },
+          {
+            "character": "記",
+            "jyutping": "gei3",
+            "candidates": [
+              "gei3"
+            ]
+          },
+          {
+            "character": "留",
+            "jyutping": "lau4",
+            "candidates": [
+              "lau4",
+              "lau1"
+            ]
+          },
+          {
+            "character": "起",
+            "jyutping": "hei2",
+            "candidates": [
+              "hei2"
+            ]
+          },
+          {
+            "character": "種",
+            "jyutping": "zung2",
+            "candidates": [
+              "zung2",
+              "zung3"
+            ]
+          },
+          {
+            "character": "種",
+            "jyutping": "zung2",
+            "candidates": [
+              "zung2",
+              "zung3"
+            ]
+          },
+          {
+            "character": "感",
+            "jyutping": "gam2",
+            "candidates": [
+              "gam2"
+            ]
+          },
+          {
+            "character": "覺",
+            "jyutping": "gok3",
+            "candidates": [
+              "gok3",
+              "gaau3",
+              "gaau1",
+              "gaau4"
+            ]
+          }
+        ],
+        "spoken": "日記一段一段，記低咗當時嗰啲感覺。",
+        "note": "",
+        "recordedWordTimings": [
+          [
+            0,
+            1,
+            0.1,
+            0.375
+          ],
+          [
+            1,
+            2,
+            0.375,
+            0.55
+          ],
+          [
+            2,
+            4,
+            0.55,
+            0.875
+          ],
+          [
+            4,
+            6,
+            0.875,
+            1.225
+          ],
+          [
+            6,
+            8,
+            1.225,
+            1.6
+          ],
+          [
+            8,
+            10,
+            1.6,
+            2.0625
+          ]
+        ]
+      },
+      {
+        "text": "含羞笑做了珍藏",
+        "stanza": false,
+        "units": [
+          {
+            "character": "含",
+            "jyutping": "ham4",
+            "candidates": [
+              "ham4",
+              "ham2",
+              "ham6"
+            ]
+          },
+          {
+            "character": "羞",
+            "jyutping": "sau1",
+            "candidates": [
+              "sau1",
+              "cau2"
+            ]
+          },
+          {
+            "character": "笑",
+            "jyutping": "siu3",
+            "candidates": [
+              "siu3",
+              "siu2"
+            ]
+          },
+          {
+            "character": "做",
+            "jyutping": "zou6",
+            "candidates": [
+              "zou6"
+            ]
+          },
+          {
+            "character": "了",
+            "jyutping": "liu5",
+            "candidates": [
+              "liu5",
+              "liu1",
+              "liu4",
+              "laa1",
+              "liu2"
+            ]
+          },
+          {
+            "character": "珍",
+            "jyutping": "zan1",
+            "candidates": [
+              "zan1"
+            ]
+          },
+          {
+            "character": "藏",
+            "jyutping": "cong4",
+            "candidates": [
+              "cong4",
+              "zong6",
+              "zong1"
+            ]
+          }
+        ],
+        "spoken": "你個怕醜嘅笑，我當寶咁收埋。",
+        "note": "",
+        "recordedWordTimings": [
+          [
+            0,
+            1,
+            0.1,
+            0.3875
+          ],
+          [
+            1,
+            3,
+            0.3875,
+            0.8125
+          ],
+          [
+            3,
+            4,
+            0.8125,
+            1.0125
+          ],
+          [
+            4,
+            5,
+            1.0125,
+            1.175
+          ],
+          [
+            5,
+            7,
+            1.175,
+            1.7375
+          ]
+        ]
+      },
+      {
+        "text": "一朵芙蓉臉 燦爛笑展 編了經典",
+        "stanza": false,
+        "units": [
+          {
+            "character": "一",
+            "jyutping": "jat1",
+            "candidates": [
+              "jat1"
+            ]
+          },
+          {
+            "character": "朵",
+            "jyutping": "do2",
+            "candidates": [
+              "do2",
+              "doe2",
+              "doe1",
+              "doe6"
+            ]
+          },
+          {
+            "character": "芙",
+            "jyutping": "fu4",
+            "candidates": [
+              "fu4"
+            ]
+          },
+          {
+            "character": "蓉",
+            "jyutping": "jung4",
+            "candidates": [
+              "jung4",
+              "jung2"
+            ]
+          },
+          {
+            "character": "臉",
+            "jyutping": "lim5",
+            "candidates": [
+              "lim5",
+              "lim6",
+              "min6"
+            ]
+          },
+          {
+            "character": " ",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "燦",
+            "jyutping": "caan3",
+            "candidates": [
+              "caan3"
+            ]
+          },
+          {
+            "character": "爛",
+            "jyutping": "laan6",
+            "candidates": [
+              "laan6",
+              "laan2"
+            ]
+          },
+          {
+            "character": "笑",
+            "jyutping": "siu3",
+            "candidates": [
+              "siu3",
+              "siu2"
+            ]
+          },
+          {
+            "character": "展",
+            "jyutping": "zin2",
+            "candidates": [
+              "zin2"
+            ]
+          },
+          {
+            "character": " ",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "編",
+            "jyutping": "pin1",
+            "candidates": [
+              "pin1"
+            ]
+          },
+          {
+            "character": "了",
+            "jyutping": "liu5",
+            "candidates": [
+              "liu5",
+              "liu1",
+              "liu4",
+              "laa1",
+              "liu2"
+            ]
+          },
+          {
+            "character": "經",
+            "jyutping": "ging1",
+            "candidates": [
+              "ging1",
+              "gaang1"
+            ]
+          },
+          {
+            "character": "典",
+            "jyutping": "din2",
+            "candidates": [
+              "din2"
+            ]
+          }
+        ],
+        "spoken": "你張臉好似芙蓉花咁靚，一笑開就成咗我忘唔到嘅一幕。",
+        "note": "",
+        "recordedWordTimings": [
+          [
+            0,
+            2,
+            0.1,
+            0.475
+          ],
+          [
+            2,
+            4,
+            0.475,
+            0.85
+          ],
+          [
+            4,
+            5,
+            0.85,
+            1.0375
+          ],
+          [
+            6,
+            8,
+            1.0375,
+            1.4625
+          ],
+          [
+            8,
+            9,
+            1.4625,
+            1.675
+          ],
+          [
+            9,
+            10,
+            1.675,
+            1.925
+          ],
+          [
+            11,
+            12,
+            1.925,
+            2.125
+          ],
+          [
+            12,
+            13,
+            2.125,
+            2.2625
+          ],
+          [
+            13,
+            15,
+            2.2625,
+            2.8375
+          ]
+        ]
+      },
+      {
+        "text": "也記那天你呼呼哭過",
+        "stanza": true,
+        "units": [
+          {
+            "character": "也",
+            "jyutping": "jaa5",
+            "candidates": [
+              "jaa5",
+              "jaa2",
+              "je1",
+              "jaa4",
+              "jaa6"
+            ]
+          },
+          {
+            "character": "記",
+            "jyutping": "gei3",
+            "candidates": [
+              "gei3"
+            ]
+          },
+          {
+            "character": "那",
+            "jyutping": "naa5",
+            "candidates": [
+              "naa5",
+              "naa1",
+              "naa4",
+              "no4",
+              "no6",
+              "no1",
+              "no5",
+              "naa6",
+              "naa2",
+              "laa1",
+              "lo1",
+              "naa3",
+              "laa5",
+              "laa4",
+              "lo4"
+            ]
+          },
+          {
+            "character": "天",
+            "jyutping": "tin1",
+            "candidates": [
+              "tin1"
+            ]
+          },
+          {
+            "character": "你",
+            "jyutping": "nei5",
+            "candidates": [
+              "nei5",
+              "lei5"
+            ]
+          },
+          {
+            "character": "呼",
+            "jyutping": "fu1",
+            "candidates": [
+              "fu1"
+            ]
+          },
+          {
+            "character": "呼",
+            "jyutping": "fu1",
+            "candidates": [
+              "fu1"
+            ]
+          },
+          {
+            "character": "哭",
+            "jyutping": "huk1",
+            "candidates": [
+              "huk1"
+            ]
+          },
+          {
+            "character": "過",
+            "jyutping": "gwo3",
+            "candidates": [
+              "gwo3",
+              "gwo1",
+              "go2",
+              "gwo2",
+              "go1",
+              "go3",
+              "go4"
+            ]
+          }
+        ],
+        "spoken": "我亦記得嗰日你喊到出晒聲。",
+        "note": "",
+        "recordedWordTimings": [
+          [
+            0,
+            1,
+            0.1,
+            0.35
+          ],
+          [
+            1,
+            2,
+            0.35,
+            0.525
+          ],
+          [
+            2,
+            3,
+            0.525,
+            0.725
+          ],
+          [
+            3,
+            4,
+            0.725,
+            0.9375
+          ],
+          [
+            4,
+            5,
+            0.9375,
+            1.1125
+          ],
+          [
+            5,
+            6,
+            1.1125,
+            1.3125
+          ],
+          [
+            6,
+            7,
+            1.3125,
+            1.5
+          ],
+          [
+            7,
+            8,
+            1.5,
+            1.65
+          ],
+          [
+            8,
+            9,
+            1.65,
+            2.0
+          ]
+        ]
+      },
+      {
+        "text": "便發現我害怕你哭不快樂",
+        "stanza": false,
+        "units": [
+          {
+            "character": "便",
+            "jyutping": "bin6",
+            "candidates": [
+              "bin6",
+              "bin2",
+              "pin4",
+              "pin2"
+            ]
+          },
+          {
+            "character": "發",
+            "jyutping": "faat3",
+            "candidates": [
+              "faat3",
+              "but3",
+              "but6",
+              "fat3",
+              "faat1",
+              "faak3"
+            ]
+          },
+          {
+            "character": "現",
+            "jyutping": "jin6",
+            "candidates": [
+              "jin6",
+              "jin2"
+            ]
+          },
+          {
+            "character": "我",
+            "jyutping": "ngo5",
+            "candidates": [
+              "ngo5",
+              "o5"
+            ]
+          },
+          {
+            "character": "害",
+            "jyutping": "hoi6",
+            "candidates": [
+              "hoi6",
+              "hot3",
+              "hot6"
+            ]
+          },
+          {
+            "character": "怕",
+            "jyutping": "paa3",
+            "candidates": [
+              "paa3",
+              "paa2"
+            ]
+          },
+          {
+            "character": "你",
+            "jyutping": "nei5",
+            "candidates": [
+              "nei5",
+              "lei5"
+            ]
+          },
+          {
+            "character": "哭",
+            "jyutping": "huk1",
+            "candidates": [
+              "huk1"
+            ]
+          },
+          {
+            "character": "不",
+            "jyutping": "bat1",
+            "candidates": [
+              "bat1",
+              "fau2",
+              "pei1"
+            ]
+          },
+          {
+            "character": "快",
+            "jyutping": "faai3",
+            "candidates": [
+              "faai3",
+              "faai2",
+              "faai1"
+            ]
+          },
+          {
+            "character": "樂",
+            "jyutping": "lok6",
+            "candidates": [
+              "lok6",
+              "ngok6",
+              "ngaau6",
+              "lok3",
+              "aau4",
+              "ngaau4",
+              "aau6",
+              "ok6"
+            ]
+          }
+        ],
+        "spoken": "嗰下先發現，我其實好怕見到你喊同唔開心。",
+        "note": "",
+        "recordedWordTimings": [
+          [
+            0,
+            1,
+            0.1,
+            0.3625
+          ],
+          [
+            1,
+            3,
+            0.3625,
+            0.7125
+          ],
+          [
+            3,
+            4,
+            0.7125,
+            0.8875
+          ],
+          [
+            4,
+            6,
+            0.8875,
+            1.3375
+          ],
+          [
+            6,
+            7,
+            1.3375,
+            1.55
+          ],
+          [
+            7,
+            8,
+            1.55,
+            1.725
+          ],
+          [
+            8,
+            9,
+            1.725,
+            1.825
+          ],
+          [
+            9,
+            11,
+            1.825,
+            2.325
+          ]
+        ]
+      },
+      {
+        "text": "憔悴瘦了又叫我難眠 承受困擾",
+        "stanza": false,
+        "units": [
+          {
+            "character": "憔",
+            "jyutping": "ciu4",
+            "candidates": [
+              "ciu4"
+            ]
+          },
+          {
+            "character": "悴",
+            "jyutping": "seoi5",
+            "candidates": [
+              "seoi5",
+              "seoi6"
+            ]
+          },
+          {
+            "character": "瘦",
+            "jyutping": "sau3",
+            "candidates": [
+              "sau3"
+            ]
+          },
+          {
+            "character": "了",
+            "jyutping": "liu5",
+            "candidates": [
+              "liu5",
+              "liu1",
+              "liu4",
+              "laa1",
+              "liu2"
+            ]
+          },
+          {
+            "character": "又",
+            "jyutping": "jau6",
+            "candidates": [
+              "jau6"
+            ]
+          },
+          {
+            "character": "叫",
+            "jyutping": "giu3",
+            "candidates": [
+              "giu3",
+              "kiu3"
+            ]
+          },
+          {
+            "character": "我",
+            "jyutping": "ngo5",
+            "candidates": [
+              "ngo5",
+              "o5"
+            ]
+          },
+          {
+            "character": "難",
+            "jyutping": "naan4",
+            "candidates": [
+              "naan4",
+              "naan6",
+              "no4",
+              "laan4",
+              "lo4",
+              "laan6"
+            ]
+          },
+          {
+            "character": "眠",
+            "jyutping": "min4",
+            "candidates": [
+              "min4"
+            ]
+          },
+          {
+            "character": " ",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "承",
+            "jyutping": "sing4",
+            "candidates": [
+              "sing4",
+              "cing2"
+            ]
+          },
+          {
+            "character": "受",
+            "jyutping": "sau6",
+            "candidates": [
+              "sau6",
+              "sau3"
+            ]
+          },
+          {
+            "character": "困",
+            "jyutping": "kwan3",
+            "candidates": [
+              "kwan3",
+              "wan3",
+              "fan3",
+              "han3"
+            ]
+          },
+          {
+            "character": "擾",
+            "jyutping": "jiu2",
+            "candidates": [
+              "jiu2",
+              "jiu5"
+            ]
+          }
+        ],
+        "spoken": "你攰到憔悴又瘦咗，我擔心到瞓唔著，心入面一直唔舒服。",
+        "note": "",
+        "recordedWordTimings": [
+          [
+            0,
+            2,
+            0.1,
+            0.55
+          ],
+          [
+            2,
+            3,
+            0.55,
+            0.7625
+          ],
+          [
+            3,
+            4,
+            0.7625,
+            0.9625
+          ],
+          [
+            4,
+            5,
+            0.9625,
+            1.1625
+          ],
+          [
+            5,
+            6,
+            1.1625,
+            1.325
+          ],
+          [
+            6,
+            7,
+            1.325,
+            1.475
+          ],
+          [
+            7,
+            9,
+            1.475,
+            1.8625
+          ],
+          [
+            10,
+            12,
+            1.8625,
+            2.25
+          ],
+          [
+            12,
+            14,
+            2.25,
+            2.8375
+          ]
+        ]
+      },
+      {
+        "text": "從無人讓我這般緊過 讓我沒有好過",
+        "stanza": false,
+        "units": [
+          {
+            "character": "從",
+            "jyutping": "cung4",
+            "candidates": [
+              "cung4",
+              "sung1",
+              "zung6",
+              "cung1",
+              "zung1",
+              "zung3"
+            ]
+          },
+          {
+            "character": "無",
+            "jyutping": "mou4",
+            "candidates": [
+              "mou4",
+              "mo4",
+              "mou5"
+            ]
+          },
+          {
+            "character": "人",
+            "jyutping": "jan4",
+            "candidates": [
+              "jan4",
+              "jan2",
+              "jan1"
+            ]
+          },
+          {
+            "character": "讓",
+            "jyutping": "joeng6",
+            "candidates": [
+              "joeng6"
+            ]
+          },
+          {
+            "character": "我",
+            "jyutping": "ngo5",
+            "candidates": [
+              "ngo5",
+              "o5"
+            ]
+          },
+          {
+            "character": "這",
+            "jyutping": "ze5",
+            "candidates": [
+              "ze5",
+              "ze2",
+              "ze3"
+            ]
+          },
+          {
+            "character": "般",
+            "jyutping": "bun1",
+            "candidates": [
+              "bun1",
+              "baan1",
+              "bo1",
+              "but3",
+              "pun4"
+            ]
+          },
+          {
+            "character": "緊",
+            "jyutping": "gan2",
+            "candidates": [
+              "gan2"
+            ]
+          },
+          {
+            "character": "過",
+            "jyutping": "gwo3",
+            "candidates": [
+              "gwo3",
+              "gwo1",
+              "go2",
+              "gwo2",
+              "go1",
+              "go3",
+              "go4"
+            ]
+          },
+          {
+            "character": " ",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "讓",
+            "jyutping": "joeng6",
+            "candidates": [
+              "joeng6"
+            ]
+          },
+          {
+            "character": "我",
+            "jyutping": "ngo5",
+            "candidates": [
+              "ngo5",
+              "o5"
+            ]
+          },
+          {
+            "character": "沒",
+            "jyutping": "mut6",
+            "candidates": [
+              "mut6",
+              "mei6"
+            ]
+          },
+          {
+            "character": "有",
+            "jyutping": "jau5",
+            "candidates": [
+              "jau5",
+              "jau6"
+            ]
+          },
+          {
+            "character": "好",
+            "jyutping": "hou2",
+            "candidates": [
+              "hou2",
+              "hou3"
+            ]
+          },
+          {
+            "character": "過",
+            "jyutping": "gwo3",
+            "candidates": [
+              "gwo3",
+              "gwo1",
+              "go2",
+              "gwo2",
+              "go1",
+              "go3",
+              "go4"
+            ]
+          }
+        ],
+        "spoken": "從來冇人令我咁緊張過，呢段時間我都好唔好過。",
+        "note": "",
+        "recordedWordTimings": [
+          [
+            0,
+            1,
+            0.1,
+            0.375
+          ],
+          [
+            1,
+            2,
+            0.375,
+            0.525
+          ],
+          [
+            2,
+            3,
+            0.525,
+            0.7125
+          ],
+          [
+            3,
+            4,
+            0.7125,
+            0.8875
+          ],
+          [
+            4,
+            5,
+            0.8875,
+            1.025
+          ],
+          [
+            5,
+            7,
+            1.025,
+            1.4125
+          ],
+          [
+            7,
+            8,
+            1.4125,
+            1.6125
+          ],
+          [
+            8,
+            9,
+            1.6125,
+            1.8125
+          ],
+          [
+            10,
+            11,
+            1.8125,
+            2.0375
+          ],
+          [
+            11,
+            12,
+            2.0375,
+            2.175
+          ],
+          [
+            12,
+            14,
+            2.175,
+            2.5
+          ],
+          [
+            14,
+            15,
+            2.5,
+            2.6875
+          ],
+          [
+            15,
+            16,
+            2.6875,
+            3.05
+          ]
+        ]
+      },
+      {
+        "text": "可會是愈完美 也愈同樣付更多",
+        "stanza": false,
+        "units": [
+          {
+            "character": "可",
+            "jyutping": "ho2",
+            "candidates": [
+              "ho2",
+              "hak1",
+              "ko1"
+            ]
+          },
+          {
+            "character": "會",
+            "jyutping": "wui5",
+            "candidates": [
+              "wui5",
+              "wui6",
+              "wui2",
+              "wui3",
+              "kui2",
+              "kui3",
+              "kwui2"
+            ]
+          },
+          {
+            "character": "是",
+            "jyutping": "si6",
+            "candidates": [
+              "si6",
+              "si2"
+            ]
+          },
+          {
+            "character": "愈",
+            "jyutping": "jyu6",
+            "candidates": [
+              "jyu6",
+              "jyut6"
+            ]
+          },
+          {
+            "character": "完",
+            "jyutping": "jyun4",
+            "candidates": [
+              "jyun4"
+            ]
+          },
+          {
+            "character": "美",
+            "jyutping": "mei5",
+            "candidates": [
+              "mei5"
+            ]
+          },
+          {
+            "character": " ",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "也",
+            "jyutping": "jaa5",
+            "candidates": [
+              "jaa5",
+              "jaa2",
+              "je1",
+              "jaa4",
+              "jaa6"
+            ]
+          },
+          {
+            "character": "愈",
+            "jyutping": "jyu6",
+            "candidates": [
+              "jyu6",
+              "jyut6"
+            ]
+          },
+          {
+            "character": "同",
+            "jyutping": "tung4",
+            "candidates": [
+              "tung4",
+              "tung5",
+              "dung6"
+            ]
+          },
+          {
+            "character": "樣",
+            "jyutping": "joeng6",
+            "candidates": [
+              "joeng6",
+              "joeng2"
+            ]
+          },
+          {
+            "character": "付",
+            "jyutping": "fu6",
+            "candidates": [
+              "fu6"
+            ]
+          },
+          {
+            "character": "更",
+            "jyutping": "gang3",
+            "candidates": [
+              "gang3",
+              "gaang1",
+              "gang1",
+              "ngang3"
+            ]
+          },
+          {
+            "character": "多",
+            "jyutping": "do1",
+            "candidates": [
+              "do1",
+              "doe1"
+            ]
+          }
+        ],
+        "spoken": "係咪越覺得一份感情完美，反而就要付出越多？",
+        "note": "",
+        "recordedWordTimings": [
+          [
+            0,
+            1,
+            0.1,
+            0.3625
+          ],
+          [
+            1,
+            2,
+            0.3625,
+            0.5
+          ],
+          [
+            2,
+            3,
+            0.5,
+            0.725
+          ],
+          [
+            3,
+            4,
+            0.725,
+            0.9
+          ],
+          [
+            4,
+            6,
+            0.9,
+            1.2375
+          ],
+          [
+            7,
+            8,
+            1.2375,
+            1.45
+          ],
+          [
+            8,
+            9,
+            1.45,
+            1.625
+          ],
+          [
+            9,
+            11,
+            1.625,
+            2.025
+          ],
+          [
+            11,
+            12,
+            2.025,
+            2.2375
+          ],
+          [
+            12,
+            13,
+            2.2375,
+            2.45
+          ],
+          [
+            13,
+            14,
+            2.45,
+            2.7375
+          ]
+        ]
+      },
+      {
+        "text": "愈是望你 愈難自欺",
+        "stanza": true,
+        "units": [
+          {
+            "character": "愈",
+            "jyutping": "jyu6",
+            "candidates": [
+              "jyu6",
+              "jyut6"
+            ]
+          },
+          {
+            "character": "是",
+            "jyutping": "si6",
+            "candidates": [
+              "si6",
+              "si2"
+            ]
+          },
+          {
+            "character": "望",
+            "jyutping": "mong6",
+            "candidates": [
+              "mong6",
+              "mong4",
+              "mong2"
+            ]
+          },
+          {
+            "character": "你",
+            "jyutping": "nei5",
+            "candidates": [
+              "nei5",
+              "lei5"
+            ]
+          },
+          {
+            "character": " ",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "愈",
+            "jyutping": "jyu6",
+            "candidates": [
+              "jyu6",
+              "jyut6"
+            ]
+          },
+          {
+            "character": "難",
+            "jyutping": "naan4",
+            "candidates": [
+              "naan4",
+              "naan6",
+              "no4",
+              "laan4",
+              "lo4",
+              "laan6"
+            ]
+          },
+          {
+            "character": "自",
+            "jyutping": "zi6",
+            "candidates": [
+              "zi6",
+              "zi2",
+              "gi6"
+            ]
+          },
+          {
+            "character": "欺",
+            "jyutping": "hei1",
+            "candidates": [
+              "hei1"
+            ]
+          }
+        ],
+        "spoken": "越望住你，我越難扮自己冇動過心。",
+        "note": "",
+        "recordedWordTimings": [
+          [
+            0,
+            1,
+            0.1,
+            0.275
+          ],
+          [
+            1,
+            2,
+            0.275,
+            0.4875
+          ],
+          [
+            2,
+            3,
+            0.4875,
+            0.725
+          ],
+          [
+            3,
+            4,
+            0.725,
+            0.8875
+          ],
+          [
+            5,
+            6,
+            0.8875,
+            1.0625
+          ],
+          [
+            6,
+            7,
+            1.0625,
+            1.275
+          ],
+          [
+            7,
+            9,
+            1.275,
+            1.8375
+          ]
+        ]
+      },
+      {
+        "text": "看著你使我未能自己",
+        "stanza": false,
+        "units": [
+          {
+            "character": "看",
+            "jyutping": "hon3",
+            "candidates": [
+              "hon3",
+              "hon1"
+            ]
+          },
+          {
+            "character": "著",
+            "jyutping": "zoek6",
+            "candidates": [
+              "zoek6",
+              "zoek3",
+              "zyu3"
+            ]
+          },
+          {
+            "character": "你",
+            "jyutping": "nei5",
+            "candidates": [
+              "nei5",
+              "lei5"
+            ]
+          },
+          {
+            "character": "使",
+            "jyutping": "si2",
+            "candidates": [
+              "si2",
+              "sai2",
+              "si3",
+              "si5"
+            ]
+          },
+          {
+            "character": "我",
+            "jyutping": "ngo5",
+            "candidates": [
+              "ngo5",
+              "o5"
+            ]
+          },
+          {
+            "character": "未",
+            "jyutping": "mei6",
+            "candidates": [
+              "mei6"
+            ]
+          },
+          {
+            "character": "能",
+            "jyutping": "nang4",
+            "candidates": [
+              "nang4",
+              "toi4",
+              "noi6",
+              "lan1",
+              "lang1",
+              "lan4",
+              "lang4",
+              "leng4"
+            ]
+          },
+          {
+            "character": "自",
+            "jyutping": "zi6",
+            "candidates": [
+              "zi6",
+              "zi2",
+              "gi6"
+            ]
+          },
+          {
+            "character": "己",
+            "jyutping": "gei2",
+            "candidates": [
+              "gei2",
+              "gei1",
+              "gi1",
+              "gi6"
+            ]
+          }
+        ],
+        "spoken": "一見到你，個心就唔受自己控制。",
+        "note": "",
+        "recordedWordTimings": [
+          [
+            0,
+            1,
+            0.1,
+            0.425
+          ],
+          [
+            1,
+            2,
+            0.425,
+            0.5875
+          ],
+          [
+            2,
+            3,
+            0.5875,
+            0.75
+          ],
+          [
+            3,
+            4,
+            0.75,
+            0.9625
+          ],
+          [
+            4,
+            5,
+            0.9625,
+            1.1375
+          ],
+          [
+            5,
+            7,
+            1.1375,
+            1.525
+          ],
+          [
+            7,
+            9,
+            1.525,
+            2.0875
+          ]
+        ]
+      },
+      {
+        "text": "我是全不得已",
+        "stanza": false,
+        "units": [
+          {
+            "character": "我",
+            "jyutping": "ngo5",
+            "candidates": [
+              "ngo5",
+              "o5"
+            ]
+          },
+          {
+            "character": "是",
+            "jyutping": "si6",
+            "candidates": [
+              "si6",
+              "si2"
+            ]
+          },
+          {
+            "character": "全",
+            "jyutping": "cyun4",
+            "candidates": [
+              "cyun4",
+              "cyun2",
+              "cyun1"
+            ]
+          },
+          {
+            "character": "不",
+            "jyutping": "bat1",
+            "candidates": [
+              "bat1",
+              "fau2",
+              "pei1"
+            ]
+          },
+          {
+            "character": "得",
+            "jyutping": "dak1",
+            "candidates": [
+              "dak1",
+              "dat1"
+            ]
+          },
+          {
+            "character": "已",
+            "jyutping": "ji5",
+            "candidates": [
+              "ji5"
+            ]
+          }
+        ],
+        "spoken": "去到呢一步，我實在冇其他辦法。",
+        "note": "",
+        "recordedWordTimings": [
+          [
+            0,
+            1,
+            0.1,
+            0.325
+          ],
+          [
+            1,
+            2,
+            0.325,
+            0.525
+          ],
+          [
+            2,
+            3,
+            0.525,
+            0.7625
+          ],
+          [
+            3,
+            6,
+            0.7625,
+            1.4125
+          ]
+        ]
+      },
+      {
+        "text": "至今愛你愛到要想躲你",
+        "stanza": false,
+        "units": [
+          {
+            "character": "至",
+            "jyutping": "zi3",
+            "candidates": [
+              "zi3"
+            ]
+          },
+          {
+            "character": "今",
+            "jyutping": "gam1",
+            "candidates": [
+              "gam1"
+            ]
+          },
+          {
+            "character": "愛",
+            "jyutping": "oi3",
+            "candidates": [
+              "oi3",
+              "ngoi3"
+            ]
+          },
+          {
+            "character": "你",
+            "jyutping": "nei5",
+            "candidates": [
+              "nei5",
+              "lei5"
+            ]
+          },
+          {
+            "character": "愛",
+            "jyutping": "oi3",
+            "candidates": [
+              "oi3",
+              "ngoi3"
+            ]
+          },
+          {
+            "character": "到",
+            "jyutping": "dou3",
+            "candidates": [
+              "dou3",
+              "dou2"
+            ]
+          },
+          {
+            "character": "要",
+            "jyutping": "jiu3",
+            "candidates": [
+              "jiu3",
+              "jiu2",
+              "jiu1"
+            ]
+          },
+          {
+            "character": "想",
+            "jyutping": "soeng2",
+            "candidates": [
+              "soeng2"
+            ]
+          },
+          {
+            "character": "躲",
+            "jyutping": "do2",
+            "candidates": [
+              "do2"
+            ]
+          },
+          {
+            "character": "你",
+            "jyutping": "nei5",
+            "candidates": [
+              "nei5",
+              "lei5"
+            ]
+          }
+        ],
+        "spoken": "我已經愛你愛到，反而想搵個位避開你。",
+        "note": "",
+        "recordedWordTimings": [
+          [
+            0,
+            2,
+            0.1,
+            0.525
+          ],
+          [
+            2,
+            3,
+            0.525,
+            0.725
+          ],
+          [
+            3,
+            4,
+            0.725,
+            0.925
+          ],
+          [
+            4,
+            5,
+            0.925,
+            1.1125
+          ],
+          [
+            5,
+            6,
+            1.1125,
+            1.275
+          ],
+          [
+            6,
+            7,
+            1.275,
+            1.4375
+          ],
+          [
+            7,
+            8,
+            1.4375,
+            1.7
+          ],
+          [
+            8,
+            9,
+            1.7,
+            1.8375
+          ],
+          [
+            9,
+            10,
+            1.8375,
+            2.2
+          ]
+        ]
+      },
+      {
+        "text": "愈是望你 愈難自己",
+        "stanza": false,
+        "units": [
+          {
+            "character": "愈",
+            "jyutping": "jyu6",
+            "candidates": [
+              "jyu6",
+              "jyut6"
+            ]
+          },
+          {
+            "character": "是",
+            "jyutping": "si6",
+            "candidates": [
+              "si6",
+              "si2"
+            ]
+          },
+          {
+            "character": "望",
+            "jyutping": "mong6",
+            "candidates": [
+              "mong6",
+              "mong4",
+              "mong2"
+            ]
+          },
+          {
+            "character": "你",
+            "jyutping": "nei5",
+            "candidates": [
+              "nei5",
+              "lei5"
+            ]
+          },
+          {
+            "character": " ",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "愈",
+            "jyutping": "jyu6",
+            "candidates": [
+              "jyu6",
+              "jyut6"
+            ]
+          },
+          {
+            "character": "難",
+            "jyutping": "naan4",
+            "candidates": [
+              "naan4",
+              "naan6",
+              "no4",
+              "laan4",
+              "lo4",
+              "laan6"
+            ]
+          },
+          {
+            "character": "自",
+            "jyutping": "zi6",
+            "candidates": [
+              "zi6",
+              "zi2",
+              "gi6"
+            ]
+          },
+          {
+            "character": "己",
+            "jyutping": "gei2",
+            "candidates": [
+              "gei2",
+              "gei1",
+              "gi1",
+              "gi6"
+            ]
+          }
+        ],
+        "spoken": "越係望住你，我越制止唔到自己。",
+        "note": "",
+        "recordedWordTimings": [
+          [
+            0,
+            1,
+            0.1,
+            0.275
+          ],
+          [
+            1,
+            2,
+            0.275,
+            0.4875
+          ],
+          [
+            2,
+            3,
+            0.4875,
+            0.725
+          ],
+          [
+            3,
+            4,
+            0.725,
+            0.8875
+          ],
+          [
+            5,
+            6,
+            0.8875,
+            1.05
+          ],
+          [
+            6,
+            7,
+            1.05,
+            1.2625
+          ],
+          [
+            7,
+            9,
+            1.2625,
+            1.825
+          ]
+        ]
+      },
+      {
+        "text": "怕是愛太深重",
+        "stanza": false,
+        "units": [
+          {
+            "character": "怕",
+            "jyutping": "paa3",
+            "candidates": [
+              "paa3",
+              "paa2"
+            ]
+          },
+          {
+            "character": "是",
+            "jyutping": "si6",
+            "candidates": [
+              "si6",
+              "si2"
+            ]
+          },
+          {
+            "character": "愛",
+            "jyutping": "oi3",
+            "candidates": [
+              "oi3",
+              "ngoi3"
+            ]
+          },
+          {
+            "character": "太",
+            "jyutping": "taai3",
+            "candidates": [
+              "taai3",
+              "taai2"
+            ]
+          },
+          {
+            "character": "深",
+            "jyutping": "sam1",
+            "candidates": [
+              "sam1"
+            ]
+          },
+          {
+            "character": "重",
+            "jyutping": "cung5",
+            "candidates": [
+              "cung5",
+              "cung4",
+              "zung6",
+              "cung6"
+            ]
+          }
+        ],
+        "spoken": "我驚自己已經愛得太深、太重。",
+        "note": "",
+        "recordedWordTimings": [
+          [
+            0,
+            1,
+            0.1,
+            0.35
+          ],
+          [
+            1,
+            2,
+            0.35,
+            0.575
+          ],
+          [
+            2,
+            3,
+            0.575,
+            0.7875
+          ],
+          [
+            3,
+            4,
+            0.7875,
+            1.0
+          ],
+          [
+            4,
+            6,
+            1.0,
+            1.5625
+          ]
+        ]
+      },
+      {
+        "text": "便寧願刻意逃避",
+        "stanza": false,
+        "units": [
+          {
+            "character": "便",
+            "jyutping": "bin6",
+            "candidates": [
+              "bin6",
+              "bin2",
+              "pin4",
+              "pin2"
+            ]
+          },
+          {
+            "character": "寧",
+            "jyutping": "ning4",
+            "candidates": [
+              "ning4",
+              "ning6",
+              "ling4",
+              "ling6"
+            ]
+          },
+          {
+            "character": "願",
+            "jyutping": "jyun2",
+            "candidates": [
+              "jyun2",
+              "jyun6"
+            ]
+          },
+          {
+            "character": "刻",
+            "jyutping": "hak1",
+            "candidates": [
+              "hak1",
+              "haak1"
+            ]
+          },
+          {
+            "character": "意",
+            "jyutping": "ji3",
+            "candidates": [
+              "ji3",
+              "ji2",
+              "ji1"
+            ]
+          },
+          {
+            "character": "逃",
+            "jyutping": "tou4",
+            "candidates": [
+              "tou4"
+            ]
+          },
+          {
+            "character": "避",
+            "jyutping": "bei6",
+            "candidates": [
+              "bei6"
+            ]
+          }
+        ],
+        "spoken": "所以寧願特登同你保持距離。",
+        "note": "",
+        "recordedWordTimings": [
+          [
+            0,
+            1,
+            0.1,
+            0.325
+          ],
+          [
+            1,
+            3,
+            0.325,
+            0.6625
+          ],
+          [
+            3,
+            5,
+            0.6625,
+            1.0375
+          ],
+          [
+            5,
+            7,
+            1.0375,
+            1.65
+          ]
+        ]
+      },
+      {
+        "text": "免得胡思想你",
+        "stanza": false,
+        "units": [
+          {
+            "character": "免",
+            "jyutping": "min5",
+            "candidates": [
+              "min5",
+              "man6"
+            ]
+          },
+          {
+            "character": "得",
+            "jyutping": "dak1",
+            "candidates": [
+              "dak1",
+              "dat1"
+            ]
+          },
+          {
+            "character": "胡",
+            "jyutping": "wu4",
+            "candidates": [
+              "wu4",
+              "wu2",
+              "wu1"
+            ]
+          },
+          {
+            "character": "思",
+            "jyutping": "si1",
+            "candidates": [
+              "si1",
+              "si3",
+              "soi1"
+            ]
+          },
+          {
+            "character": "想",
+            "jyutping": "soeng2",
+            "candidates": [
+              "soeng2"
+            ]
+          },
+          {
+            "character": "你",
+            "jyutping": "nei5",
+            "candidates": [
+              "nei5",
+              "lei5"
+            ]
+          }
+        ],
+        "spoken": "免得個腦又一路亂咁諗起你。",
+        "note": "",
+        "recordedWordTimings": [
+          [
+            0,
+            2,
+            0.1,
+            0.5125
+          ],
+          [
+            2,
+            3,
+            0.5125,
+            0.65
+          ],
+          [
+            3,
+            5,
+            0.65,
+            1.1
+          ],
+          [
+            5,
+            6,
+            1.1,
+            1.4625
+          ]
+        ]
+      },
+      {
+        "text": "淡淡地印甜絲絲嘴角",
+        "stanza": true,
+        "units": [
+          {
+            "character": "淡",
+            "jyutping": "daam6",
+            "candidates": [
+              "daam6",
+              "taam5",
+              "jim5",
+              "taam4"
+            ]
+          },
+          {
+            "character": "淡",
+            "jyutping": "daam6",
+            "candidates": [
+              "daam6",
+              "taam5",
+              "jim5",
+              "taam4"
+            ]
+          },
+          {
+            "character": "地",
+            "jyutping": "dei6",
+            "candidates": [
+              "dei6",
+              "deng6",
+              "dei2",
+              "di4"
+            ]
+          },
+          {
+            "character": "印",
+            "jyutping": "jan3",
+            "candidates": [
+              "jan3",
+              "ngan3",
+              "an3"
+            ]
+          },
+          {
+            "character": "甜",
+            "jyutping": "tim4",
+            "candidates": [
+              "tim4",
+              "tim2"
+            ]
+          },
+          {
+            "character": "絲",
+            "jyutping": "si1",
+            "candidates": [
+              "si1"
+            ]
+          },
+          {
+            "character": "絲",
+            "jyutping": "si1",
+            "candidates": [
+              "si1"
+            ]
+          },
+          {
+            "character": "嘴",
+            "jyutping": "zeoi2",
+            "candidates": [
+              "zeoi2"
+            ]
+          },
+          {
+            "character": "角",
+            "jyutping": "gok3",
+            "candidates": [
+              "gok3",
+              "gok2",
+              "luk6"
+            ]
+          }
+        ],
+        "spoken": "輕輕錫一下，好似喺嘴角印落少少甜味。",
+        "note": "",
+        "recordedWordTimings": [
+          [
+            0,
+            2,
+            0.1,
+            0.6625
+          ],
+          [
+            2,
+            4,
+            0.6625,
+            1.0375
+          ],
+          [
+            4,
+            7,
+            1.0375,
+            1.65
+          ],
+          [
+            7,
+            9,
+            1.65,
+            2.1375
+          ]
+        ]
+      },
+      {
+        "text": "妙曼驟至 似輕舔著瓶內那些蜜糖",
+        "stanza": false,
+        "units": [
+          {
+            "character": "妙",
+            "jyutping": "miu6",
+            "candidates": [
+              "miu6",
+              "miu2"
+            ]
+          },
+          {
+            "character": "曼",
+            "jyutping": "maan6",
+            "candidates": [
+              "maan6",
+              "maan4",
+              "mun5"
+            ]
+          },
+          {
+            "character": "驟",
+            "jyutping": "zaau6",
+            "candidates": [
+              "zaau6",
+              "zau6"
+            ]
+          },
+          {
+            "character": "至",
+            "jyutping": "zi3",
+            "candidates": [
+              "zi3"
+            ]
+          },
+          {
+            "character": " ",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "似",
+            "jyutping": "ci5",
+            "candidates": [
+              "ci5"
+            ]
+          },
+          {
+            "character": "輕",
+            "jyutping": "heng1",
+            "candidates": [
+              "heng1",
+              "hing1",
+              "heng6"
+            ]
+          },
+          {
+            "character": "舔",
+            "jyutping": "tim2",
+            "candidates": [
+              "tim2",
+              "lem2"
+            ]
+          },
+          {
+            "character": "著",
+            "jyutping": "zoek6",
+            "candidates": [
+              "zoek6",
+              "zoek3",
+              "zyu3"
+            ]
+          },
+          {
+            "character": "瓶",
+            "jyutping": "ping4",
+            "candidates": [
+              "ping4",
+              "ping2",
+              "peng4",
+              "peng5"
+            ]
+          },
+          {
+            "character": "內",
+            "jyutping": "noi6",
+            "candidates": [
+              "noi6",
+              "naap6",
+              "noi2",
+              "si1",
+              "noi3",
+              "laap6",
+              "loi6"
+            ]
+          },
+          {
+            "character": "那",
+            "jyutping": "naa5",
+            "candidates": [
+              "naa5",
+              "naa1",
+              "naa4",
+              "no4",
+              "no6",
+              "no1",
+              "no5",
+              "naa6",
+              "naa2",
+              "laa1",
+              "lo1",
+              "naa3",
+              "laa5",
+              "laa4",
+              "lo4"
+            ]
+          },
+          {
+            "character": "些",
+            "jyutping": "se1",
+            "candidates": [
+              "se1",
+              "so1",
+              "sai3",
+              "so3",
+              "saa1"
+            ]
+          },
+          {
+            "character": "蜜",
+            "jyutping": "mat6",
+            "candidates": [
+              "mat6"
+            ]
+          },
+          {
+            "character": "糖",
+            "jyutping": "tong4",
+            "candidates": [
+              "tong4",
+              "tong2"
+            ]
+          }
+        ],
+        "spoken": "忽然成件事變得好迷人，好似輕輕舔到樽入面嗰啲蜜糖。",
+        "note": "",
+        "recordedWordTimings": [
+          [
+            0,
+            1,
+            0.1,
+            0.35
+          ],
+          [
+            1,
+            2,
+            0.35,
+            0.5625
+          ],
+          [
+            2,
+            3,
+            0.5625,
+            0.7125
+          ],
+          [
+            3,
+            4,
+            0.7125,
+            0.8875
+          ],
+          [
+            5,
+            6,
+            0.8875,
+            1.1125
+          ],
+          [
+            6,
+            7,
+            1.1125,
+            1.325
+          ],
+          [
+            7,
+            8,
+            1.325,
+            1.5375
+          ],
+          [
+            8,
+            9,
+            1.5375,
+            1.7125
+          ],
+          [
+            9,
+            10,
+            1.7125,
+            1.8875
+          ],
+          [
+            10,
+            11,
+            1.8875,
+            2.0625
+          ],
+          [
+            11,
+            13,
+            2.0625,
+            2.4375
+          ],
+          [
+            13,
+            14,
+            2.4375,
+            2.6
+          ],
+          [
+            14,
+            15,
+            2.6,
+            2.975
+          ]
+        ]
+      },
+      {
+        "text": "段段入扣情傾身邊這個",
+        "stanza": false,
+        "units": [
+          {
+            "character": "段",
+            "jyutping": "dyun6",
+            "candidates": [
+              "dyun6"
+            ]
+          },
+          {
+            "character": "段",
+            "jyutping": "dyun6",
+            "candidates": [
+              "dyun6"
+            ]
+          },
+          {
+            "character": "入",
+            "jyutping": "jap6",
+            "candidates": [
+              "jap6"
+            ]
+          },
+          {
+            "character": "扣",
+            "jyutping": "kau3",
+            "candidates": [
+              "kau3",
+              "kau2"
+            ]
+          },
+          {
+            "character": "情",
+            "jyutping": "cing4",
+            "candidates": [
+              "cing4",
+              "cing2"
+            ]
+          },
+          {
+            "character": "傾",
+            "jyutping": "king1",
+            "candidates": [
+              "king1"
+            ]
+          },
+          {
+            "character": "身",
+            "jyutping": "san1",
+            "candidates": [
+              "san1",
+              "gyun1",
+              "kin4",
+              "jyun4",
+              "saan1"
+            ]
+          },
+          {
+            "character": "邊",
+            "jyutping": "bin1",
+            "candidates": [
+              "bin1",
+              "bin6"
+            ]
+          },
+          {
+            "character": "這",
+            "jyutping": "ze5",
+            "candidates": [
+              "ze5",
+              "ze2",
+              "ze3"
+            ]
+          },
+          {
+            "character": "個",
+            "jyutping": "go3",
+            "candidates": [
+              "go3",
+              "go2",
+              "go6"
+            ]
+          }
+        ],
+        "spoken": "一段接一段嘅感情扣得咁實，傾晒喺而家身邊呢個人身上。",
+        "note": "",
+        "recordedWordTimings": [
+          [
+            0,
+            1,
+            0.1,
+            0.3625
+          ],
+          [
+            1,
+            2,
+            0.3625,
+            0.5375
+          ],
+          [
+            2,
+            3,
+            0.5375,
+            0.6875
+          ],
+          [
+            3,
+            5,
+            0.6875,
+            1.1125
+          ],
+          [
+            5,
+            6,
+            1.1125,
+            1.3375
+          ],
+          [
+            6,
+            8,
+            1.3375,
+            1.775
+          ],
+          [
+            8,
+            10,
+            1.775,
+            2.3125
+          ]
+        ]
+      },
+      {
+        "text": "人經已為你輕狂",
+        "stanza": false,
+        "units": [
+          {
+            "character": "人",
+            "jyutping": "jan4",
+            "candidates": [
+              "jan4",
+              "jan2",
+              "jan1"
+            ]
+          },
+          {
+            "character": "經",
+            "jyutping": "ging1",
+            "candidates": [
+              "ging1",
+              "gaang1"
+            ]
+          },
+          {
+            "character": "已",
+            "jyutping": "ji5",
+            "candidates": [
+              "ji5"
+            ]
+          },
+          {
+            "character": "為",
+            "jyutping": "wai6",
+            "candidates": [
+              "wai6",
+              "wai4",
+              "wai2"
+            ]
+          },
+          {
+            "character": "你",
+            "jyutping": "nei5",
+            "candidates": [
+              "nei5",
+              "lei5"
+            ]
+          },
+          {
+            "character": "輕",
+            "jyutping": "hing1",
+            "candidates": [
+              "hing1",
+              "heng1",
+              "heng6"
+            ]
+          },
+          {
+            "character": "狂",
+            "jyutping": "kwong4",
+            "candidates": [
+              "kwong4",
+              "kong4"
+            ]
+          }
+        ],
+        "spoken": "我已經為咗你痴到有啲過咗頭。",
+        "note": "",
+        "recordedWordTimings": [
+          [
+            0,
+            1,
+            0.1,
+            0.4
+          ],
+          [
+            1,
+            2,
+            0.4,
+            0.6
+          ],
+          [
+            2,
+            3,
+            0.6,
+            0.7375
+          ],
+          [
+            3,
+            4,
+            0.7375,
+            0.925
+          ],
+          [
+            4,
+            5,
+            0.925,
+            1.125
+          ],
+          [
+            5,
+            7,
+            1.125,
+            1.7125
+          ]
+        ]
+      },
+      {
+        "text": "心想要更多 抱住野火 偷吃禁果",
+        "stanza": false,
+        "units": [
+          {
+            "character": "心",
+            "jyutping": "sam1",
+            "candidates": [
+              "sam1",
+              "san1"
+            ]
+          },
+          {
+            "character": "想",
+            "jyutping": "soeng2",
+            "candidates": [
+              "soeng2"
+            ]
+          },
+          {
+            "character": "要",
+            "jyutping": "jiu3",
+            "candidates": [
+              "jiu3",
+              "jiu2",
+              "jiu1"
+            ]
+          },
+          {
+            "character": "更",
+            "jyutping": "gang3",
+            "candidates": [
+              "gang3",
+              "gaang1",
+              "gang1",
+              "ngang3"
+            ]
+          },
+          {
+            "character": "多",
+            "jyutping": "do1",
+            "candidates": [
+              "do1",
+              "doe1"
+            ]
+          },
+          {
+            "character": " ",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "抱",
+            "jyutping": "pou5",
+            "candidates": [
+              "pou5",
+              "paau1",
+              "bou6"
+            ]
+          },
+          {
+            "character": "住",
+            "jyutping": "zyu6",
+            "candidates": [
+              "zyu6",
+              "zyu2"
+            ]
+          },
+          {
+            "character": "野",
+            "jyutping": "je5",
+            "candidates": [
+              "je5",
+              "je2"
+            ]
+          },
+          {
+            "character": "火",
+            "jyutping": "fo2",
+            "candidates": [
+              "fo2"
+            ]
+          },
+          {
+            "character": " ",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "偷",
+            "jyutping": "tau1",
+            "candidates": [
+              "tau1"
+            ]
+          },
+          {
+            "character": "吃",
+            "jyutping": "hek3",
+            "candidates": [
+              "hek3",
+              "gat1",
+              "hat1",
+              "jaak3",
+              "gat6"
+            ]
+          },
+          {
+            "character": "禁",
+            "jyutping": "gam3",
+            "candidates": [
+              "gam3",
+              "kam1",
+              "gam1"
+            ]
+          },
+          {
+            "character": "果",
+            "jyutping": "gwo2",
+            "candidates": [
+              "gwo2",
+              "gu2",
+              "go2"
+            ]
+          }
+        ],
+        "spoken": "個心要更多，明知似攬住團野火，都想試下唔應該掂嗰樣嘢。",
+        "note": "",
+        "recordedWordTimings": [
+          [
+            0,
+            1,
+            0.1,
+            0.4
+          ],
+          [
+            1,
+            3,
+            0.4,
+            0.775
+          ],
+          [
+            3,
+            4,
+            0.775,
+            1.0
+          ],
+          [
+            4,
+            5,
+            1.0,
+            1.1375
+          ],
+          [
+            6,
+            8,
+            1.1375,
+            1.575
+          ],
+          [
+            8,
+            10,
+            1.575,
+            1.925
+          ],
+          [
+            11,
+            13,
+            1.925,
+            2.3375
+          ],
+          [
+            13,
+            15,
+            2.3375,
+            2.9
+          ]
+        ]
+      },
+      {
+        "text": "然而維護你真心的我",
+        "stanza": true,
+        "units": [
+          {
+            "character": "然",
+            "jyutping": "jin4",
+            "candidates": [
+              "jin4",
+              "jin2"
+            ]
+          },
+          {
+            "character": "而",
+            "jyutping": "ji4",
+            "candidates": [
+              "ji4",
+              "nang4",
+              "ji2",
+              "lang4"
+            ]
+          },
+          {
+            "character": "維",
+            "jyutping": "wai4",
+            "candidates": [
+              "wai4",
+              "jung1"
+            ]
+          },
+          {
+            "character": "護",
+            "jyutping": "wu6",
+            "candidates": [
+              "wu6"
+            ]
+          },
+          {
+            "character": "你",
+            "jyutping": "nei5",
+            "candidates": [
+              "nei5",
+              "lei5"
+            ]
+          },
+          {
+            "character": "真",
+            "jyutping": "zan1",
+            "candidates": [
+              "zan1"
+            ]
+          },
+          {
+            "character": "心",
+            "jyutping": "sam1",
+            "candidates": [
+              "sam1",
+              "san1"
+            ]
+          },
+          {
+            "character": "的",
+            "jyutping": "dik1",
+            "candidates": [
+              "dik1"
+            ]
+          },
+          {
+            "character": "我",
+            "jyutping": "ngo5",
+            "candidates": [
+              "ngo5",
+              "o5"
+            ]
+          }
+        ],
+        "spoken": "但我係真心想護住你。",
+        "note": "",
+        "recordedWordTimings": [
+          [
+            0,
+            2,
+            0.1,
+            0.475
+          ],
+          [
+            2,
+            4,
+            0.475,
+            0.85
+          ],
+          [
+            4,
+            5,
+            0.85,
+            1.0625
+          ],
+          [
+            5,
+            7,
+            1.0625,
+            1.475
+          ],
+          [
+            7,
+            8,
+            1.475,
+            1.575
+          ],
+          [
+            8,
+            9,
+            1.575,
+            1.95
+          ]
+        ]
+      },
+      {
+        "text": "別要讓你共我闖這一個禍",
+        "stanza": false,
+        "units": [
+          {
+            "character": "別",
+            "jyutping": "bit6",
+            "candidates": [
+              "bit6",
+              "bit3"
+            ]
+          },
+          {
+            "character": "要",
+            "jyutping": "jiu3",
+            "candidates": [
+              "jiu3",
+              "jiu2",
+              "jiu1"
+            ]
+          },
+          {
+            "character": "讓",
+            "jyutping": "joeng6",
+            "candidates": [
+              "joeng6"
+            ]
+          },
+          {
+            "character": "你",
+            "jyutping": "nei5",
+            "candidates": [
+              "nei5",
+              "lei5"
+            ]
+          },
+          {
+            "character": "共",
+            "jyutping": "gung6",
+            "candidates": [
+              "gung6",
+              "gung2",
+              "gung1",
+              "gung4"
+            ]
+          },
+          {
+            "character": "我",
+            "jyutping": "ngo5",
+            "candidates": [
+              "ngo5",
+              "o5"
+            ]
+          },
+          {
+            "character": "闖",
+            "jyutping": "cong2",
+            "candidates": [
+              "cong2",
+              "cam3",
+              "cong3"
+            ]
+          },
+          {
+            "character": "這",
+            "jyutping": "ze5",
+            "candidates": [
+              "ze5",
+              "ze2",
+              "ze3"
+            ]
+          },
+          {
+            "character": "一",
+            "jyutping": "jat1",
+            "candidates": [
+              "jat1"
+            ]
+          },
+          {
+            "character": "個",
+            "jyutping": "go3",
+            "candidates": [
+              "go3",
+              "go2",
+              "go6"
+            ]
+          },
+          {
+            "character": "禍",
+            "jyutping": "wo6",
+            "candidates": [
+              "wo6",
+              "wo5"
+            ]
+          }
+        ],
+        "spoken": "唔想我哋兩個一時衝動，搞出一場禍。",
+        "note": "",
+        "recordedWordTimings": [
+          [
+            0,
+            1,
+            0.1,
+            0.325
+          ],
+          [
+            1,
+            2,
+            0.325,
+            0.45
+          ],
+          [
+            2,
+            3,
+            0.45,
+            0.6625
+          ],
+          [
+            3,
+            4,
+            0.6625,
+            0.825
+          ],
+          [
+            4,
+            5,
+            0.825,
+            1.0125
+          ],
+          [
+            5,
+            6,
+            1.0125,
+            1.175
+          ],
+          [
+            6,
+            7,
+            1.175,
+            1.45
+          ],
+          [
+            7,
+            8,
+            1.45,
+            1.6125
+          ],
+          [
+            8,
+            9,
+            1.6125,
+            1.7375
+          ],
+          [
+            9,
+            10,
+            1.7375,
+            1.85
+          ],
+          [
+            10,
+            11,
+            1.85,
+            2.2
+          ]
+        ]
+      },
+      {
+        "text": "和你碰過共擦過臉龐 情就這麼",
+        "stanza": false,
+        "units": [
+          {
+            "character": "和",
+            "jyutping": "wo4",
+            "candidates": [
+              "wo4",
+              "wo6",
+              "wu4",
+              "gwo3",
+              "wo2",
+              "wo1",
+              "go3"
+            ]
+          },
+          {
+            "character": "你",
+            "jyutping": "nei5",
+            "candidates": [
+              "nei5",
+              "lei5"
+            ]
+          },
+          {
+            "character": "碰",
+            "jyutping": "pung3",
+            "candidates": [
+              "pung3"
+            ]
+          },
+          {
+            "character": "過",
+            "jyutping": "gwo3",
+            "candidates": [
+              "gwo3",
+              "gwo1",
+              "go2",
+              "gwo2",
+              "go1",
+              "go3",
+              "go4"
+            ]
+          },
+          {
+            "character": "共",
+            "jyutping": "gung6",
+            "candidates": [
+              "gung6",
+              "gung2",
+              "gung1",
+              "gung4"
+            ]
+          },
+          {
+            "character": "擦",
+            "jyutping": "caat3",
+            "candidates": [
+              "caat3",
+              "caat2",
+              "caat4"
+            ]
+          },
+          {
+            "character": "過",
+            "jyutping": "gwo3",
+            "candidates": [
+              "gwo3",
+              "gwo1",
+              "go2",
+              "gwo2",
+              "go1",
+              "go3",
+              "go4"
+            ]
+          },
+          {
+            "character": "臉",
+            "jyutping": "lim5",
+            "candidates": [
+              "lim5",
+              "lim6",
+              "min6"
+            ]
+          },
+          {
+            "character": "龐",
+            "jyutping": "pong4",
+            "candidates": [
+              "pong4",
+              "lung4"
+            ]
+          },
+          {
+            "character": " ",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "情",
+            "jyutping": "cing4",
+            "candidates": [
+              "cing4",
+              "cing2"
+            ]
+          },
+          {
+            "character": "就",
+            "jyutping": "zau6",
+            "candidates": [
+              "zau6"
+            ]
+          },
+          {
+            "character": "這",
+            "jyutping": "ze2",
+            "candidates": [
+              "ze2",
+              "ze5",
+              "ze3"
+            ]
+          },
+          {
+            "character": "麼",
+            "jyutping": "mo1",
+            "candidates": [
+              "mo1",
+              "maa1",
+              "mo5"
+            ]
+          }
+        ],
+        "spoken": "同你接觸過，塊面擦過塊面，份情就咁樣開始。",
+        "note": "",
+        "recordedWordTimings": [
+          [
+            0,
+            1,
+            0.1,
+            0.325
+          ],
+          [
+            1,
+            2,
+            0.325,
+            0.5125
+          ],
+          [
+            2,
+            3,
+            0.5125,
+            0.7375
+          ],
+          [
+            3,
+            4,
+            0.7375,
+            0.9125
+          ],
+          [
+            4,
+            5,
+            0.9125,
+            1.1125
+          ],
+          [
+            5,
+            6,
+            1.1125,
+            1.3125
+          ],
+          [
+            6,
+            7,
+            1.3125,
+            1.5125
+          ],
+          [
+            7,
+            9,
+            1.5125,
+            1.925
+          ],
+          [
+            10,
+            11,
+            1.925,
+            2.1375
+          ],
+          [
+            11,
+            12,
+            2.1375,
+            2.3
+          ],
+          [
+            12,
+            14,
+            2.3,
+            2.7875
+          ]
+        ]
+      },
+      {
+        "text": "我處處為你小心想過 別要讓你出錯",
+        "stanza": false,
+        "units": [
+          {
+            "character": "我",
+            "jyutping": "ngo5",
+            "candidates": [
+              "ngo5",
+              "o5"
+            ]
+          },
+          {
+            "character": "處",
+            "jyutping": "cyu5",
+            "candidates": [
+              "cyu5",
+              "cyu3",
+              "cyu2",
+              "syu3",
+              "syu2"
+            ]
+          },
+          {
+            "character": "處",
+            "jyutping": "cyu5",
+            "candidates": [
+              "cyu5",
+              "cyu3",
+              "cyu2",
+              "syu3",
+              "syu2"
+            ]
+          },
+          {
+            "character": "為",
+            "jyutping": "wai6",
+            "candidates": [
+              "wai6",
+              "wai4",
+              "wai2"
+            ]
+          },
+          {
+            "character": "你",
+            "jyutping": "nei5",
+            "candidates": [
+              "nei5",
+              "lei5"
+            ]
+          },
+          {
+            "character": "小",
+            "jyutping": "siu2",
+            "candidates": [
+              "siu2"
+            ]
+          },
+          {
+            "character": "心",
+            "jyutping": "sam1",
+            "candidates": [
+              "sam1",
+              "san1"
+            ]
+          },
+          {
+            "character": "想",
+            "jyutping": "soeng2",
+            "candidates": [
+              "soeng2"
+            ]
+          },
+          {
+            "character": "過",
+            "jyutping": "gwo3",
+            "candidates": [
+              "gwo3",
+              "gwo1",
+              "go2",
+              "gwo2",
+              "go1",
+              "go3",
+              "go4"
+            ]
+          },
+          {
+            "character": " ",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "別",
+            "jyutping": "bit6",
+            "candidates": [
+              "bit6",
+              "bit3"
+            ]
+          },
+          {
+            "character": "要",
+            "jyutping": "jiu3",
+            "candidates": [
+              "jiu3",
+              "jiu2",
+              "jiu1"
+            ]
+          },
+          {
+            "character": "讓",
+            "jyutping": "joeng6",
+            "candidates": [
+              "joeng6"
+            ]
+          },
+          {
+            "character": "你",
+            "jyutping": "nei5",
+            "candidates": [
+              "nei5",
+              "lei5"
+            ]
+          },
+          {
+            "character": "出",
+            "jyutping": "ceot1",
+            "candidates": [
+              "ceot1",
+              "cet1",
+              "cyut1"
+            ]
+          },
+          {
+            "character": "錯",
+            "jyutping": "co3",
+            "candidates": [
+              "co3",
+              "cok3",
+              "cou3",
+              "laap6"
+            ]
+          }
+        ],
+        "spoken": "我樣樣都先替你諗清楚，唔想令你行錯一步。",
+        "note": "",
+        "recordedWordTimings": [
+          [
+            0,
+            1,
+            0.1,
+            0.325
+          ],
+          [
+            1,
+            3,
+            0.325,
+            0.7125
+          ],
+          [
+            3,
+            4,
+            0.7125,
+            0.8875
+          ],
+          [
+            4,
+            5,
+            0.8875,
+            1.0625
+          ],
+          [
+            5,
+            7,
+            1.0625,
+            1.475
+          ],
+          [
+            7,
+            8,
+            1.475,
+            1.7
+          ],
+          [
+            8,
+            9,
+            1.7,
+            1.95
+          ],
+          [
+            10,
+            11,
+            1.95,
+            2.1375
+          ],
+          [
+            11,
+            12,
+            2.1375,
+            2.25
+          ],
+          [
+            12,
+            13,
+            2.25,
+            2.45
+          ],
+          [
+            13,
+            14,
+            2.45,
+            2.5875
+          ],
+          [
+            14,
+            16,
+            2.5875,
+            3.1125
+          ]
+        ]
+      },
+      {
+        "text": "想會是極神秘 卻又承認是過火",
+        "stanza": false,
+        "units": [
+          {
+            "character": "想",
+            "jyutping": "soeng2",
+            "candidates": [
+              "soeng2"
+            ]
+          },
+          {
+            "character": "會",
+            "jyutping": "wui5",
+            "candidates": [
+              "wui5",
+              "wui6",
+              "wui2",
+              "wui3",
+              "kui2",
+              "kui3",
+              "kwui2"
+            ]
+          },
+          {
+            "character": "是",
+            "jyutping": "si6",
+            "candidates": [
+              "si6",
+              "si2"
+            ]
+          },
+          {
+            "character": "極",
+            "jyutping": "gik6",
+            "candidates": [
+              "gik6",
+              "gik1"
+            ]
+          },
+          {
+            "character": "神",
+            "jyutping": "san4",
+            "candidates": [
+              "san4",
+              "san1",
+              "san2"
+            ]
+          },
+          {
+            "character": "秘",
+            "jyutping": "bei3",
+            "candidates": [
+              "bei3",
+              "bai3"
+            ]
+          },
+          {
+            "character": " ",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "卻",
+            "jyutping": "koek3",
+            "candidates": [
+              "koek3"
+            ]
+          },
+          {
+            "character": "又",
+            "jyutping": "jau6",
+            "candidates": [
+              "jau6"
+            ]
+          },
+          {
+            "character": "承",
+            "jyutping": "sing4",
+            "candidates": [
+              "sing4",
+              "cing2"
+            ]
+          },
+          {
+            "character": "認",
+            "jyutping": "jing6",
+            "candidates": [
+              "jing6",
+              "jing2",
+              "jan6"
+            ]
+          },
+          {
+            "character": "是",
+            "jyutping": "si6",
+            "candidates": [
+              "si6",
+              "si2"
+            ]
+          },
+          {
+            "character": "過",
+            "jyutping": "gwo3",
+            "candidates": [
+              "gwo3",
+              "gwo1",
+              "go2",
+              "gwo2",
+              "go1",
+              "go3",
+              "go4"
+            ]
+          },
+          {
+            "character": "火",
+            "jyutping": "fo2",
+            "candidates": [
+              "fo2"
+            ]
+          }
+        ],
+        "spoken": "諗起呢段關係，覺得又神秘，但亦知自己有啲過火。",
+        "note": "",
+        "recordedWordTimings": [
+          [
+            0,
+            1,
+            0.1,
+            0.45
+          ],
+          [
+            1,
+            2,
+            0.45,
+            0.5625
+          ],
+          [
+            2,
+            3,
+            0.5625,
+            0.775
+          ],
+          [
+            3,
+            4,
+            0.775,
+            0.925
+          ],
+          [
+            4,
+            6,
+            0.925,
+            1.325
+          ],
+          [
+            7,
+            8,
+            1.325,
+            1.575
+          ],
+          [
+            8,
+            9,
+            1.575,
+            1.7375
+          ],
+          [
+            9,
+            11,
+            1.7375,
+            2.1125
+          ],
+          [
+            11,
+            12,
+            2.1125,
+            2.3125
+          ],
+          [
+            12,
+            14,
+            2.3125,
+            2.925
+          ]
+        ]
+      },
+      {
+        "text": "愈是望你 愈難自欺",
+        "stanza": true,
+        "units": [
+          {
+            "character": "愈",
+            "jyutping": "jyu6",
+            "candidates": [
+              "jyu6",
+              "jyut6"
+            ]
+          },
+          {
+            "character": "是",
+            "jyutping": "si6",
+            "candidates": [
+              "si6",
+              "si2"
+            ]
+          },
+          {
+            "character": "望",
+            "jyutping": "mong6",
+            "candidates": [
+              "mong6",
+              "mong4",
+              "mong2"
+            ]
+          },
+          {
+            "character": "你",
+            "jyutping": "nei5",
+            "candidates": [
+              "nei5",
+              "lei5"
+            ]
+          },
+          {
+            "character": " ",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "愈",
+            "jyutping": "jyu6",
+            "candidates": [
+              "jyu6",
+              "jyut6"
+            ]
+          },
+          {
+            "character": "難",
+            "jyutping": "naan4",
+            "candidates": [
+              "naan4",
+              "naan6",
+              "no4",
+              "laan4",
+              "lo4",
+              "laan6"
+            ]
+          },
+          {
+            "character": "自",
+            "jyutping": "zi6",
+            "candidates": [
+              "zi6",
+              "zi2",
+              "gi6"
+            ]
+          },
+          {
+            "character": "欺",
+            "jyutping": "hei1",
+            "candidates": [
+              "hei1"
+            ]
+          }
+        ],
+        "spoken": "越望住你，我越難扮自己冇動過心。",
+        "note": "",
+        "recordedWordTimings": [
+          [
+            0,
+            1,
+            0.1,
+            0.275
+          ],
+          [
+            1,
+            2,
+            0.275,
+            0.4875
+          ],
+          [
+            2,
+            3,
+            0.4875,
+            0.725
+          ],
+          [
+            3,
+            4,
+            0.725,
+            0.8875
+          ],
+          [
+            5,
+            6,
+            0.8875,
+            1.0625
+          ],
+          [
+            6,
+            7,
+            1.0625,
+            1.275
+          ],
+          [
+            7,
+            9,
+            1.275,
+            1.8375
+          ]
+        ]
+      },
+      {
+        "text": "看著你使我未能自己",
+        "stanza": false,
+        "units": [
+          {
+            "character": "看",
+            "jyutping": "hon3",
+            "candidates": [
+              "hon3",
+              "hon1"
+            ]
+          },
+          {
+            "character": "著",
+            "jyutping": "zoek6",
+            "candidates": [
+              "zoek6",
+              "zoek3",
+              "zyu3"
+            ]
+          },
+          {
+            "character": "你",
+            "jyutping": "nei5",
+            "candidates": [
+              "nei5",
+              "lei5"
+            ]
+          },
+          {
+            "character": "使",
+            "jyutping": "si2",
+            "candidates": [
+              "si2",
+              "sai2",
+              "si3",
+              "si5"
+            ]
+          },
+          {
+            "character": "我",
+            "jyutping": "ngo5",
+            "candidates": [
+              "ngo5",
+              "o5"
+            ]
+          },
+          {
+            "character": "未",
+            "jyutping": "mei6",
+            "candidates": [
+              "mei6"
+            ]
+          },
+          {
+            "character": "能",
+            "jyutping": "nang4",
+            "candidates": [
+              "nang4",
+              "toi4",
+              "noi6",
+              "lan1",
+              "lang1",
+              "lan4",
+              "lang4",
+              "leng4"
+            ]
+          },
+          {
+            "character": "自",
+            "jyutping": "zi6",
+            "candidates": [
+              "zi6",
+              "zi2",
+              "gi6"
+            ]
+          },
+          {
+            "character": "己",
+            "jyutping": "gei2",
+            "candidates": [
+              "gei2",
+              "gei1",
+              "gi1",
+              "gi6"
+            ]
+          }
+        ],
+        "spoken": "一見到你，個心就唔受自己控制。",
+        "note": "",
+        "recordedWordTimings": [
+          [
+            0,
+            1,
+            0.1,
+            0.425
+          ],
+          [
+            1,
+            2,
+            0.425,
+            0.5875
+          ],
+          [
+            2,
+            3,
+            0.5875,
+            0.75
+          ],
+          [
+            3,
+            4,
+            0.75,
+            0.9625
+          ],
+          [
+            4,
+            5,
+            0.9625,
+            1.1375
+          ],
+          [
+            5,
+            7,
+            1.1375,
+            1.525
+          ],
+          [
+            7,
+            9,
+            1.525,
+            2.0875
+          ]
+        ]
+      },
+      {
+        "text": "我是全不得已",
+        "stanza": false,
+        "units": [
+          {
+            "character": "我",
+            "jyutping": "ngo5",
+            "candidates": [
+              "ngo5",
+              "o5"
+            ]
+          },
+          {
+            "character": "是",
+            "jyutping": "si6",
+            "candidates": [
+              "si6",
+              "si2"
+            ]
+          },
+          {
+            "character": "全",
+            "jyutping": "cyun4",
+            "candidates": [
+              "cyun4",
+              "cyun2",
+              "cyun1"
+            ]
+          },
+          {
+            "character": "不",
+            "jyutping": "bat1",
+            "candidates": [
+              "bat1",
+              "fau2",
+              "pei1"
+            ]
+          },
+          {
+            "character": "得",
+            "jyutping": "dak1",
+            "candidates": [
+              "dak1",
+              "dat1"
+            ]
+          },
+          {
+            "character": "已",
+            "jyutping": "ji5",
+            "candidates": [
+              "ji5"
+            ]
+          }
+        ],
+        "spoken": "去到呢一步，我實在冇其他辦法。",
+        "note": "",
+        "recordedWordTimings": [
+          [
+            0,
+            1,
+            0.1,
+            0.325
+          ],
+          [
+            1,
+            2,
+            0.325,
+            0.525
+          ],
+          [
+            2,
+            3,
+            0.525,
+            0.7625
+          ],
+          [
+            3,
+            6,
+            0.7625,
+            1.4125
+          ]
+        ]
+      },
+      {
+        "text": "至今愛你愛到要想躲你",
+        "stanza": false,
+        "units": [
+          {
+            "character": "至",
+            "jyutping": "zi3",
+            "candidates": [
+              "zi3"
+            ]
+          },
+          {
+            "character": "今",
+            "jyutping": "gam1",
+            "candidates": [
+              "gam1"
+            ]
+          },
+          {
+            "character": "愛",
+            "jyutping": "oi3",
+            "candidates": [
+              "oi3",
+              "ngoi3"
+            ]
+          },
+          {
+            "character": "你",
+            "jyutping": "nei5",
+            "candidates": [
+              "nei5",
+              "lei5"
+            ]
+          },
+          {
+            "character": "愛",
+            "jyutping": "oi3",
+            "candidates": [
+              "oi3",
+              "ngoi3"
+            ]
+          },
+          {
+            "character": "到",
+            "jyutping": "dou3",
+            "candidates": [
+              "dou3",
+              "dou2"
+            ]
+          },
+          {
+            "character": "要",
+            "jyutping": "jiu3",
+            "candidates": [
+              "jiu3",
+              "jiu2",
+              "jiu1"
+            ]
+          },
+          {
+            "character": "想",
+            "jyutping": "soeng2",
+            "candidates": [
+              "soeng2"
+            ]
+          },
+          {
+            "character": "躲",
+            "jyutping": "do2",
+            "candidates": [
+              "do2"
+            ]
+          },
+          {
+            "character": "你",
+            "jyutping": "nei5",
+            "candidates": [
+              "nei5",
+              "lei5"
+            ]
+          }
+        ],
+        "spoken": "我已經愛你愛到，反而想搵個位避開你。",
+        "note": "",
+        "recordedWordTimings": [
+          [
+            0,
+            2,
+            0.1,
+            0.525
+          ],
+          [
+            2,
+            3,
+            0.525,
+            0.725
+          ],
+          [
+            3,
+            4,
+            0.725,
+            0.925
+          ],
+          [
+            4,
+            5,
+            0.925,
+            1.1125
+          ],
+          [
+            5,
+            6,
+            1.1125,
+            1.275
+          ],
+          [
+            6,
+            7,
+            1.275,
+            1.4375
+          ],
+          [
+            7,
+            8,
+            1.4375,
+            1.7
+          ],
+          [
+            8,
+            9,
+            1.7,
+            1.8375
+          ],
+          [
+            9,
+            10,
+            1.8375,
+            2.2
+          ]
+        ]
+      },
+      {
+        "text": "愈是望你 愈難自己",
+        "stanza": false,
+        "units": [
+          {
+            "character": "愈",
+            "jyutping": "jyu6",
+            "candidates": [
+              "jyu6",
+              "jyut6"
+            ]
+          },
+          {
+            "character": "是",
+            "jyutping": "si6",
+            "candidates": [
+              "si6",
+              "si2"
+            ]
+          },
+          {
+            "character": "望",
+            "jyutping": "mong6",
+            "candidates": [
+              "mong6",
+              "mong4",
+              "mong2"
+            ]
+          },
+          {
+            "character": "你",
+            "jyutping": "nei5",
+            "candidates": [
+              "nei5",
+              "lei5"
+            ]
+          },
+          {
+            "character": " ",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "愈",
+            "jyutping": "jyu6",
+            "candidates": [
+              "jyu6",
+              "jyut6"
+            ]
+          },
+          {
+            "character": "難",
+            "jyutping": "naan4",
+            "candidates": [
+              "naan4",
+              "naan6",
+              "no4",
+              "laan4",
+              "lo4",
+              "laan6"
+            ]
+          },
+          {
+            "character": "自",
+            "jyutping": "zi6",
+            "candidates": [
+              "zi6",
+              "zi2",
+              "gi6"
+            ]
+          },
+          {
+            "character": "己",
+            "jyutping": "gei2",
+            "candidates": [
+              "gei2",
+              "gei1",
+              "gi1",
+              "gi6"
+            ]
+          }
+        ],
+        "spoken": "越係望住你，我越制止唔到自己。",
+        "note": "",
+        "recordedWordTimings": [
+          [
+            0,
+            1,
+            0.1,
+            0.275
+          ],
+          [
+            1,
+            2,
+            0.275,
+            0.4875
+          ],
+          [
+            2,
+            3,
+            0.4875,
+            0.725
+          ],
+          [
+            3,
+            4,
+            0.725,
+            0.8875
+          ],
+          [
+            5,
+            6,
+            0.8875,
+            1.05
+          ],
+          [
+            6,
+            7,
+            1.05,
+            1.2625
+          ],
+          [
+            7,
+            9,
+            1.2625,
+            1.825
+          ]
+        ]
+      },
+      {
+        "text": "怕是愛太深重",
+        "stanza": false,
+        "units": [
+          {
+            "character": "怕",
+            "jyutping": "paa3",
+            "candidates": [
+              "paa3",
+              "paa2"
+            ]
+          },
+          {
+            "character": "是",
+            "jyutping": "si6",
+            "candidates": [
+              "si6",
+              "si2"
+            ]
+          },
+          {
+            "character": "愛",
+            "jyutping": "oi3",
+            "candidates": [
+              "oi3",
+              "ngoi3"
+            ]
+          },
+          {
+            "character": "太",
+            "jyutping": "taai3",
+            "candidates": [
+              "taai3",
+              "taai2"
+            ]
+          },
+          {
+            "character": "深",
+            "jyutping": "sam1",
+            "candidates": [
+              "sam1"
+            ]
+          },
+          {
+            "character": "重",
+            "jyutping": "cung5",
+            "candidates": [
+              "cung5",
+              "cung4",
+              "zung6",
+              "cung6"
+            ]
+          }
+        ],
+        "spoken": "我驚自己已經愛得太深、太重。",
+        "note": "",
+        "recordedWordTimings": [
+          [
+            0,
+            1,
+            0.1,
+            0.35
+          ],
+          [
+            1,
+            2,
+            0.35,
+            0.575
+          ],
+          [
+            2,
+            3,
+            0.575,
+            0.7875
+          ],
+          [
+            3,
+            4,
+            0.7875,
+            1.0
+          ],
+          [
+            4,
+            6,
+            1.0,
+            1.5625
+          ]
+        ]
+      },
+      {
+        "text": "便寧願刻意逃避",
+        "stanza": false,
+        "units": [
+          {
+            "character": "便",
+            "jyutping": "bin6",
+            "candidates": [
+              "bin6",
+              "bin2",
+              "pin4",
+              "pin2"
+            ]
+          },
+          {
+            "character": "寧",
+            "jyutping": "ning4",
+            "candidates": [
+              "ning4",
+              "ning6",
+              "ling4",
+              "ling6"
+            ]
+          },
+          {
+            "character": "願",
+            "jyutping": "jyun2",
+            "candidates": [
+              "jyun2",
+              "jyun6"
+            ]
+          },
+          {
+            "character": "刻",
+            "jyutping": "hak1",
+            "candidates": [
+              "hak1",
+              "haak1"
+            ]
+          },
+          {
+            "character": "意",
+            "jyutping": "ji3",
+            "candidates": [
+              "ji3",
+              "ji2",
+              "ji1"
+            ]
+          },
+          {
+            "character": "逃",
+            "jyutping": "tou4",
+            "candidates": [
+              "tou4"
+            ]
+          },
+          {
+            "character": "避",
+            "jyutping": "bei6",
+            "candidates": [
+              "bei6"
+            ]
+          }
+        ],
+        "spoken": "所以寧願特登同你保持距離。",
+        "note": "",
+        "recordedWordTimings": [
+          [
+            0,
+            1,
+            0.1,
+            0.325
+          ],
+          [
+            1,
+            3,
+            0.325,
+            0.6625
+          ],
+          [
+            3,
+            5,
+            0.6625,
+            1.0375
+          ],
+          [
+            5,
+            7,
+            1.0375,
+            1.65
+          ]
+        ]
+      },
+      {
+        "text": "免得胡思想你",
+        "stanza": false,
+        "units": [
+          {
+            "character": "免",
+            "jyutping": "min5",
+            "candidates": [
+              "min5",
+              "man6"
+            ]
+          },
+          {
+            "character": "得",
+            "jyutping": "dak1",
+            "candidates": [
+              "dak1",
+              "dat1"
+            ]
+          },
+          {
+            "character": "胡",
+            "jyutping": "wu4",
+            "candidates": [
+              "wu4",
+              "wu2",
+              "wu1"
+            ]
+          },
+          {
+            "character": "思",
+            "jyutping": "si1",
+            "candidates": [
+              "si1",
+              "si3",
+              "soi1"
+            ]
+          },
+          {
+            "character": "想",
+            "jyutping": "soeng2",
+            "candidates": [
+              "soeng2"
+            ]
+          },
+          {
+            "character": "你",
+            "jyutping": "nei5",
+            "candidates": [
+              "nei5",
+              "lei5"
+            ]
+          }
+        ],
+        "spoken": "免得個腦又一路亂咁諗起你。",
+        "note": "",
+        "recordedWordTimings": [
+          [
+            0,
+            2,
+            0.1,
+            0.5125
+          ],
+          [
+            2,
+            3,
+            0.5125,
+            0.65
+          ],
+          [
+            3,
+            5,
+            0.65,
+            1.1
+          ],
+          [
+            5,
+            6,
+            1.1,
+            1.4625
+          ]
+        ]
+      },
+      {
+        "text": "其實是我 總想總想你",
+        "stanza": true,
+        "units": [
+          {
+            "character": "其",
+            "jyutping": "kei4",
+            "candidates": [
+              "kei4",
+              "gei1",
+              "gei6"
+            ]
+          },
+          {
+            "character": "實",
+            "jyutping": "sat6",
+            "candidates": [
+              "sat6"
+            ]
+          },
+          {
+            "character": "是",
+            "jyutping": "si6",
+            "candidates": [
+              "si6",
+              "si2"
+            ]
+          },
+          {
+            "character": "我",
+            "jyutping": "ngo5",
+            "candidates": [
+              "ngo5",
+              "o5"
+            ]
+          },
+          {
+            "character": " ",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "總",
+            "jyutping": "zung2",
+            "candidates": [
+              "zung2"
+            ]
+          },
+          {
+            "character": "想",
+            "jyutping": "soeng2",
+            "candidates": [
+              "soeng2"
+            ]
+          },
+          {
+            "character": "總",
+            "jyutping": "zung2",
+            "candidates": [
+              "zung2"
+            ]
+          },
+          {
+            "character": "想",
+            "jyutping": "soeng2",
+            "candidates": [
+              "soeng2"
+            ]
+          },
+          {
+            "character": "你",
+            "jyutping": "nei5",
+            "candidates": [
+              "nei5",
+              "lei5"
+            ]
+          }
+        ],
+        "spoken": "真正放唔低嗰個係我，我個腦反覆都係諗住你。",
+        "note": "",
+        "recordedWordTimings": [
+          [
+            0,
+            2,
+            0.1,
+            0.5125
+          ],
+          [
+            2,
+            3,
+            0.5125,
+            0.725
+          ],
+          [
+            3,
+            4,
+            0.725,
+            0.925
+          ],
+          [
+            5,
+            6,
+            0.925,
+            1.1
+          ],
+          [
+            6,
+            7,
+            1.1,
+            1.375
+          ],
+          [
+            7,
+            8,
+            1.375,
+            1.5375
+          ],
+          [
+            8,
+            9,
+            1.5375,
+            1.75
+          ],
+          [
+            9,
+            10,
+            1.75,
+            2.1
+          ]
+        ]
+      },
+      {
+        "text": "只好躲開了你",
+        "stanza": false,
+        "units": [
+          {
+            "character": "只",
+            "jyutping": "zi2",
+            "candidates": [
+              "zi2",
+              "zek3",
+              "zi1",
+              "kei4"
+            ]
+          },
+          {
+            "character": "好",
+            "jyutping": "hou2",
+            "candidates": [
+              "hou2",
+              "hou3"
+            ]
+          },
+          {
+            "character": "躲",
+            "jyutping": "do2",
+            "candidates": [
+              "do2"
+            ]
+          },
+          {
+            "character": "開",
+            "jyutping": "hoi1",
+            "candidates": [
+              "hoi1"
+            ]
+          },
+          {
+            "character": "了",
+            "jyutping": "liu5",
+            "candidates": [
+              "liu5",
+              "liu1",
+              "liu4",
+              "laa1",
+              "liu2"
+            ]
+          },
+          {
+            "character": "你",
+            "jyutping": "nei5",
+            "candidates": [
+              "nei5",
+              "lei5"
+            ]
+          }
+        ],
+        "spoken": "最後唯有刻意行開，避一避你。",
+        "note": "",
+        "recordedWordTimings": [
+          [
+            0,
+            2,
+            0.1,
+            0.5375
+          ],
+          [
+            2,
+            3,
+            0.5375,
+            0.7375
+          ],
+          [
+            3,
+            4,
+            0.7375,
+            0.95
+          ],
+          [
+            4,
+            5,
+            0.95,
+            1.1
+          ],
+          [
+            5,
+            6,
+            1.1,
+            1.475
+          ]
+        ]
+      },
+      {
+        "text": "藏心中的慾火",
+        "stanza": false,
+        "units": [
+          {
+            "character": "藏",
+            "jyutping": "cong4",
+            "candidates": [
+              "cong4",
+              "zong6",
+              "zong1"
+            ]
+          },
+          {
+            "character": "心",
+            "jyutping": "sam1",
+            "candidates": [
+              "sam1",
+              "san1"
+            ]
+          },
+          {
+            "character": "中",
+            "jyutping": "zung1",
+            "candidates": [
+              "zung1",
+              "zung3"
+            ]
+          },
+          {
+            "character": "的",
+            "jyutping": "dik1",
+            "candidates": [
+              "dik1"
+            ]
+          },
+          {
+            "character": "慾",
+            "jyutping": "juk6",
+            "candidates": [
+              "juk6"
+            ]
+          },
+          {
+            "character": "火",
+            "jyutping": "fo2",
+            "candidates": [
+              "fo2"
+            ]
+          }
+        ],
+        "spoken": "呢團想要更多嘅火，我一路收埋喺心。",
+        "note": "",
+        "recordedWordTimings": [
+          [
+            0,
+            2,
+            0.1,
+            0.675
+          ],
+          [
+            2,
+            3,
+            0.675,
+            0.8625
+          ],
+          [
+            3,
+            4,
+            0.8625,
+            0.9875
+          ],
+          [
+            4,
+            6,
+            0.9875,
+            1.5375
+          ]
+        ]
+      },
+      {
+        "text": "是我起",
+        "stanza": false,
+        "units": [
+          {
+            "character": "是",
+            "jyutping": "si6",
+            "candidates": [
+              "si6",
+              "si2"
+            ]
+          },
+          {
+            "character": "我",
+            "jyutping": "ngo5",
+            "candidates": [
+              "ngo5",
+              "o5"
+            ]
+          },
+          {
+            "character": "起",
+            "jyutping": "hei2",
+            "candidates": [
+              "hei2"
+            ]
+          }
+        ],
+        "spoken": "講到底，係由我自己點起嗰團火。",
+        "note": "",
+        "recordedWordTimings": [
+          [
+            0,
+            1,
+            0.1,
+            0.4
+          ],
+          [
+            1,
+            2,
+            0.4,
+            0.6
+          ],
+          [
+            2,
+            3,
+            0.6,
+            0.975
+          ]
+        ]
+      },
+      {
+        "text": "愈是望你 愈難自欺",
+        "stanza": true,
+        "units": [
+          {
+            "character": "愈",
+            "jyutping": "jyu6",
+            "candidates": [
+              "jyu6",
+              "jyut6"
+            ]
+          },
+          {
+            "character": "是",
+            "jyutping": "si6",
+            "candidates": [
+              "si6",
+              "si2"
+            ]
+          },
+          {
+            "character": "望",
+            "jyutping": "mong6",
+            "candidates": [
+              "mong6",
+              "mong4",
+              "mong2"
+            ]
+          },
+          {
+            "character": "你",
+            "jyutping": "nei5",
+            "candidates": [
+              "nei5",
+              "lei5"
+            ]
+          },
+          {
+            "character": " ",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "愈",
+            "jyutping": "jyu6",
+            "candidates": [
+              "jyu6",
+              "jyut6"
+            ]
+          },
+          {
+            "character": "難",
+            "jyutping": "naan4",
+            "candidates": [
+              "naan4",
+              "naan6",
+              "no4",
+              "laan4",
+              "lo4",
+              "laan6"
+            ]
+          },
+          {
+            "character": "自",
+            "jyutping": "zi6",
+            "candidates": [
+              "zi6",
+              "zi2",
+              "gi6"
+            ]
+          },
+          {
+            "character": "欺",
+            "jyutping": "hei1",
+            "candidates": [
+              "hei1"
+            ]
+          }
+        ],
+        "spoken": "越望住你，我越難扮自己冇動過心。",
+        "note": "",
+        "recordedWordTimings": [
+          [
+            0,
+            1,
+            0.1,
+            0.275
+          ],
+          [
+            1,
+            2,
+            0.275,
+            0.4875
+          ],
+          [
+            2,
+            3,
+            0.4875,
+            0.725
+          ],
+          [
+            3,
+            4,
+            0.725,
+            0.8875
+          ],
+          [
+            5,
+            6,
+            0.8875,
+            1.0625
+          ],
+          [
+            6,
+            7,
+            1.0625,
+            1.275
+          ],
+          [
+            7,
+            9,
+            1.275,
+            1.8375
+          ]
+        ]
+      },
+      {
+        "text": "看著你使我未能自己",
+        "stanza": false,
+        "units": [
+          {
+            "character": "看",
+            "jyutping": "hon3",
+            "candidates": [
+              "hon3",
+              "hon1"
+            ]
+          },
+          {
+            "character": "著",
+            "jyutping": "zoek6",
+            "candidates": [
+              "zoek6",
+              "zoek3",
+              "zyu3"
+            ]
+          },
+          {
+            "character": "你",
+            "jyutping": "nei5",
+            "candidates": [
+              "nei5",
+              "lei5"
+            ]
+          },
+          {
+            "character": "使",
+            "jyutping": "si2",
+            "candidates": [
+              "si2",
+              "sai2",
+              "si3",
+              "si5"
+            ]
+          },
+          {
+            "character": "我",
+            "jyutping": "ngo5",
+            "candidates": [
+              "ngo5",
+              "o5"
+            ]
+          },
+          {
+            "character": "未",
+            "jyutping": "mei6",
+            "candidates": [
+              "mei6"
+            ]
+          },
+          {
+            "character": "能",
+            "jyutping": "nang4",
+            "candidates": [
+              "nang4",
+              "toi4",
+              "noi6",
+              "lan1",
+              "lang1",
+              "lan4",
+              "lang4",
+              "leng4"
+            ]
+          },
+          {
+            "character": "自",
+            "jyutping": "zi6",
+            "candidates": [
+              "zi6",
+              "zi2",
+              "gi6"
+            ]
+          },
+          {
+            "character": "己",
+            "jyutping": "gei2",
+            "candidates": [
+              "gei2",
+              "gei1",
+              "gi1",
+              "gi6"
+            ]
+          }
+        ],
+        "spoken": "一見到你，個心就唔受自己控制。",
+        "note": "",
+        "recordedWordTimings": [
+          [
+            0,
+            1,
+            0.1,
+            0.425
+          ],
+          [
+            1,
+            2,
+            0.425,
+            0.5875
+          ],
+          [
+            2,
+            3,
+            0.5875,
+            0.75
+          ],
+          [
+            3,
+            4,
+            0.75,
+            0.9625
+          ],
+          [
+            4,
+            5,
+            0.9625,
+            1.1375
+          ],
+          [
+            5,
+            7,
+            1.1375,
+            1.525
+          ],
+          [
+            7,
+            9,
+            1.525,
+            2.0875
+          ]
+        ]
+      },
+      {
+        "text": "我是全不得已",
+        "stanza": false,
+        "units": [
+          {
+            "character": "我",
+            "jyutping": "ngo5",
+            "candidates": [
+              "ngo5",
+              "o5"
+            ]
+          },
+          {
+            "character": "是",
+            "jyutping": "si6",
+            "candidates": [
+              "si6",
+              "si2"
+            ]
+          },
+          {
+            "character": "全",
+            "jyutping": "cyun4",
+            "candidates": [
+              "cyun4",
+              "cyun2",
+              "cyun1"
+            ]
+          },
+          {
+            "character": "不",
+            "jyutping": "bat1",
+            "candidates": [
+              "bat1",
+              "fau2",
+              "pei1"
+            ]
+          },
+          {
+            "character": "得",
+            "jyutping": "dak1",
+            "candidates": [
+              "dak1",
+              "dat1"
+            ]
+          },
+          {
+            "character": "已",
+            "jyutping": "ji5",
+            "candidates": [
+              "ji5"
+            ]
+          }
+        ],
+        "spoken": "去到呢一步，我實在冇其他辦法。",
+        "note": "",
+        "recordedWordTimings": [
+          [
+            0,
+            1,
+            0.1,
+            0.325
+          ],
+          [
+            1,
+            2,
+            0.325,
+            0.525
+          ],
+          [
+            2,
+            3,
+            0.525,
+            0.7625
+          ],
+          [
+            3,
+            6,
+            0.7625,
+            1.4125
+          ]
+        ]
+      },
+      {
+        "text": "至今愛你愛到要想躲你",
+        "stanza": false,
+        "units": [
+          {
+            "character": "至",
+            "jyutping": "zi3",
+            "candidates": [
+              "zi3"
+            ]
+          },
+          {
+            "character": "今",
+            "jyutping": "gam1",
+            "candidates": [
+              "gam1"
+            ]
+          },
+          {
+            "character": "愛",
+            "jyutping": "oi3",
+            "candidates": [
+              "oi3",
+              "ngoi3"
+            ]
+          },
+          {
+            "character": "你",
+            "jyutping": "nei5",
+            "candidates": [
+              "nei5",
+              "lei5"
+            ]
+          },
+          {
+            "character": "愛",
+            "jyutping": "oi3",
+            "candidates": [
+              "oi3",
+              "ngoi3"
+            ]
+          },
+          {
+            "character": "到",
+            "jyutping": "dou3",
+            "candidates": [
+              "dou3",
+              "dou2"
+            ]
+          },
+          {
+            "character": "要",
+            "jyutping": "jiu3",
+            "candidates": [
+              "jiu3",
+              "jiu2",
+              "jiu1"
+            ]
+          },
+          {
+            "character": "想",
+            "jyutping": "soeng2",
+            "candidates": [
+              "soeng2"
+            ]
+          },
+          {
+            "character": "躲",
+            "jyutping": "do2",
+            "candidates": [
+              "do2"
+            ]
+          },
+          {
+            "character": "你",
+            "jyutping": "nei5",
+            "candidates": [
+              "nei5",
+              "lei5"
+            ]
+          }
+        ],
+        "spoken": "我已經愛你愛到，反而想搵個位避開你。",
+        "note": "",
+        "recordedWordTimings": [
+          [
+            0,
+            2,
+            0.1,
+            0.525
+          ],
+          [
+            2,
+            3,
+            0.525,
+            0.725
+          ],
+          [
+            3,
+            4,
+            0.725,
+            0.925
+          ],
+          [
+            4,
+            5,
+            0.925,
+            1.1125
+          ],
+          [
+            5,
+            6,
+            1.1125,
+            1.275
+          ],
+          [
+            6,
+            7,
+            1.275,
+            1.4375
+          ],
+          [
+            7,
+            8,
+            1.4375,
+            1.7
+          ],
+          [
+            8,
+            9,
+            1.7,
+            1.8375
+          ],
+          [
+            9,
+            10,
+            1.8375,
+            2.2
+          ]
+        ]
+      },
+      {
+        "text": "愈是望你 愈難自己",
+        "stanza": false,
+        "units": [
+          {
+            "character": "愈",
+            "jyutping": "jyu6",
+            "candidates": [
+              "jyu6",
+              "jyut6"
+            ]
+          },
+          {
+            "character": "是",
+            "jyutping": "si6",
+            "candidates": [
+              "si6",
+              "si2"
+            ]
+          },
+          {
+            "character": "望",
+            "jyutping": "mong6",
+            "candidates": [
+              "mong6",
+              "mong4",
+              "mong2"
+            ]
+          },
+          {
+            "character": "你",
+            "jyutping": "nei5",
+            "candidates": [
+              "nei5",
+              "lei5"
+            ]
+          },
+          {
+            "character": " ",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "愈",
+            "jyutping": "jyu6",
+            "candidates": [
+              "jyu6",
+              "jyut6"
+            ]
+          },
+          {
+            "character": "難",
+            "jyutping": "naan4",
+            "candidates": [
+              "naan4",
+              "naan6",
+              "no4",
+              "laan4",
+              "lo4",
+              "laan6"
+            ]
+          },
+          {
+            "character": "自",
+            "jyutping": "zi6",
+            "candidates": [
+              "zi6",
+              "zi2",
+              "gi6"
+            ]
+          },
+          {
+            "character": "己",
+            "jyutping": "gei2",
+            "candidates": [
+              "gei2",
+              "gei1",
+              "gi1",
+              "gi6"
+            ]
+          }
+        ],
+        "spoken": "越係望住你，我越制止唔到自己。",
+        "note": "",
+        "recordedWordTimings": [
+          [
+            0,
+            1,
+            0.1,
+            0.275
+          ],
+          [
+            1,
+            2,
+            0.275,
+            0.4875
+          ],
+          [
+            2,
+            3,
+            0.4875,
+            0.725
+          ],
+          [
+            3,
+            4,
+            0.725,
+            0.8875
+          ],
+          [
+            5,
+            6,
+            0.8875,
+            1.05
+          ],
+          [
+            6,
+            7,
+            1.05,
+            1.2625
+          ],
+          [
+            7,
+            9,
+            1.2625,
+            1.825
+          ]
+        ]
+      },
+      {
+        "text": "怕是愛太深重",
+        "stanza": false,
+        "units": [
+          {
+            "character": "怕",
+            "jyutping": "paa3",
+            "candidates": [
+              "paa3",
+              "paa2"
+            ]
+          },
+          {
+            "character": "是",
+            "jyutping": "si6",
+            "candidates": [
+              "si6",
+              "si2"
+            ]
+          },
+          {
+            "character": "愛",
+            "jyutping": "oi3",
+            "candidates": [
+              "oi3",
+              "ngoi3"
+            ]
+          },
+          {
+            "character": "太",
+            "jyutping": "taai3",
+            "candidates": [
+              "taai3",
+              "taai2"
+            ]
+          },
+          {
+            "character": "深",
+            "jyutping": "sam1",
+            "candidates": [
+              "sam1"
+            ]
+          },
+          {
+            "character": "重",
+            "jyutping": "cung5",
+            "candidates": [
+              "cung5",
+              "cung4",
+              "zung6",
+              "cung6"
+            ]
+          }
+        ],
+        "spoken": "我驚自己已經愛得太深、太重。",
+        "note": "",
+        "recordedWordTimings": [
+          [
+            0,
+            1,
+            0.1,
+            0.35
+          ],
+          [
+            1,
+            2,
+            0.35,
+            0.575
+          ],
+          [
+            2,
+            3,
+            0.575,
+            0.7875
+          ],
+          [
+            3,
+            4,
+            0.7875,
+            1.0
+          ],
+          [
+            4,
+            6,
+            1.0,
+            1.5625
+          ]
+        ]
+      },
+      {
+        "text": "便寧願刻意逃避",
+        "stanza": false,
+        "units": [
+          {
+            "character": "便",
+            "jyutping": "bin6",
+            "candidates": [
+              "bin6",
+              "bin2",
+              "pin4",
+              "pin2"
+            ]
+          },
+          {
+            "character": "寧",
+            "jyutping": "ning4",
+            "candidates": [
+              "ning4",
+              "ning6",
+              "ling4",
+              "ling6"
+            ]
+          },
+          {
+            "character": "願",
+            "jyutping": "jyun2",
+            "candidates": [
+              "jyun2",
+              "jyun6"
+            ]
+          },
+          {
+            "character": "刻",
+            "jyutping": "hak1",
+            "candidates": [
+              "hak1",
+              "haak1"
+            ]
+          },
+          {
+            "character": "意",
+            "jyutping": "ji3",
+            "candidates": [
+              "ji3",
+              "ji2",
+              "ji1"
+            ]
+          },
+          {
+            "character": "逃",
+            "jyutping": "tou4",
+            "candidates": [
+              "tou4"
+            ]
+          },
+          {
+            "character": "避",
+            "jyutping": "bei6",
+            "candidates": [
+              "bei6"
+            ]
+          }
+        ],
+        "spoken": "所以寧願特登同你保持距離。",
+        "note": "",
+        "recordedWordTimings": [
+          [
+            0,
+            1,
+            0.1,
+            0.325
+          ],
+          [
+            1,
+            3,
+            0.325,
+            0.6625
+          ],
+          [
+            3,
+            5,
+            0.6625,
+            1.0375
+          ],
+          [
+            5,
+            7,
+            1.0375,
+            1.65
+          ]
+        ]
+      },
+      {
+        "text": "免得胡思想你",
+        "stanza": false,
+        "units": [
+          {
+            "character": "免",
+            "jyutping": "min5",
+            "candidates": [
+              "min5",
+              "man6"
+            ]
+          },
+          {
+            "character": "得",
+            "jyutping": "dak1",
+            "candidates": [
+              "dak1",
+              "dat1"
+            ]
+          },
+          {
+            "character": "胡",
+            "jyutping": "wu4",
+            "candidates": [
+              "wu4",
+              "wu2",
+              "wu1"
+            ]
+          },
+          {
+            "character": "思",
+            "jyutping": "si1",
+            "candidates": [
+              "si1",
+              "si3",
+              "soi1"
+            ]
+          },
+          {
+            "character": "想",
+            "jyutping": "soeng2",
+            "candidates": [
+              "soeng2"
+            ]
+          },
+          {
+            "character": "你",
+            "jyutping": "nei5",
+            "candidates": [
+              "nei5",
+              "lei5"
+            ]
+          }
+        ],
+        "spoken": "免得個腦又一路亂咁諗起你。",
+        "note": "",
+        "recordedWordTimings": [
+          [
+            0,
+            2,
+            0.1,
+            0.5125
+          ],
+          [
+            2,
+            3,
+            0.5125,
+            0.65
+          ],
+          [
+            3,
+            5,
+            0.65,
+            1.1
+          ],
+          [
+            5,
+            6,
+            1.1,
+            1.4625
+          ]
+        ]
+      }
+    ]
+  },
+  "dictionary": {
+    "entries": {},
+    "placements": [
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      []
+    ]
+  },
+  "library": {
+    "slug": "oi-nei-do-nei-can-hiu-dung",
+    "title": "愛你(躲你)",
+    "artist": "陳曉東",
+    "year": 1996,
+    "cover": "covers/oi-nei-do-nei-can-hiu-dung.webp",
+    "mood": "life",
+    "difficulty": "medium",
+    "tags": [
+      "粵語流行"
+    ],
+    "added_at": "2026-11-13",
+    "search_key": "愛你(躲你) 陳曉東 oi3 nei5 do2 nei5"
+  },
+  "audio": {
+    "ready": true,
+    "voice": "WanLung",
+    "localSyllableRoot": "../../jyutping-audio/public/audio/",
+    "edgeRoot": "../../tts-samples/edge/wan-lung/"
+  },
+  "sources": [
+    {
+      "role": "lyrics",
+      "label": "LRCLIB",
+      "url": "https://lrclib.net/api/get/25784128"
+    },
+    {
+      "role": "album",
+      "label": "Apple Music",
+      "url": "https://music.apple.com/hk/album/%E6%84%9B%E4%BD%A0-%E8%BA%B2%E4%BD%A0/1604522218?i=1604522480&uo=4"
+    }
+  ],
+  "render": {
+    "variant": "standard",
+    "cssVersion": "20261113-lrclib",
+    "libraryIndex": 2783,
+    "staticLinkHtml": "<a href=\"../song/oi-nei-do-nei-can-hiu-dung/index.html\" lang=\"zh-HK\">愛你(躲你) · 陳曉東</a>",
+    "albumUrl": "https://music.apple.com/hk/album/%E6%84%9B%E4%BD%A0-%E8%BA%B2%E4%BD%A0/1604522218?i=1604522480&uo=4",
+    "coverAlt": "陳曉東《愛你(躲你)》唱片封面",
+    "noticeHtml": "<p class=\"notice\">歌詞來源：<a href=\"https://lrclib.net/api/get/25784128\" target=\"_blank\" rel=\"noopener noreferrer\">LRCLIB</a>；唱片資料：<a href=\"https://music.apple.com/hk/album/%E6%84%9B%E4%BD%A0-%E8%BA%B2%E4%BD%A0/1604522218?i=1604522480&amp;uo=4\" target=\"_blank\" rel=\"noopener noreferrer\">Apple Music</a>。</p>"
+  }
+}
