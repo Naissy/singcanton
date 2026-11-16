@@ -1,0 +1,4224 @@
+{
+  "slug": "bang-lit-daat-ming-jat-paai",
+  "song": {
+    "id": "bang-lit-daat-ming-jat-paai",
+    "title": "崩裂",
+    "artist": "達明一派",
+    "audioReady": true,
+    "ttsVoice": "WanLung",
+    "lines": [
+      {
+        "text": "慣常地這隧道殘破黯淡",
+        "stanza": true,
+        "units": [
+          {
+            "character": "慣",
+            "jyutping": "gwaan3",
+            "candidates": [
+              "gwaan3"
+            ]
+          },
+          {
+            "character": "常",
+            "jyutping": "soeng4",
+            "candidates": [
+              "soeng4"
+            ]
+          },
+          {
+            "character": "地",
+            "jyutping": "dei6",
+            "candidates": [
+              "dei6",
+              "deng6",
+              "dei2",
+              "di4"
+            ]
+          },
+          {
+            "character": "這",
+            "jyutping": "ze5",
+            "candidates": [
+              "ze5",
+              "ze2",
+              "ze3"
+            ]
+          },
+          {
+            "character": "隧",
+            "jyutping": "seoi6",
+            "candidates": [
+              "seoi6",
+              "zeoi6"
+            ]
+          },
+          {
+            "character": "道",
+            "jyutping": "dou6",
+            "candidates": [
+              "dou6",
+              "dou3",
+              "dou2"
+            ]
+          },
+          {
+            "character": "殘",
+            "jyutping": "caan4",
+            "candidates": [
+              "caan4",
+              "caang4"
+            ]
+          },
+          {
+            "character": "破",
+            "jyutping": "po3",
+            "candidates": [
+              "po3"
+            ]
+          },
+          {
+            "character": "黯",
+            "jyutping": "am3",
+            "candidates": [
+              "am3",
+              "am2",
+              "ngam2"
+            ]
+          },
+          {
+            "character": "淡",
+            "jyutping": "daam6",
+            "candidates": [
+              "daam6",
+              "taam5",
+              "jim5",
+              "taam4"
+            ]
+          }
+        ],
+        "spoken": "佢平時就喺一條又破舊又昏暗嘅隧道出入。",
+        "note": "",
+        "recordedWordTimings": [
+          [
+            0,
+            2,
+            0.1,
+            0.5875
+          ],
+          [
+            2,
+            3,
+            0.5875,
+            0.75
+          ],
+          [
+            3,
+            4,
+            0.75,
+            0.9125
+          ],
+          [
+            4,
+            6,
+            0.9125,
+            1.3125
+          ],
+          [
+            6,
+            8,
+            1.3125,
+            1.7625
+          ],
+          [
+            8,
+            10,
+            1.7625,
+            2.2875
+          ]
+        ]
+      },
+      {
+        "text": "藏着了他的孤單",
+        "stanza": false,
+        "units": [
+          {
+            "character": "藏",
+            "jyutping": "cong4",
+            "candidates": [
+              "cong4",
+              "zong6",
+              "zong1"
+            ]
+          },
+          {
+            "character": "着",
+            "jyutping": "zoek6",
+            "candidates": [
+              "zoek6",
+              "zoek3",
+              "ziu1",
+              "zoek2",
+              "zoek4"
+            ]
+          },
+          {
+            "character": "了",
+            "jyutping": "liu5",
+            "candidates": [
+              "liu5",
+              "liu1",
+              "liu4",
+              "laa1",
+              "liu2"
+            ]
+          },
+          {
+            "character": "他",
+            "jyutping": "taa1",
+            "candidates": [
+              "taa1",
+              "to1",
+              "taa6"
+            ]
+          },
+          {
+            "character": "的",
+            "jyutping": "dik1",
+            "candidates": [
+              "dik1"
+            ]
+          },
+          {
+            "character": "孤",
+            "jyutping": "gu1",
+            "candidates": [
+              "gu1",
+              "gwu1"
+            ]
+          },
+          {
+            "character": "單",
+            "jyutping": "daan1",
+            "candidates": [
+              "daan1",
+              "sim4",
+              "sin4",
+              "sin6"
+            ]
+          }
+        ],
+        "spoken": "嗰度遮掩住佢唔想畀人見到嘅孤單。",
+        "note": "",
+        "recordedWordTimings": [
+          [
+            0,
+            2,
+            0.1,
+            0.625
+          ],
+          [
+            2,
+            3,
+            0.625,
+            0.7875
+          ],
+          [
+            3,
+            4,
+            0.7875,
+            1.0375
+          ],
+          [
+            4,
+            5,
+            1.0375,
+            1.15
+          ],
+          [
+            5,
+            7,
+            1.15,
+            1.75
+          ]
+        ]
+      },
+      {
+        "text": "每逢夜晚面上蒙上冷淡",
+        "stanza": false,
+        "units": [
+          {
+            "character": "每",
+            "jyutping": "mui5",
+            "candidates": [
+              "mui5"
+            ]
+          },
+          {
+            "character": "逢",
+            "jyutping": "fung4",
+            "candidates": [
+              "fung4",
+              "pung4"
+            ]
+          },
+          {
+            "character": "夜",
+            "jyutping": "je6",
+            "candidates": [
+              "je6",
+              "je2"
+            ]
+          },
+          {
+            "character": "晚",
+            "jyutping": "maan5",
+            "candidates": [
+              "maan5",
+              "maan2",
+              "maan1",
+              "aa6"
+            ]
+          },
+          {
+            "character": "面",
+            "jyutping": "min6",
+            "candidates": [
+              "min6",
+              "min2"
+            ]
+          },
+          {
+            "character": "上",
+            "jyutping": "soeng6",
+            "candidates": [
+              "soeng6",
+              "soeng5"
+            ]
+          },
+          {
+            "character": "蒙",
+            "jyutping": "mung4",
+            "candidates": [
+              "mung4",
+              "mung2",
+              "mung1",
+              "mung5"
+            ]
+          },
+          {
+            "character": "上",
+            "jyutping": "soeng5",
+            "candidates": [
+              "soeng5",
+              "soeng6"
+            ]
+          },
+          {
+            "character": "冷",
+            "jyutping": "laang5",
+            "candidates": [
+              "laang5",
+              "laang1",
+              "lang1"
+            ]
+          },
+          {
+            "character": "淡",
+            "jyutping": "daam6",
+            "candidates": [
+              "daam6",
+              "taam5",
+              "jim5",
+              "taam4"
+            ]
+          }
+        ],
+        "spoken": "一到夜晚，佢塊面就帶住一種冷冰冰嘅神情。",
+        "note": "",
+        "recordedWordTimings": [
+          [
+            0,
+            2,
+            0.1,
+            0.5375
+          ],
+          [
+            2,
+            4,
+            0.5375,
+            0.9
+          ],
+          [
+            4,
+            5,
+            0.9,
+            1.0625
+          ],
+          [
+            5,
+            6,
+            1.0625,
+            1.3375
+          ],
+          [
+            6,
+            8,
+            1.3375,
+            1.75
+          ],
+          [
+            8,
+            10,
+            1.75,
+            2.325
+          ]
+        ]
+      },
+      {
+        "text": "執着刺刀 躲在轉彎",
+        "stanza": false,
+        "units": [
+          {
+            "character": "執",
+            "jyutping": "zap1",
+            "candidates": [
+              "zap1"
+            ]
+          },
+          {
+            "character": "着",
+            "jyutping": "zoek6",
+            "candidates": [
+              "zoek6",
+              "zoek3",
+              "ziu1",
+              "zoek2",
+              "zoek4"
+            ]
+          },
+          {
+            "character": "刺",
+            "jyutping": "ci3",
+            "candidates": [
+              "ci3",
+              "cek3",
+              "cik3",
+              "sik3",
+              "cik1"
+            ]
+          },
+          {
+            "character": "刀",
+            "jyutping": "dou1",
+            "candidates": [
+              "dou1"
+            ]
+          },
+          {
+            "character": " ",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "躲",
+            "jyutping": "do2",
+            "candidates": [
+              "do2"
+            ]
+          },
+          {
+            "character": "在",
+            "jyutping": "zoi6",
+            "candidates": [
+              "zoi6",
+              "zoi2"
+            ]
+          },
+          {
+            "character": "轉",
+            "jyutping": "zyun3",
+            "candidates": [
+              "zyun3",
+              "zyun2"
+            ]
+          },
+          {
+            "character": "彎",
+            "jyutping": "waan1",
+            "candidates": [
+              "waan1",
+              "waang1"
+            ]
+          }
+        ],
+        "spoken": "佢拎住把刺刀，匿喺隧道轉彎嗰個位。",
+        "note": "",
+        "recordedWordTimings": [
+          [
+            0,
+            1,
+            0.1,
+            0.325
+          ],
+          [
+            1,
+            2,
+            0.325,
+            0.55
+          ],
+          [
+            2,
+            4,
+            0.55,
+            0.9625
+          ],
+          [
+            5,
+            7,
+            0.9625,
+            1.3625
+          ],
+          [
+            7,
+            9,
+            1.3625,
+            1.9625
+          ]
+        ]
+      },
+      {
+        "text": "似難習慣地面無數變幻",
+        "stanza": true,
+        "units": [
+          {
+            "character": "似",
+            "jyutping": "ci5",
+            "candidates": [
+              "ci5"
+            ]
+          },
+          {
+            "character": "難",
+            "jyutping": "naan4",
+            "candidates": [
+              "naan4",
+              "naan6",
+              "no4",
+              "laan4",
+              "lo4",
+              "laan6"
+            ]
+          },
+          {
+            "character": "習",
+            "jyutping": "zaap6",
+            "candidates": [
+              "zaap6",
+              "zap6"
+            ]
+          },
+          {
+            "character": "慣",
+            "jyutping": "gwaan3",
+            "candidates": [
+              "gwaan3"
+            ]
+          },
+          {
+            "character": "地",
+            "jyutping": "dei6",
+            "candidates": [
+              "dei6",
+              "deng6",
+              "dei2",
+              "di4"
+            ]
+          },
+          {
+            "character": "面",
+            "jyutping": "min2",
+            "candidates": [
+              "min2",
+              "min6"
+            ]
+          },
+          {
+            "character": "無",
+            "jyutping": "mou4",
+            "candidates": [
+              "mou4",
+              "mo4",
+              "mou5"
+            ]
+          },
+          {
+            "character": "數",
+            "jyutping": "sou3",
+            "candidates": [
+              "sou3",
+              "sou2",
+              "sok3",
+              "cuk1"
+            ]
+          },
+          {
+            "character": "變",
+            "jyutping": "bin3",
+            "candidates": [
+              "bin3"
+            ]
+          },
+          {
+            "character": "幻",
+            "jyutping": "waan6",
+            "candidates": [
+              "waan6"
+            ]
+          }
+        ],
+        "spoken": "佢好似適應唔到地面世界成日變嚟變去。",
+        "note": "",
+        "recordedWordTimings": [
+          [
+            0,
+            1,
+            0.1,
+            0.3875
+          ],
+          [
+            1,
+            2,
+            0.3875,
+            0.6
+          ],
+          [
+            2,
+            4,
+            0.6,
+            1.0125
+          ],
+          [
+            4,
+            6,
+            1.0125,
+            1.3625
+          ],
+          [
+            6,
+            8,
+            1.3625,
+            1.7625
+          ],
+          [
+            8,
+            10,
+            1.7625,
+            2.3375
+          ]
+        ]
+      },
+      {
+        "text": "人面壓迫的空間",
+        "stanza": false,
+        "units": [
+          {
+            "character": "人",
+            "jyutping": "jan4",
+            "candidates": [
+              "jan4",
+              "jan2",
+              "jan1"
+            ]
+          },
+          {
+            "character": "面",
+            "jyutping": "min2",
+            "candidates": [
+              "min2",
+              "min6"
+            ]
+          },
+          {
+            "character": "壓",
+            "jyutping": "aat3",
+            "candidates": [
+              "aat3",
+              "ngaat3",
+              "ngaat6"
+            ]
+          },
+          {
+            "character": "迫",
+            "jyutping": "bik1",
+            "candidates": [
+              "bik1",
+              "baak1",
+              "bik6"
+            ]
+          },
+          {
+            "character": "的",
+            "jyutping": "dik1",
+            "candidates": [
+              "dik1"
+            ]
+          },
+          {
+            "character": "空",
+            "jyutping": "hung1",
+            "candidates": [
+              "hung1",
+              "hung3"
+            ]
+          },
+          {
+            "character": "間",
+            "jyutping": "gaan1",
+            "candidates": [
+              "gaan1",
+              "gaan3",
+              "haan4"
+            ]
+          }
+        ],
+        "spoken": "周圍有咁多人，反而令佢透唔到氣。",
+        "note": "",
+        "recordedWordTimings": [
+          [
+            0,
+            2,
+            0.1,
+            0.5625
+          ],
+          [
+            2,
+            4,
+            0.5625,
+            0.825
+          ],
+          [
+            4,
+            5,
+            0.825,
+            0.95
+          ],
+          [
+            5,
+            7,
+            0.95,
+            1.6
+          ]
+        ]
+      },
+      {
+        "text": "已難面對日夜城市燦爛",
+        "stanza": false,
+        "units": [
+          {
+            "character": "已",
+            "jyutping": "ji5",
+            "candidates": [
+              "ji5"
+            ]
+          },
+          {
+            "character": "難",
+            "jyutping": "naan4",
+            "candidates": [
+              "naan4",
+              "naan6",
+              "no4",
+              "laan4",
+              "lo4",
+              "laan6"
+            ]
+          },
+          {
+            "character": "面",
+            "jyutping": "min6",
+            "candidates": [
+              "min6",
+              "min2"
+            ]
+          },
+          {
+            "character": "對",
+            "jyutping": "deoi3",
+            "candidates": [
+              "deoi3",
+              "deoi2"
+            ]
+          },
+          {
+            "character": "日",
+            "jyutping": "jat6",
+            "candidates": [
+              "jat6",
+              "mik6",
+              "jat2"
+            ]
+          },
+          {
+            "character": "夜",
+            "jyutping": "je6",
+            "candidates": [
+              "je6",
+              "je2"
+            ]
+          },
+          {
+            "character": "城",
+            "jyutping": "sing4",
+            "candidates": [
+              "sing4",
+              "seng2",
+              "seng4",
+              "sing2"
+            ]
+          },
+          {
+            "character": "市",
+            "jyutping": "si5",
+            "candidates": [
+              "si5",
+              "si2",
+              "si6"
+            ]
+          },
+          {
+            "character": "燦",
+            "jyutping": "caan3",
+            "candidates": [
+              "caan3"
+            ]
+          },
+          {
+            "character": "爛",
+            "jyutping": "laan6",
+            "candidates": [
+              "laan6",
+              "laan2"
+            ]
+          }
+        ],
+        "spoken": "城市日夜都燦爛熱鬧，佢已經唔識點面對。",
+        "note": "",
+        "recordedWordTimings": [
+          [
+            0,
+            1,
+            0.1,
+            0.325
+          ],
+          [
+            1,
+            2,
+            0.325,
+            0.525
+          ],
+          [
+            2,
+            4,
+            0.525,
+            0.9
+          ],
+          [
+            4,
+            6,
+            0.9,
+            1.2125
+          ],
+          [
+            6,
+            8,
+            1.2125,
+            1.6125
+          ],
+          [
+            8,
+            10,
+            1.6125,
+            2.2125
+          ]
+        ]
+      },
+      {
+        "text": "孤單晚間 地面地下定界限",
+        "stanza": false,
+        "units": [
+          {
+            "character": "孤",
+            "jyutping": "gu1",
+            "candidates": [
+              "gu1",
+              "gwu1"
+            ]
+          },
+          {
+            "character": "單",
+            "jyutping": "daan1",
+            "candidates": [
+              "daan1",
+              "sim4",
+              "sin4",
+              "sin6"
+            ]
+          },
+          {
+            "character": "晚",
+            "jyutping": "maan5",
+            "candidates": [
+              "maan5",
+              "maan2",
+              "maan1",
+              "aa6"
+            ]
+          },
+          {
+            "character": "間",
+            "jyutping": "gaan1",
+            "candidates": [
+              "gaan1",
+              "gaan3",
+              "haan4"
+            ]
+          },
+          {
+            "character": " ",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "地",
+            "jyutping": "dei6",
+            "candidates": [
+              "dei6",
+              "deng6",
+              "dei2",
+              "di4"
+            ]
+          },
+          {
+            "character": "面",
+            "jyutping": "min2",
+            "candidates": [
+              "min2",
+              "min6"
+            ]
+          },
+          {
+            "character": "地",
+            "jyutping": "dei6",
+            "candidates": [
+              "dei6",
+              "deng6",
+              "dei2",
+              "di4"
+            ]
+          },
+          {
+            "character": "下",
+            "jyutping": "haa2",
+            "candidates": [
+              "haa2",
+              "haa6",
+              "haa5",
+              "haa1"
+            ]
+          },
+          {
+            "character": "定",
+            "jyutping": "ding6",
+            "candidates": [
+              "ding6",
+              "ding3",
+              "deng6",
+              "deng2",
+              "ding2"
+            ]
+          },
+          {
+            "character": "界",
+            "jyutping": "gaai3",
+            "candidates": [
+              "gaai3"
+            ]
+          },
+          {
+            "character": "限",
+            "jyutping": "haan6",
+            "candidates": [
+              "haan6"
+            ]
+          }
+        ],
+        "spoken": "夜晚只得佢一個，地面同地底變成兩個分開嘅世界。",
+        "note": "",
+        "recordedWordTimings": [
+          [
+            0,
+            2,
+            0.1,
+            0.55
+          ],
+          [
+            2,
+            4,
+            0.55,
+            0.975
+          ],
+          [
+            5,
+            7,
+            0.975,
+            1.35
+          ],
+          [
+            7,
+            8,
+            1.35,
+            1.525
+          ],
+          [
+            8,
+            10,
+            1.525,
+            1.9625
+          ],
+          [
+            10,
+            12,
+            1.9625,
+            2.55
+          ]
+        ]
+      },
+      {
+        "text": "無數夜 誰過路 他都看到",
+        "stanza": true,
+        "units": [
+          {
+            "character": "無",
+            "jyutping": "mou4",
+            "candidates": [
+              "mou4",
+              "mo4",
+              "mou5"
+            ]
+          },
+          {
+            "character": "數",
+            "jyutping": "sou3",
+            "candidates": [
+              "sou3",
+              "sou2",
+              "sok3",
+              "cuk1"
+            ]
+          },
+          {
+            "character": "夜",
+            "jyutping": "je6",
+            "candidates": [
+              "je6",
+              "je2"
+            ]
+          },
+          {
+            "character": " ",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "誰",
+            "jyutping": "seoi4",
+            "candidates": [
+              "seoi4",
+              "seoi2"
+            ]
+          },
+          {
+            "character": "過",
+            "jyutping": "gwo3",
+            "candidates": [
+              "gwo3",
+              "gwo1",
+              "go2",
+              "gwo2",
+              "go1",
+              "go3",
+              "go4"
+            ]
+          },
+          {
+            "character": "路",
+            "jyutping": "lou6",
+            "candidates": [
+              "lou6",
+              "lou2",
+              "lou3"
+            ]
+          },
+          {
+            "character": " ",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "他",
+            "jyutping": "taa1",
+            "candidates": [
+              "taa1",
+              "to1",
+              "taa6"
+            ]
+          },
+          {
+            "character": "都",
+            "jyutping": "dou1",
+            "candidates": [
+              "dou1"
+            ]
+          },
+          {
+            "character": "看",
+            "jyutping": "hon3",
+            "candidates": [
+              "hon3",
+              "hon1"
+            ]
+          },
+          {
+            "character": "到",
+            "jyutping": "dou3",
+            "candidates": [
+              "dou3",
+              "dou2"
+            ]
+          }
+        ],
+        "spoken": "一晚又一晚，邊個經過，佢都睇得清清楚楚。",
+        "note": "",
+        "recordedWordTimings": [
+          [
+            0,
+            1,
+            0.1,
+            0.3375
+          ],
+          [
+            1,
+            3,
+            0.3375,
+            0.7
+          ],
+          [
+            4,
+            5,
+            0.7,
+            0.9125
+          ],
+          [
+            5,
+            6,
+            0.9125,
+            1.125
+          ],
+          [
+            6,
+            7,
+            1.125,
+            1.3125
+          ],
+          [
+            8,
+            9,
+            1.3125,
+            1.5625
+          ],
+          [
+            9,
+            10,
+            1.5625,
+            1.725
+          ],
+          [
+            10,
+            12,
+            1.725,
+            2.3125
+          ]
+        ]
+      },
+      {
+        "text": "留意着 誰侵擾 他國都",
+        "stanza": false,
+        "units": [
+          {
+            "character": "留",
+            "jyutping": "lau4",
+            "candidates": [
+              "lau4",
+              "lau1"
+            ]
+          },
+          {
+            "character": "意",
+            "jyutping": "ji3",
+            "candidates": [
+              "ji3",
+              "ji2",
+              "ji1"
+            ]
+          },
+          {
+            "character": "着",
+            "jyutping": "zoek6",
+            "candidates": [
+              "zoek6",
+              "zoek3",
+              "ziu1",
+              "zoek2",
+              "zoek4"
+            ]
+          },
+          {
+            "character": " ",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "誰",
+            "jyutping": "seoi4",
+            "candidates": [
+              "seoi4",
+              "seoi2"
+            ]
+          },
+          {
+            "character": "侵",
+            "jyutping": "cam1",
+            "candidates": [
+              "cam1",
+              "cam3"
+            ]
+          },
+          {
+            "character": "擾",
+            "jyutping": "jiu2",
+            "candidates": [
+              "jiu2",
+              "jiu5"
+            ]
+          },
+          {
+            "character": " ",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "他",
+            "jyutping": "taa1",
+            "candidates": [
+              "taa1",
+              "to1",
+              "taa6"
+            ]
+          },
+          {
+            "character": "國",
+            "jyutping": "gwok3",
+            "candidates": [
+              "gwok3",
+              "gok3",
+              "kwok3"
+            ]
+          },
+          {
+            "character": "都",
+            "jyutping": "dou1",
+            "candidates": [
+              "dou1"
+            ]
+          }
+        ],
+        "spoken": "佢留心睇住，有冇人入侵佢當成自己領土嘅地方。",
+        "note": "",
+        "recordedWordTimings": [
+          [
+            0,
+            2,
+            0.1,
+            0.525
+          ],
+          [
+            2,
+            3,
+            0.525,
+            0.6875
+          ],
+          [
+            4,
+            5,
+            0.6875,
+            0.925
+          ],
+          [
+            5,
+            7,
+            0.925,
+            1.3
+          ],
+          [
+            8,
+            11,
+            1.3,
+            2.075
+          ]
+        ]
+      },
+      {
+        "text": "人冷酷 攔去路 伸出刺刀",
+        "stanza": false,
+        "units": [
+          {
+            "character": "人",
+            "jyutping": "jan4",
+            "candidates": [
+              "jan4",
+              "jan2",
+              "jan1"
+            ]
+          },
+          {
+            "character": "冷",
+            "jyutping": "laang5",
+            "candidates": [
+              "laang5",
+              "laang1",
+              "lang1"
+            ]
+          },
+          {
+            "character": "酷",
+            "jyutping": "huk6",
+            "candidates": [
+              "huk6"
+            ]
+          },
+          {
+            "character": " ",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "攔",
+            "jyutping": "laan4",
+            "candidates": [
+              "laan4"
+            ]
+          },
+          {
+            "character": "去",
+            "jyutping": "heoi3",
+            "candidates": [
+              "heoi3",
+              "heoi2"
+            ]
+          },
+          {
+            "character": "路",
+            "jyutping": "lou6",
+            "candidates": [
+              "lou6",
+              "lou2",
+              "lou3"
+            ]
+          },
+          {
+            "character": " ",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "伸",
+            "jyutping": "san1",
+            "candidates": [
+              "san1"
+            ]
+          },
+          {
+            "character": "出",
+            "jyutping": "ceot1",
+            "candidates": [
+              "ceot1",
+              "cet1",
+              "cyut1"
+            ]
+          },
+          {
+            "character": "刺",
+            "jyutping": "ci3",
+            "candidates": [
+              "ci3",
+              "cek3",
+              "cik3",
+              "sik3",
+              "cik1"
+            ]
+          },
+          {
+            "character": "刀",
+            "jyutping": "dou1",
+            "candidates": [
+              "dou1"
+            ]
+          }
+        ],
+        "spoken": "佢冷冰冰咁截住人哋條路，伸出把刺刀。",
+        "note": "",
+        "recordedWordTimings": [
+          [
+            0,
+            1,
+            0.1,
+            0.4
+          ],
+          [
+            1,
+            3,
+            0.4,
+            0.7375
+          ],
+          [
+            4,
+            5,
+            0.7375,
+            0.95
+          ],
+          [
+            5,
+            7,
+            0.95,
+            1.3375
+          ],
+          [
+            8,
+            10,
+            1.3375,
+            1.725
+          ],
+          [
+            10,
+            12,
+            1.725,
+            2.2875
+          ]
+        ]
+      },
+      {
+        "text": "狂叫着 求再度",
+        "stanza": false,
+        "units": [
+          {
+            "character": "狂",
+            "jyutping": "kwong4",
+            "candidates": [
+              "kwong4",
+              "kong4"
+            ]
+          },
+          {
+            "character": "叫",
+            "jyutping": "giu3",
+            "candidates": [
+              "giu3",
+              "kiu3"
+            ]
+          },
+          {
+            "character": "着",
+            "jyutping": "zoek6",
+            "candidates": [
+              "zoek6",
+              "zoek3",
+              "ziu1",
+              "zoek2",
+              "zoek4"
+            ]
+          },
+          {
+            "character": " ",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "求",
+            "jyutping": "kau4",
+            "candidates": [
+              "kau4"
+            ]
+          },
+          {
+            "character": "再",
+            "jyutping": "zoi3",
+            "candidates": [
+              "zoi3"
+            ]
+          },
+          {
+            "character": "度",
+            "jyutping": "dou6",
+            "candidates": [
+              "dou6",
+              "dok6",
+              "dou2"
+            ]
+          }
+        ],
+        "spoken": "佢大聲叫喊，想再有一次機會，",
+        "note": "",
+        "recordedWordTimings": [
+          [
+            0,
+            1,
+            0.1,
+            0.425
+          ],
+          [
+            1,
+            2,
+            0.425,
+            0.5875
+          ],
+          [
+            2,
+            3,
+            0.5875,
+            0.7875
+          ],
+          [
+            4,
+            5,
+            0.7875,
+            0.9875
+          ],
+          [
+            5,
+            7,
+            0.9875,
+            1.55
+          ]
+        ]
+      },
+      {
+        "text": "能用他的刀 洩憤怒",
+        "stanza": false,
+        "units": [
+          {
+            "character": "能",
+            "jyutping": "nang4",
+            "candidates": [
+              "nang4",
+              "toi4",
+              "noi6",
+              "lan1",
+              "lang1",
+              "lan4",
+              "lang4",
+              "leng4"
+            ]
+          },
+          {
+            "character": "用",
+            "jyutping": "jung6",
+            "candidates": [
+              "jung6",
+              "jung2"
+            ]
+          },
+          {
+            "character": "他",
+            "jyutping": "taa1",
+            "candidates": [
+              "taa1",
+              "to1",
+              "taa6"
+            ]
+          },
+          {
+            "character": "的",
+            "jyutping": "dik1",
+            "candidates": [
+              "dik1"
+            ]
+          },
+          {
+            "character": "刀",
+            "jyutping": "dou1",
+            "candidates": [
+              "dou1"
+            ]
+          },
+          {
+            "character": " ",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "洩",
+            "jyutping": "sit3",
+            "candidates": [
+              "sit3",
+              "jai6"
+            ]
+          },
+          {
+            "character": "憤",
+            "jyutping": "fan5",
+            "candidates": [
+              "fan5"
+            ]
+          },
+          {
+            "character": "怒",
+            "jyutping": "nou6",
+            "candidates": [
+              "nou6",
+              "nu1",
+              "lou6"
+            ]
+          }
+        ],
+        "spoken": "用自己把刀去發洩嗰陣怒氣。",
+        "note": "",
+        "recordedWordTimings": [
+          [
+            0,
+            1,
+            0.1,
+            0.375
+          ],
+          [
+            1,
+            2,
+            0.375,
+            0.525
+          ],
+          [
+            2,
+            3,
+            0.525,
+            0.725
+          ],
+          [
+            3,
+            4,
+            0.725,
+            0.8875
+          ],
+          [
+            4,
+            5,
+            0.8875,
+            1.0625
+          ],
+          [
+            6,
+            7,
+            1.0625,
+            1.225
+          ],
+          [
+            7,
+            9,
+            1.225,
+            1.7875
+          ]
+        ]
+      },
+      {
+        "text": "以血路 作記號",
+        "stanza": false,
+        "units": [
+          {
+            "character": "以",
+            "jyutping": "ji5",
+            "candidates": [
+              "ji5"
+            ]
+          },
+          {
+            "character": "血",
+            "jyutping": "hyut3",
+            "candidates": [
+              "hyut3"
+            ]
+          },
+          {
+            "character": "路",
+            "jyutping": "lou6",
+            "candidates": [
+              "lou6",
+              "lou2",
+              "lou3"
+            ]
+          },
+          {
+            "character": " ",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "作",
+            "jyutping": "zok3",
+            "candidates": [
+              "zok3",
+              "zok2"
+            ]
+          },
+          {
+            "character": "記",
+            "jyutping": "gei3",
+            "candidates": [
+              "gei3"
+            ]
+          },
+          {
+            "character": "號",
+            "jyutping": "hou6",
+            "candidates": [
+              "hou6",
+              "hou4",
+              "hou2"
+            ]
+          }
+        ],
+        "spoken": "佢用留低嘅血跡，當成自己嘅記號。",
+        "note": "",
+        "recordedWordTimings": [
+          [
+            0,
+            1,
+            0.1,
+            0.3375
+          ],
+          [
+            1,
+            3,
+            0.3375,
+            0.7
+          ],
+          [
+            4,
+            5,
+            0.7,
+            0.9
+          ],
+          [
+            5,
+            7,
+            0.9,
+            1.45
+          ]
+        ]
+      },
+      {
+        "text": "慣常地這隧道殘破黯淡",
+        "stanza": true,
+        "units": [
+          {
+            "character": "慣",
+            "jyutping": "gwaan3",
+            "candidates": [
+              "gwaan3"
+            ]
+          },
+          {
+            "character": "常",
+            "jyutping": "soeng4",
+            "candidates": [
+              "soeng4"
+            ]
+          },
+          {
+            "character": "地",
+            "jyutping": "dei6",
+            "candidates": [
+              "dei6",
+              "deng6",
+              "dei2",
+              "di4"
+            ]
+          },
+          {
+            "character": "這",
+            "jyutping": "ze5",
+            "candidates": [
+              "ze5",
+              "ze2",
+              "ze3"
+            ]
+          },
+          {
+            "character": "隧",
+            "jyutping": "seoi6",
+            "candidates": [
+              "seoi6",
+              "zeoi6"
+            ]
+          },
+          {
+            "character": "道",
+            "jyutping": "dou6",
+            "candidates": [
+              "dou6",
+              "dou3",
+              "dou2"
+            ]
+          },
+          {
+            "character": "殘",
+            "jyutping": "caan4",
+            "candidates": [
+              "caan4",
+              "caang4"
+            ]
+          },
+          {
+            "character": "破",
+            "jyutping": "po3",
+            "candidates": [
+              "po3"
+            ]
+          },
+          {
+            "character": "黯",
+            "jyutping": "am3",
+            "candidates": [
+              "am3",
+              "am2",
+              "ngam2"
+            ]
+          },
+          {
+            "character": "淡",
+            "jyutping": "daam6",
+            "candidates": [
+              "daam6",
+              "taam5",
+              "jim5",
+              "taam4"
+            ]
+          }
+        ],
+        "spoken": "佢平時就喺一條又破舊又昏暗嘅隧道出入。",
+        "note": "",
+        "recordedWordTimings": [
+          [
+            0,
+            2,
+            0.1,
+            0.5875
+          ],
+          [
+            2,
+            3,
+            0.5875,
+            0.75
+          ],
+          [
+            3,
+            4,
+            0.75,
+            0.9125
+          ],
+          [
+            4,
+            6,
+            0.9125,
+            1.3125
+          ],
+          [
+            6,
+            8,
+            1.3125,
+            1.7625
+          ],
+          [
+            8,
+            10,
+            1.7625,
+            2.2875
+          ]
+        ]
+      },
+      {
+        "text": "藏着了他的孤單",
+        "stanza": false,
+        "units": [
+          {
+            "character": "藏",
+            "jyutping": "cong4",
+            "candidates": [
+              "cong4",
+              "zong6",
+              "zong1"
+            ]
+          },
+          {
+            "character": "着",
+            "jyutping": "zoek6",
+            "candidates": [
+              "zoek6",
+              "zoek3",
+              "ziu1",
+              "zoek2",
+              "zoek4"
+            ]
+          },
+          {
+            "character": "了",
+            "jyutping": "liu5",
+            "candidates": [
+              "liu5",
+              "liu1",
+              "liu4",
+              "laa1",
+              "liu2"
+            ]
+          },
+          {
+            "character": "他",
+            "jyutping": "taa1",
+            "candidates": [
+              "taa1",
+              "to1",
+              "taa6"
+            ]
+          },
+          {
+            "character": "的",
+            "jyutping": "dik1",
+            "candidates": [
+              "dik1"
+            ]
+          },
+          {
+            "character": "孤",
+            "jyutping": "gu1",
+            "candidates": [
+              "gu1",
+              "gwu1"
+            ]
+          },
+          {
+            "character": "單",
+            "jyutping": "daan1",
+            "candidates": [
+              "daan1",
+              "sim4",
+              "sin4",
+              "sin6"
+            ]
+          }
+        ],
+        "spoken": "嗰度遮掩住佢唔想畀人見到嘅孤單。",
+        "note": "",
+        "recordedWordTimings": [
+          [
+            0,
+            2,
+            0.1,
+            0.625
+          ],
+          [
+            2,
+            3,
+            0.625,
+            0.7875
+          ],
+          [
+            3,
+            4,
+            0.7875,
+            1.0375
+          ],
+          [
+            4,
+            5,
+            1.0375,
+            1.15
+          ],
+          [
+            5,
+            7,
+            1.15,
+            1.75
+          ]
+        ]
+      },
+      {
+        "text": "每逢夜晚面上蒙上冷淡",
+        "stanza": false,
+        "units": [
+          {
+            "character": "每",
+            "jyutping": "mui5",
+            "candidates": [
+              "mui5"
+            ]
+          },
+          {
+            "character": "逢",
+            "jyutping": "fung4",
+            "candidates": [
+              "fung4",
+              "pung4"
+            ]
+          },
+          {
+            "character": "夜",
+            "jyutping": "je6",
+            "candidates": [
+              "je6",
+              "je2"
+            ]
+          },
+          {
+            "character": "晚",
+            "jyutping": "maan5",
+            "candidates": [
+              "maan5",
+              "maan2",
+              "maan1",
+              "aa6"
+            ]
+          },
+          {
+            "character": "面",
+            "jyutping": "min6",
+            "candidates": [
+              "min6",
+              "min2"
+            ]
+          },
+          {
+            "character": "上",
+            "jyutping": "soeng6",
+            "candidates": [
+              "soeng6",
+              "soeng5"
+            ]
+          },
+          {
+            "character": "蒙",
+            "jyutping": "mung4",
+            "candidates": [
+              "mung4",
+              "mung2",
+              "mung1",
+              "mung5"
+            ]
+          },
+          {
+            "character": "上",
+            "jyutping": "soeng5",
+            "candidates": [
+              "soeng5",
+              "soeng6"
+            ]
+          },
+          {
+            "character": "冷",
+            "jyutping": "laang5",
+            "candidates": [
+              "laang5",
+              "laang1",
+              "lang1"
+            ]
+          },
+          {
+            "character": "淡",
+            "jyutping": "daam6",
+            "candidates": [
+              "daam6",
+              "taam5",
+              "jim5",
+              "taam4"
+            ]
+          }
+        ],
+        "spoken": "一到夜晚，佢塊面就帶住一種冷冰冰嘅神情。",
+        "note": "",
+        "recordedWordTimings": [
+          [
+            0,
+            2,
+            0.1,
+            0.5375
+          ],
+          [
+            2,
+            4,
+            0.5375,
+            0.9
+          ],
+          [
+            4,
+            5,
+            0.9,
+            1.0625
+          ],
+          [
+            5,
+            6,
+            1.0625,
+            1.3375
+          ],
+          [
+            6,
+            8,
+            1.3375,
+            1.75
+          ],
+          [
+            8,
+            10,
+            1.75,
+            2.325
+          ]
+        ]
+      },
+      {
+        "text": "執着刺刀 躲在轉彎",
+        "stanza": false,
+        "units": [
+          {
+            "character": "執",
+            "jyutping": "zap1",
+            "candidates": [
+              "zap1"
+            ]
+          },
+          {
+            "character": "着",
+            "jyutping": "zoek6",
+            "candidates": [
+              "zoek6",
+              "zoek3",
+              "ziu1",
+              "zoek2",
+              "zoek4"
+            ]
+          },
+          {
+            "character": "刺",
+            "jyutping": "ci3",
+            "candidates": [
+              "ci3",
+              "cek3",
+              "cik3",
+              "sik3",
+              "cik1"
+            ]
+          },
+          {
+            "character": "刀",
+            "jyutping": "dou1",
+            "candidates": [
+              "dou1"
+            ]
+          },
+          {
+            "character": " ",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "躲",
+            "jyutping": "do2",
+            "candidates": [
+              "do2"
+            ]
+          },
+          {
+            "character": "在",
+            "jyutping": "zoi6",
+            "candidates": [
+              "zoi6",
+              "zoi2"
+            ]
+          },
+          {
+            "character": "轉",
+            "jyutping": "zyun3",
+            "candidates": [
+              "zyun3",
+              "zyun2"
+            ]
+          },
+          {
+            "character": "彎",
+            "jyutping": "waan1",
+            "candidates": [
+              "waan1",
+              "waang1"
+            ]
+          }
+        ],
+        "spoken": "佢拎住把刺刀，匿喺隧道轉彎嗰個位。",
+        "note": "",
+        "recordedWordTimings": [
+          [
+            0,
+            1,
+            0.1,
+            0.325
+          ],
+          [
+            1,
+            2,
+            0.325,
+            0.55
+          ],
+          [
+            2,
+            4,
+            0.55,
+            0.9625
+          ],
+          [
+            5,
+            7,
+            0.9625,
+            1.3625
+          ],
+          [
+            7,
+            9,
+            1.3625,
+            1.9625
+          ]
+        ]
+      },
+      {
+        "text": "似難習慣地面無數變幻",
+        "stanza": true,
+        "units": [
+          {
+            "character": "似",
+            "jyutping": "ci5",
+            "candidates": [
+              "ci5"
+            ]
+          },
+          {
+            "character": "難",
+            "jyutping": "naan4",
+            "candidates": [
+              "naan4",
+              "naan6",
+              "no4",
+              "laan4",
+              "lo4",
+              "laan6"
+            ]
+          },
+          {
+            "character": "習",
+            "jyutping": "zaap6",
+            "candidates": [
+              "zaap6",
+              "zap6"
+            ]
+          },
+          {
+            "character": "慣",
+            "jyutping": "gwaan3",
+            "candidates": [
+              "gwaan3"
+            ]
+          },
+          {
+            "character": "地",
+            "jyutping": "dei6",
+            "candidates": [
+              "dei6",
+              "deng6",
+              "dei2",
+              "di4"
+            ]
+          },
+          {
+            "character": "面",
+            "jyutping": "min2",
+            "candidates": [
+              "min2",
+              "min6"
+            ]
+          },
+          {
+            "character": "無",
+            "jyutping": "mou4",
+            "candidates": [
+              "mou4",
+              "mo4",
+              "mou5"
+            ]
+          },
+          {
+            "character": "數",
+            "jyutping": "sou3",
+            "candidates": [
+              "sou3",
+              "sou2",
+              "sok3",
+              "cuk1"
+            ]
+          },
+          {
+            "character": "變",
+            "jyutping": "bin3",
+            "candidates": [
+              "bin3"
+            ]
+          },
+          {
+            "character": "幻",
+            "jyutping": "waan6",
+            "candidates": [
+              "waan6"
+            ]
+          }
+        ],
+        "spoken": "佢好似適應唔到地面世界成日變嚟變去。",
+        "note": "",
+        "recordedWordTimings": [
+          [
+            0,
+            1,
+            0.1,
+            0.3875
+          ],
+          [
+            1,
+            2,
+            0.3875,
+            0.6
+          ],
+          [
+            2,
+            4,
+            0.6,
+            1.0125
+          ],
+          [
+            4,
+            6,
+            1.0125,
+            1.3625
+          ],
+          [
+            6,
+            8,
+            1.3625,
+            1.7625
+          ],
+          [
+            8,
+            10,
+            1.7625,
+            2.3375
+          ]
+        ]
+      },
+      {
+        "text": "人面壓迫的空間",
+        "stanza": false,
+        "units": [
+          {
+            "character": "人",
+            "jyutping": "jan4",
+            "candidates": [
+              "jan4",
+              "jan2",
+              "jan1"
+            ]
+          },
+          {
+            "character": "面",
+            "jyutping": "min2",
+            "candidates": [
+              "min2",
+              "min6"
+            ]
+          },
+          {
+            "character": "壓",
+            "jyutping": "aat3",
+            "candidates": [
+              "aat3",
+              "ngaat3",
+              "ngaat6"
+            ]
+          },
+          {
+            "character": "迫",
+            "jyutping": "bik1",
+            "candidates": [
+              "bik1",
+              "baak1",
+              "bik6"
+            ]
+          },
+          {
+            "character": "的",
+            "jyutping": "dik1",
+            "candidates": [
+              "dik1"
+            ]
+          },
+          {
+            "character": "空",
+            "jyutping": "hung1",
+            "candidates": [
+              "hung1",
+              "hung3"
+            ]
+          },
+          {
+            "character": "間",
+            "jyutping": "gaan1",
+            "candidates": [
+              "gaan1",
+              "gaan3",
+              "haan4"
+            ]
+          }
+        ],
+        "spoken": "周圍有咁多人，反而令佢透唔到氣。",
+        "note": "",
+        "recordedWordTimings": [
+          [
+            0,
+            2,
+            0.1,
+            0.5625
+          ],
+          [
+            2,
+            4,
+            0.5625,
+            0.825
+          ],
+          [
+            4,
+            5,
+            0.825,
+            0.95
+          ],
+          [
+            5,
+            7,
+            0.95,
+            1.6
+          ]
+        ]
+      },
+      {
+        "text": "已難面對日夜城市燦爛",
+        "stanza": false,
+        "units": [
+          {
+            "character": "已",
+            "jyutping": "ji5",
+            "candidates": [
+              "ji5"
+            ]
+          },
+          {
+            "character": "難",
+            "jyutping": "naan4",
+            "candidates": [
+              "naan4",
+              "naan6",
+              "no4",
+              "laan4",
+              "lo4",
+              "laan6"
+            ]
+          },
+          {
+            "character": "面",
+            "jyutping": "min6",
+            "candidates": [
+              "min6",
+              "min2"
+            ]
+          },
+          {
+            "character": "對",
+            "jyutping": "deoi3",
+            "candidates": [
+              "deoi3",
+              "deoi2"
+            ]
+          },
+          {
+            "character": "日",
+            "jyutping": "jat6",
+            "candidates": [
+              "jat6",
+              "mik6",
+              "jat2"
+            ]
+          },
+          {
+            "character": "夜",
+            "jyutping": "je6",
+            "candidates": [
+              "je6",
+              "je2"
+            ]
+          },
+          {
+            "character": "城",
+            "jyutping": "sing4",
+            "candidates": [
+              "sing4",
+              "seng2",
+              "seng4",
+              "sing2"
+            ]
+          },
+          {
+            "character": "市",
+            "jyutping": "si5",
+            "candidates": [
+              "si5",
+              "si2",
+              "si6"
+            ]
+          },
+          {
+            "character": "燦",
+            "jyutping": "caan3",
+            "candidates": [
+              "caan3"
+            ]
+          },
+          {
+            "character": "爛",
+            "jyutping": "laan6",
+            "candidates": [
+              "laan6",
+              "laan2"
+            ]
+          }
+        ],
+        "spoken": "城市日夜都燦爛熱鬧，佢已經唔識點面對。",
+        "note": "",
+        "recordedWordTimings": [
+          [
+            0,
+            1,
+            0.1,
+            0.325
+          ],
+          [
+            1,
+            2,
+            0.325,
+            0.525
+          ],
+          [
+            2,
+            4,
+            0.525,
+            0.9
+          ],
+          [
+            4,
+            6,
+            0.9,
+            1.2125
+          ],
+          [
+            6,
+            8,
+            1.2125,
+            1.6125
+          ],
+          [
+            8,
+            10,
+            1.6125,
+            2.2125
+          ]
+        ]
+      },
+      {
+        "text": "孤單晚間 地面地下定界限",
+        "stanza": false,
+        "units": [
+          {
+            "character": "孤",
+            "jyutping": "gu1",
+            "candidates": [
+              "gu1",
+              "gwu1"
+            ]
+          },
+          {
+            "character": "單",
+            "jyutping": "daan1",
+            "candidates": [
+              "daan1",
+              "sim4",
+              "sin4",
+              "sin6"
+            ]
+          },
+          {
+            "character": "晚",
+            "jyutping": "maan5",
+            "candidates": [
+              "maan5",
+              "maan2",
+              "maan1",
+              "aa6"
+            ]
+          },
+          {
+            "character": "間",
+            "jyutping": "gaan1",
+            "candidates": [
+              "gaan1",
+              "gaan3",
+              "haan4"
+            ]
+          },
+          {
+            "character": " ",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "地",
+            "jyutping": "dei6",
+            "candidates": [
+              "dei6",
+              "deng6",
+              "dei2",
+              "di4"
+            ]
+          },
+          {
+            "character": "面",
+            "jyutping": "min2",
+            "candidates": [
+              "min2",
+              "min6"
+            ]
+          },
+          {
+            "character": "地",
+            "jyutping": "dei6",
+            "candidates": [
+              "dei6",
+              "deng6",
+              "dei2",
+              "di4"
+            ]
+          },
+          {
+            "character": "下",
+            "jyutping": "haa2",
+            "candidates": [
+              "haa2",
+              "haa6",
+              "haa5",
+              "haa1"
+            ]
+          },
+          {
+            "character": "定",
+            "jyutping": "ding6",
+            "candidates": [
+              "ding6",
+              "ding3",
+              "deng6",
+              "deng2",
+              "ding2"
+            ]
+          },
+          {
+            "character": "界",
+            "jyutping": "gaai3",
+            "candidates": [
+              "gaai3"
+            ]
+          },
+          {
+            "character": "限",
+            "jyutping": "haan6",
+            "candidates": [
+              "haan6"
+            ]
+          }
+        ],
+        "spoken": "夜晚只得佢一個，地面同地底變成兩個分開嘅世界。",
+        "note": "",
+        "recordedWordTimings": [
+          [
+            0,
+            2,
+            0.1,
+            0.55
+          ],
+          [
+            2,
+            4,
+            0.55,
+            0.975
+          ],
+          [
+            5,
+            7,
+            0.975,
+            1.35
+          ],
+          [
+            7,
+            8,
+            1.35,
+            1.525
+          ],
+          [
+            8,
+            10,
+            1.525,
+            1.9625
+          ],
+          [
+            10,
+            12,
+            1.9625,
+            2.55
+          ]
+        ]
+      },
+      {
+        "text": "無數夜 誰過路他都看到",
+        "stanza": true,
+        "units": [
+          {
+            "character": "無",
+            "jyutping": "mou4",
+            "candidates": [
+              "mou4",
+              "mo4",
+              "mou5"
+            ]
+          },
+          {
+            "character": "數",
+            "jyutping": "sou3",
+            "candidates": [
+              "sou3",
+              "sou2",
+              "sok3",
+              "cuk1"
+            ]
+          },
+          {
+            "character": "夜",
+            "jyutping": "je6",
+            "candidates": [
+              "je6",
+              "je2"
+            ]
+          },
+          {
+            "character": " ",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "誰",
+            "jyutping": "seoi4",
+            "candidates": [
+              "seoi4",
+              "seoi2"
+            ]
+          },
+          {
+            "character": "過",
+            "jyutping": "gwo3",
+            "candidates": [
+              "gwo3",
+              "gwo1",
+              "go2",
+              "gwo2",
+              "go1",
+              "go3",
+              "go4"
+            ]
+          },
+          {
+            "character": "路",
+            "jyutping": "lou6",
+            "candidates": [
+              "lou6",
+              "lou2",
+              "lou3"
+            ]
+          },
+          {
+            "character": "他",
+            "jyutping": "taa1",
+            "candidates": [
+              "taa1",
+              "to1",
+              "taa6"
+            ]
+          },
+          {
+            "character": "都",
+            "jyutping": "dou1",
+            "candidates": [
+              "dou1"
+            ]
+          },
+          {
+            "character": "看",
+            "jyutping": "hon3",
+            "candidates": [
+              "hon3",
+              "hon1"
+            ]
+          },
+          {
+            "character": "到",
+            "jyutping": "dou3",
+            "candidates": [
+              "dou3",
+              "dou2"
+            ]
+          }
+        ],
+        "spoken": "一晚又一晚，邊個經過，佢都睇得清清楚楚。",
+        "note": "",
+        "recordedWordTimings": [
+          [
+            0,
+            1,
+            0.1,
+            0.3375
+          ],
+          [
+            1,
+            3,
+            0.3375,
+            0.7
+          ],
+          [
+            4,
+            5,
+            0.7,
+            0.9125
+          ],
+          [
+            5,
+            6,
+            0.9125,
+            1.125
+          ],
+          [
+            6,
+            7,
+            1.125,
+            1.3125
+          ],
+          [
+            7,
+            8,
+            1.3125,
+            1.5625
+          ],
+          [
+            8,
+            9,
+            1.5625,
+            1.725
+          ],
+          [
+            9,
+            11,
+            1.725,
+            2.3125
+          ]
+        ]
+      },
+      {
+        "text": "留意着 誰侵擾他國都",
+        "stanza": false,
+        "units": [
+          {
+            "character": "留",
+            "jyutping": "lau4",
+            "candidates": [
+              "lau4",
+              "lau1"
+            ]
+          },
+          {
+            "character": "意",
+            "jyutping": "ji3",
+            "candidates": [
+              "ji3",
+              "ji2",
+              "ji1"
+            ]
+          },
+          {
+            "character": "着",
+            "jyutping": "zoek6",
+            "candidates": [
+              "zoek6",
+              "zoek3",
+              "ziu1",
+              "zoek2",
+              "zoek4"
+            ]
+          },
+          {
+            "character": " ",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "誰",
+            "jyutping": "seoi4",
+            "candidates": [
+              "seoi4",
+              "seoi2"
+            ]
+          },
+          {
+            "character": "侵",
+            "jyutping": "cam1",
+            "candidates": [
+              "cam1",
+              "cam3"
+            ]
+          },
+          {
+            "character": "擾",
+            "jyutping": "jiu2",
+            "candidates": [
+              "jiu2",
+              "jiu5"
+            ]
+          },
+          {
+            "character": "他",
+            "jyutping": "taa1",
+            "candidates": [
+              "taa1",
+              "to1",
+              "taa6"
+            ]
+          },
+          {
+            "character": "國",
+            "jyutping": "gwok3",
+            "candidates": [
+              "gwok3",
+              "gok3",
+              "kwok3"
+            ]
+          },
+          {
+            "character": "都",
+            "jyutping": "dou1",
+            "candidates": [
+              "dou1"
+            ]
+          }
+        ],
+        "spoken": "佢留心睇住，有冇人入侵佢當成自己領土嘅地方。",
+        "note": "",
+        "recordedWordTimings": [
+          [
+            0,
+            2,
+            0.1,
+            0.525
+          ],
+          [
+            2,
+            3,
+            0.525,
+            0.6875
+          ],
+          [
+            4,
+            5,
+            0.6875,
+            0.925
+          ],
+          [
+            5,
+            7,
+            0.925,
+            1.3
+          ],
+          [
+            7,
+            10,
+            1.3,
+            2.075
+          ]
+        ]
+      },
+      {
+        "text": "人冷酷 攔去路伸出刺刀",
+        "stanza": false,
+        "units": [
+          {
+            "character": "人",
+            "jyutping": "jan4",
+            "candidates": [
+              "jan4",
+              "jan2",
+              "jan1"
+            ]
+          },
+          {
+            "character": "冷",
+            "jyutping": "laang5",
+            "candidates": [
+              "laang5",
+              "laang1",
+              "lang1"
+            ]
+          },
+          {
+            "character": "酷",
+            "jyutping": "huk6",
+            "candidates": [
+              "huk6"
+            ]
+          },
+          {
+            "character": " ",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "攔",
+            "jyutping": "laan4",
+            "candidates": [
+              "laan4"
+            ]
+          },
+          {
+            "character": "去",
+            "jyutping": "heoi3",
+            "candidates": [
+              "heoi3",
+              "heoi2"
+            ]
+          },
+          {
+            "character": "路",
+            "jyutping": "lou6",
+            "candidates": [
+              "lou6",
+              "lou2",
+              "lou3"
+            ]
+          },
+          {
+            "character": "伸",
+            "jyutping": "san1",
+            "candidates": [
+              "san1"
+            ]
+          },
+          {
+            "character": "出",
+            "jyutping": "ceot1",
+            "candidates": [
+              "ceot1",
+              "cet1",
+              "cyut1"
+            ]
+          },
+          {
+            "character": "刺",
+            "jyutping": "ci3",
+            "candidates": [
+              "ci3",
+              "cek3",
+              "cik3",
+              "sik3",
+              "cik1"
+            ]
+          },
+          {
+            "character": "刀",
+            "jyutping": "dou1",
+            "candidates": [
+              "dou1"
+            ]
+          }
+        ],
+        "spoken": "佢冷冰冰咁截住人哋條路，伸出把刺刀。",
+        "note": "",
+        "recordedWordTimings": [
+          [
+            0,
+            1,
+            0.1,
+            0.4
+          ],
+          [
+            1,
+            3,
+            0.4,
+            0.7375
+          ],
+          [
+            4,
+            5,
+            0.7375,
+            0.95
+          ],
+          [
+            5,
+            7,
+            0.95,
+            1.3375
+          ],
+          [
+            7,
+            9,
+            1.3375,
+            1.725
+          ],
+          [
+            9,
+            11,
+            1.725,
+            2.2875
+          ]
+        ]
+      },
+      {
+        "text": "狂叫着 求再度",
+        "stanza": false,
+        "units": [
+          {
+            "character": "狂",
+            "jyutping": "kwong4",
+            "candidates": [
+              "kwong4",
+              "kong4"
+            ]
+          },
+          {
+            "character": "叫",
+            "jyutping": "giu3",
+            "candidates": [
+              "giu3",
+              "kiu3"
+            ]
+          },
+          {
+            "character": "着",
+            "jyutping": "zoek6",
+            "candidates": [
+              "zoek6",
+              "zoek3",
+              "ziu1",
+              "zoek2",
+              "zoek4"
+            ]
+          },
+          {
+            "character": " ",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "求",
+            "jyutping": "kau4",
+            "candidates": [
+              "kau4"
+            ]
+          },
+          {
+            "character": "再",
+            "jyutping": "zoi3",
+            "candidates": [
+              "zoi3"
+            ]
+          },
+          {
+            "character": "度",
+            "jyutping": "dou6",
+            "candidates": [
+              "dou6",
+              "dok6",
+              "dou2"
+            ]
+          }
+        ],
+        "spoken": "佢大聲叫喊，想再有一次機會，",
+        "note": "",
+        "recordedWordTimings": [
+          [
+            0,
+            1,
+            0.1,
+            0.425
+          ],
+          [
+            1,
+            2,
+            0.425,
+            0.5875
+          ],
+          [
+            2,
+            3,
+            0.5875,
+            0.7875
+          ],
+          [
+            4,
+            5,
+            0.7875,
+            0.9875
+          ],
+          [
+            5,
+            7,
+            0.9875,
+            1.55
+          ]
+        ]
+      },
+      {
+        "text": "能用他的刀 洩憤怒",
+        "stanza": false,
+        "units": [
+          {
+            "character": "能",
+            "jyutping": "nang4",
+            "candidates": [
+              "nang4",
+              "toi4",
+              "noi6",
+              "lan1",
+              "lang1",
+              "lan4",
+              "lang4",
+              "leng4"
+            ]
+          },
+          {
+            "character": "用",
+            "jyutping": "jung6",
+            "candidates": [
+              "jung6",
+              "jung2"
+            ]
+          },
+          {
+            "character": "他",
+            "jyutping": "taa1",
+            "candidates": [
+              "taa1",
+              "to1",
+              "taa6"
+            ]
+          },
+          {
+            "character": "的",
+            "jyutping": "dik1",
+            "candidates": [
+              "dik1"
+            ]
+          },
+          {
+            "character": "刀",
+            "jyutping": "dou1",
+            "candidates": [
+              "dou1"
+            ]
+          },
+          {
+            "character": " ",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "洩",
+            "jyutping": "sit3",
+            "candidates": [
+              "sit3",
+              "jai6"
+            ]
+          },
+          {
+            "character": "憤",
+            "jyutping": "fan5",
+            "candidates": [
+              "fan5"
+            ]
+          },
+          {
+            "character": "怒",
+            "jyutping": "nou6",
+            "candidates": [
+              "nou6",
+              "nu1",
+              "lou6"
+            ]
+          }
+        ],
+        "spoken": "用自己把刀去發洩嗰陣怒氣。",
+        "note": "",
+        "recordedWordTimings": [
+          [
+            0,
+            1,
+            0.1,
+            0.375
+          ],
+          [
+            1,
+            2,
+            0.375,
+            0.525
+          ],
+          [
+            2,
+            3,
+            0.525,
+            0.725
+          ],
+          [
+            3,
+            4,
+            0.725,
+            0.8875
+          ],
+          [
+            4,
+            5,
+            0.8875,
+            1.0625
+          ],
+          [
+            6,
+            7,
+            1.0625,
+            1.225
+          ],
+          [
+            7,
+            9,
+            1.225,
+            1.7875
+          ]
+        ]
+      },
+      {
+        "text": "以血路 作記號",
+        "stanza": false,
+        "units": [
+          {
+            "character": "以",
+            "jyutping": "ji5",
+            "candidates": [
+              "ji5"
+            ]
+          },
+          {
+            "character": "血",
+            "jyutping": "hyut3",
+            "candidates": [
+              "hyut3"
+            ]
+          },
+          {
+            "character": "路",
+            "jyutping": "lou6",
+            "candidates": [
+              "lou6",
+              "lou2",
+              "lou3"
+            ]
+          },
+          {
+            "character": " ",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "作",
+            "jyutping": "zok3",
+            "candidates": [
+              "zok3",
+              "zok2"
+            ]
+          },
+          {
+            "character": "記",
+            "jyutping": "gei3",
+            "candidates": [
+              "gei3"
+            ]
+          },
+          {
+            "character": "號",
+            "jyutping": "hou6",
+            "candidates": [
+              "hou6",
+              "hou4",
+              "hou2"
+            ]
+          }
+        ],
+        "spoken": "佢用留低嘅血跡，當成自己嘅記號。",
+        "note": "",
+        "recordedWordTimings": [
+          [
+            0,
+            1,
+            0.1,
+            0.3375
+          ],
+          [
+            1,
+            3,
+            0.3375,
+            0.7
+          ],
+          [
+            4,
+            5,
+            0.7,
+            0.9
+          ],
+          [
+            5,
+            7,
+            0.9,
+            1.45
+          ]
+        ]
+      },
+      {
+        "text": "無數夜 誰過路他都看到",
+        "stanza": true,
+        "units": [
+          {
+            "character": "無",
+            "jyutping": "mou4",
+            "candidates": [
+              "mou4",
+              "mo4",
+              "mou5"
+            ]
+          },
+          {
+            "character": "數",
+            "jyutping": "sou3",
+            "candidates": [
+              "sou3",
+              "sou2",
+              "sok3",
+              "cuk1"
+            ]
+          },
+          {
+            "character": "夜",
+            "jyutping": "je6",
+            "candidates": [
+              "je6",
+              "je2"
+            ]
+          },
+          {
+            "character": " ",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "誰",
+            "jyutping": "seoi4",
+            "candidates": [
+              "seoi4",
+              "seoi2"
+            ]
+          },
+          {
+            "character": "過",
+            "jyutping": "gwo3",
+            "candidates": [
+              "gwo3",
+              "gwo1",
+              "go2",
+              "gwo2",
+              "go1",
+              "go3",
+              "go4"
+            ]
+          },
+          {
+            "character": "路",
+            "jyutping": "lou6",
+            "candidates": [
+              "lou6",
+              "lou2",
+              "lou3"
+            ]
+          },
+          {
+            "character": "他",
+            "jyutping": "taa1",
+            "candidates": [
+              "taa1",
+              "to1",
+              "taa6"
+            ]
+          },
+          {
+            "character": "都",
+            "jyutping": "dou1",
+            "candidates": [
+              "dou1"
+            ]
+          },
+          {
+            "character": "看",
+            "jyutping": "hon3",
+            "candidates": [
+              "hon3",
+              "hon1"
+            ]
+          },
+          {
+            "character": "到",
+            "jyutping": "dou3",
+            "candidates": [
+              "dou3",
+              "dou2"
+            ]
+          }
+        ],
+        "spoken": "一晚又一晚，邊個經過，佢都睇得清清楚楚。",
+        "note": "",
+        "recordedWordTimings": [
+          [
+            0,
+            1,
+            0.1,
+            0.3375
+          ],
+          [
+            1,
+            3,
+            0.3375,
+            0.7
+          ],
+          [
+            4,
+            5,
+            0.7,
+            0.9125
+          ],
+          [
+            5,
+            6,
+            0.9125,
+            1.125
+          ],
+          [
+            6,
+            7,
+            1.125,
+            1.3125
+          ],
+          [
+            7,
+            8,
+            1.3125,
+            1.5625
+          ],
+          [
+            8,
+            9,
+            1.5625,
+            1.725
+          ],
+          [
+            9,
+            11,
+            1.725,
+            2.3125
+          ]
+        ]
+      },
+      {
+        "text": "留意着 誰侵擾他國都",
+        "stanza": false,
+        "units": [
+          {
+            "character": "留",
+            "jyutping": "lau4",
+            "candidates": [
+              "lau4",
+              "lau1"
+            ]
+          },
+          {
+            "character": "意",
+            "jyutping": "ji3",
+            "candidates": [
+              "ji3",
+              "ji2",
+              "ji1"
+            ]
+          },
+          {
+            "character": "着",
+            "jyutping": "zoek6",
+            "candidates": [
+              "zoek6",
+              "zoek3",
+              "ziu1",
+              "zoek2",
+              "zoek4"
+            ]
+          },
+          {
+            "character": " ",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "誰",
+            "jyutping": "seoi4",
+            "candidates": [
+              "seoi4",
+              "seoi2"
+            ]
+          },
+          {
+            "character": "侵",
+            "jyutping": "cam1",
+            "candidates": [
+              "cam1",
+              "cam3"
+            ]
+          },
+          {
+            "character": "擾",
+            "jyutping": "jiu2",
+            "candidates": [
+              "jiu2",
+              "jiu5"
+            ]
+          },
+          {
+            "character": "他",
+            "jyutping": "taa1",
+            "candidates": [
+              "taa1",
+              "to1",
+              "taa6"
+            ]
+          },
+          {
+            "character": "國",
+            "jyutping": "gwok3",
+            "candidates": [
+              "gwok3",
+              "gok3",
+              "kwok3"
+            ]
+          },
+          {
+            "character": "都",
+            "jyutping": "dou1",
+            "candidates": [
+              "dou1"
+            ]
+          }
+        ],
+        "spoken": "佢留心睇住，有冇人入侵佢當成自己領土嘅地方。",
+        "note": "",
+        "recordedWordTimings": [
+          [
+            0,
+            2,
+            0.1,
+            0.525
+          ],
+          [
+            2,
+            3,
+            0.525,
+            0.6875
+          ],
+          [
+            4,
+            5,
+            0.6875,
+            0.925
+          ],
+          [
+            5,
+            7,
+            0.925,
+            1.3
+          ],
+          [
+            7,
+            10,
+            1.3,
+            2.075
+          ]
+        ]
+      },
+      {
+        "text": "人冷酷 攔去路伸出刺刀",
+        "stanza": false,
+        "units": [
+          {
+            "character": "人",
+            "jyutping": "jan4",
+            "candidates": [
+              "jan4",
+              "jan2",
+              "jan1"
+            ]
+          },
+          {
+            "character": "冷",
+            "jyutping": "laang5",
+            "candidates": [
+              "laang5",
+              "laang1",
+              "lang1"
+            ]
+          },
+          {
+            "character": "酷",
+            "jyutping": "huk6",
+            "candidates": [
+              "huk6"
+            ]
+          },
+          {
+            "character": " ",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "攔",
+            "jyutping": "laan4",
+            "candidates": [
+              "laan4"
+            ]
+          },
+          {
+            "character": "去",
+            "jyutping": "heoi3",
+            "candidates": [
+              "heoi3",
+              "heoi2"
+            ]
+          },
+          {
+            "character": "路",
+            "jyutping": "lou6",
+            "candidates": [
+              "lou6",
+              "lou2",
+              "lou3"
+            ]
+          },
+          {
+            "character": "伸",
+            "jyutping": "san1",
+            "candidates": [
+              "san1"
+            ]
+          },
+          {
+            "character": "出",
+            "jyutping": "ceot1",
+            "candidates": [
+              "ceot1",
+              "cet1",
+              "cyut1"
+            ]
+          },
+          {
+            "character": "刺",
+            "jyutping": "ci3",
+            "candidates": [
+              "ci3",
+              "cek3",
+              "cik3",
+              "sik3",
+              "cik1"
+            ]
+          },
+          {
+            "character": "刀",
+            "jyutping": "dou1",
+            "candidates": [
+              "dou1"
+            ]
+          }
+        ],
+        "spoken": "佢冷冰冰咁截住人哋條路，伸出把刺刀。",
+        "note": "",
+        "recordedWordTimings": [
+          [
+            0,
+            1,
+            0.1,
+            0.4
+          ],
+          [
+            1,
+            3,
+            0.4,
+            0.7375
+          ],
+          [
+            4,
+            5,
+            0.7375,
+            0.95
+          ],
+          [
+            5,
+            7,
+            0.95,
+            1.3375
+          ],
+          [
+            7,
+            9,
+            1.3375,
+            1.725
+          ],
+          [
+            9,
+            11,
+            1.725,
+            2.2875
+          ]
+        ]
+      },
+      {
+        "text": "狂叫着 求再度",
+        "stanza": false,
+        "units": [
+          {
+            "character": "狂",
+            "jyutping": "kwong4",
+            "candidates": [
+              "kwong4",
+              "kong4"
+            ]
+          },
+          {
+            "character": "叫",
+            "jyutping": "giu3",
+            "candidates": [
+              "giu3",
+              "kiu3"
+            ]
+          },
+          {
+            "character": "着",
+            "jyutping": "zoek6",
+            "candidates": [
+              "zoek6",
+              "zoek3",
+              "ziu1",
+              "zoek2",
+              "zoek4"
+            ]
+          },
+          {
+            "character": " ",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "求",
+            "jyutping": "kau4",
+            "candidates": [
+              "kau4"
+            ]
+          },
+          {
+            "character": "再",
+            "jyutping": "zoi3",
+            "candidates": [
+              "zoi3"
+            ]
+          },
+          {
+            "character": "度",
+            "jyutping": "dou6",
+            "candidates": [
+              "dou6",
+              "dok6",
+              "dou2"
+            ]
+          }
+        ],
+        "spoken": "佢大聲叫喊，想再有一次機會，",
+        "note": "",
+        "recordedWordTimings": [
+          [
+            0,
+            1,
+            0.1,
+            0.425
+          ],
+          [
+            1,
+            2,
+            0.425,
+            0.5875
+          ],
+          [
+            2,
+            3,
+            0.5875,
+            0.7875
+          ],
+          [
+            4,
+            5,
+            0.7875,
+            0.9875
+          ],
+          [
+            5,
+            7,
+            0.9875,
+            1.55
+          ]
+        ]
+      },
+      {
+        "text": "能用他的刀 洩憤怒",
+        "stanza": false,
+        "units": [
+          {
+            "character": "能",
+            "jyutping": "nang4",
+            "candidates": [
+              "nang4",
+              "toi4",
+              "noi6",
+              "lan1",
+              "lang1",
+              "lan4",
+              "lang4",
+              "leng4"
+            ]
+          },
+          {
+            "character": "用",
+            "jyutping": "jung6",
+            "candidates": [
+              "jung6",
+              "jung2"
+            ]
+          },
+          {
+            "character": "他",
+            "jyutping": "taa1",
+            "candidates": [
+              "taa1",
+              "to1",
+              "taa6"
+            ]
+          },
+          {
+            "character": "的",
+            "jyutping": "dik1",
+            "candidates": [
+              "dik1"
+            ]
+          },
+          {
+            "character": "刀",
+            "jyutping": "dou1",
+            "candidates": [
+              "dou1"
+            ]
+          },
+          {
+            "character": " ",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "洩",
+            "jyutping": "sit3",
+            "candidates": [
+              "sit3",
+              "jai6"
+            ]
+          },
+          {
+            "character": "憤",
+            "jyutping": "fan5",
+            "candidates": [
+              "fan5"
+            ]
+          },
+          {
+            "character": "怒",
+            "jyutping": "nou6",
+            "candidates": [
+              "nou6",
+              "nu1",
+              "lou6"
+            ]
+          }
+        ],
+        "spoken": "用自己把刀去發洩嗰陣怒氣。",
+        "note": "",
+        "recordedWordTimings": [
+          [
+            0,
+            1,
+            0.1,
+            0.375
+          ],
+          [
+            1,
+            2,
+            0.375,
+            0.525
+          ],
+          [
+            2,
+            3,
+            0.525,
+            0.725
+          ],
+          [
+            3,
+            4,
+            0.725,
+            0.8875
+          ],
+          [
+            4,
+            5,
+            0.8875,
+            1.0625
+          ],
+          [
+            6,
+            7,
+            1.0625,
+            1.225
+          ],
+          [
+            7,
+            9,
+            1.225,
+            1.7875
+          ]
+        ]
+      },
+      {
+        "text": "以血路 作記號",
+        "stanza": false,
+        "units": [
+          {
+            "character": "以",
+            "jyutping": "ji5",
+            "candidates": [
+              "ji5"
+            ]
+          },
+          {
+            "character": "血",
+            "jyutping": "hyut3",
+            "candidates": [
+              "hyut3"
+            ]
+          },
+          {
+            "character": "路",
+            "jyutping": "lou6",
+            "candidates": [
+              "lou6",
+              "lou2",
+              "lou3"
+            ]
+          },
+          {
+            "character": " ",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "作",
+            "jyutping": "zok3",
+            "candidates": [
+              "zok3",
+              "zok2"
+            ]
+          },
+          {
+            "character": "記",
+            "jyutping": "gei3",
+            "candidates": [
+              "gei3"
+            ]
+          },
+          {
+            "character": "號",
+            "jyutping": "hou6",
+            "candidates": [
+              "hou6",
+              "hou4",
+              "hou2"
+            ]
+          }
+        ],
+        "spoken": "佢用留低嘅血跡，當成自己嘅記號。",
+        "note": "",
+        "recordedWordTimings": [
+          [
+            0,
+            1,
+            0.1,
+            0.3375
+          ],
+          [
+            1,
+            3,
+            0.3375,
+            0.7
+          ],
+          [
+            4,
+            5,
+            0.7,
+            0.9
+          ],
+          [
+            5,
+            7,
+            0.9,
+            1.45
+          ]
+        ]
+      }
+    ]
+  },
+  "dictionary": {
+    "entries": {},
+    "placements": [
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      []
+    ]
+  },
+  "library": {
+    "slug": "bang-lit-daat-ming-jat-paai",
+    "title": "崩裂",
+    "artist": "達明一派",
+    "year": 2004,
+    "cover": "covers/bang-lit-daat-ming-jat-paai.webp",
+    "mood": "life",
+    "difficulty": "medium",
+    "tags": [
+      "粵語流行"
+    ],
+    "added_at": "2026-11-16",
+    "search_key": "崩裂 達明一派 bang1 lit6"
+  },
+  "audio": {
+    "ready": true,
+    "voice": "WanLung",
+    "localSyllableRoot": "../../jyutping-audio/public/audio/",
+    "edgeRoot": "../../tts-samples/edge/wan-lung/"
+  },
+  "sources": [
+    {
+      "role": "lyrics",
+      "label": "LRCLIB",
+      "url": "https://lrclib.net/api/get/23864649"
+    },
+    {
+      "role": "album",
+      "label": "Apple Music",
+      "url": "https://music.apple.com/hk/album/%E5%B4%A9%E8%A3%82/1442693640?i=1442694543&uo=4"
+    }
+  ],
+  "render": {
+    "variant": "standard",
+    "cssVersion": "20261116-lrclib",
+    "libraryIndex": 3352,
+    "staticLinkHtml": "<a href=\"../song/bang-lit-daat-ming-jat-paai/index.html\" lang=\"zh-HK\">崩裂 · 達明一派</a>",
+    "albumUrl": "https://music.apple.com/hk/album/%E5%B4%A9%E8%A3%82/1442693640?i=1442694543&uo=4",
+    "coverAlt": "達明一派《崩裂》唱片封面",
+    "noticeHtml": "<p class=\"notice\">歌詞來源：<a href=\"https://lrclib.net/api/get/23864649\" target=\"_blank\" rel=\"noopener noreferrer\">LRCLIB</a>；唱片資料：<a href=\"https://music.apple.com/hk/album/%E5%B4%A9%E8%A3%82/1442693640?i=1442694543&amp;uo=4\" target=\"_blank\" rel=\"noopener noreferrer\">Apple Music</a>。</p>"
+  }
+}
