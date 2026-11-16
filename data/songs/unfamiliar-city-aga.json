@@ -1,0 +1,8590 @@
+{
+  "slug": "unfamiliar-city-aga",
+  "song": {
+    "id": "unfamiliar-city-aga",
+    "title": "Unfamiliar City",
+    "artist": "AGA",
+    "audioReady": true,
+    "ttsVoice": "WanLung",
+    "lines": [
+      {
+        "text": "快 快再見也見到了",
+        "stanza": true,
+        "startSeconds": 17.84,
+        "units": [
+          {
+            "character": "快",
+            "jyutping": "faai3",
+            "candidates": [
+              "faai3",
+              "faai2",
+              "faai1"
+            ]
+          },
+          {
+            "character": " ",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "快",
+            "jyutping": "faai3",
+            "candidates": [
+              "faai3",
+              "faai2",
+              "faai1"
+            ]
+          },
+          {
+            "character": "再",
+            "jyutping": "zoi3",
+            "candidates": [
+              "zoi3"
+            ]
+          },
+          {
+            "character": "見",
+            "jyutping": "gin3",
+            "candidates": [
+              "gin3",
+              "jin6"
+            ]
+          },
+          {
+            "character": "也",
+            "jyutping": "jaa5",
+            "candidates": [
+              "jaa5",
+              "jaa2",
+              "je1",
+              "jaa4",
+              "jaa6"
+            ]
+          },
+          {
+            "character": "見",
+            "jyutping": "gin3",
+            "candidates": [
+              "gin3",
+              "jin6"
+            ]
+          },
+          {
+            "character": "到",
+            "jyutping": "dou2",
+            "candidates": [
+              "dou2",
+              "dou3"
+            ]
+          },
+          {
+            "character": "了",
+            "jyutping": "liu5",
+            "candidates": [
+              "liu5",
+              "liu1",
+              "liu4",
+              "laa1",
+              "liu2"
+            ]
+          }
+        ],
+        "spoken": "啱啱先講完再見，咁快又好似見到以前嗰啲嘢。",
+        "note": "",
+        "recordedWordTimings": [
+          [
+            0,
+            1,
+            0.1,
+            0.375
+          ],
+          [
+            2,
+            3,
+            0.375,
+            0.5875
+          ],
+          [
+            3,
+            5,
+            0.5875,
+            1.0125
+          ],
+          [
+            5,
+            6,
+            1.0125,
+            1.1875
+          ],
+          [
+            6,
+            8,
+            1.1875,
+            1.575
+          ],
+          [
+            8,
+            9,
+            1.575,
+            1.925
+          ]
+        ]
+      },
+      {
+        "text": "傳來六個字 敬請扔掉鎖匙",
+        "stanza": false,
+        "startSeconds": 20.99,
+        "units": [
+          {
+            "character": "傳",
+            "jyutping": "cyun4",
+            "candidates": [
+              "cyun4",
+              "zyun6",
+              "zyun2",
+              "zyun3"
+            ]
+          },
+          {
+            "character": "來",
+            "jyutping": "loi4",
+            "candidates": [
+              "loi4",
+              "lai4",
+              "loi6",
+              "lai2",
+              "loi2",
+              "lei4"
+            ]
+          },
+          {
+            "character": "六",
+            "jyutping": "luk6",
+            "candidates": [
+              "luk6",
+              "liu1",
+              "luk2",
+              "luk1"
+            ]
+          },
+          {
+            "character": "個",
+            "jyutping": "go3",
+            "candidates": [
+              "go3",
+              "go2",
+              "go6"
+            ]
+          },
+          {
+            "character": "字",
+            "jyutping": "zi6",
+            "candidates": [
+              "zi6",
+              "zi2"
+            ]
+          },
+          {
+            "character": " ",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "敬",
+            "jyutping": "ging3",
+            "candidates": [
+              "ging3"
+            ]
+          },
+          {
+            "character": "請",
+            "jyutping": "cing2",
+            "candidates": [
+              "cing2",
+              "ceng2",
+              "cing1",
+              "king4",
+              "zing6"
+            ]
+          },
+          {
+            "character": "扔",
+            "jyutping": "wing1",
+            "candidates": [
+              "wing1",
+              "jing4"
+            ]
+          },
+          {
+            "character": "掉",
+            "jyutping": "diu6",
+            "candidates": [
+              "diu6",
+              "deu6",
+              "zaau6",
+              "diu2",
+              "tiu2",
+              "tiu4"
+            ]
+          },
+          {
+            "character": "鎖",
+            "jyutping": "so2",
+            "candidates": [
+              "so2"
+            ]
+          },
+          {
+            "character": "匙",
+            "jyutping": "si4",
+            "candidates": [
+              "si4",
+              "ci4",
+              "ci2"
+            ]
+          }
+        ],
+        "spoken": "對方只傳咗六個字過嚟，叫我將鎖匙掉咗佢。",
+        "note": "",
+        "recordedWordTimings": [
+          [
+            0,
+            2,
+            0.1,
+            0.5125
+          ],
+          [
+            2,
+            3,
+            0.5125,
+            0.6625
+          ],
+          [
+            3,
+            4,
+            0.6625,
+            0.8375
+          ],
+          [
+            4,
+            5,
+            0.8375,
+            1.05
+          ],
+          [
+            6,
+            8,
+            1.05,
+            1.475
+          ],
+          [
+            8,
+            10,
+            1.475,
+            1.825
+          ],
+          [
+            10,
+            12,
+            1.825,
+            2.3625
+          ]
+        ]
+      },
+      {
+        "text": "我居然亦可以",
+        "stanza": false,
+        "startSeconds": 25.59,
+        "units": [
+          {
+            "character": "我",
+            "jyutping": "ngo5",
+            "candidates": [
+              "ngo5",
+              "o5"
+            ]
+          },
+          {
+            "character": "居",
+            "jyutping": "geoi1",
+            "candidates": [
+              "geoi1",
+              "gei1",
+              "goe1"
+            ]
+          },
+          {
+            "character": "然",
+            "jyutping": "jin4",
+            "candidates": [
+              "jin4",
+              "jin2"
+            ]
+          },
+          {
+            "character": "亦",
+            "jyutping": "jik6",
+            "candidates": [
+              "jik6"
+            ]
+          },
+          {
+            "character": "可",
+            "jyutping": "ho2",
+            "candidates": [
+              "ho2",
+              "hak1",
+              "ko1"
+            ]
+          },
+          {
+            "character": "以",
+            "jyutping": "ji5",
+            "candidates": [
+              "ji5"
+            ]
+          }
+        ],
+        "spoken": "我冇諗過，原來我自己都可以",
+        "note": "",
+        "recordedWordTimings": [
+          [
+            0,
+            1,
+            0.1,
+            0.3625
+          ],
+          [
+            1,
+            3,
+            0.3625,
+            0.7625
+          ],
+          [
+            3,
+            4,
+            0.7625,
+            0.9
+          ],
+          [
+            4,
+            6,
+            0.9,
+            1.425
+          ]
+        ]
+      },
+      {
+        "text": "有救活我的快活事",
+        "stanza": false,
+        "startSeconds": 29.95,
+        "units": [
+          {
+            "character": "有",
+            "jyutping": "jau5",
+            "candidates": [
+              "jau5",
+              "jau6"
+            ]
+          },
+          {
+            "character": "救",
+            "jyutping": "gau3",
+            "candidates": [
+              "gau3"
+            ]
+          },
+          {
+            "character": "活",
+            "jyutping": "wut6",
+            "candidates": [
+              "wut6",
+              "kut3",
+              "gut3",
+              "gwut3"
+            ]
+          },
+          {
+            "character": "我",
+            "jyutping": "ngo5",
+            "candidates": [
+              "ngo5",
+              "o5"
+            ]
+          },
+          {
+            "character": "的",
+            "jyutping": "dik1",
+            "candidates": [
+              "dik1"
+            ]
+          },
+          {
+            "character": "快",
+            "jyutping": "faai3",
+            "candidates": [
+              "faai3",
+              "faai2",
+              "faai1"
+            ]
+          },
+          {
+            "character": "活",
+            "jyutping": "wut6",
+            "candidates": [
+              "wut6",
+              "kut3",
+              "gut3",
+              "gwut3"
+            ]
+          },
+          {
+            "character": "事",
+            "jyutping": "si6",
+            "candidates": [
+              "si6",
+              "si2"
+            ]
+          }
+        ],
+        "spoken": "遇返啲令我開心、令我覺得重新活過嘅事。",
+        "note": "",
+        "recordedWordTimings": [
+          [
+            0,
+            1,
+            0.1,
+            0.3625
+          ],
+          [
+            1,
+            3,
+            0.3625,
+            0.725
+          ],
+          [
+            3,
+            4,
+            0.725,
+            0.8875
+          ],
+          [
+            4,
+            5,
+            0.8875,
+            1.0
+          ],
+          [
+            5,
+            8,
+            1.0,
+            1.7625
+          ]
+        ]
+      },
+      {
+        "text": "我再到這裏變哪裏",
+        "stanza": false,
+        "startSeconds": 35.54,
+        "units": [
+          {
+            "character": "我",
+            "jyutping": "ngo5",
+            "candidates": [
+              "ngo5",
+              "o5"
+            ]
+          },
+          {
+            "character": "再",
+            "jyutping": "zoi3",
+            "candidates": [
+              "zoi3"
+            ]
+          },
+          {
+            "character": "到",
+            "jyutping": "dou3",
+            "candidates": [
+              "dou3",
+              "dou2"
+            ]
+          },
+          {
+            "character": "這",
+            "jyutping": "ze2",
+            "candidates": [
+              "ze2",
+              "ze5",
+              "ze3"
+            ]
+          },
+          {
+            "character": "裏",
+            "jyutping": "leoi5",
+            "candidates": [
+              "leoi5",
+              "lei5",
+              "lei1"
+            ]
+          },
+          {
+            "character": "變",
+            "jyutping": "bin3",
+            "candidates": [
+              "bin3"
+            ]
+          },
+          {
+            "character": "哪",
+            "jyutping": "naa5",
+            "candidates": [
+              "naa5",
+              "naa4",
+              "naa1",
+              "no4",
+              "laa1",
+              "laa5",
+              "laa4"
+            ]
+          },
+          {
+            "character": "裏",
+            "jyutping": "leoi5",
+            "candidates": [
+              "leoi5",
+              "lei5",
+              "lei1"
+            ]
+          }
+        ],
+        "spoken": "我再返到呢度，點解眼前變到好似另一個地方？",
+        "note": "",
+        "recordedWordTimings": [
+          [
+            0,
+            1,
+            0.1,
+            0.3375
+          ],
+          [
+            1,
+            2,
+            0.3375,
+            0.525
+          ],
+          [
+            2,
+            3,
+            0.525,
+            0.7125
+          ],
+          [
+            3,
+            5,
+            0.7125,
+            1.075
+          ],
+          [
+            5,
+            6,
+            1.075,
+            1.275
+          ],
+          [
+            6,
+            7,
+            1.275,
+            1.4625
+          ],
+          [
+            7,
+            8,
+            1.4625,
+            1.825
+          ]
+        ]
+      },
+      {
+        "text": "懸疑沈重事 突然沒留下可疑",
+        "stanza": false,
+        "startSeconds": 38.62,
+        "units": [
+          {
+            "character": "懸",
+            "jyutping": "jyun4",
+            "candidates": [
+              "jyun4"
+            ]
+          },
+          {
+            "character": "疑",
+            "jyutping": "ji4",
+            "candidates": [
+              "ji4"
+            ]
+          },
+          {
+            "character": "沈",
+            "jyutping": "sam2",
+            "candidates": [
+              "sam2",
+              "zam3",
+              "cam4"
+            ]
+          },
+          {
+            "character": "重",
+            "jyutping": "cung5",
+            "candidates": [
+              "cung5",
+              "cung4",
+              "zung6",
+              "cung6"
+            ]
+          },
+          {
+            "character": "事",
+            "jyutping": "si6",
+            "candidates": [
+              "si6",
+              "si2"
+            ]
+          },
+          {
+            "character": " ",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "突",
+            "jyutping": "dat6",
+            "candidates": [
+              "dat6",
+              "duk1"
+            ]
+          },
+          {
+            "character": "然",
+            "jyutping": "jin4",
+            "candidates": [
+              "jin4",
+              "jin2"
+            ]
+          },
+          {
+            "character": "沒",
+            "jyutping": "mut6",
+            "candidates": [
+              "mut6",
+              "mei6"
+            ]
+          },
+          {
+            "character": "留",
+            "jyutping": "lau4",
+            "candidates": [
+              "lau4",
+              "lau1"
+            ]
+          },
+          {
+            "character": "下",
+            "jyutping": "haa6",
+            "candidates": [
+              "haa6",
+              "haa5",
+              "haa2",
+              "haa1"
+            ]
+          },
+          {
+            "character": "可",
+            "jyutping": "ho2",
+            "candidates": [
+              "ho2",
+              "hak1",
+              "ko1"
+            ]
+          },
+          {
+            "character": "疑",
+            "jyutping": "ji4",
+            "candidates": [
+              "ji4"
+            ]
+          }
+        ],
+        "spoken": "以前覺得沉重又摸唔透嘅事，忽然連疑點都唔剩。",
+        "note": "",
+        "recordedWordTimings": [
+          [
+            0,
+            2,
+            0.1,
+            0.4875
+          ],
+          [
+            2,
+            4,
+            0.4875,
+            0.9
+          ],
+          [
+            4,
+            5,
+            0.9,
+            1.1375
+          ],
+          [
+            6,
+            8,
+            1.1375,
+            1.4875
+          ],
+          [
+            8,
+            9,
+            1.4875,
+            1.65
+          ],
+          [
+            9,
+            11,
+            1.65,
+            2.025
+          ],
+          [
+            11,
+            13,
+            2.025,
+            2.525
+          ]
+        ]
+      },
+      {
+        "text": "似飛昇在舞池",
+        "stanza": false,
+        "startSeconds": 43.43,
+        "units": [
+          {
+            "character": "似",
+            "jyutping": "ci5",
+            "candidates": [
+              "ci5"
+            ]
+          },
+          {
+            "character": "飛",
+            "jyutping": "fei1",
+            "candidates": [
+              "fei1"
+            ]
+          },
+          {
+            "character": "昇",
+            "jyutping": "sing1",
+            "candidates": [
+              "sing1"
+            ]
+          },
+          {
+            "character": "在",
+            "jyutping": "zoi6",
+            "candidates": [
+              "zoi6",
+              "zoi2"
+            ]
+          },
+          {
+            "character": "舞",
+            "jyutping": "mou5",
+            "candidates": [
+              "mou5"
+            ]
+          },
+          {
+            "character": "池",
+            "jyutping": "ci4",
+            "candidates": [
+              "ci4",
+              "to4"
+            ]
+          }
+        ],
+        "spoken": "好似喺舞池入面一下飄起咗成個人。",
+        "note": "",
+        "recordedWordTimings": [
+          [
+            0,
+            1,
+            0.1,
+            0.3875
+          ],
+          [
+            1,
+            2,
+            0.3875,
+            0.575
+          ],
+          [
+            2,
+            3,
+            0.575,
+            0.7875
+          ],
+          [
+            3,
+            4,
+            0.7875,
+            0.95
+          ],
+          [
+            4,
+            6,
+            0.95,
+            1.5
+          ]
+        ]
+      },
+      {
+        "text": "像跳着舞比散步易",
+        "stanza": false,
+        "startSeconds": 47.76,
+        "units": [
+          {
+            "character": "像",
+            "jyutping": "zoeng6",
+            "candidates": [
+              "zoeng6"
+            ]
+          },
+          {
+            "character": "跳",
+            "jyutping": "tiu3",
+            "candidates": [
+              "tiu3",
+              "tiu4",
+              "tiu2",
+              "tou4"
+            ]
+          },
+          {
+            "character": "着",
+            "jyutping": "zoek6",
+            "candidates": [
+              "zoek6",
+              "zoek3",
+              "ziu1",
+              "zoek2",
+              "zoek4"
+            ]
+          },
+          {
+            "character": "舞",
+            "jyutping": "mou5",
+            "candidates": [
+              "mou5"
+            ]
+          },
+          {
+            "character": "比",
+            "jyutping": "bei2",
+            "candidates": [
+              "bei2",
+              "bei6",
+              "bei3",
+              "pei4"
+            ]
+          },
+          {
+            "character": "散",
+            "jyutping": "saan3",
+            "candidates": [
+              "saan3",
+              "saan2",
+              "saan4"
+            ]
+          },
+          {
+            "character": "步",
+            "jyutping": "bou6",
+            "candidates": [
+              "bou6",
+              "fau6"
+            ]
+          },
+          {
+            "character": "易",
+            "jyutping": "ji6",
+            "candidates": [
+              "ji6",
+              "jik6"
+            ]
+          }
+        ],
+        "spoken": "跳起上嚟，竟然比慢慢行路仲輕鬆。",
+        "note": "",
+        "recordedWordTimings": [
+          [
+            0,
+            1,
+            0.1,
+            0.375
+          ],
+          [
+            1,
+            2,
+            0.375,
+            0.55
+          ],
+          [
+            2,
+            4,
+            0.55,
+            0.9375
+          ],
+          [
+            4,
+            5,
+            0.9375,
+            1.125
+          ],
+          [
+            5,
+            7,
+            1.125,
+            1.55
+          ],
+          [
+            7,
+            8,
+            1.55,
+            1.9
+          ]
+        ]
+      },
+      {
+        "text": "自虐後辨認自我 如從來並未愛過",
+        "stanza": false,
+        "startSeconds": 51.55,
+        "units": [
+          {
+            "character": "自",
+            "jyutping": "zi6",
+            "candidates": [
+              "zi6",
+              "zi2",
+              "gi6"
+            ]
+          },
+          {
+            "character": "虐",
+            "jyutping": "joek6",
+            "candidates": [
+              "joek6"
+            ]
+          },
+          {
+            "character": "後",
+            "jyutping": "hau6",
+            "candidates": [
+              "hau6",
+              "hau2"
+            ]
+          },
+          {
+            "character": "辨",
+            "jyutping": "bin6",
+            "candidates": [
+              "bin6"
+            ]
+          },
+          {
+            "character": "認",
+            "jyutping": "jing6",
+            "candidates": [
+              "jing6",
+              "jing2",
+              "jan6"
+            ]
+          },
+          {
+            "character": "自",
+            "jyutping": "zi6",
+            "candidates": [
+              "zi6",
+              "zi2",
+              "gi6"
+            ]
+          },
+          {
+            "character": "我",
+            "jyutping": "ngo5",
+            "candidates": [
+              "ngo5",
+              "o5"
+            ]
+          },
+          {
+            "character": " ",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "如",
+            "jyutping": "jyu4",
+            "candidates": [
+              "jyu4"
+            ]
+          },
+          {
+            "character": "從",
+            "jyutping": "cung4",
+            "candidates": [
+              "cung4",
+              "sung1",
+              "zung6",
+              "cung1",
+              "zung1",
+              "zung3"
+            ]
+          },
+          {
+            "character": "來",
+            "jyutping": "loi4",
+            "candidates": [
+              "loi4",
+              "lai4",
+              "loi6",
+              "lai2",
+              "loi2",
+              "lei4"
+            ]
+          },
+          {
+            "character": "並",
+            "jyutping": "bing6",
+            "candidates": [
+              "bing6",
+              "bing3"
+            ]
+          },
+          {
+            "character": "未",
+            "jyutping": "mei6",
+            "candidates": [
+              "mei6"
+            ]
+          },
+          {
+            "character": "愛",
+            "jyutping": "oi3",
+            "candidates": [
+              "oi3",
+              "ngoi3"
+            ]
+          },
+          {
+            "character": "過",
+            "jyutping": "gwo3",
+            "candidates": [
+              "gwo3",
+              "gwo1",
+              "go2",
+              "gwo2",
+              "go1",
+              "go3",
+              "go4"
+            ]
+          }
+        ],
+        "spoken": "折磨完自己，到而家重新認返自己，好似從來未愛過咁。",
+        "note": "",
+        "recordedWordTimings": [
+          [
+            0,
+            2,
+            0.1,
+            0.4875
+          ],
+          [
+            2,
+            3,
+            0.4875,
+            0.65
+          ],
+          [
+            3,
+            5,
+            0.65,
+            1.075
+          ],
+          [
+            5,
+            7,
+            1.075,
+            1.425
+          ],
+          [
+            8,
+            9,
+            1.425,
+            1.575
+          ],
+          [
+            9,
+            11,
+            1.575,
+            1.9375
+          ],
+          [
+            11,
+            13,
+            1.9375,
+            2.2875
+          ],
+          [
+            13,
+            14,
+            2.2875,
+            2.525
+          ],
+          [
+            14,
+            15,
+            2.525,
+            2.8875
+          ]
+        ]
+      },
+      {
+        "text": "陌生的城市越望越像是奈何",
+        "stanza": false,
+        "startSeconds": 56.35,
+        "units": [
+          {
+            "character": "陌",
+            "jyutping": "mak6",
+            "candidates": [
+              "mak6",
+              "maak6"
+            ]
+          },
+          {
+            "character": "生",
+            "jyutping": "sang1",
+            "candidates": [
+              "sang1",
+              "saang1",
+              "saang4"
+            ]
+          },
+          {
+            "character": "的",
+            "jyutping": "dik1",
+            "candidates": [
+              "dik1"
+            ]
+          },
+          {
+            "character": "城",
+            "jyutping": "sing4",
+            "candidates": [
+              "sing4",
+              "seng2",
+              "seng4",
+              "sing2"
+            ]
+          },
+          {
+            "character": "市",
+            "jyutping": "si5",
+            "candidates": [
+              "si5",
+              "si2",
+              "si6"
+            ]
+          },
+          {
+            "character": "越",
+            "jyutping": "jyut6",
+            "candidates": [
+              "jyut6"
+            ]
+          },
+          {
+            "character": "望",
+            "jyutping": "mong6",
+            "candidates": [
+              "mong6",
+              "mong4",
+              "mong2"
+            ]
+          },
+          {
+            "character": "越",
+            "jyutping": "jyut6",
+            "candidates": [
+              "jyut6"
+            ]
+          },
+          {
+            "character": "像",
+            "jyutping": "zoeng6",
+            "candidates": [
+              "zoeng6"
+            ]
+          },
+          {
+            "character": "是",
+            "jyutping": "si6",
+            "candidates": [
+              "si6",
+              "si2"
+            ]
+          },
+          {
+            "character": "奈",
+            "jyutping": "noi6",
+            "candidates": [
+              "noi6",
+              "loi6"
+            ]
+          },
+          {
+            "character": "何",
+            "jyutping": "ho4",
+            "candidates": [
+              "ho4",
+              "ho6",
+              "ho2"
+            ]
+          }
+        ],
+        "spoken": "個城市望落咁陌生，望耐咗，只覺得好多事都冇辦法。",
+        "note": "",
+        "recordedWordTimings": [
+          [
+            0,
+            2,
+            0.1,
+            0.55
+          ],
+          [
+            2,
+            3,
+            0.55,
+            0.6375
+          ],
+          [
+            3,
+            5,
+            0.6375,
+            1.1125
+          ],
+          [
+            5,
+            6,
+            1.1125,
+            1.3
+          ],
+          [
+            6,
+            7,
+            1.3,
+            1.5
+          ],
+          [
+            7,
+            8,
+            1.5,
+            1.6625
+          ],
+          [
+            8,
+            10,
+            1.6625,
+            2.05
+          ],
+          [
+            10,
+            12,
+            2.05,
+            2.6
+          ]
+        ]
+      },
+      {
+        "text": "復活後如何做我? 為何年月亦計錯?",
+        "stanza": false,
+        "startSeconds": 60.3,
+        "units": [
+          {
+            "character": "復",
+            "jyutping": "fuk6",
+            "candidates": [
+              "fuk6",
+              "fau6",
+              "fuk1"
+            ]
+          },
+          {
+            "character": "活",
+            "jyutping": "wut6",
+            "candidates": [
+              "wut6",
+              "kut3",
+              "gut3",
+              "gwut3"
+            ]
+          },
+          {
+            "character": "後",
+            "jyutping": "hau6",
+            "candidates": [
+              "hau6",
+              "hau2"
+            ]
+          },
+          {
+            "character": "如",
+            "jyutping": "jyu4",
+            "candidates": [
+              "jyu4"
+            ]
+          },
+          {
+            "character": "何",
+            "jyutping": "ho4",
+            "candidates": [
+              "ho4",
+              "ho6",
+              "ho2"
+            ]
+          },
+          {
+            "character": "做",
+            "jyutping": "zou6",
+            "candidates": [
+              "zou6"
+            ]
+          },
+          {
+            "character": "我",
+            "jyutping": "ngo5",
+            "candidates": [
+              "ngo5",
+              "o5"
+            ]
+          },
+          {
+            "character": "?",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": " ",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "為",
+            "jyutping": "wai6",
+            "candidates": [
+              "wai6",
+              "wai4",
+              "wai2"
+            ]
+          },
+          {
+            "character": "何",
+            "jyutping": "ho4",
+            "candidates": [
+              "ho4",
+              "ho6",
+              "ho2"
+            ]
+          },
+          {
+            "character": "年",
+            "jyutping": "nin4",
+            "candidates": [
+              "nin4",
+              "lin2",
+              "nin2",
+              "lin4"
+            ]
+          },
+          {
+            "character": "月",
+            "jyutping": "jyut6",
+            "candidates": [
+              "jyut6",
+              "jyut2"
+            ]
+          },
+          {
+            "character": "亦",
+            "jyutping": "jik6",
+            "candidates": [
+              "jik6"
+            ]
+          },
+          {
+            "character": "計",
+            "jyutping": "gai3",
+            "candidates": [
+              "gai3",
+              "gai2",
+              "gei3"
+            ]
+          },
+          {
+            "character": "錯",
+            "jyutping": "co3",
+            "candidates": [
+              "co3",
+              "cok3",
+              "cou3",
+              "laap6"
+            ]
+          },
+          {
+            "character": "?",
+            "jyutping": "",
+            "candidates": []
+          }
+        ],
+        "spoken": "好似重新活一次，我又點樣做返自己？點解連幾時發生過咩都記錯晒？",
+        "note": "",
+        "recordedWordTimings": [
+          [
+            0,
+            2,
+            0.1,
+            0.525
+          ],
+          [
+            2,
+            3,
+            0.525,
+            0.725
+          ],
+          [
+            3,
+            5,
+            0.725,
+            1.0875
+          ],
+          [
+            5,
+            6,
+            1.0875,
+            1.25
+          ],
+          [
+            6,
+            7,
+            1.25,
+            1.6375
+          ],
+          [
+            9,
+            11,
+            2.475,
+            2.9
+          ],
+          [
+            11,
+            13,
+            2.9,
+            3.2875
+          ],
+          [
+            13,
+            14,
+            3.2875,
+            3.425
+          ],
+          [
+            14,
+            16,
+            3.425,
+            4.0
+          ]
+        ]
+      },
+      {
+        "text": "My heart is beating one and two and three and four",
+        "stanza": false,
+        "startSeconds": 65.36,
+        "units": [
+          {
+            "character": "M",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "y",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": " ",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "h",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "e",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "a",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "r",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "t",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": " ",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "i",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "s",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": " ",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "b",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "e",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "a",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "t",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "i",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "n",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "g",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": " ",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "o",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "n",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "e",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": " ",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "a",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "n",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "d",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": " ",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "t",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "w",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "o",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": " ",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "a",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "n",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "d",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": " ",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "t",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "h",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "r",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "e",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "e",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": " ",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "a",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "n",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "d",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": " ",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "f",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "o",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "u",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "r",
+            "jyutping": "",
+            "candidates": []
+          }
+        ],
+        "spoken": "我個心跟住拍子跳，一、二、三、四。",
+        "note": "",
+        "recordedWordTimings": [
+          [
+            0,
+            2,
+            0.1,
+            0.3375
+          ],
+          [
+            3,
+            8,
+            0.3375,
+            0.5875
+          ],
+          [
+            9,
+            11,
+            0.5875,
+            0.7375
+          ],
+          [
+            12,
+            19,
+            0.7375,
+            1.0875
+          ],
+          [
+            20,
+            23,
+            1.0875,
+            1.25
+          ],
+          [
+            24,
+            27,
+            1.25,
+            1.375
+          ],
+          [
+            28,
+            31,
+            1.375,
+            1.5625
+          ],
+          [
+            32,
+            35,
+            1.5625,
+            1.675
+          ],
+          [
+            36,
+            41,
+            1.675,
+            1.8875
+          ],
+          [
+            42,
+            45,
+            1.8875,
+            2.0
+          ],
+          [
+            46,
+            50,
+            2.0,
+            2.4125
+          ]
+        ]
+      },
+      {
+        "text": "Oh babe, what should I know?",
+        "stanza": false,
+        "startSeconds": 69.2,
+        "units": [
+          {
+            "character": "O",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "h",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": " ",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "b",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "a",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "b",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "e",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": ",",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": " ",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "w",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "h",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "a",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "t",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": " ",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "s",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "h",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "o",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "u",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "l",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "d",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": " ",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "I",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": " ",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "k",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "n",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "o",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "w",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "?",
+            "jyutping": "",
+            "candidates": []
+          }
+        ],
+        "spoken": "親愛嘅，我究竟應該知道啲乜？",
+        "note": "",
+        "recordedWordTimings": [
+          [
+            0,
+            2,
+            0.1,
+            0.3
+          ],
+          [
+            3,
+            7,
+            0.3,
+            0.7
+          ],
+          [
+            9,
+            13,
+            0.7875,
+            0.975
+          ],
+          [
+            14,
+            20,
+            0.975,
+            1.1375
+          ],
+          [
+            21,
+            22,
+            1.1375,
+            1.225
+          ],
+          [
+            23,
+            27,
+            1.225,
+            1.525
+          ]
+        ]
+      },
+      {
+        "text": "Hold me tight and hold me tight",
+        "stanza": false,
+        "startSeconds": 71.29,
+        "units": [
+          {
+            "character": "H",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "o",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "l",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "d",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": " ",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "m",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "e",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": " ",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "t",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "i",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "g",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "h",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "t",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": " ",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "a",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "n",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "d",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": " ",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "h",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "o",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "l",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "d",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": " ",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "m",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "e",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": " ",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "t",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "i",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "g",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "h",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "t",
+            "jyutping": "",
+            "candidates": []
+          }
+        ],
+        "spoken": "攬實我，再攬緊啲，唔好放手。",
+        "note": "",
+        "recordedWordTimings": [
+          [
+            0,
+            4,
+            0.1,
+            0.3875
+          ],
+          [
+            5,
+            7,
+            0.3875,
+            0.5
+          ],
+          [
+            8,
+            13,
+            0.5,
+            0.825
+          ],
+          [
+            14,
+            17,
+            0.825,
+            0.975
+          ],
+          [
+            18,
+            22,
+            0.975,
+            1.2
+          ],
+          [
+            23,
+            25,
+            1.2,
+            1.3125
+          ],
+          [
+            26,
+            31,
+            1.3125,
+            1.7375
+          ]
+        ]
+      },
+      {
+        "text": "And dance with me and stay with me",
+        "stanza": false,
+        "startSeconds": 73.37,
+        "units": [
+          {
+            "character": "A",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "n",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "d",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": " ",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "d",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "a",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "n",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "c",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "e",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": " ",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "w",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "i",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "t",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "h",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": " ",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "m",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "e",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": " ",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "a",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "n",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "d",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": " ",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "s",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "t",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "a",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "y",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": " ",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "w",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "i",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "t",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "h",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": " ",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "m",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "e",
+            "jyutping": "",
+            "candidates": []
+          }
+        ],
+        "spoken": "同我一齊跳舞，再留多一陣陪我。",
+        "note": "",
+        "recordedWordTimings": [
+          [
+            0,
+            3,
+            0.1,
+            0.325
+          ],
+          [
+            4,
+            9,
+            0.325,
+            0.5875
+          ],
+          [
+            10,
+            14,
+            0.5875,
+            0.7
+          ],
+          [
+            15,
+            17,
+            0.7,
+            0.9875
+          ],
+          [
+            18,
+            21,
+            0.9875,
+            1.1625
+          ],
+          [
+            22,
+            26,
+            1.1625,
+            1.3875
+          ],
+          [
+            27,
+            31,
+            1.3875,
+            1.525
+          ],
+          [
+            32,
+            34,
+            1.525,
+            1.825
+          ]
+        ]
+      },
+      {
+        "text": "And one and two and sing with me",
+        "stanza": false,
+        "startSeconds": 75.48,
+        "units": [
+          {
+            "character": "A",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "n",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "d",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": " ",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "o",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "n",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "e",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": " ",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "a",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "n",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "d",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": " ",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "t",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "w",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "o",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": " ",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "a",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "n",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "d",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": " ",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "s",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "i",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "n",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "g",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": " ",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "w",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "i",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "t",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "h",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": " ",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "m",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "e",
+            "jyutping": "",
+            "candidates": []
+          }
+        ],
+        "spoken": "數一、二，跟住同我一齊唱。",
+        "note": "",
+        "recordedWordTimings": [
+          [
+            0,
+            3,
+            0.1,
+            0.325
+          ],
+          [
+            4,
+            7,
+            0.325,
+            0.4875
+          ],
+          [
+            8,
+            11,
+            0.4875,
+            0.6125
+          ],
+          [
+            12,
+            15,
+            0.6125,
+            0.8375
+          ],
+          [
+            16,
+            19,
+            0.8375,
+            0.975
+          ],
+          [
+            20,
+            24,
+            0.975,
+            1.175
+          ],
+          [
+            25,
+            29,
+            1.175,
+            1.3125
+          ],
+          [
+            30,
+            32,
+            1.3125,
+            1.6125
+          ]
+        ]
+      },
+      {
+        "text": "In every single loving dream",
+        "stanza": false,
+        "startSeconds": 77.57,
+        "units": [
+          {
+            "character": "I",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "n",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": " ",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "e",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "v",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "e",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "r",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "y",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": " ",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "s",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "i",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "n",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "g",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "l",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "e",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": " ",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "l",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "o",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "v",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "i",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "n",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "g",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": " ",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "d",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "r",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "e",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "a",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "m",
+            "jyutping": "",
+            "candidates": []
+          }
+        ],
+        "spoken": "喺每一個關於愛嘅夢入面都陪住我。",
+        "note": "",
+        "recordedWordTimings": [
+          [
+            0,
+            2,
+            0.1,
+            0.325
+          ],
+          [
+            3,
+            8,
+            0.325,
+            0.6125
+          ],
+          [
+            9,
+            15,
+            0.6125,
+            0.975
+          ],
+          [
+            16,
+            22,
+            0.975,
+            1.2625
+          ],
+          [
+            23,
+            28,
+            1.2625,
+            1.7125
+          ]
+        ]
+      },
+      {
+        "text": "One and two and three and four",
+        "stanza": false,
+        "startSeconds": 80.12,
+        "units": [
+          {
+            "character": "O",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "n",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "e",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": " ",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "a",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "n",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "d",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": " ",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "t",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "w",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "o",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": " ",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "a",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "n",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "d",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": " ",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "t",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "h",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "r",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "e",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "e",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": " ",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "a",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "n",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "d",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": " ",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "f",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "o",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "u",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "r",
+            "jyutping": "",
+            "candidates": []
+          }
+        ],
+        "spoken": "跟住拍子數，一、二、三、四。",
+        "note": "",
+        "recordedWordTimings": [
+          [
+            0,
+            3,
+            0.1,
+            0.375
+          ],
+          [
+            4,
+            7,
+            0.375,
+            0.4875
+          ],
+          [
+            8,
+            11,
+            0.4875,
+            0.675
+          ],
+          [
+            12,
+            15,
+            0.675,
+            0.8
+          ],
+          [
+            16,
+            21,
+            0.8,
+            1.075
+          ],
+          [
+            22,
+            25,
+            1.075,
+            1.2125
+          ],
+          [
+            26,
+            30,
+            1.2125,
+            1.625
+          ]
+        ]
+      },
+      {
+        "text": "Now seems to me the sky might fall",
+        "stanza": false,
+        "startSeconds": 82.02,
+        "units": [
+          {
+            "character": "N",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "o",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "w",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": " ",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "s",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "e",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "e",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "m",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "s",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": " ",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "t",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "o",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": " ",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "m",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "e",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": " ",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "t",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "h",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "e",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": " ",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "s",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "k",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "y",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": " ",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "m",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "i",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "g",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "h",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "t",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": " ",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "f",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "a",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "l",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "l",
+            "jyutping": "",
+            "candidates": []
+          }
+        ],
+        "spoken": "而家我望出去，感覺個天好似就快塌落嚟。",
+        "note": "",
+        "recordedWordTimings": [
+          [
+            0,
+            3,
+            0.1,
+            0.35
+          ],
+          [
+            4,
+            9,
+            0.35,
+            0.6
+          ],
+          [
+            10,
+            12,
+            0.6,
+            0.7125
+          ],
+          [
+            13,
+            15,
+            0.7125,
+            0.8625
+          ],
+          [
+            16,
+            19,
+            0.8625,
+            0.9625
+          ],
+          [
+            20,
+            23,
+            0.9625,
+            1.2375
+          ],
+          [
+            24,
+            29,
+            1.2375,
+            1.425
+          ],
+          [
+            30,
+            34,
+            1.425,
+            1.8125
+          ]
+        ]
+      },
+      {
+        "text": "And I'm fading like a dying star",
+        "stanza": false,
+        "startSeconds": 84.17,
+        "units": [
+          {
+            "character": "A",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "n",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "d",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": " ",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "I",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "'",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "m",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": " ",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "f",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "a",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "d",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "i",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "n",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "g",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": " ",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "l",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "i",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "k",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "e",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": " ",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "a",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": " ",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "d",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "y",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "i",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "n",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "g",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": " ",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "s",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "t",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "a",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "r",
+            "jyutping": "",
+            "candidates": []
+          }
+        ],
+        "spoken": "我好似一粒就熄嘅星，愈嚟愈暗。",
+        "note": "",
+        "recordedWordTimings": [
+          [
+            0,
+            3,
+            0.1,
+            0.3
+          ],
+          [
+            4,
+            7,
+            0.3,
+            0.45
+          ],
+          [
+            8,
+            14,
+            0.45,
+            0.7875
+          ],
+          [
+            15,
+            19,
+            0.7875,
+            0.9375
+          ],
+          [
+            20,
+            21,
+            0.9375,
+            1.0
+          ],
+          [
+            22,
+            27,
+            1.0,
+            1.3125
+          ],
+          [
+            28,
+            32,
+            1.3125,
+            1.75
+          ]
+        ]
+      },
+      {
+        "text": "I'm floating In the darkness now I'm lost",
+        "stanza": false,
+        "startSeconds": 86.66,
+        "units": [
+          {
+            "character": "I",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "'",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "m",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": " ",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "f",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "l",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "o",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "a",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "t",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "i",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "n",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "g",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": " ",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "I",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "n",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": " ",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "t",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "h",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "e",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": " ",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "d",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "a",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "r",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "k",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "n",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "e",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "s",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "s",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": " ",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "n",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "o",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "w",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": " ",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "I",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "'",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "m",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": " ",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "l",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "o",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "s",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "t",
+            "jyutping": "",
+            "candidates": []
+          }
+        ],
+        "spoken": "我喺黑暗入面飄，飄到連自己喺邊都唔知。",
+        "note": "",
+        "recordedWordTimings": [
+          [
+            0,
+            3,
+            0.1,
+            0.3375
+          ],
+          [
+            4,
+            12,
+            0.3375,
+            0.7375
+          ],
+          [
+            13,
+            15,
+            0.7375,
+            0.8375
+          ],
+          [
+            16,
+            19,
+            0.8375,
+            0.9375
+          ],
+          [
+            20,
+            28,
+            0.9375,
+            1.4
+          ],
+          [
+            29,
+            32,
+            1.4,
+            1.675
+          ],
+          [
+            33,
+            36,
+            1.675,
+            1.825
+          ],
+          [
+            37,
+            41,
+            1.825,
+            2.3
+          ]
+        ]
+      },
+      {
+        "text": "看過去葬到了哪裏",
+        "stanza": false,
+        "startSeconds": 91.54,
+        "units": [
+          {
+            "character": "看",
+            "jyutping": "hon3",
+            "candidates": [
+              "hon3",
+              "hon1"
+            ]
+          },
+          {
+            "character": "過",
+            "jyutping": "gwo3",
+            "candidates": [
+              "gwo3",
+              "gwo1",
+              "go2",
+              "gwo2",
+              "go1",
+              "go3",
+              "go4"
+            ]
+          },
+          {
+            "character": "去",
+            "jyutping": "heoi3",
+            "candidates": [
+              "heoi3",
+              "heoi2"
+            ]
+          },
+          {
+            "character": "葬",
+            "jyutping": "zong3",
+            "candidates": [
+              "zong3"
+            ]
+          },
+          {
+            "character": "到",
+            "jyutping": "dou3",
+            "candidates": [
+              "dou3",
+              "dou2"
+            ]
+          },
+          {
+            "character": "了",
+            "jyutping": "liu5",
+            "candidates": [
+              "liu5",
+              "liu1",
+              "liu4",
+              "laa1",
+              "liu2"
+            ]
+          },
+          {
+            "character": "哪",
+            "jyutping": "naa5",
+            "candidates": [
+              "naa5",
+              "naa4",
+              "naa1",
+              "no4",
+              "laa1",
+              "laa5",
+              "laa4"
+            ]
+          },
+          {
+            "character": "裏",
+            "jyutping": "leoi5",
+            "candidates": [
+              "leoi5",
+              "lei5",
+              "lei1"
+            ]
+          }
+        ],
+        "spoken": "回頭望，想知以前嗰段日子埋咗喺邊。",
+        "note": "",
+        "recordedWordTimings": [
+          [
+            0,
+            1,
+            0.1,
+            0.425
+          ],
+          [
+            1,
+            3,
+            0.425,
+            0.8
+          ],
+          [
+            3,
+            4,
+            0.8,
+            1.05
+          ],
+          [
+            4,
+            5,
+            1.05,
+            1.1875
+          ],
+          [
+            5,
+            6,
+            1.1875,
+            1.35
+          ],
+          [
+            6,
+            7,
+            1.35,
+            1.575
+          ],
+          [
+            7,
+            8,
+            1.575,
+            1.925
+          ]
+        ]
+      },
+      {
+        "text": "如無人過路 使我不再認得路",
+        "stanza": false,
+        "startSeconds": 94.26,
+        "units": [
+          {
+            "character": "如",
+            "jyutping": "jyu4",
+            "candidates": [
+              "jyu4"
+            ]
+          },
+          {
+            "character": "無",
+            "jyutping": "mou4",
+            "candidates": [
+              "mou4",
+              "mo4",
+              "mou5"
+            ]
+          },
+          {
+            "character": "人",
+            "jyutping": "jan4",
+            "candidates": [
+              "jan4",
+              "jan2",
+              "jan1"
+            ]
+          },
+          {
+            "character": "過",
+            "jyutping": "gwo3",
+            "candidates": [
+              "gwo3",
+              "gwo1",
+              "go2",
+              "gwo2",
+              "go1",
+              "go3",
+              "go4"
+            ]
+          },
+          {
+            "character": "路",
+            "jyutping": "lou6",
+            "candidates": [
+              "lou6",
+              "lou2",
+              "lou3"
+            ]
+          },
+          {
+            "character": " ",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "使",
+            "jyutping": "si2",
+            "candidates": [
+              "si2",
+              "sai2",
+              "si3",
+              "si5"
+            ]
+          },
+          {
+            "character": "我",
+            "jyutping": "ngo5",
+            "candidates": [
+              "ngo5",
+              "o5"
+            ]
+          },
+          {
+            "character": "不",
+            "jyutping": "bat1",
+            "candidates": [
+              "bat1",
+              "fau2",
+              "pei1"
+            ]
+          },
+          {
+            "character": "再",
+            "jyutping": "zoi3",
+            "candidates": [
+              "zoi3"
+            ]
+          },
+          {
+            "character": "認",
+            "jyutping": "jing6",
+            "candidates": [
+              "jing6",
+              "jing2",
+              "jan6"
+            ]
+          },
+          {
+            "character": "得",
+            "jyutping": "dak1",
+            "candidates": [
+              "dak1",
+              "dat1"
+            ]
+          },
+          {
+            "character": "路",
+            "jyutping": "lou6",
+            "candidates": [
+              "lou6",
+              "lou2",
+              "lou3"
+            ]
+          }
+        ],
+        "spoken": "四圍好似冇人行過，連我都唔識返原本嗰條路。",
+        "note": "",
+        "recordedWordTimings": [
+          [
+            0,
+            1,
+            0.1,
+            0.3
+          ],
+          [
+            1,
+            2,
+            0.3,
+            0.5
+          ],
+          [
+            2,
+            3,
+            0.5,
+            0.6875
+          ],
+          [
+            3,
+            4,
+            0.6875,
+            0.875
+          ],
+          [
+            4,
+            5,
+            0.875,
+            1.05
+          ],
+          [
+            6,
+            7,
+            1.05,
+            1.275
+          ],
+          [
+            7,
+            8,
+            1.275,
+            1.4625
+          ],
+          [
+            8,
+            10,
+            1.4625,
+            1.8125
+          ],
+          [
+            10,
+            13,
+            1.8125,
+            2.4375
+          ]
+        ]
+      },
+      {
+        "text": "我出土 但每步",
+        "stanza": false,
+        "startSeconds": 99.01,
+        "units": [
+          {
+            "character": "我",
+            "jyutping": "ngo5",
+            "candidates": [
+              "ngo5",
+              "o5"
+            ]
+          },
+          {
+            "character": "出",
+            "jyutping": "ceot1",
+            "candidates": [
+              "ceot1",
+              "cet1",
+              "cyut1"
+            ]
+          },
+          {
+            "character": "土",
+            "jyutping": "tou2",
+            "candidates": [
+              "tou2"
+            ]
+          },
+          {
+            "character": " ",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "但",
+            "jyutping": "daan6",
+            "candidates": [
+              "daan6"
+            ]
+          },
+          {
+            "character": "每",
+            "jyutping": "mui5",
+            "candidates": [
+              "mui5"
+            ]
+          },
+          {
+            "character": "步",
+            "jyutping": "bou6",
+            "candidates": [
+              "bou6",
+              "fau6"
+            ]
+          }
+        ],
+        "spoken": "我好似終於由地下爬返出嚟，但行每一步都未踏實。",
+        "note": "",
+        "recordedWordTimings": [
+          [
+            0,
+            1,
+            0.1,
+            0.3375
+          ],
+          [
+            1,
+            3,
+            0.3375,
+            0.75
+          ],
+          [
+            4,
+            5,
+            0.75,
+            0.975
+          ],
+          [
+            5,
+            6,
+            0.975,
+            1.15
+          ],
+          [
+            6,
+            7,
+            1.15,
+            1.525
+          ]
+        ]
+      },
+      {
+        "text": "像吻着吻不破薄霧",
+        "stanza": false,
+        "startSeconds": 103.16,
+        "units": [
+          {
+            "character": "像",
+            "jyutping": "zoeng6",
+            "candidates": [
+              "zoeng6"
+            ]
+          },
+          {
+            "character": "吻",
+            "jyutping": "man5",
+            "candidates": [
+              "man5"
+            ]
+          },
+          {
+            "character": "着",
+            "jyutping": "zoek6",
+            "candidates": [
+              "zoek6",
+              "zoek3",
+              "ziu1",
+              "zoek2",
+              "zoek4"
+            ]
+          },
+          {
+            "character": "吻",
+            "jyutping": "man5",
+            "candidates": [
+              "man5"
+            ]
+          },
+          {
+            "character": "不",
+            "jyutping": "bat1",
+            "candidates": [
+              "bat1",
+              "fau2",
+              "pei1"
+            ]
+          },
+          {
+            "character": "破",
+            "jyutping": "po3",
+            "candidates": [
+              "po3"
+            ]
+          },
+          {
+            "character": "薄",
+            "jyutping": "bok6",
+            "candidates": [
+              "bok6",
+              "bok2",
+              "bik1",
+              "bok3"
+            ]
+          },
+          {
+            "character": "霧",
+            "jyutping": "mou6",
+            "candidates": [
+              "mou6"
+            ]
+          }
+        ],
+        "spoken": "好似我一路向前親吻，偏偏穿唔透眼前嗰層薄霧。",
+        "note": "",
+        "recordedWordTimings": [
+          [
+            0,
+            1,
+            0.1,
+            0.3875
+          ],
+          [
+            1,
+            2,
+            0.3875,
+            0.5375
+          ],
+          [
+            2,
+            3,
+            0.5375,
+            0.7375
+          ],
+          [
+            3,
+            4,
+            0.7375,
+            0.925
+          ],
+          [
+            4,
+            5,
+            0.925,
+            1.05
+          ],
+          [
+            5,
+            6,
+            1.05,
+            1.2625
+          ],
+          [
+            6,
+            8,
+            1.2625,
+            1.775
+          ]
+        ]
+      },
+      {
+        "text": "自虐後辨認自我 如從來並未愛過",
+        "stanza": false,
+        "startSeconds": 106.98,
+        "units": [
+          {
+            "character": "自",
+            "jyutping": "zi6",
+            "candidates": [
+              "zi6",
+              "zi2",
+              "gi6"
+            ]
+          },
+          {
+            "character": "虐",
+            "jyutping": "joek6",
+            "candidates": [
+              "joek6"
+            ]
+          },
+          {
+            "character": "後",
+            "jyutping": "hau6",
+            "candidates": [
+              "hau6",
+              "hau2"
+            ]
+          },
+          {
+            "character": "辨",
+            "jyutping": "bin6",
+            "candidates": [
+              "bin6"
+            ]
+          },
+          {
+            "character": "認",
+            "jyutping": "jing6",
+            "candidates": [
+              "jing6",
+              "jing2",
+              "jan6"
+            ]
+          },
+          {
+            "character": "自",
+            "jyutping": "zi6",
+            "candidates": [
+              "zi6",
+              "zi2",
+              "gi6"
+            ]
+          },
+          {
+            "character": "我",
+            "jyutping": "ngo5",
+            "candidates": [
+              "ngo5",
+              "o5"
+            ]
+          },
+          {
+            "character": " ",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "如",
+            "jyutping": "jyu4",
+            "candidates": [
+              "jyu4"
+            ]
+          },
+          {
+            "character": "從",
+            "jyutping": "cung4",
+            "candidates": [
+              "cung4",
+              "sung1",
+              "zung6",
+              "cung1",
+              "zung1",
+              "zung3"
+            ]
+          },
+          {
+            "character": "來",
+            "jyutping": "loi4",
+            "candidates": [
+              "loi4",
+              "lai4",
+              "loi6",
+              "lai2",
+              "loi2",
+              "lei4"
+            ]
+          },
+          {
+            "character": "並",
+            "jyutping": "bing6",
+            "candidates": [
+              "bing6",
+              "bing3"
+            ]
+          },
+          {
+            "character": "未",
+            "jyutping": "mei6",
+            "candidates": [
+              "mei6"
+            ]
+          },
+          {
+            "character": "愛",
+            "jyutping": "oi3",
+            "candidates": [
+              "oi3",
+              "ngoi3"
+            ]
+          },
+          {
+            "character": "過",
+            "jyutping": "gwo3",
+            "candidates": [
+              "gwo3",
+              "gwo1",
+              "go2",
+              "gwo2",
+              "go1",
+              "go3",
+              "go4"
+            ]
+          }
+        ],
+        "spoken": "折磨完自己，到而家重新認返自己，好似從來未愛過咁。",
+        "note": "",
+        "recordedWordTimings": [
+          [
+            0,
+            2,
+            0.1,
+            0.4875
+          ],
+          [
+            2,
+            3,
+            0.4875,
+            0.65
+          ],
+          [
+            3,
+            5,
+            0.65,
+            1.075
+          ],
+          [
+            5,
+            7,
+            1.075,
+            1.425
+          ],
+          [
+            8,
+            9,
+            1.425,
+            1.575
+          ],
+          [
+            9,
+            11,
+            1.575,
+            1.9375
+          ],
+          [
+            11,
+            13,
+            1.9375,
+            2.2875
+          ],
+          [
+            13,
+            14,
+            2.2875,
+            2.525
+          ],
+          [
+            14,
+            15,
+            2.525,
+            2.8875
+          ]
+        ]
+      },
+      {
+        "text": "陌生的城市越望越像是奈何",
+        "stanza": false,
+        "startSeconds": 112.06,
+        "units": [
+          {
+            "character": "陌",
+            "jyutping": "mak6",
+            "candidates": [
+              "mak6",
+              "maak6"
+            ]
+          },
+          {
+            "character": "生",
+            "jyutping": "sang1",
+            "candidates": [
+              "sang1",
+              "saang1",
+              "saang4"
+            ]
+          },
+          {
+            "character": "的",
+            "jyutping": "dik1",
+            "candidates": [
+              "dik1"
+            ]
+          },
+          {
+            "character": "城",
+            "jyutping": "sing4",
+            "candidates": [
+              "sing4",
+              "seng2",
+              "seng4",
+              "sing2"
+            ]
+          },
+          {
+            "character": "市",
+            "jyutping": "si5",
+            "candidates": [
+              "si5",
+              "si2",
+              "si6"
+            ]
+          },
+          {
+            "character": "越",
+            "jyutping": "jyut6",
+            "candidates": [
+              "jyut6"
+            ]
+          },
+          {
+            "character": "望",
+            "jyutping": "mong6",
+            "candidates": [
+              "mong6",
+              "mong4",
+              "mong2"
+            ]
+          },
+          {
+            "character": "越",
+            "jyutping": "jyut6",
+            "candidates": [
+              "jyut6"
+            ]
+          },
+          {
+            "character": "像",
+            "jyutping": "zoeng6",
+            "candidates": [
+              "zoeng6"
+            ]
+          },
+          {
+            "character": "是",
+            "jyutping": "si6",
+            "candidates": [
+              "si6",
+              "si2"
+            ]
+          },
+          {
+            "character": "奈",
+            "jyutping": "noi6",
+            "candidates": [
+              "noi6",
+              "loi6"
+            ]
+          },
+          {
+            "character": "何",
+            "jyutping": "ho4",
+            "candidates": [
+              "ho4",
+              "ho6",
+              "ho2"
+            ]
+          }
+        ],
+        "spoken": "個城市望落咁陌生，望耐咗，只覺得好多事都冇辦法。",
+        "note": "",
+        "recordedWordTimings": [
+          [
+            0,
+            2,
+            0.1,
+            0.55
+          ],
+          [
+            2,
+            3,
+            0.55,
+            0.6375
+          ],
+          [
+            3,
+            5,
+            0.6375,
+            1.1125
+          ],
+          [
+            5,
+            6,
+            1.1125,
+            1.3
+          ],
+          [
+            6,
+            7,
+            1.3,
+            1.5
+          ],
+          [
+            7,
+            8,
+            1.5,
+            1.6625
+          ],
+          [
+            8,
+            10,
+            1.6625,
+            2.05
+          ],
+          [
+            10,
+            12,
+            2.05,
+            2.6
+          ]
+        ]
+      },
+      {
+        "text": "復活後如何做我? 為何年月亦計錯?",
+        "stanza": false,
+        "startSeconds": 115.95,
+        "units": [
+          {
+            "character": "復",
+            "jyutping": "fuk6",
+            "candidates": [
+              "fuk6",
+              "fau6",
+              "fuk1"
+            ]
+          },
+          {
+            "character": "活",
+            "jyutping": "wut6",
+            "candidates": [
+              "wut6",
+              "kut3",
+              "gut3",
+              "gwut3"
+            ]
+          },
+          {
+            "character": "後",
+            "jyutping": "hau6",
+            "candidates": [
+              "hau6",
+              "hau2"
+            ]
+          },
+          {
+            "character": "如",
+            "jyutping": "jyu4",
+            "candidates": [
+              "jyu4"
+            ]
+          },
+          {
+            "character": "何",
+            "jyutping": "ho4",
+            "candidates": [
+              "ho4",
+              "ho6",
+              "ho2"
+            ]
+          },
+          {
+            "character": "做",
+            "jyutping": "zou6",
+            "candidates": [
+              "zou6"
+            ]
+          },
+          {
+            "character": "我",
+            "jyutping": "ngo5",
+            "candidates": [
+              "ngo5",
+              "o5"
+            ]
+          },
+          {
+            "character": "?",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": " ",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "為",
+            "jyutping": "wai6",
+            "candidates": [
+              "wai6",
+              "wai4",
+              "wai2"
+            ]
+          },
+          {
+            "character": "何",
+            "jyutping": "ho4",
+            "candidates": [
+              "ho4",
+              "ho6",
+              "ho2"
+            ]
+          },
+          {
+            "character": "年",
+            "jyutping": "nin4",
+            "candidates": [
+              "nin4",
+              "lin2",
+              "nin2",
+              "lin4"
+            ]
+          },
+          {
+            "character": "月",
+            "jyutping": "jyut6",
+            "candidates": [
+              "jyut6",
+              "jyut2"
+            ]
+          },
+          {
+            "character": "亦",
+            "jyutping": "jik6",
+            "candidates": [
+              "jik6"
+            ]
+          },
+          {
+            "character": "計",
+            "jyutping": "gai3",
+            "candidates": [
+              "gai3",
+              "gai2",
+              "gei3"
+            ]
+          },
+          {
+            "character": "錯",
+            "jyutping": "co3",
+            "candidates": [
+              "co3",
+              "cok3",
+              "cou3",
+              "laap6"
+            ]
+          },
+          {
+            "character": "?",
+            "jyutping": "",
+            "candidates": []
+          }
+        ],
+        "spoken": "好似重新活一次，我又點樣做返自己？點解連幾時發生過咩都記錯晒？",
+        "note": "",
+        "recordedWordTimings": [
+          [
+            0,
+            2,
+            0.1,
+            0.525
+          ],
+          [
+            2,
+            3,
+            0.525,
+            0.725
+          ],
+          [
+            3,
+            5,
+            0.725,
+            1.0875
+          ],
+          [
+            5,
+            6,
+            1.0875,
+            1.25
+          ],
+          [
+            6,
+            7,
+            1.25,
+            1.6375
+          ],
+          [
+            9,
+            11,
+            2.475,
+            2.9
+          ],
+          [
+            11,
+            13,
+            2.9,
+            3.2875
+          ],
+          [
+            13,
+            14,
+            3.2875,
+            3.425
+          ],
+          [
+            14,
+            16,
+            3.425,
+            4.0
+          ]
+        ]
+      },
+      {
+        "text": "My heart is beating one and two and three and four",
+        "stanza": false,
+        "startSeconds": 120.83,
+        "units": [
+          {
+            "character": "M",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "y",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": " ",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "h",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "e",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "a",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "r",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "t",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": " ",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "i",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "s",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": " ",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "b",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "e",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "a",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "t",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "i",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "n",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "g",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": " ",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "o",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "n",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "e",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": " ",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "a",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "n",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "d",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": " ",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "t",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "w",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "o",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": " ",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "a",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "n",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "d",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": " ",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "t",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "h",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "r",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "e",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "e",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": " ",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "a",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "n",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "d",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": " ",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "f",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "o",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "u",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "r",
+            "jyutping": "",
+            "candidates": []
+          }
+        ],
+        "spoken": "我個心跟住拍子跳，一、二、三、四。",
+        "note": "",
+        "recordedWordTimings": [
+          [
+            0,
+            2,
+            0.1,
+            0.3375
+          ],
+          [
+            3,
+            8,
+            0.3375,
+            0.5875
+          ],
+          [
+            9,
+            11,
+            0.5875,
+            0.7375
+          ],
+          [
+            12,
+            19,
+            0.7375,
+            1.0875
+          ],
+          [
+            20,
+            23,
+            1.0875,
+            1.25
+          ],
+          [
+            24,
+            27,
+            1.25,
+            1.375
+          ],
+          [
+            28,
+            31,
+            1.375,
+            1.5625
+          ],
+          [
+            32,
+            35,
+            1.5625,
+            1.675
+          ],
+          [
+            36,
+            41,
+            1.675,
+            1.8875
+          ],
+          [
+            42,
+            45,
+            1.8875,
+            2.0
+          ],
+          [
+            46,
+            50,
+            2.0,
+            2.4125
+          ]
+        ]
+      },
+      {
+        "text": "Oh babe, what should I know?",
+        "stanza": false,
+        "startSeconds": 124.74,
+        "units": [
+          {
+            "character": "O",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "h",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": " ",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "b",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "a",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "b",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "e",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": ",",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": " ",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "w",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "h",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "a",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "t",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": " ",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "s",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "h",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "o",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "u",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "l",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "d",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": " ",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "I",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": " ",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "k",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "n",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "o",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "w",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "?",
+            "jyutping": "",
+            "candidates": []
+          }
+        ],
+        "spoken": "親愛嘅，我究竟應該知道啲乜？",
+        "note": "",
+        "recordedWordTimings": [
+          [
+            0,
+            2,
+            0.1,
+            0.3
+          ],
+          [
+            3,
+            7,
+            0.3,
+            0.7
+          ],
+          [
+            9,
+            13,
+            0.7875,
+            0.975
+          ],
+          [
+            14,
+            20,
+            0.975,
+            1.1375
+          ],
+          [
+            21,
+            22,
+            1.1375,
+            1.225
+          ],
+          [
+            23,
+            27,
+            1.225,
+            1.525
+          ]
+        ]
+      },
+      {
+        "text": "咬碎了這結果",
+        "stanza": false,
+        "startSeconds": 128.0,
+        "units": [
+          {
+            "character": "咬",
+            "jyutping": "ngaau5",
+            "candidates": [
+              "ngaau5",
+              "aau1",
+              "gaau1",
+              "aau5"
+            ]
+          },
+          {
+            "character": "碎",
+            "jyutping": "seoi3",
+            "candidates": [
+              "seoi3",
+              "seoi2"
+            ]
+          },
+          {
+            "character": "了",
+            "jyutping": "liu5",
+            "candidates": [
+              "liu5",
+              "liu1",
+              "liu4",
+              "laa1",
+              "liu2"
+            ]
+          },
+          {
+            "character": "這",
+            "jyutping": "ze5",
+            "candidates": [
+              "ze5",
+              "ze2",
+              "ze3"
+            ]
+          },
+          {
+            "character": "結",
+            "jyutping": "git3",
+            "candidates": [
+              "git3",
+              "lit3",
+              "gai1",
+              "gai3",
+              "git6"
+            ]
+          },
+          {
+            "character": "果",
+            "jyutping": "gwo2",
+            "candidates": [
+              "gwo2",
+              "gu2",
+              "go2"
+            ]
+          }
+        ],
+        "spoken": "我好似要咬碎成個結果，先接受到。",
+        "note": "",
+        "recordedWordTimings": [
+          [
+            0,
+            2,
+            0.1,
+            0.575
+          ],
+          [
+            2,
+            3,
+            0.575,
+            0.75
+          ],
+          [
+            3,
+            4,
+            0.75,
+            0.95
+          ],
+          [
+            4,
+            6,
+            0.95,
+            1.5
+          ]
+        ]
+      },
+      {
+        "text": "不甘心因此不敢開心不明因果",
+        "stanza": false,
+        "startSeconds": 130.48,
+        "units": [
+          {
+            "character": "不",
+            "jyutping": "bat1",
+            "candidates": [
+              "bat1",
+              "fau2",
+              "pei1"
+            ]
+          },
+          {
+            "character": "甘",
+            "jyutping": "gam1",
+            "candidates": [
+              "gam1"
+            ]
+          },
+          {
+            "character": "心",
+            "jyutping": "sam1",
+            "candidates": [
+              "sam1",
+              "san1"
+            ]
+          },
+          {
+            "character": "因",
+            "jyutping": "jan1",
+            "candidates": [
+              "jan1"
+            ]
+          },
+          {
+            "character": "此",
+            "jyutping": "ci2",
+            "candidates": [
+              "ci2"
+            ]
+          },
+          {
+            "character": "不",
+            "jyutping": "bat1",
+            "candidates": [
+              "bat1",
+              "fau2",
+              "pei1"
+            ]
+          },
+          {
+            "character": "敢",
+            "jyutping": "gam2",
+            "candidates": [
+              "gam2"
+            ]
+          },
+          {
+            "character": "開",
+            "jyutping": "hoi1",
+            "candidates": [
+              "hoi1"
+            ]
+          },
+          {
+            "character": "心",
+            "jyutping": "sam1",
+            "candidates": [
+              "sam1",
+              "san1"
+            ]
+          },
+          {
+            "character": "不",
+            "jyutping": "bat1",
+            "candidates": [
+              "bat1",
+              "fau2",
+              "pei1"
+            ]
+          },
+          {
+            "character": "明",
+            "jyutping": "ming4",
+            "candidates": [
+              "ming4",
+              "ming2"
+            ]
+          },
+          {
+            "character": "因",
+            "jyutping": "jan1",
+            "candidates": [
+              "jan1"
+            ]
+          },
+          {
+            "character": "果",
+            "jyutping": "gwo2",
+            "candidates": [
+              "gwo2",
+              "gu2",
+              "go2"
+            ]
+          }
+        ],
+        "spoken": "心裡仲未服氣，於是連開心都唔敢，又搞唔清楚事情點解會變成咁。",
+        "note": "",
+        "recordedWordTimings": [
+          [
+            0,
+            1,
+            0.1,
+            0.3125
+          ],
+          [
+            1,
+            3,
+            0.3125,
+            0.725
+          ],
+          [
+            3,
+            5,
+            0.725,
+            1.0875
+          ],
+          [
+            5,
+            7,
+            1.0875,
+            1.425
+          ],
+          [
+            7,
+            9,
+            1.425,
+            1.875
+          ],
+          [
+            9,
+            11,
+            1.875,
+            2.225
+          ],
+          [
+            11,
+            13,
+            2.225,
+            2.775
+          ]
+        ]
+      },
+      {
+        "text": "最尾也要放棄你我最初",
+        "stanza": false,
+        "startSeconds": 135.34,
+        "units": [
+          {
+            "character": "最",
+            "jyutping": "zeoi3",
+            "candidates": [
+              "zeoi3"
+            ]
+          },
+          {
+            "character": "尾",
+            "jyutping": "mei1",
+            "candidates": [
+              "mei1",
+              "mei5",
+              "mei2"
+            ]
+          },
+          {
+            "character": "也",
+            "jyutping": "jaa5",
+            "candidates": [
+              "jaa5",
+              "jaa2",
+              "je1",
+              "jaa4",
+              "jaa6"
+            ]
+          },
+          {
+            "character": "要",
+            "jyutping": "jiu3",
+            "candidates": [
+              "jiu3",
+              "jiu2",
+              "jiu1"
+            ]
+          },
+          {
+            "character": "放",
+            "jyutping": "fong3",
+            "candidates": [
+              "fong3",
+              "fong2"
+            ]
+          },
+          {
+            "character": "棄",
+            "jyutping": "hei3",
+            "candidates": [
+              "hei3",
+              "he3"
+            ]
+          },
+          {
+            "character": "你",
+            "jyutping": "nei5",
+            "candidates": [
+              "nei5",
+              "lei5"
+            ]
+          },
+          {
+            "character": "我",
+            "jyutping": "ngo5",
+            "candidates": [
+              "ngo5",
+              "o5"
+            ]
+          },
+          {
+            "character": "最",
+            "jyutping": "zeoi3",
+            "candidates": [
+              "zeoi3"
+            ]
+          },
+          {
+            "character": "初",
+            "jyutping": "co1",
+            "candidates": [
+              "co1"
+            ]
+          }
+        ],
+        "spoken": "到最尾，我都要放手，由得我同你嘅開始留喺過去。",
+        "note": "",
+        "recordedWordTimings": [
+          [
+            0,
+            1,
+            0.1,
+            0.325
+          ],
+          [
+            1,
+            2,
+            0.325,
+            0.525
+          ],
+          [
+            2,
+            3,
+            0.525,
+            0.7
+          ],
+          [
+            3,
+            4,
+            0.7,
+            0.875
+          ],
+          [
+            4,
+            6,
+            0.875,
+            1.3
+          ],
+          [
+            6,
+            8,
+            1.3,
+            1.6875
+          ],
+          [
+            8,
+            10,
+            1.6875,
+            2.2375
+          ]
+        ]
+      },
+      {
+        "text": "當下或是昨日望着落日邁入 了冰河",
+        "stanza": false,
+        "startSeconds": 138.59,
+        "units": [
+          {
+            "character": "當",
+            "jyutping": "dong1",
+            "candidates": [
+              "dong1",
+              "dong3",
+              "dong6"
+            ]
+          },
+          {
+            "character": "下",
+            "jyutping": "haa6",
+            "candidates": [
+              "haa6",
+              "haa5",
+              "haa2",
+              "haa1"
+            ]
+          },
+          {
+            "character": "或",
+            "jyutping": "waak6",
+            "candidates": [
+              "waak6",
+              "waa6",
+              "wik6"
+            ]
+          },
+          {
+            "character": "是",
+            "jyutping": "si6",
+            "candidates": [
+              "si6",
+              "si2"
+            ]
+          },
+          {
+            "character": "昨",
+            "jyutping": "zok3",
+            "candidates": [
+              "zok3",
+              "zok6"
+            ]
+          },
+          {
+            "character": "日",
+            "jyutping": "jat6",
+            "candidates": [
+              "jat6",
+              "mik6",
+              "jat2"
+            ]
+          },
+          {
+            "character": "望",
+            "jyutping": "mong6",
+            "candidates": [
+              "mong6",
+              "mong4",
+              "mong2"
+            ]
+          },
+          {
+            "character": "着",
+            "jyutping": "zoek6",
+            "candidates": [
+              "zoek6",
+              "zoek3",
+              "ziu1",
+              "zoek2",
+              "zoek4"
+            ]
+          },
+          {
+            "character": "落",
+            "jyutping": "lok6",
+            "candidates": [
+              "lok6",
+              "lok1",
+              "laai3",
+              "laai6",
+              "lok2"
+            ]
+          },
+          {
+            "character": "日",
+            "jyutping": "jat6",
+            "candidates": [
+              "jat6",
+              "mik6",
+              "jat2"
+            ]
+          },
+          {
+            "character": "邁",
+            "jyutping": "maai6",
+            "candidates": [
+              "maai6",
+              "maai1"
+            ]
+          },
+          {
+            "character": "入",
+            "jyutping": "jap6",
+            "candidates": [
+              "jap6"
+            ]
+          },
+          {
+            "character": " ",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "了",
+            "jyutping": "liu5",
+            "candidates": [
+              "liu5",
+              "liu1",
+              "liu4",
+              "laa1",
+              "liu2"
+            ]
+          },
+          {
+            "character": "冰",
+            "jyutping": "bing1",
+            "candidates": [
+              "bing1",
+              "jing4",
+              "king4"
+            ]
+          },
+          {
+            "character": "河",
+            "jyutping": "ho4",
+            "candidates": [
+              "ho4",
+              "ho2"
+            ]
+          }
+        ],
+        "spoken": "係而家定尋日都好，我望住太陽落山，一步踏入凍冰冰嘅世界。",
+        "note": "",
+        "recordedWordTimings": [
+          [
+            0,
+            2,
+            0.1,
+            0.5
+          ],
+          [
+            2,
+            4,
+            0.5,
+            0.85
+          ],
+          [
+            4,
+            6,
+            0.85,
+            1.1875
+          ],
+          [
+            6,
+            7,
+            1.1875,
+            1.3875
+          ],
+          [
+            7,
+            8,
+            1.3875,
+            1.625
+          ],
+          [
+            8,
+            10,
+            1.625,
+            2.0
+          ],
+          [
+            10,
+            12,
+            2.0,
+            2.375
+          ],
+          [
+            13,
+            14,
+            2.375,
+            2.525
+          ],
+          [
+            14,
+            16,
+            2.525,
+            3.0375
+          ]
+        ]
+      },
+      {
+        "text": "Hold me tight and hold me tight",
+        "stanza": false,
+        "startSeconds": 144.64,
+        "units": [
+          {
+            "character": "H",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "o",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "l",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "d",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": " ",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "m",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "e",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": " ",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "t",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "i",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "g",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "h",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "t",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": " ",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "a",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "n",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "d",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": " ",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "h",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "o",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "l",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "d",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": " ",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "m",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "e",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": " ",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "t",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "i",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "g",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "h",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "t",
+            "jyutping": "",
+            "candidates": []
+          }
+        ],
+        "spoken": "攬實我，再攬緊啲，唔好放手。",
+        "note": "",
+        "recordedWordTimings": [
+          [
+            0,
+            4,
+            0.1,
+            0.3875
+          ],
+          [
+            5,
+            7,
+            0.3875,
+            0.5
+          ],
+          [
+            8,
+            13,
+            0.5,
+            0.825
+          ],
+          [
+            14,
+            17,
+            0.825,
+            0.975
+          ],
+          [
+            18,
+            22,
+            0.975,
+            1.2
+          ],
+          [
+            23,
+            25,
+            1.2,
+            1.3125
+          ],
+          [
+            26,
+            31,
+            1.3125,
+            1.7375
+          ]
+        ]
+      },
+      {
+        "text": "And dance with me and stay with me",
+        "stanza": false,
+        "startSeconds": 146.48,
+        "units": [
+          {
+            "character": "A",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "n",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "d",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": " ",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "d",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "a",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "n",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "c",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "e",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": " ",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "w",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "i",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "t",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "h",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": " ",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "m",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "e",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": " ",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "a",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "n",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "d",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": " ",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "s",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "t",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "a",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "y",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": " ",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "w",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "i",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "t",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "h",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": " ",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "m",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "e",
+            "jyutping": "",
+            "candidates": []
+          }
+        ],
+        "spoken": "同我一齊跳舞，再留多一陣陪我。",
+        "note": "",
+        "recordedWordTimings": [
+          [
+            0,
+            3,
+            0.1,
+            0.325
+          ],
+          [
+            4,
+            9,
+            0.325,
+            0.5875
+          ],
+          [
+            10,
+            14,
+            0.5875,
+            0.7
+          ],
+          [
+            15,
+            17,
+            0.7,
+            0.9875
+          ],
+          [
+            18,
+            21,
+            0.9875,
+            1.1625
+          ],
+          [
+            22,
+            26,
+            1.1625,
+            1.3875
+          ],
+          [
+            27,
+            31,
+            1.3875,
+            1.525
+          ],
+          [
+            32,
+            34,
+            1.525,
+            1.825
+          ]
+        ]
+      },
+      {
+        "text": "And one and two and sing with me",
+        "stanza": false,
+        "startSeconds": 148.81,
+        "units": [
+          {
+            "character": "A",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "n",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "d",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": " ",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "o",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "n",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "e",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": " ",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "a",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "n",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "d",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": " ",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "t",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "w",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "o",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": " ",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "a",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "n",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "d",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": " ",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "s",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "i",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "n",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "g",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": " ",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "w",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "i",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "t",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "h",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": " ",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "m",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "e",
+            "jyutping": "",
+            "candidates": []
+          }
+        ],
+        "spoken": "數一、二，跟住同我一齊唱。",
+        "note": "",
+        "recordedWordTimings": [
+          [
+            0,
+            3,
+            0.1,
+            0.325
+          ],
+          [
+            4,
+            7,
+            0.325,
+            0.4875
+          ],
+          [
+            8,
+            11,
+            0.4875,
+            0.6125
+          ],
+          [
+            12,
+            15,
+            0.6125,
+            0.8375
+          ],
+          [
+            16,
+            19,
+            0.8375,
+            0.975
+          ],
+          [
+            20,
+            24,
+            0.975,
+            1.175
+          ],
+          [
+            25,
+            29,
+            1.175,
+            1.3125
+          ],
+          [
+            30,
+            32,
+            1.3125,
+            1.6125
+          ]
+        ]
+      },
+      {
+        "text": "In every single loving dream",
+        "stanza": false,
+        "startSeconds": 150.96,
+        "units": [
+          {
+            "character": "I",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "n",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": " ",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "e",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "v",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "e",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "r",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "y",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": " ",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "s",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "i",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "n",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "g",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "l",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "e",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": " ",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "l",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "o",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "v",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "i",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "n",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "g",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": " ",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "d",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "r",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "e",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "a",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "m",
+            "jyutping": "",
+            "candidates": []
+          }
+        ],
+        "spoken": "喺每一個關於愛嘅夢入面都陪住我。",
+        "note": "",
+        "recordedWordTimings": [
+          [
+            0,
+            2,
+            0.1,
+            0.325
+          ],
+          [
+            3,
+            8,
+            0.325,
+            0.6125
+          ],
+          [
+            9,
+            15,
+            0.6125,
+            0.975
+          ],
+          [
+            16,
+            22,
+            0.975,
+            1.2625
+          ],
+          [
+            23,
+            28,
+            1.2625,
+            1.7125
+          ]
+        ]
+      },
+      {
+        "text": "One and two and three and four",
+        "stanza": false,
+        "startSeconds": 153.55,
+        "units": [
+          {
+            "character": "O",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "n",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "e",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": " ",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "a",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "n",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "d",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": " ",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "t",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "w",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "o",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": " ",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "a",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "n",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "d",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": " ",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "t",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "h",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "r",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "e",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "e",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": " ",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "a",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "n",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "d",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": " ",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "f",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "o",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "u",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "r",
+            "jyutping": "",
+            "candidates": []
+          }
+        ],
+        "spoken": "跟住拍子數，一、二、三、四。",
+        "note": "",
+        "recordedWordTimings": [
+          [
+            0,
+            3,
+            0.1,
+            0.375
+          ],
+          [
+            4,
+            7,
+            0.375,
+            0.4875
+          ],
+          [
+            8,
+            11,
+            0.4875,
+            0.675
+          ],
+          [
+            12,
+            15,
+            0.675,
+            0.8
+          ],
+          [
+            16,
+            21,
+            0.8,
+            1.075
+          ],
+          [
+            22,
+            25,
+            1.075,
+            1.2125
+          ],
+          [
+            26,
+            30,
+            1.2125,
+            1.625
+          ]
+        ]
+      },
+      {
+        "text": "Now seems to me the sky might fall",
+        "stanza": false,
+        "startSeconds": 155.46,
+        "units": [
+          {
+            "character": "N",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "o",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "w",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": " ",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "s",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "e",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "e",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "m",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "s",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": " ",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "t",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "o",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": " ",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "m",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "e",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": " ",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "t",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "h",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "e",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": " ",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "s",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "k",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "y",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": " ",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "m",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "i",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "g",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "h",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "t",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": " ",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "f",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "a",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "l",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "l",
+            "jyutping": "",
+            "candidates": []
+          }
+        ],
+        "spoken": "而家我望出去，感覺個天好似就快塌落嚟。",
+        "note": "",
+        "recordedWordTimings": [
+          [
+            0,
+            3,
+            0.1,
+            0.35
+          ],
+          [
+            4,
+            9,
+            0.35,
+            0.6
+          ],
+          [
+            10,
+            12,
+            0.6,
+            0.7125
+          ],
+          [
+            13,
+            15,
+            0.7125,
+            0.8625
+          ],
+          [
+            16,
+            19,
+            0.8625,
+            0.9625
+          ],
+          [
+            20,
+            23,
+            0.9625,
+            1.2375
+          ],
+          [
+            24,
+            29,
+            1.2375,
+            1.425
+          ],
+          [
+            30,
+            34,
+            1.425,
+            1.8125
+          ]
+        ]
+      },
+      {
+        "text": "And I'm fading like a dying star",
+        "stanza": false,
+        "startSeconds": 157.62,
+        "units": [
+          {
+            "character": "A",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "n",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "d",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": " ",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "I",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "'",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "m",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": " ",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "f",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "a",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "d",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "i",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "n",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "g",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": " ",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "l",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "i",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "k",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "e",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": " ",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "a",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": " ",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "d",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "y",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "i",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "n",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "g",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": " ",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "s",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "t",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "a",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "r",
+            "jyutping": "",
+            "candidates": []
+          }
+        ],
+        "spoken": "我好似一粒就熄嘅星，愈嚟愈暗。",
+        "note": "",
+        "recordedWordTimings": [
+          [
+            0,
+            3,
+            0.1,
+            0.3
+          ],
+          [
+            4,
+            7,
+            0.3,
+            0.45
+          ],
+          [
+            8,
+            14,
+            0.45,
+            0.7875
+          ],
+          [
+            15,
+            19,
+            0.7875,
+            0.9375
+          ],
+          [
+            20,
+            21,
+            0.9375,
+            1.0
+          ],
+          [
+            22,
+            27,
+            1.0,
+            1.3125
+          ],
+          [
+            28,
+            32,
+            1.3125,
+            1.75
+          ]
+        ]
+      },
+      {
+        "text": "自虐後辨認自我 如從來並未愛過",
+        "stanza": false,
+        "startSeconds": 160.25,
+        "units": [
+          {
+            "character": "自",
+            "jyutping": "zi6",
+            "candidates": [
+              "zi6",
+              "zi2",
+              "gi6"
+            ]
+          },
+          {
+            "character": "虐",
+            "jyutping": "joek6",
+            "candidates": [
+              "joek6"
+            ]
+          },
+          {
+            "character": "後",
+            "jyutping": "hau6",
+            "candidates": [
+              "hau6",
+              "hau2"
+            ]
+          },
+          {
+            "character": "辨",
+            "jyutping": "bin6",
+            "candidates": [
+              "bin6"
+            ]
+          },
+          {
+            "character": "認",
+            "jyutping": "jing6",
+            "candidates": [
+              "jing6",
+              "jing2",
+              "jan6"
+            ]
+          },
+          {
+            "character": "自",
+            "jyutping": "zi6",
+            "candidates": [
+              "zi6",
+              "zi2",
+              "gi6"
+            ]
+          },
+          {
+            "character": "我",
+            "jyutping": "ngo5",
+            "candidates": [
+              "ngo5",
+              "o5"
+            ]
+          },
+          {
+            "character": " ",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "如",
+            "jyutping": "jyu4",
+            "candidates": [
+              "jyu4"
+            ]
+          },
+          {
+            "character": "從",
+            "jyutping": "cung4",
+            "candidates": [
+              "cung4",
+              "sung1",
+              "zung6",
+              "cung1",
+              "zung1",
+              "zung3"
+            ]
+          },
+          {
+            "character": "來",
+            "jyutping": "loi4",
+            "candidates": [
+              "loi4",
+              "lai4",
+              "loi6",
+              "lai2",
+              "loi2",
+              "lei4"
+            ]
+          },
+          {
+            "character": "並",
+            "jyutping": "bing6",
+            "candidates": [
+              "bing6",
+              "bing3"
+            ]
+          },
+          {
+            "character": "未",
+            "jyutping": "mei6",
+            "candidates": [
+              "mei6"
+            ]
+          },
+          {
+            "character": "愛",
+            "jyutping": "oi3",
+            "candidates": [
+              "oi3",
+              "ngoi3"
+            ]
+          },
+          {
+            "character": "過",
+            "jyutping": "gwo3",
+            "candidates": [
+              "gwo3",
+              "gwo1",
+              "go2",
+              "gwo2",
+              "go1",
+              "go3",
+              "go4"
+            ]
+          }
+        ],
+        "spoken": "折磨完自己，到而家重新認返自己，好似從來未愛過咁。",
+        "note": "",
+        "recordedWordTimings": [
+          [
+            0,
+            2,
+            0.1,
+            0.4875
+          ],
+          [
+            2,
+            3,
+            0.4875,
+            0.65
+          ],
+          [
+            3,
+            5,
+            0.65,
+            1.075
+          ],
+          [
+            5,
+            7,
+            1.075,
+            1.425
+          ],
+          [
+            8,
+            9,
+            1.425,
+            1.575
+          ],
+          [
+            9,
+            11,
+            1.575,
+            1.9375
+          ],
+          [
+            11,
+            13,
+            1.9375,
+            2.2875
+          ],
+          [
+            13,
+            14,
+            2.2875,
+            2.525
+          ],
+          [
+            14,
+            15,
+            2.525,
+            2.8875
+          ]
+        ]
+      },
+      {
+        "text": "陌生的城市越望越像是奈何",
+        "stanza": false,
+        "startSeconds": 165.43,
+        "units": [
+          {
+            "character": "陌",
+            "jyutping": "mak6",
+            "candidates": [
+              "mak6",
+              "maak6"
+            ]
+          },
+          {
+            "character": "生",
+            "jyutping": "sang1",
+            "candidates": [
+              "sang1",
+              "saang1",
+              "saang4"
+            ]
+          },
+          {
+            "character": "的",
+            "jyutping": "dik1",
+            "candidates": [
+              "dik1"
+            ]
+          },
+          {
+            "character": "城",
+            "jyutping": "sing4",
+            "candidates": [
+              "sing4",
+              "seng2",
+              "seng4",
+              "sing2"
+            ]
+          },
+          {
+            "character": "市",
+            "jyutping": "si5",
+            "candidates": [
+              "si5",
+              "si2",
+              "si6"
+            ]
+          },
+          {
+            "character": "越",
+            "jyutping": "jyut6",
+            "candidates": [
+              "jyut6"
+            ]
+          },
+          {
+            "character": "望",
+            "jyutping": "mong6",
+            "candidates": [
+              "mong6",
+              "mong4",
+              "mong2"
+            ]
+          },
+          {
+            "character": "越",
+            "jyutping": "jyut6",
+            "candidates": [
+              "jyut6"
+            ]
+          },
+          {
+            "character": "像",
+            "jyutping": "zoeng6",
+            "candidates": [
+              "zoeng6"
+            ]
+          },
+          {
+            "character": "是",
+            "jyutping": "si6",
+            "candidates": [
+              "si6",
+              "si2"
+            ]
+          },
+          {
+            "character": "奈",
+            "jyutping": "noi6",
+            "candidates": [
+              "noi6",
+              "loi6"
+            ]
+          },
+          {
+            "character": "何",
+            "jyutping": "ho4",
+            "candidates": [
+              "ho4",
+              "ho6",
+              "ho2"
+            ]
+          }
+        ],
+        "spoken": "個城市望落咁陌生，望耐咗，只覺得好多事都冇辦法。",
+        "note": "",
+        "recordedWordTimings": [
+          [
+            0,
+            2,
+            0.1,
+            0.55
+          ],
+          [
+            2,
+            3,
+            0.55,
+            0.6375
+          ],
+          [
+            3,
+            5,
+            0.6375,
+            1.1125
+          ],
+          [
+            5,
+            6,
+            1.1125,
+            1.3
+          ],
+          [
+            6,
+            7,
+            1.3,
+            1.5
+          ],
+          [
+            7,
+            8,
+            1.5,
+            1.6625
+          ],
+          [
+            8,
+            10,
+            1.6625,
+            2.05
+          ],
+          [
+            10,
+            12,
+            2.05,
+            2.6
+          ]
+        ]
+      },
+      {
+        "text": "復活後如何做我? 為何年月亦計錯?",
+        "stanza": false,
+        "startSeconds": 169.32,
+        "units": [
+          {
+            "character": "復",
+            "jyutping": "fuk6",
+            "candidates": [
+              "fuk6",
+              "fau6",
+              "fuk1"
+            ]
+          },
+          {
+            "character": "活",
+            "jyutping": "wut6",
+            "candidates": [
+              "wut6",
+              "kut3",
+              "gut3",
+              "gwut3"
+            ]
+          },
+          {
+            "character": "後",
+            "jyutping": "hau6",
+            "candidates": [
+              "hau6",
+              "hau2"
+            ]
+          },
+          {
+            "character": "如",
+            "jyutping": "jyu4",
+            "candidates": [
+              "jyu4"
+            ]
+          },
+          {
+            "character": "何",
+            "jyutping": "ho4",
+            "candidates": [
+              "ho4",
+              "ho6",
+              "ho2"
+            ]
+          },
+          {
+            "character": "做",
+            "jyutping": "zou6",
+            "candidates": [
+              "zou6"
+            ]
+          },
+          {
+            "character": "我",
+            "jyutping": "ngo5",
+            "candidates": [
+              "ngo5",
+              "o5"
+            ]
+          },
+          {
+            "character": "?",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": " ",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "為",
+            "jyutping": "wai6",
+            "candidates": [
+              "wai6",
+              "wai4",
+              "wai2"
+            ]
+          },
+          {
+            "character": "何",
+            "jyutping": "ho4",
+            "candidates": [
+              "ho4",
+              "ho6",
+              "ho2"
+            ]
+          },
+          {
+            "character": "年",
+            "jyutping": "nin4",
+            "candidates": [
+              "nin4",
+              "lin2",
+              "nin2",
+              "lin4"
+            ]
+          },
+          {
+            "character": "月",
+            "jyutping": "jyut6",
+            "candidates": [
+              "jyut6",
+              "jyut2"
+            ]
+          },
+          {
+            "character": "亦",
+            "jyutping": "jik6",
+            "candidates": [
+              "jik6"
+            ]
+          },
+          {
+            "character": "計",
+            "jyutping": "gai3",
+            "candidates": [
+              "gai3",
+              "gai2",
+              "gei3"
+            ]
+          },
+          {
+            "character": "錯",
+            "jyutping": "co3",
+            "candidates": [
+              "co3",
+              "cok3",
+              "cou3",
+              "laap6"
+            ]
+          },
+          {
+            "character": "?",
+            "jyutping": "",
+            "candidates": []
+          }
+        ],
+        "spoken": "好似重新活一次，我又點樣做返自己？點解連幾時發生過咩都記錯晒？",
+        "note": "",
+        "recordedWordTimings": [
+          [
+            0,
+            2,
+            0.1,
+            0.525
+          ],
+          [
+            2,
+            3,
+            0.525,
+            0.725
+          ],
+          [
+            3,
+            5,
+            0.725,
+            1.0875
+          ],
+          [
+            5,
+            6,
+            1.0875,
+            1.25
+          ],
+          [
+            6,
+            7,
+            1.25,
+            1.6375
+          ],
+          [
+            9,
+            11,
+            2.475,
+            2.9
+          ],
+          [
+            11,
+            13,
+            2.9,
+            3.2875
+          ],
+          [
+            13,
+            14,
+            3.2875,
+            3.425
+          ],
+          [
+            14,
+            16,
+            3.425,
+            4.0
+          ]
+        ]
+      },
+      {
+        "text": "My heart is beating one and two and three and four",
+        "stanza": false,
+        "startSeconds": 174.14,
+        "units": [
+          {
+            "character": "M",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "y",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": " ",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "h",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "e",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "a",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "r",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "t",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": " ",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "i",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "s",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": " ",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "b",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "e",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "a",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "t",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "i",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "n",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "g",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": " ",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "o",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "n",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "e",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": " ",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "a",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "n",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "d",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": " ",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "t",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "w",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "o",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": " ",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "a",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "n",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "d",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": " ",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "t",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "h",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "r",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "e",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "e",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": " ",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "a",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "n",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "d",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": " ",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "f",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "o",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "u",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "r",
+            "jyutping": "",
+            "candidates": []
+          }
+        ],
+        "spoken": "我個心跟住拍子跳，一、二、三、四。",
+        "note": "",
+        "recordedWordTimings": [
+          [
+            0,
+            2,
+            0.1,
+            0.3375
+          ],
+          [
+            3,
+            8,
+            0.3375,
+            0.5875
+          ],
+          [
+            9,
+            11,
+            0.5875,
+            0.7375
+          ],
+          [
+            12,
+            19,
+            0.7375,
+            1.0875
+          ],
+          [
+            20,
+            23,
+            1.0875,
+            1.25
+          ],
+          [
+            24,
+            27,
+            1.25,
+            1.375
+          ],
+          [
+            28,
+            31,
+            1.375,
+            1.5625
+          ],
+          [
+            32,
+            35,
+            1.5625,
+            1.675
+          ],
+          [
+            36,
+            41,
+            1.675,
+            1.8875
+          ],
+          [
+            42,
+            45,
+            1.8875,
+            2.0
+          ],
+          [
+            46,
+            50,
+            2.0,
+            2.4125
+          ]
+        ]
+      },
+      {
+        "text": "Oh babe, what should I know?",
+        "stanza": false,
+        "startSeconds": 178.2,
+        "units": [
+          {
+            "character": "O",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "h",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": " ",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "b",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "a",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "b",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "e",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": ",",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": " ",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "w",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "h",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "a",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "t",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": " ",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "s",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "h",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "o",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "u",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "l",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "d",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": " ",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "I",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": " ",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "k",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "n",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "o",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "w",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "?",
+            "jyutping": "",
+            "candidates": []
+          }
+        ],
+        "spoken": "親愛嘅，我究竟應該知道啲乜？",
+        "note": "",
+        "recordedWordTimings": [
+          [
+            0,
+            2,
+            0.1,
+            0.3
+          ],
+          [
+            3,
+            7,
+            0.3,
+            0.7
+          ],
+          [
+            9,
+            13,
+            0.7875,
+            0.975
+          ],
+          [
+            14,
+            20,
+            0.975,
+            1.1375
+          ],
+          [
+            21,
+            22,
+            1.1375,
+            1.225
+          ],
+          [
+            23,
+            27,
+            1.225,
+            1.525
+          ]
+        ]
+      }
+    ]
+  },
+  "dictionary": {
+    "entries": {},
+    "placements": [
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      []
+    ]
+  },
+  "library": {
+    "slug": "unfamiliar-city-aga",
+    "title": "Unfamiliar City",
+    "artist": "AGA",
+    "year": 2024,
+    "cover": "covers/unfamiliar-city-aga.webp",
+    "mood": "life",
+    "difficulty": "medium",
+    "tags": [
+      "粵語流行"
+    ],
+    "added_at": "2026-11-16",
+    "search_key": "Unfamiliar City AGA "
+  },
+  "audio": {
+    "ready": true,
+    "voice": "WanLung",
+    "localSyllableRoot": "../../jyutping-audio/public/audio/",
+    "edgeRoot": "../../tts-samples/edge/wan-lung/"
+  },
+  "sources": [
+    {
+      "role": "lyrics",
+      "label": "LRCLIB",
+      "url": "https://lrclib.net/api/get/37346864"
+    },
+    {
+      "role": "album",
+      "label": "Apple Music",
+      "url": "https://music.apple.com/hk/album/unfamiliar-city/1773750033?i=1773750034&uo=4"
+    }
+  ],
+  "render": {
+    "variant": "standard",
+    "cssVersion": "20261116-lrclib",
+    "libraryIndex": 4066,
+    "staticLinkHtml": "<a href=\"../song/unfamiliar-city-aga/index.html\" lang=\"zh-HK\">Unfamiliar City · AGA</a>",
+    "albumUrl": "https://music.apple.com/hk/album/unfamiliar-city/1773750033?i=1773750034&uo=4",
+    "coverAlt": "AGA《Unfamiliar City》唱片封面",
+    "noticeHtml": "<p class=\"notice\">歌詞來源：<a href=\"https://lrclib.net/api/get/37346864\" target=\"_blank\" rel=\"noopener noreferrer\">LRCLIB</a>；唱片資料：<a href=\"https://music.apple.com/hk/album/unfamiliar-city/1773750033?i=1773750034&amp;uo=4\" target=\"_blank\" rel=\"noopener noreferrer\">Apple Music</a>。</p>"
+  }
+}
