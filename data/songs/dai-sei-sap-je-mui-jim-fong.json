@@ -1,0 +1,4076 @@
+{
+  "slug": "dai-sei-sap-je-mui-jim-fong",
+  "song": {
+    "id": "dai-sei-sap-je-mui-jim-fong",
+    "title": "第四十夜",
+    "artist": "梅豔芳",
+    "audioReady": true,
+    "ttsVoice": "WanLung",
+    "lines": [
+      {
+        "text": "離家慶祝了一夜",
+        "stanza": true,
+        "units": [
+          {
+            "character": "離",
+            "jyutping": "lei4",
+            "candidates": [
+              "lei4",
+              "lei6",
+              "le4"
+            ]
+          },
+          {
+            "character": "家",
+            "jyutping": "gaa1",
+            "candidates": [
+              "gaa1",
+              "gu1",
+              "ze1",
+              "gwu1",
+              "gaa3",
+              "gaa4",
+              "gaa6"
+            ]
+          },
+          {
+            "character": "慶",
+            "jyutping": "hing3",
+            "candidates": [
+              "hing3",
+              "goeng1",
+              "hing4"
+            ]
+          },
+          {
+            "character": "祝",
+            "jyutping": "zuk1",
+            "candidates": [
+              "zuk1",
+              "zau3"
+            ]
+          },
+          {
+            "character": "了",
+            "jyutping": "liu5",
+            "candidates": [
+              "liu5",
+              "liu1",
+              "liu4",
+              "laa1",
+              "liu2"
+            ]
+          },
+          {
+            "character": "一",
+            "jyutping": "jat1",
+            "candidates": [
+              "jat1"
+            ]
+          },
+          {
+            "character": "夜",
+            "jyutping": "je6",
+            "candidates": [
+              "je6",
+              "je2"
+            ]
+          }
+        ],
+        "spoken": "我出咗街，同大家慶祝咗成晚。",
+        "note": "",
+        "recordedWordTimings": [
+          [
+            0,
+            2,
+            0.1,
+            0.5375
+          ],
+          [
+            2,
+            4,
+            0.5375,
+            0.925
+          ],
+          [
+            4,
+            5,
+            0.925,
+            1.0625
+          ],
+          [
+            5,
+            7,
+            1.0625,
+            1.525
+          ]
+        ]
+      },
+      {
+        "text": "大家飲勝講笑或鳴謝 回家跌入荒野",
+        "stanza": false,
+        "units": [
+          {
+            "character": "大",
+            "jyutping": "daai6",
+            "candidates": [
+              "daai6",
+              "taai3",
+              "daai2",
+              "daai1"
+            ]
+          },
+          {
+            "character": "家",
+            "jyutping": "gaa1",
+            "candidates": [
+              "gaa1",
+              "gu1",
+              "ze1",
+              "gwu1",
+              "gaa3",
+              "gaa4",
+              "gaa6"
+            ]
+          },
+          {
+            "character": "飲",
+            "jyutping": "jam2",
+            "candidates": [
+              "jam2",
+              "jam3"
+            ]
+          },
+          {
+            "character": "勝",
+            "jyutping": "sing3",
+            "candidates": [
+              "sing3",
+              "sing1"
+            ]
+          },
+          {
+            "character": "講",
+            "jyutping": "gong2",
+            "candidates": [
+              "gong2"
+            ]
+          },
+          {
+            "character": "笑",
+            "jyutping": "siu3",
+            "candidates": [
+              "siu3",
+              "siu2"
+            ]
+          },
+          {
+            "character": "或",
+            "jyutping": "waak6",
+            "candidates": [
+              "waak6",
+              "waa6",
+              "wik6"
+            ]
+          },
+          {
+            "character": "鳴",
+            "jyutping": "ming4",
+            "candidates": [
+              "ming4"
+            ]
+          },
+          {
+            "character": "謝",
+            "jyutping": "ze6",
+            "candidates": [
+              "ze6"
+            ]
+          },
+          {
+            "character": " ",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "回",
+            "jyutping": "wui4",
+            "candidates": [
+              "wui4",
+              "wui2",
+              "wui6"
+            ]
+          },
+          {
+            "character": "家",
+            "jyutping": "gaa1",
+            "candidates": [
+              "gaa1",
+              "gu1",
+              "ze1",
+              "gwu1",
+              "gaa3",
+              "gaa4",
+              "gaa6"
+            ]
+          },
+          {
+            "character": "跌",
+            "jyutping": "dit3",
+            "candidates": [
+              "dit3",
+              "daat3",
+              "tit3"
+            ]
+          },
+          {
+            "character": "入",
+            "jyutping": "jap6",
+            "candidates": [
+              "jap6"
+            ]
+          },
+          {
+            "character": "荒",
+            "jyutping": "fong1",
+            "candidates": [
+              "fong1"
+            ]
+          },
+          {
+            "character": "野",
+            "jyutping": "je5",
+            "candidates": [
+              "je5",
+              "je2"
+            ]
+          }
+        ],
+        "spoken": "大家乾杯、講笑，仲多謝來多謝去。返到屋企，我又好似一下跌入荒野咁。",
+        "note": "",
+        "recordedWordTimings": [
+          [
+            0,
+            2,
+            0.1,
+            0.5125
+          ],
+          [
+            2,
+            4,
+            0.5125,
+            0.9375
+          ],
+          [
+            4,
+            6,
+            0.9375,
+            1.3625
+          ],
+          [
+            6,
+            7,
+            1.3625,
+            1.5375
+          ],
+          [
+            7,
+            8,
+            1.5375,
+            1.725
+          ],
+          [
+            8,
+            9,
+            1.725,
+            1.9125
+          ],
+          [
+            10,
+            12,
+            1.9125,
+            2.275
+          ],
+          [
+            12,
+            14,
+            2.275,
+            2.575
+          ],
+          [
+            14,
+            16,
+            2.575,
+            3.1375
+          ]
+        ]
+      },
+      {
+        "text": "離別後是第四十夜",
+        "stanza": false,
+        "units": [
+          {
+            "character": "離",
+            "jyutping": "lei4",
+            "candidates": [
+              "lei4",
+              "lei6",
+              "le4"
+            ]
+          },
+          {
+            "character": "別",
+            "jyutping": "bit6",
+            "candidates": [
+              "bit6",
+              "bit3"
+            ]
+          },
+          {
+            "character": "後",
+            "jyutping": "hau6",
+            "candidates": [
+              "hau6",
+              "hau2"
+            ]
+          },
+          {
+            "character": "是",
+            "jyutping": "si6",
+            "candidates": [
+              "si6",
+              "si2"
+            ]
+          },
+          {
+            "character": "第",
+            "jyutping": "dai6",
+            "candidates": [
+              "dai6",
+              "dai2"
+            ]
+          },
+          {
+            "character": "四",
+            "jyutping": "sei3",
+            "candidates": [
+              "sei3",
+              "si3"
+            ]
+          },
+          {
+            "character": "十",
+            "jyutping": "sap6",
+            "candidates": [
+              "sap6",
+              "sap1"
+            ]
+          },
+          {
+            "character": "夜",
+            "jyutping": "je6",
+            "candidates": [
+              "je6",
+              "je2"
+            ]
+          }
+        ],
+        "spoken": "同佢分開之後，而家係第四十晚。",
+        "note": "",
+        "recordedWordTimings": [
+          [
+            0,
+            2,
+            0.1,
+            0.5
+          ],
+          [
+            2,
+            3,
+            0.5,
+            0.6875
+          ],
+          [
+            3,
+            4,
+            0.6875,
+            0.9125
+          ],
+          [
+            4,
+            5,
+            0.9125,
+            1.075
+          ],
+          [
+            5,
+            7,
+            1.075,
+            1.4625
+          ],
+          [
+            7,
+            8,
+            1.4625,
+            1.7875
+          ]
+        ]
+      },
+      {
+        "text": "離家五官似凋謝 仍須打發一個漫長夜",
+        "stanza": false,
+        "units": [
+          {
+            "character": "離",
+            "jyutping": "lei4",
+            "candidates": [
+              "lei4",
+              "lei6",
+              "le4"
+            ]
+          },
+          {
+            "character": "家",
+            "jyutping": "gaa1",
+            "candidates": [
+              "gaa1",
+              "gu1",
+              "ze1",
+              "gwu1",
+              "gaa3",
+              "gaa4",
+              "gaa6"
+            ]
+          },
+          {
+            "character": "五",
+            "jyutping": "ng5",
+            "candidates": [
+              "ng5",
+              "m5"
+            ]
+          },
+          {
+            "character": "官",
+            "jyutping": "gun1",
+            "candidates": [
+              "gun1",
+              "gwun1"
+            ]
+          },
+          {
+            "character": "似",
+            "jyutping": "ci5",
+            "candidates": [
+              "ci5"
+            ]
+          },
+          {
+            "character": "凋",
+            "jyutping": "diu1",
+            "candidates": [
+              "diu1"
+            ]
+          },
+          {
+            "character": "謝",
+            "jyutping": "ze6",
+            "candidates": [
+              "ze6"
+            ]
+          },
+          {
+            "character": " ",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "仍",
+            "jyutping": "jing4",
+            "candidates": [
+              "jing4"
+            ]
+          },
+          {
+            "character": "須",
+            "jyutping": "seoi1",
+            "candidates": [
+              "seoi1"
+            ]
+          },
+          {
+            "character": "打",
+            "jyutping": "daa2",
+            "candidates": [
+              "daa2",
+              "daa1",
+              "ding2"
+            ]
+          },
+          {
+            "character": "發",
+            "jyutping": "faat3",
+            "candidates": [
+              "faat3",
+              "but3",
+              "but6",
+              "fat3",
+              "faat1",
+              "faak3"
+            ]
+          },
+          {
+            "character": "一",
+            "jyutping": "jat1",
+            "candidates": [
+              "jat1"
+            ]
+          },
+          {
+            "character": "個",
+            "jyutping": "go3",
+            "candidates": [
+              "go3",
+              "go2",
+              "go6"
+            ]
+          },
+          {
+            "character": "漫",
+            "jyutping": "maan6",
+            "candidates": [
+              "maan6",
+              "maan4"
+            ]
+          },
+          {
+            "character": "長",
+            "jyutping": "coeng4",
+            "candidates": [
+              "coeng4",
+              "zoeng2",
+              "zoeng6",
+              "coeng2",
+              "coeng1"
+            ]
+          },
+          {
+            "character": "夜",
+            "jyutping": "je6",
+            "candidates": [
+              "je6",
+              "je2"
+            ]
+          }
+        ],
+        "spoken": "出街嗰陣成塊面都冇晒生氣，但仲要諗辦法打發一個咁長嘅夜晚。",
+        "note": "",
+        "recordedWordTimings": [
+          [
+            0,
+            2,
+            0.1,
+            0.5125
+          ],
+          [
+            2,
+            4,
+            0.5125,
+            0.9625
+          ],
+          [
+            4,
+            5,
+            0.9625,
+            1.175
+          ],
+          [
+            5,
+            7,
+            1.175,
+            1.5875
+          ],
+          [
+            8,
+            9,
+            1.5875,
+            1.7625
+          ],
+          [
+            9,
+            10,
+            1.7625,
+            1.95
+          ],
+          [
+            10,
+            12,
+            1.95,
+            2.3375
+          ],
+          [
+            12,
+            13,
+            2.3375,
+            2.4375
+          ],
+          [
+            13,
+            14,
+            2.4375,
+            2.6125
+          ],
+          [
+            14,
+            16,
+            2.6125,
+            3.075
+          ],
+          [
+            16,
+            17,
+            3.075,
+            3.4
+          ]
+        ]
+      },
+      {
+        "text": "回家似在宿舍 然而又並沒搭住者",
+        "stanza": false,
+        "units": [
+          {
+            "character": "回",
+            "jyutping": "wui4",
+            "candidates": [
+              "wui4",
+              "wui2",
+              "wui6"
+            ]
+          },
+          {
+            "character": "家",
+            "jyutping": "gaa1",
+            "candidates": [
+              "gaa1",
+              "gu1",
+              "ze1",
+              "gwu1",
+              "gaa3",
+              "gaa4",
+              "gaa6"
+            ]
+          },
+          {
+            "character": "似",
+            "jyutping": "ci5",
+            "candidates": [
+              "ci5"
+            ]
+          },
+          {
+            "character": "在",
+            "jyutping": "zoi6",
+            "candidates": [
+              "zoi6",
+              "zoi2"
+            ]
+          },
+          {
+            "character": "宿",
+            "jyutping": "suk1",
+            "candidates": [
+              "suk1",
+              "sau3"
+            ]
+          },
+          {
+            "character": "舍",
+            "jyutping": "se5",
+            "candidates": [
+              "se5",
+              "se3",
+              "se2"
+            ]
+          },
+          {
+            "character": " ",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "然",
+            "jyutping": "jin4",
+            "candidates": [
+              "jin4",
+              "jin2"
+            ]
+          },
+          {
+            "character": "而",
+            "jyutping": "ji4",
+            "candidates": [
+              "ji4",
+              "nang4",
+              "ji2",
+              "lang4"
+            ]
+          },
+          {
+            "character": "又",
+            "jyutping": "jau6",
+            "candidates": [
+              "jau6"
+            ]
+          },
+          {
+            "character": "並",
+            "jyutping": "bing6",
+            "candidates": [
+              "bing6",
+              "bing3"
+            ]
+          },
+          {
+            "character": "沒",
+            "jyutping": "mut6",
+            "candidates": [
+              "mut6",
+              "mei6"
+            ]
+          },
+          {
+            "character": "搭",
+            "jyutping": "daap3",
+            "candidates": [
+              "daap3",
+              "taap3",
+              "daap6"
+            ]
+          },
+          {
+            "character": "住",
+            "jyutping": "zyu6",
+            "candidates": [
+              "zyu6",
+              "zyu2"
+            ]
+          },
+          {
+            "character": "者",
+            "jyutping": "ze2",
+            "candidates": [
+              "ze2"
+            ]
+          }
+        ],
+        "spoken": "返屋企好似住集體宿舍，偏偏入面冇其他人同我住。",
+        "note": "",
+        "recordedWordTimings": [
+          [
+            0,
+            2,
+            0.1,
+            0.5375
+          ],
+          [
+            2,
+            3,
+            0.5375,
+            0.75
+          ],
+          [
+            3,
+            4,
+            0.75,
+            0.925
+          ],
+          [
+            4,
+            6,
+            0.925,
+            1.325
+          ],
+          [
+            7,
+            9,
+            1.325,
+            1.75
+          ],
+          [
+            9,
+            10,
+            1.75,
+            1.95
+          ],
+          [
+            10,
+            11,
+            1.95,
+            2.1375
+          ],
+          [
+            11,
+            12,
+            2.1375,
+            2.3
+          ],
+          [
+            12,
+            13,
+            2.3,
+            2.4875
+          ],
+          [
+            13,
+            14,
+            2.4875,
+            2.6375
+          ],
+          [
+            14,
+            15,
+            2.6375,
+            3.025
+          ]
+        ]
+      },
+      {
+        "text": "廳中腳步聲 他彷似歸來",
+        "stanza": false,
+        "units": [
+          {
+            "character": "廳",
+            "jyutping": "teng1",
+            "candidates": [
+              "teng1",
+              "ting1"
+            ]
+          },
+          {
+            "character": "中",
+            "jyutping": "zung1",
+            "candidates": [
+              "zung1",
+              "zung3"
+            ]
+          },
+          {
+            "character": "腳",
+            "jyutping": "goek3",
+            "candidates": [
+              "goek3",
+              "gok3",
+              "goek2",
+              "goek4"
+            ]
+          },
+          {
+            "character": "步",
+            "jyutping": "bou6",
+            "candidates": [
+              "bou6",
+              "fau6"
+            ]
+          },
+          {
+            "character": "聲",
+            "jyutping": "sing1",
+            "candidates": [
+              "sing1",
+              "seng1",
+              "sau4"
+            ]
+          },
+          {
+            "character": " ",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "他",
+            "jyutping": "taa1",
+            "candidates": [
+              "taa1",
+              "to1",
+              "taa6"
+            ]
+          },
+          {
+            "character": "彷",
+            "jyutping": "fong2",
+            "candidates": [
+              "fong2",
+              "pong4"
+            ]
+          },
+          {
+            "character": "似",
+            "jyutping": "ci5",
+            "candidates": [
+              "ci5"
+            ]
+          },
+          {
+            "character": "歸",
+            "jyutping": "gwai1",
+            "candidates": [
+              "gwai1",
+              "kwai3",
+              "gwai6"
+            ]
+          },
+          {
+            "character": "來",
+            "jyutping": "loi4",
+            "candidates": [
+              "loi4",
+              "lai4",
+              "loi6",
+              "lai2",
+              "loi2",
+              "lei4"
+            ]
+          }
+        ],
+        "spoken": "聽見客廳有腳步聲，好似係佢返咗嚟。",
+        "note": "",
+        "recordedWordTimings": [
+          [
+            0,
+            1,
+            0.1,
+            0.425
+          ],
+          [
+            1,
+            2,
+            0.425,
+            0.6125
+          ],
+          [
+            2,
+            4,
+            0.6125,
+            0.95
+          ],
+          [
+            4,
+            5,
+            0.95,
+            1.15
+          ],
+          [
+            6,
+            7,
+            1.15,
+            1.35
+          ],
+          [
+            7,
+            8,
+            1.35,
+            1.5875
+          ],
+          [
+            8,
+            9,
+            1.5875,
+            1.7875
+          ],
+          [
+            9,
+            10,
+            1.7875,
+            2.0
+          ],
+          [
+            10,
+            11,
+            2.0,
+            2.3125
+          ]
+        ]
+      },
+      {
+        "text": "房中電視機似被人弄開",
+        "stanza": false,
+        "units": [
+          {
+            "character": "房",
+            "jyutping": "fong4",
+            "candidates": [
+              "fong4",
+              "fong2",
+              "pong4",
+              "fong1"
+            ]
+          },
+          {
+            "character": "中",
+            "jyutping": "zung1",
+            "candidates": [
+              "zung1",
+              "zung3"
+            ]
+          },
+          {
+            "character": "電",
+            "jyutping": "din6",
+            "candidates": [
+              "din6"
+            ]
+          },
+          {
+            "character": "視",
+            "jyutping": "si6",
+            "candidates": [
+              "si6",
+              "si2"
+            ]
+          },
+          {
+            "character": "機",
+            "jyutping": "gei1",
+            "candidates": [
+              "gei1"
+            ]
+          },
+          {
+            "character": "似",
+            "jyutping": "ci5",
+            "candidates": [
+              "ci5"
+            ]
+          },
+          {
+            "character": "被",
+            "jyutping": "bei6",
+            "candidates": [
+              "bei6",
+              "pei5",
+              "pei1"
+            ]
+          },
+          {
+            "character": "人",
+            "jyutping": "jan4",
+            "candidates": [
+              "jan4",
+              "jan2",
+              "jan1"
+            ]
+          },
+          {
+            "character": "弄",
+            "jyutping": "lung6",
+            "candidates": [
+              "lung6",
+              "lung3",
+              "nung6"
+            ]
+          },
+          {
+            "character": "開",
+            "jyutping": "hoi1",
+            "candidates": [
+              "hoi1"
+            ]
+          }
+        ],
+        "spoken": "房入面部電視又好似有人開咗。",
+        "note": "",
+        "recordedWordTimings": [
+          [
+            0,
+            1,
+            0.1,
+            0.4375
+          ],
+          [
+            1,
+            2,
+            0.4375,
+            0.6375
+          ],
+          [
+            2,
+            5,
+            0.6375,
+            1.1875
+          ],
+          [
+            5,
+            6,
+            1.1875,
+            1.4625
+          ],
+          [
+            6,
+            7,
+            1.4625,
+            1.675
+          ],
+          [
+            7,
+            8,
+            1.675,
+            1.825
+          ],
+          [
+            8,
+            10,
+            1.825,
+            2.35
+          ]
+        ]
+      },
+      {
+        "text": "或者幻覺 除非幻覺",
+        "stanza": false,
+        "units": [
+          {
+            "character": "或",
+            "jyutping": "waak6",
+            "candidates": [
+              "waak6",
+              "waa6",
+              "wik6"
+            ]
+          },
+          {
+            "character": "者",
+            "jyutping": "ze2",
+            "candidates": [
+              "ze2"
+            ]
+          },
+          {
+            "character": "幻",
+            "jyutping": "waan6",
+            "candidates": [
+              "waan6"
+            ]
+          },
+          {
+            "character": "覺",
+            "jyutping": "gok3",
+            "candidates": [
+              "gok3",
+              "gaau3",
+              "gaau1",
+              "gaau4"
+            ]
+          },
+          {
+            "character": " ",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "除",
+            "jyutping": "ceoi4",
+            "candidates": [
+              "ceoi4",
+              "cyu1",
+              "cyu4",
+              "zyu6"
+            ]
+          },
+          {
+            "character": "非",
+            "jyutping": "fei1",
+            "candidates": [
+              "fei1",
+              "fei2"
+            ]
+          },
+          {
+            "character": "幻",
+            "jyutping": "waan6",
+            "candidates": [
+              "waan6"
+            ]
+          },
+          {
+            "character": "覺",
+            "jyutping": "gok3",
+            "candidates": [
+              "gok3",
+              "gaau3",
+              "gaau1",
+              "gaau4"
+            ]
+          }
+        ],
+        "spoken": "可能係幻覺，除非真係我聽錯睇錯。",
+        "note": "",
+        "recordedWordTimings": [
+          [
+            0,
+            2,
+            0.1,
+            0.5125
+          ],
+          [
+            2,
+            4,
+            0.5125,
+            0.9375
+          ],
+          [
+            5,
+            7,
+            0.9375,
+            1.3375
+          ],
+          [
+            7,
+            9,
+            1.3375,
+            1.85
+          ]
+        ]
+      },
+      {
+        "text": "是誰是誰在我家中徘徊",
+        "stanza": false,
+        "units": [
+          {
+            "character": "是",
+            "jyutping": "si6",
+            "candidates": [
+              "si6",
+              "si2"
+            ]
+          },
+          {
+            "character": "誰",
+            "jyutping": "seoi4",
+            "candidates": [
+              "seoi4",
+              "seoi2"
+            ]
+          },
+          {
+            "character": "是",
+            "jyutping": "si6",
+            "candidates": [
+              "si6",
+              "si2"
+            ]
+          },
+          {
+            "character": "誰",
+            "jyutping": "seoi4",
+            "candidates": [
+              "seoi4",
+              "seoi2"
+            ]
+          },
+          {
+            "character": "在",
+            "jyutping": "zoi6",
+            "candidates": [
+              "zoi6",
+              "zoi2"
+            ]
+          },
+          {
+            "character": "我",
+            "jyutping": "ngo5",
+            "candidates": [
+              "ngo5",
+              "o5"
+            ]
+          },
+          {
+            "character": "家",
+            "jyutping": "gaa1",
+            "candidates": [
+              "gaa1",
+              "gu1",
+              "ze1",
+              "gwu1",
+              "gaa3",
+              "gaa4",
+              "gaa6"
+            ]
+          },
+          {
+            "character": "中",
+            "jyutping": "zung1",
+            "candidates": [
+              "zung1",
+              "zung3"
+            ]
+          },
+          {
+            "character": "徘",
+            "jyutping": "pui4",
+            "candidates": [
+              "pui4"
+            ]
+          },
+          {
+            "character": "徊",
+            "jyutping": "wui4",
+            "candidates": [
+              "wui4"
+            ]
+          }
+        ],
+        "spoken": "究竟係邊個喺我屋企行來行去？",
+        "note": "",
+        "recordedWordTimings": [
+          [
+            0,
+            1,
+            0.1,
+            0.3875
+          ],
+          [
+            1,
+            2,
+            0.3875,
+            0.5625
+          ],
+          [
+            2,
+            3,
+            0.5625,
+            0.75
+          ],
+          [
+            3,
+            4,
+            0.75,
+            0.95
+          ],
+          [
+            4,
+            5,
+            0.95,
+            1.1375
+          ],
+          [
+            5,
+            7,
+            1.1375,
+            1.5375
+          ],
+          [
+            7,
+            8,
+            1.5375,
+            1.725
+          ],
+          [
+            8,
+            10,
+            1.725,
+            2.25
+          ]
+        ]
+      },
+      {
+        "text": "如當天的畫面輪迴",
+        "stanza": false,
+        "units": [
+          {
+            "character": "如",
+            "jyutping": "jyu4",
+            "candidates": [
+              "jyu4"
+            ]
+          },
+          {
+            "character": "當",
+            "jyutping": "dong1",
+            "candidates": [
+              "dong1",
+              "dong3",
+              "dong6"
+            ]
+          },
+          {
+            "character": "天",
+            "jyutping": "tin1",
+            "candidates": [
+              "tin1"
+            ]
+          },
+          {
+            "character": "的",
+            "jyutping": "dik1",
+            "candidates": [
+              "dik1"
+            ]
+          },
+          {
+            "character": "畫",
+            "jyutping": "waa2",
+            "candidates": [
+              "waa2",
+              "waak6",
+              "waa6",
+              "waak2"
+            ]
+          },
+          {
+            "character": "面",
+            "jyutping": "min2",
+            "candidates": [
+              "min2",
+              "min6"
+            ]
+          },
+          {
+            "character": "輪",
+            "jyutping": "leon4",
+            "candidates": [
+              "leon4",
+              "leon2",
+              "lan4"
+            ]
+          },
+          {
+            "character": "迴",
+            "jyutping": "wui4",
+            "candidates": [
+              "wui4",
+              "wui6"
+            ]
+          }
+        ],
+        "spoken": "好似當日嗰幅畫面不停重播。",
+        "note": "",
+        "recordedWordTimings": [
+          [
+            0,
+            1,
+            0.1,
+            0.3375
+          ],
+          [
+            1,
+            3,
+            0.3375,
+            0.775
+          ],
+          [
+            3,
+            4,
+            0.775,
+            0.9125
+          ],
+          [
+            4,
+            6,
+            0.9125,
+            1.2875
+          ],
+          [
+            6,
+            8,
+            1.2875,
+            1.7875
+          ]
+        ]
+      },
+      {
+        "text": "近來越來令我不敢回來",
+        "stanza": false,
+        "units": [
+          {
+            "character": "近",
+            "jyutping": "gan6",
+            "candidates": [
+              "gan6",
+              "kan5",
+              "gan2"
+            ]
+          },
+          {
+            "character": "來",
+            "jyutping": "loi4",
+            "candidates": [
+              "loi4",
+              "lai4",
+              "loi6",
+              "lai2",
+              "loi2",
+              "lei4"
+            ]
+          },
+          {
+            "character": "越",
+            "jyutping": "jyut6",
+            "candidates": [
+              "jyut6"
+            ]
+          },
+          {
+            "character": "來",
+            "jyutping": "loi4",
+            "candidates": [
+              "loi4",
+              "lai4",
+              "loi6",
+              "lai2",
+              "loi2",
+              "lei4"
+            ]
+          },
+          {
+            "character": "令",
+            "jyutping": "ling6",
+            "candidates": [
+              "ling6",
+              "lim1",
+              "ling1",
+              "ling4",
+              "ling5",
+              "ling2",
+              "ling3"
+            ]
+          },
+          {
+            "character": "我",
+            "jyutping": "ngo5",
+            "candidates": [
+              "ngo5",
+              "o5"
+            ]
+          },
+          {
+            "character": "不",
+            "jyutping": "bat1",
+            "candidates": [
+              "bat1",
+              "fau2",
+              "pei1"
+            ]
+          },
+          {
+            "character": "敢",
+            "jyutping": "gam2",
+            "candidates": [
+              "gam2"
+            ]
+          },
+          {
+            "character": "回",
+            "jyutping": "wui4",
+            "candidates": [
+              "wui4",
+              "wui2",
+              "wui6"
+            ]
+          },
+          {
+            "character": "來",
+            "jyutping": "loi4",
+            "candidates": [
+              "loi4",
+              "lai4",
+              "loi6",
+              "lai2",
+              "loi2",
+              "lei4"
+            ]
+          }
+        ],
+        "spoken": "最近我越嚟越唔敢返屋企。",
+        "note": "",
+        "recordedWordTimings": [
+          [
+            0,
+            2,
+            0.1,
+            0.475
+          ],
+          [
+            2,
+            5,
+            0.475,
+            0.975
+          ],
+          [
+            5,
+            6,
+            0.975,
+            1.1375
+          ],
+          [
+            6,
+            8,
+            1.1375,
+            1.525
+          ],
+          [
+            8,
+            10,
+            1.525,
+            1.9875
+          ]
+        ]
+      },
+      {
+        "text": "唯恐他的陰影仍在",
+        "stanza": false,
+        "units": [
+          {
+            "character": "唯",
+            "jyutping": "wai4",
+            "candidates": [
+              "wai4",
+              "wai2",
+              "wai5"
+            ]
+          },
+          {
+            "character": "恐",
+            "jyutping": "hung2",
+            "candidates": [
+              "hung2"
+            ]
+          },
+          {
+            "character": "他",
+            "jyutping": "taa1",
+            "candidates": [
+              "taa1",
+              "to1",
+              "taa6"
+            ]
+          },
+          {
+            "character": "的",
+            "jyutping": "dik1",
+            "candidates": [
+              "dik1"
+            ]
+          },
+          {
+            "character": "陰",
+            "jyutping": "jam1",
+            "candidates": [
+              "jam1",
+              "am1",
+              "jam3",
+              "ngam1"
+            ]
+          },
+          {
+            "character": "影",
+            "jyutping": "jing2",
+            "candidates": [
+              "jing2",
+              "jeng2"
+            ]
+          },
+          {
+            "character": "仍",
+            "jyutping": "jing4",
+            "candidates": [
+              "jing4"
+            ]
+          },
+          {
+            "character": "在",
+            "jyutping": "zoi6",
+            "candidates": [
+              "zoi6",
+              "zoi2"
+            ]
+          }
+        ],
+        "spoken": "我怕仲會喺屋企感覺到佢，好似一個影仲未走。",
+        "note": "",
+        "recordedWordTimings": [
+          [
+            0,
+            2,
+            0.1,
+            0.5125
+          ],
+          [
+            2,
+            3,
+            0.5125,
+            0.6875
+          ],
+          [
+            3,
+            4,
+            0.6875,
+            0.8625
+          ],
+          [
+            4,
+            6,
+            0.8625,
+            1.2
+          ],
+          [
+            6,
+            7,
+            1.2,
+            1.3625
+          ],
+          [
+            7,
+            8,
+            1.3625,
+            1.7375
+          ]
+        ]
+      },
+      {
+        "text": "回家看書到深夜",
+        "stanza": true,
+        "units": [
+          {
+            "character": "回",
+            "jyutping": "wui4",
+            "candidates": [
+              "wui4",
+              "wui2",
+              "wui6"
+            ]
+          },
+          {
+            "character": "家",
+            "jyutping": "gaa1",
+            "candidates": [
+              "gaa1",
+              "gu1",
+              "ze1",
+              "gwu1",
+              "gaa3",
+              "gaa4",
+              "gaa6"
+            ]
+          },
+          {
+            "character": "看",
+            "jyutping": "hon3",
+            "candidates": [
+              "hon3",
+              "hon1"
+            ]
+          },
+          {
+            "character": "書",
+            "jyutping": "syu1",
+            "candidates": [
+              "syu1"
+            ]
+          },
+          {
+            "character": "到",
+            "jyutping": "dou3",
+            "candidates": [
+              "dou3",
+              "dou2"
+            ]
+          },
+          {
+            "character": "深",
+            "jyutping": "sam1",
+            "candidates": [
+              "sam1"
+            ]
+          },
+          {
+            "character": "夜",
+            "jyutping": "je6",
+            "candidates": [
+              "je6",
+              "je2"
+            ]
+          }
+        ],
+        "spoken": "一路喺屋企睇書，睇到夜深。",
+        "note": "",
+        "recordedWordTimings": [
+          [
+            0,
+            2,
+            0.1,
+            0.5375
+          ],
+          [
+            2,
+            3,
+            0.5375,
+            0.7625
+          ],
+          [
+            3,
+            4,
+            0.7625,
+            0.975
+          ],
+          [
+            4,
+            5,
+            0.975,
+            1.1375
+          ],
+          [
+            5,
+            7,
+            1.1375,
+            1.675
+          ]
+        ]
+      },
+      {
+        "text": "無中生有 感覺亂投射",
+        "stanza": false,
+        "units": [
+          {
+            "character": "無",
+            "jyutping": "mou4",
+            "candidates": [
+              "mou4",
+              "mo4",
+              "mou5"
+            ]
+          },
+          {
+            "character": "中",
+            "jyutping": "zung1",
+            "candidates": [
+              "zung1",
+              "zung3"
+            ]
+          },
+          {
+            "character": "生",
+            "jyutping": "sang1",
+            "candidates": [
+              "sang1",
+              "saang1",
+              "saang4"
+            ]
+          },
+          {
+            "character": "有",
+            "jyutping": "jau5",
+            "candidates": [
+              "jau5",
+              "jau6"
+            ]
+          },
+          {
+            "character": " ",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "感",
+            "jyutping": "gam2",
+            "candidates": [
+              "gam2"
+            ]
+          },
+          {
+            "character": "覺",
+            "jyutping": "gok3",
+            "candidates": [
+              "gok3",
+              "gaau3",
+              "gaau1",
+              "gaau4"
+            ]
+          },
+          {
+            "character": "亂",
+            "jyutping": "lyun6",
+            "candidates": [
+              "lyun6",
+              "lyun2",
+              "lyun1"
+            ]
+          },
+          {
+            "character": "投",
+            "jyutping": "tau4",
+            "candidates": [
+              "tau4"
+            ]
+          },
+          {
+            "character": "射",
+            "jyutping": "se6",
+            "candidates": [
+              "se6",
+              "je6",
+              "jik6",
+              "sik6"
+            ]
+          }
+        ],
+        "spoken": "明明冇嗰回事，但我將自己嘅感受套落周圍啲嘢度，搞到好似真嘅咁。",
+        "note": "",
+        "recordedWordTimings": [
+          [
+            0,
+            3,
+            0.1,
+            0.7625
+          ],
+          [
+            3,
+            4,
+            0.7625,
+            0.9375
+          ],
+          [
+            5,
+            7,
+            0.9375,
+            1.3625
+          ],
+          [
+            7,
+            8,
+            1.3625,
+            1.5125
+          ],
+          [
+            8,
+            10,
+            1.5125,
+            2.0875
+          ]
+        ]
+      },
+      {
+        "text": "離家也是推卸 沿途上並沒友善者",
+        "stanza": false,
+        "units": [
+          {
+            "character": "離",
+            "jyutping": "lei4",
+            "candidates": [
+              "lei4",
+              "lei6",
+              "le4"
+            ]
+          },
+          {
+            "character": "家",
+            "jyutping": "gaa1",
+            "candidates": [
+              "gaa1",
+              "gu1",
+              "ze1",
+              "gwu1",
+              "gaa3",
+              "gaa4",
+              "gaa6"
+            ]
+          },
+          {
+            "character": "也",
+            "jyutping": "jaa5",
+            "candidates": [
+              "jaa5",
+              "jaa2",
+              "je1",
+              "jaa4",
+              "jaa6"
+            ]
+          },
+          {
+            "character": "是",
+            "jyutping": "si6",
+            "candidates": [
+              "si6",
+              "si2"
+            ]
+          },
+          {
+            "character": "推",
+            "jyutping": "teoi1",
+            "candidates": [
+              "teoi1"
+            ]
+          },
+          {
+            "character": "卸",
+            "jyutping": "se3",
+            "candidates": [
+              "se3"
+            ]
+          },
+          {
+            "character": " ",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "沿",
+            "jyutping": "jyun4",
+            "candidates": [
+              "jyun4"
+            ]
+          },
+          {
+            "character": "途",
+            "jyutping": "tou4",
+            "candidates": [
+              "tou4"
+            ]
+          },
+          {
+            "character": "上",
+            "jyutping": "soeng6",
+            "candidates": [
+              "soeng6",
+              "soeng5"
+            ]
+          },
+          {
+            "character": "並",
+            "jyutping": "bing6",
+            "candidates": [
+              "bing6",
+              "bing3"
+            ]
+          },
+          {
+            "character": "沒",
+            "jyutping": "mut6",
+            "candidates": [
+              "mut6",
+              "mei6"
+            ]
+          },
+          {
+            "character": "友",
+            "jyutping": "jau5",
+            "candidates": [
+              "jau5",
+              "jau2"
+            ]
+          },
+          {
+            "character": "善",
+            "jyutping": "sin6",
+            "candidates": [
+              "sin6"
+            ]
+          },
+          {
+            "character": "者",
+            "jyutping": "ze2",
+            "candidates": [
+              "ze2"
+            ]
+          }
+        ],
+        "spoken": "走出屋企都係想逃避啫，路上亦冇遇到邊個對我好。",
+        "note": "",
+        "recordedWordTimings": [
+          [
+            0,
+            2,
+            0.1,
+            0.525
+          ],
+          [
+            2,
+            4,
+            0.525,
+            0.9
+          ],
+          [
+            4,
+            6,
+            0.9,
+            1.3375
+          ],
+          [
+            7,
+            9,
+            1.3375,
+            1.6875
+          ],
+          [
+            9,
+            10,
+            1.6875,
+            2.025
+          ],
+          [
+            10,
+            11,
+            2.025,
+            2.2625
+          ],
+          [
+            11,
+            12,
+            2.2625,
+            2.4125
+          ],
+          [
+            12,
+            14,
+            2.4125,
+            2.775
+          ],
+          [
+            14,
+            15,
+            2.775,
+            3.1375
+          ]
+        ]
+      },
+      {
+        "text": "風吹天地聲 他彷似歸來 檯面日記似被人亂改",
+        "stanza": false,
+        "units": [
+          {
+            "character": "風",
+            "jyutping": "fung1",
+            "candidates": [
+              "fung1",
+              "fung3"
+            ]
+          },
+          {
+            "character": "吹",
+            "jyutping": "ceoi1",
+            "candidates": [
+              "ceoi1",
+              "ceoi3"
+            ]
+          },
+          {
+            "character": "天",
+            "jyutping": "tin1",
+            "candidates": [
+              "tin1"
+            ]
+          },
+          {
+            "character": "地",
+            "jyutping": "dei6",
+            "candidates": [
+              "dei6",
+              "deng6",
+              "dei2",
+              "di4"
+            ]
+          },
+          {
+            "character": "聲",
+            "jyutping": "sing1",
+            "candidates": [
+              "sing1",
+              "seng1",
+              "sau4"
+            ]
+          },
+          {
+            "character": " ",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "他",
+            "jyutping": "taa1",
+            "candidates": [
+              "taa1",
+              "to1",
+              "taa6"
+            ]
+          },
+          {
+            "character": "彷",
+            "jyutping": "fong2",
+            "candidates": [
+              "fong2",
+              "pong4"
+            ]
+          },
+          {
+            "character": "似",
+            "jyutping": "ci5",
+            "candidates": [
+              "ci5"
+            ]
+          },
+          {
+            "character": "歸",
+            "jyutping": "gwai1",
+            "candidates": [
+              "gwai1",
+              "kwai3",
+              "gwai6"
+            ]
+          },
+          {
+            "character": "來",
+            "jyutping": "loi4",
+            "candidates": [
+              "loi4",
+              "lai4",
+              "loi6",
+              "lai2",
+              "loi2",
+              "lei4"
+            ]
+          },
+          {
+            "character": " ",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "檯",
+            "jyutping": "toi2",
+            "candidates": [
+              "toi2",
+              "toi4"
+            ]
+          },
+          {
+            "character": "面",
+            "jyutping": "min6",
+            "candidates": [
+              "min6",
+              "min2"
+            ]
+          },
+          {
+            "character": "日",
+            "jyutping": "jat6",
+            "candidates": [
+              "jat6",
+              "mik6",
+              "jat2"
+            ]
+          },
+          {
+            "character": "記",
+            "jyutping": "gei3",
+            "candidates": [
+              "gei3"
+            ]
+          },
+          {
+            "character": "似",
+            "jyutping": "ci5",
+            "candidates": [
+              "ci5"
+            ]
+          },
+          {
+            "character": "被",
+            "jyutping": "bei6",
+            "candidates": [
+              "bei6",
+              "pei5",
+              "pei1"
+            ]
+          },
+          {
+            "character": "人",
+            "jyutping": "jan4",
+            "candidates": [
+              "jan4",
+              "jan2",
+              "jan1"
+            ]
+          },
+          {
+            "character": "亂",
+            "jyutping": "lyun6",
+            "candidates": [
+              "lyun6",
+              "lyun2",
+              "lyun1"
+            ]
+          },
+          {
+            "character": "改",
+            "jyutping": "goi2",
+            "candidates": [
+              "goi2"
+            ]
+          }
+        ],
+        "spoken": "聽到四圍嘅風聲，好似佢返咗嚟。枱面本日記又好似有人亂改過。",
+        "note": "",
+        "recordedWordTimings": [
+          [
+            0,
+            1,
+            0.1,
+            0.375
+          ],
+          [
+            1,
+            4,
+            0.375,
+            0.9375
+          ],
+          [
+            4,
+            5,
+            0.9375,
+            1.1375
+          ],
+          [
+            6,
+            7,
+            1.1375,
+            1.3125
+          ],
+          [
+            7,
+            8,
+            1.3125,
+            1.525
+          ],
+          [
+            8,
+            9,
+            1.525,
+            1.75
+          ],
+          [
+            9,
+            10,
+            1.75,
+            1.9625
+          ],
+          [
+            10,
+            11,
+            1.9625,
+            2.1375
+          ],
+          [
+            12,
+            15,
+            2.1375,
+            2.7
+          ],
+          [
+            15,
+            17,
+            2.7,
+            3.125
+          ],
+          [
+            17,
+            18,
+            3.125,
+            3.3375
+          ],
+          [
+            18,
+            19,
+            3.3375,
+            3.4875
+          ],
+          [
+            19,
+            20,
+            3.4875,
+            3.675
+          ],
+          [
+            20,
+            21,
+            3.675,
+            4.05
+          ]
+        ]
+      },
+      {
+        "text": "或者是我 唯一是我",
+        "stanza": true,
+        "units": [
+          {
+            "character": "或",
+            "jyutping": "waak6",
+            "candidates": [
+              "waak6",
+              "waa6",
+              "wik6"
+            ]
+          },
+          {
+            "character": "者",
+            "jyutping": "ze2",
+            "candidates": [
+              "ze2"
+            ]
+          },
+          {
+            "character": "是",
+            "jyutping": "si6",
+            "candidates": [
+              "si6",
+              "si2"
+            ]
+          },
+          {
+            "character": "我",
+            "jyutping": "ngo5",
+            "candidates": [
+              "ngo5",
+              "o5"
+            ]
+          },
+          {
+            "character": " ",
+            "jyutping": "",
+            "candidates": []
+          },
+          {
+            "character": "唯",
+            "jyutping": "wai4",
+            "candidates": [
+              "wai4",
+              "wai2",
+              "wai5"
+            ]
+          },
+          {
+            "character": "一",
+            "jyutping": "jat1",
+            "candidates": [
+              "jat1"
+            ]
+          },
+          {
+            "character": "是",
+            "jyutping": "si6",
+            "candidates": [
+              "si6",
+              "si2"
+            ]
+          },
+          {
+            "character": "我",
+            "jyutping": "ngo5",
+            "candidates": [
+              "ngo5",
+              "o5"
+            ]
+          }
+        ],
+        "spoken": "可能一切都係我自己，得我一個喺度。",
+        "note": "",
+        "recordedWordTimings": [
+          [
+            0,
+            2,
+            0.1,
+            0.4875
+          ],
+          [
+            2,
+            3,
+            0.4875,
+            0.7125
+          ],
+          [
+            3,
+            4,
+            0.7125,
+            0.9125
+          ],
+          [
+            5,
+            7,
+            0.9125,
+            1.1875
+          ],
+          [
+            7,
+            8,
+            1.1875,
+            1.4
+          ],
+          [
+            8,
+            9,
+            1.4,
+            1.775
+          ]
+        ]
+      },
+      {
+        "text": "是誰是誰在我家中徘徊",
+        "stanza": false,
+        "units": [
+          {
+            "character": "是",
+            "jyutping": "si6",
+            "candidates": [
+              "si6",
+              "si2"
+            ]
+          },
+          {
+            "character": "誰",
+            "jyutping": "seoi4",
+            "candidates": [
+              "seoi4",
+              "seoi2"
+            ]
+          },
+          {
+            "character": "是",
+            "jyutping": "si6",
+            "candidates": [
+              "si6",
+              "si2"
+            ]
+          },
+          {
+            "character": "誰",
+            "jyutping": "seoi4",
+            "candidates": [
+              "seoi4",
+              "seoi2"
+            ]
+          },
+          {
+            "character": "在",
+            "jyutping": "zoi6",
+            "candidates": [
+              "zoi6",
+              "zoi2"
+            ]
+          },
+          {
+            "character": "我",
+            "jyutping": "ngo5",
+            "candidates": [
+              "ngo5",
+              "o5"
+            ]
+          },
+          {
+            "character": "家",
+            "jyutping": "gaa1",
+            "candidates": [
+              "gaa1",
+              "gu1",
+              "ze1",
+              "gwu1",
+              "gaa3",
+              "gaa4",
+              "gaa6"
+            ]
+          },
+          {
+            "character": "中",
+            "jyutping": "zung1",
+            "candidates": [
+              "zung1",
+              "zung3"
+            ]
+          },
+          {
+            "character": "徘",
+            "jyutping": "pui4",
+            "candidates": [
+              "pui4"
+            ]
+          },
+          {
+            "character": "徊",
+            "jyutping": "wui4",
+            "candidates": [
+              "wui4"
+            ]
+          }
+        ],
+        "spoken": "究竟係邊個喺我屋企行來行去？",
+        "note": "",
+        "recordedWordTimings": [
+          [
+            0,
+            1,
+            0.1,
+            0.3875
+          ],
+          [
+            1,
+            2,
+            0.3875,
+            0.5625
+          ],
+          [
+            2,
+            3,
+            0.5625,
+            0.75
+          ],
+          [
+            3,
+            4,
+            0.75,
+            0.95
+          ],
+          [
+            4,
+            5,
+            0.95,
+            1.1375
+          ],
+          [
+            5,
+            7,
+            1.1375,
+            1.5375
+          ],
+          [
+            7,
+            8,
+            1.5375,
+            1.725
+          ],
+          [
+            8,
+            10,
+            1.725,
+            2.25
+          ]
+        ]
+      },
+      {
+        "text": "如當天的畫面輪迴",
+        "stanza": false,
+        "units": [
+          {
+            "character": "如",
+            "jyutping": "jyu4",
+            "candidates": [
+              "jyu4"
+            ]
+          },
+          {
+            "character": "當",
+            "jyutping": "dong1",
+            "candidates": [
+              "dong1",
+              "dong3",
+              "dong6"
+            ]
+          },
+          {
+            "character": "天",
+            "jyutping": "tin1",
+            "candidates": [
+              "tin1"
+            ]
+          },
+          {
+            "character": "的",
+            "jyutping": "dik1",
+            "candidates": [
+              "dik1"
+            ]
+          },
+          {
+            "character": "畫",
+            "jyutping": "waa2",
+            "candidates": [
+              "waa2",
+              "waak6",
+              "waa6",
+              "waak2"
+            ]
+          },
+          {
+            "character": "面",
+            "jyutping": "min2",
+            "candidates": [
+              "min2",
+              "min6"
+            ]
+          },
+          {
+            "character": "輪",
+            "jyutping": "leon4",
+            "candidates": [
+              "leon4",
+              "leon2",
+              "lan4"
+            ]
+          },
+          {
+            "character": "迴",
+            "jyutping": "wui4",
+            "candidates": [
+              "wui4",
+              "wui6"
+            ]
+          }
+        ],
+        "spoken": "好似當日嗰幅畫面不停重播。",
+        "note": "",
+        "recordedWordTimings": [
+          [
+            0,
+            1,
+            0.1,
+            0.3375
+          ],
+          [
+            1,
+            3,
+            0.3375,
+            0.775
+          ],
+          [
+            3,
+            4,
+            0.775,
+            0.9125
+          ],
+          [
+            4,
+            6,
+            0.9125,
+            1.2875
+          ],
+          [
+            6,
+            8,
+            1.2875,
+            1.7875
+          ]
+        ]
+      },
+      {
+        "text": "近來越來令我不敢回來",
+        "stanza": false,
+        "units": [
+          {
+            "character": "近",
+            "jyutping": "gan6",
+            "candidates": [
+              "gan6",
+              "kan5",
+              "gan2"
+            ]
+          },
+          {
+            "character": "來",
+            "jyutping": "loi4",
+            "candidates": [
+              "loi4",
+              "lai4",
+              "loi6",
+              "lai2",
+              "loi2",
+              "lei4"
+            ]
+          },
+          {
+            "character": "越",
+            "jyutping": "jyut6",
+            "candidates": [
+              "jyut6"
+            ]
+          },
+          {
+            "character": "來",
+            "jyutping": "loi4",
+            "candidates": [
+              "loi4",
+              "lai4",
+              "loi6",
+              "lai2",
+              "loi2",
+              "lei4"
+            ]
+          },
+          {
+            "character": "令",
+            "jyutping": "ling6",
+            "candidates": [
+              "ling6",
+              "lim1",
+              "ling1",
+              "ling4",
+              "ling5",
+              "ling2",
+              "ling3"
+            ]
+          },
+          {
+            "character": "我",
+            "jyutping": "ngo5",
+            "candidates": [
+              "ngo5",
+              "o5"
+            ]
+          },
+          {
+            "character": "不",
+            "jyutping": "bat1",
+            "candidates": [
+              "bat1",
+              "fau2",
+              "pei1"
+            ]
+          },
+          {
+            "character": "敢",
+            "jyutping": "gam2",
+            "candidates": [
+              "gam2"
+            ]
+          },
+          {
+            "character": "回",
+            "jyutping": "wui4",
+            "candidates": [
+              "wui4",
+              "wui2",
+              "wui6"
+            ]
+          },
+          {
+            "character": "來",
+            "jyutping": "loi4",
+            "candidates": [
+              "loi4",
+              "lai4",
+              "loi6",
+              "lai2",
+              "loi2",
+              "lei4"
+            ]
+          }
+        ],
+        "spoken": "最近我越嚟越唔敢返屋企。",
+        "note": "",
+        "recordedWordTimings": [
+          [
+            0,
+            2,
+            0.1,
+            0.475
+          ],
+          [
+            2,
+            5,
+            0.475,
+            0.975
+          ],
+          [
+            5,
+            6,
+            0.975,
+            1.1375
+          ],
+          [
+            6,
+            8,
+            1.1375,
+            1.525
+          ],
+          [
+            8,
+            10,
+            1.525,
+            1.9875
+          ]
+        ]
+      },
+      {
+        "text": "唯恐他的陰影仍在",
+        "stanza": false,
+        "units": [
+          {
+            "character": "唯",
+            "jyutping": "wai4",
+            "candidates": [
+              "wai4",
+              "wai2",
+              "wai5"
+            ]
+          },
+          {
+            "character": "恐",
+            "jyutping": "hung2",
+            "candidates": [
+              "hung2"
+            ]
+          },
+          {
+            "character": "他",
+            "jyutping": "taa1",
+            "candidates": [
+              "taa1",
+              "to1",
+              "taa6"
+            ]
+          },
+          {
+            "character": "的",
+            "jyutping": "dik1",
+            "candidates": [
+              "dik1"
+            ]
+          },
+          {
+            "character": "陰",
+            "jyutping": "jam1",
+            "candidates": [
+              "jam1",
+              "am1",
+              "jam3",
+              "ngam1"
+            ]
+          },
+          {
+            "character": "影",
+            "jyutping": "jing2",
+            "candidates": [
+              "jing2",
+              "jeng2"
+            ]
+          },
+          {
+            "character": "仍",
+            "jyutping": "jing4",
+            "candidates": [
+              "jing4"
+            ]
+          },
+          {
+            "character": "在",
+            "jyutping": "zoi6",
+            "candidates": [
+              "zoi6",
+              "zoi2"
+            ]
+          }
+        ],
+        "spoken": "我怕仲會喺屋企感覺到佢，好似一個影仲未走。",
+        "note": "",
+        "recordedWordTimings": [
+          [
+            0,
+            2,
+            0.1,
+            0.5125
+          ],
+          [
+            2,
+            3,
+            0.5125,
+            0.6875
+          ],
+          [
+            3,
+            4,
+            0.6875,
+            0.8625
+          ],
+          [
+            4,
+            6,
+            0.8625,
+            1.2
+          ],
+          [
+            6,
+            7,
+            1.2,
+            1.3625
+          ],
+          [
+            7,
+            8,
+            1.3625,
+            1.7375
+          ]
+        ]
+      },
+      {
+        "text": "是誰是誰在我家中徘徊",
+        "stanza": true,
+        "units": [
+          {
+            "character": "是",
+            "jyutping": "si6",
+            "candidates": [
+              "si6",
+              "si2"
+            ]
+          },
+          {
+            "character": "誰",
+            "jyutping": "seoi4",
+            "candidates": [
+              "seoi4",
+              "seoi2"
+            ]
+          },
+          {
+            "character": "是",
+            "jyutping": "si6",
+            "candidates": [
+              "si6",
+              "si2"
+            ]
+          },
+          {
+            "character": "誰",
+            "jyutping": "seoi4",
+            "candidates": [
+              "seoi4",
+              "seoi2"
+            ]
+          },
+          {
+            "character": "在",
+            "jyutping": "zoi6",
+            "candidates": [
+              "zoi6",
+              "zoi2"
+            ]
+          },
+          {
+            "character": "我",
+            "jyutping": "ngo5",
+            "candidates": [
+              "ngo5",
+              "o5"
+            ]
+          },
+          {
+            "character": "家",
+            "jyutping": "gaa1",
+            "candidates": [
+              "gaa1",
+              "gu1",
+              "ze1",
+              "gwu1",
+              "gaa3",
+              "gaa4",
+              "gaa6"
+            ]
+          },
+          {
+            "character": "中",
+            "jyutping": "zung1",
+            "candidates": [
+              "zung1",
+              "zung3"
+            ]
+          },
+          {
+            "character": "徘",
+            "jyutping": "pui4",
+            "candidates": [
+              "pui4"
+            ]
+          },
+          {
+            "character": "徊",
+            "jyutping": "wui4",
+            "candidates": [
+              "wui4"
+            ]
+          }
+        ],
+        "spoken": "究竟係邊個喺我屋企行來行去？",
+        "note": "",
+        "recordedWordTimings": [
+          [
+            0,
+            1,
+            0.1,
+            0.3875
+          ],
+          [
+            1,
+            2,
+            0.3875,
+            0.5625
+          ],
+          [
+            2,
+            3,
+            0.5625,
+            0.75
+          ],
+          [
+            3,
+            4,
+            0.75,
+            0.95
+          ],
+          [
+            4,
+            5,
+            0.95,
+            1.1375
+          ],
+          [
+            5,
+            7,
+            1.1375,
+            1.5375
+          ],
+          [
+            7,
+            8,
+            1.5375,
+            1.725
+          ],
+          [
+            8,
+            10,
+            1.725,
+            2.25
+          ]
+        ]
+      },
+      {
+        "text": "如當天的畫面輪迴",
+        "stanza": false,
+        "units": [
+          {
+            "character": "如",
+            "jyutping": "jyu4",
+            "candidates": [
+              "jyu4"
+            ]
+          },
+          {
+            "character": "當",
+            "jyutping": "dong1",
+            "candidates": [
+              "dong1",
+              "dong3",
+              "dong6"
+            ]
+          },
+          {
+            "character": "天",
+            "jyutping": "tin1",
+            "candidates": [
+              "tin1"
+            ]
+          },
+          {
+            "character": "的",
+            "jyutping": "dik1",
+            "candidates": [
+              "dik1"
+            ]
+          },
+          {
+            "character": "畫",
+            "jyutping": "waa2",
+            "candidates": [
+              "waa2",
+              "waak6",
+              "waa6",
+              "waak2"
+            ]
+          },
+          {
+            "character": "面",
+            "jyutping": "min2",
+            "candidates": [
+              "min2",
+              "min6"
+            ]
+          },
+          {
+            "character": "輪",
+            "jyutping": "leon4",
+            "candidates": [
+              "leon4",
+              "leon2",
+              "lan4"
+            ]
+          },
+          {
+            "character": "迴",
+            "jyutping": "wui4",
+            "candidates": [
+              "wui4",
+              "wui6"
+            ]
+          }
+        ],
+        "spoken": "好似當日嗰幅畫面不停重播。",
+        "note": "",
+        "recordedWordTimings": [
+          [
+            0,
+            1,
+            0.1,
+            0.3375
+          ],
+          [
+            1,
+            3,
+            0.3375,
+            0.775
+          ],
+          [
+            3,
+            4,
+            0.775,
+            0.9125
+          ],
+          [
+            4,
+            6,
+            0.9125,
+            1.2875
+          ],
+          [
+            6,
+            8,
+            1.2875,
+            1.7875
+          ]
+        ]
+      },
+      {
+        "text": "近來越來令我不敢回來",
+        "stanza": false,
+        "units": [
+          {
+            "character": "近",
+            "jyutping": "gan6",
+            "candidates": [
+              "gan6",
+              "kan5",
+              "gan2"
+            ]
+          },
+          {
+            "character": "來",
+            "jyutping": "loi4",
+            "candidates": [
+              "loi4",
+              "lai4",
+              "loi6",
+              "lai2",
+              "loi2",
+              "lei4"
+            ]
+          },
+          {
+            "character": "越",
+            "jyutping": "jyut6",
+            "candidates": [
+              "jyut6"
+            ]
+          },
+          {
+            "character": "來",
+            "jyutping": "loi4",
+            "candidates": [
+              "loi4",
+              "lai4",
+              "loi6",
+              "lai2",
+              "loi2",
+              "lei4"
+            ]
+          },
+          {
+            "character": "令",
+            "jyutping": "ling6",
+            "candidates": [
+              "ling6",
+              "lim1",
+              "ling1",
+              "ling4",
+              "ling5",
+              "ling2",
+              "ling3"
+            ]
+          },
+          {
+            "character": "我",
+            "jyutping": "ngo5",
+            "candidates": [
+              "ngo5",
+              "o5"
+            ]
+          },
+          {
+            "character": "不",
+            "jyutping": "bat1",
+            "candidates": [
+              "bat1",
+              "fau2",
+              "pei1"
+            ]
+          },
+          {
+            "character": "敢",
+            "jyutping": "gam2",
+            "candidates": [
+              "gam2"
+            ]
+          },
+          {
+            "character": "回",
+            "jyutping": "wui4",
+            "candidates": [
+              "wui4",
+              "wui2",
+              "wui6"
+            ]
+          },
+          {
+            "character": "來",
+            "jyutping": "loi4",
+            "candidates": [
+              "loi4",
+              "lai4",
+              "loi6",
+              "lai2",
+              "loi2",
+              "lei4"
+            ]
+          }
+        ],
+        "spoken": "最近我越嚟越唔敢返屋企。",
+        "note": "",
+        "recordedWordTimings": [
+          [
+            0,
+            2,
+            0.1,
+            0.475
+          ],
+          [
+            2,
+            5,
+            0.475,
+            0.975
+          ],
+          [
+            5,
+            6,
+            0.975,
+            1.1375
+          ],
+          [
+            6,
+            8,
+            1.1375,
+            1.525
+          ],
+          [
+            8,
+            10,
+            1.525,
+            1.9875
+          ]
+        ]
+      },
+      {
+        "text": "唯恐他的陰影仍在",
+        "stanza": false,
+        "units": [
+          {
+            "character": "唯",
+            "jyutping": "wai4",
+            "candidates": [
+              "wai4",
+              "wai2",
+              "wai5"
+            ]
+          },
+          {
+            "character": "恐",
+            "jyutping": "hung2",
+            "candidates": [
+              "hung2"
+            ]
+          },
+          {
+            "character": "他",
+            "jyutping": "taa1",
+            "candidates": [
+              "taa1",
+              "to1",
+              "taa6"
+            ]
+          },
+          {
+            "character": "的",
+            "jyutping": "dik1",
+            "candidates": [
+              "dik1"
+            ]
+          },
+          {
+            "character": "陰",
+            "jyutping": "jam1",
+            "candidates": [
+              "jam1",
+              "am1",
+              "jam3",
+              "ngam1"
+            ]
+          },
+          {
+            "character": "影",
+            "jyutping": "jing2",
+            "candidates": [
+              "jing2",
+              "jeng2"
+            ]
+          },
+          {
+            "character": "仍",
+            "jyutping": "jing4",
+            "candidates": [
+              "jing4"
+            ]
+          },
+          {
+            "character": "在",
+            "jyutping": "zoi6",
+            "candidates": [
+              "zoi6",
+              "zoi2"
+            ]
+          }
+        ],
+        "spoken": "我怕仲會喺屋企感覺到佢，好似一個影仲未走。",
+        "note": "",
+        "recordedWordTimings": [
+          [
+            0,
+            2,
+            0.1,
+            0.5125
+          ],
+          [
+            2,
+            3,
+            0.5125,
+            0.6875
+          ],
+          [
+            3,
+            4,
+            0.6875,
+            0.8625
+          ],
+          [
+            4,
+            6,
+            0.8625,
+            1.2
+          ],
+          [
+            6,
+            7,
+            1.2,
+            1.3625
+          ],
+          [
+            7,
+            8,
+            1.3625,
+            1.7375
+          ]
+        ]
+      },
+      {
+        "text": "是誰是誰在我家中徘徊",
+        "stanza": false,
+        "units": [
+          {
+            "character": "是",
+            "jyutping": "si6",
+            "candidates": [
+              "si6",
+              "si2"
+            ]
+          },
+          {
+            "character": "誰",
+            "jyutping": "seoi4",
+            "candidates": [
+              "seoi4",
+              "seoi2"
+            ]
+          },
+          {
+            "character": "是",
+            "jyutping": "si6",
+            "candidates": [
+              "si6",
+              "si2"
+            ]
+          },
+          {
+            "character": "誰",
+            "jyutping": "seoi4",
+            "candidates": [
+              "seoi4",
+              "seoi2"
+            ]
+          },
+          {
+            "character": "在",
+            "jyutping": "zoi6",
+            "candidates": [
+              "zoi6",
+              "zoi2"
+            ]
+          },
+          {
+            "character": "我",
+            "jyutping": "ngo5",
+            "candidates": [
+              "ngo5",
+              "o5"
+            ]
+          },
+          {
+            "character": "家",
+            "jyutping": "gaa1",
+            "candidates": [
+              "gaa1",
+              "gu1",
+              "ze1",
+              "gwu1",
+              "gaa3",
+              "gaa4",
+              "gaa6"
+            ]
+          },
+          {
+            "character": "中",
+            "jyutping": "zung1",
+            "candidates": [
+              "zung1",
+              "zung3"
+            ]
+          },
+          {
+            "character": "徘",
+            "jyutping": "pui4",
+            "candidates": [
+              "pui4"
+            ]
+          },
+          {
+            "character": "徊",
+            "jyutping": "wui4",
+            "candidates": [
+              "wui4"
+            ]
+          }
+        ],
+        "spoken": "究竟係邊個喺我屋企行來行去？",
+        "note": "",
+        "recordedWordTimings": [
+          [
+            0,
+            1,
+            0.1,
+            0.3875
+          ],
+          [
+            1,
+            2,
+            0.3875,
+            0.5625
+          ],
+          [
+            2,
+            3,
+            0.5625,
+            0.75
+          ],
+          [
+            3,
+            4,
+            0.75,
+            0.95
+          ],
+          [
+            4,
+            5,
+            0.95,
+            1.1375
+          ],
+          [
+            5,
+            7,
+            1.1375,
+            1.5375
+          ],
+          [
+            7,
+            8,
+            1.5375,
+            1.725
+          ],
+          [
+            8,
+            10,
+            1.725,
+            2.25
+          ]
+        ]
+      },
+      {
+        "text": "如當天的畫面輪迴",
+        "stanza": false,
+        "units": [
+          {
+            "character": "如",
+            "jyutping": "jyu4",
+            "candidates": [
+              "jyu4"
+            ]
+          },
+          {
+            "character": "當",
+            "jyutping": "dong1",
+            "candidates": [
+              "dong1",
+              "dong3",
+              "dong6"
+            ]
+          },
+          {
+            "character": "天",
+            "jyutping": "tin1",
+            "candidates": [
+              "tin1"
+            ]
+          },
+          {
+            "character": "的",
+            "jyutping": "dik1",
+            "candidates": [
+              "dik1"
+            ]
+          },
+          {
+            "character": "畫",
+            "jyutping": "waa2",
+            "candidates": [
+              "waa2",
+              "waak6",
+              "waa6",
+              "waak2"
+            ]
+          },
+          {
+            "character": "面",
+            "jyutping": "min2",
+            "candidates": [
+              "min2",
+              "min6"
+            ]
+          },
+          {
+            "character": "輪",
+            "jyutping": "leon4",
+            "candidates": [
+              "leon4",
+              "leon2",
+              "lan4"
+            ]
+          },
+          {
+            "character": "迴",
+            "jyutping": "wui4",
+            "candidates": [
+              "wui4",
+              "wui6"
+            ]
+          }
+        ],
+        "spoken": "好似當日嗰幅畫面不停重播。",
+        "note": "",
+        "recordedWordTimings": [
+          [
+            0,
+            1,
+            0.1,
+            0.3375
+          ],
+          [
+            1,
+            3,
+            0.3375,
+            0.775
+          ],
+          [
+            3,
+            4,
+            0.775,
+            0.9125
+          ],
+          [
+            4,
+            6,
+            0.9125,
+            1.2875
+          ],
+          [
+            6,
+            8,
+            1.2875,
+            1.7875
+          ]
+        ]
+      },
+      {
+        "text": "近來越來令我不敢回來",
+        "stanza": false,
+        "units": [
+          {
+            "character": "近",
+            "jyutping": "gan6",
+            "candidates": [
+              "gan6",
+              "kan5",
+              "gan2"
+            ]
+          },
+          {
+            "character": "來",
+            "jyutping": "loi4",
+            "candidates": [
+              "loi4",
+              "lai4",
+              "loi6",
+              "lai2",
+              "loi2",
+              "lei4"
+            ]
+          },
+          {
+            "character": "越",
+            "jyutping": "jyut6",
+            "candidates": [
+              "jyut6"
+            ]
+          },
+          {
+            "character": "來",
+            "jyutping": "loi4",
+            "candidates": [
+              "loi4",
+              "lai4",
+              "loi6",
+              "lai2",
+              "loi2",
+              "lei4"
+            ]
+          },
+          {
+            "character": "令",
+            "jyutping": "ling6",
+            "candidates": [
+              "ling6",
+              "lim1",
+              "ling1",
+              "ling4",
+              "ling5",
+              "ling2",
+              "ling3"
+            ]
+          },
+          {
+            "character": "我",
+            "jyutping": "ngo5",
+            "candidates": [
+              "ngo5",
+              "o5"
+            ]
+          },
+          {
+            "character": "不",
+            "jyutping": "bat1",
+            "candidates": [
+              "bat1",
+              "fau2",
+              "pei1"
+            ]
+          },
+          {
+            "character": "敢",
+            "jyutping": "gam2",
+            "candidates": [
+              "gam2"
+            ]
+          },
+          {
+            "character": "回",
+            "jyutping": "wui4",
+            "candidates": [
+              "wui4",
+              "wui2",
+              "wui6"
+            ]
+          },
+          {
+            "character": "來",
+            "jyutping": "loi4",
+            "candidates": [
+              "loi4",
+              "lai4",
+              "loi6",
+              "lai2",
+              "loi2",
+              "lei4"
+            ]
+          }
+        ],
+        "spoken": "最近我越嚟越唔敢返屋企。",
+        "note": "",
+        "recordedWordTimings": [
+          [
+            0,
+            2,
+            0.1,
+            0.475
+          ],
+          [
+            2,
+            5,
+            0.475,
+            0.975
+          ],
+          [
+            5,
+            6,
+            0.975,
+            1.1375
+          ],
+          [
+            6,
+            8,
+            1.1375,
+            1.525
+          ],
+          [
+            8,
+            10,
+            1.525,
+            1.9875
+          ]
+        ]
+      },
+      {
+        "text": "唯恐他的陰影仍在",
+        "stanza": false,
+        "units": [
+          {
+            "character": "唯",
+            "jyutping": "wai4",
+            "candidates": [
+              "wai4",
+              "wai2",
+              "wai5"
+            ]
+          },
+          {
+            "character": "恐",
+            "jyutping": "hung2",
+            "candidates": [
+              "hung2"
+            ]
+          },
+          {
+            "character": "他",
+            "jyutping": "taa1",
+            "candidates": [
+              "taa1",
+              "to1",
+              "taa6"
+            ]
+          },
+          {
+            "character": "的",
+            "jyutping": "dik1",
+            "candidates": [
+              "dik1"
+            ]
+          },
+          {
+            "character": "陰",
+            "jyutping": "jam1",
+            "candidates": [
+              "jam1",
+              "am1",
+              "jam3",
+              "ngam1"
+            ]
+          },
+          {
+            "character": "影",
+            "jyutping": "jing2",
+            "candidates": [
+              "jing2",
+              "jeng2"
+            ]
+          },
+          {
+            "character": "仍",
+            "jyutping": "jing4",
+            "candidates": [
+              "jing4"
+            ]
+          },
+          {
+            "character": "在",
+            "jyutping": "zoi6",
+            "candidates": [
+              "zoi6",
+              "zoi2"
+            ]
+          }
+        ],
+        "spoken": "我怕仲會喺屋企感覺到佢，好似一個影仲未走。",
+        "note": "",
+        "recordedWordTimings": [
+          [
+            0,
+            2,
+            0.1,
+            0.5125
+          ],
+          [
+            2,
+            3,
+            0.5125,
+            0.6875
+          ],
+          [
+            3,
+            4,
+            0.6875,
+            0.8625
+          ],
+          [
+            4,
+            6,
+            0.8625,
+            1.2
+          ],
+          [
+            6,
+            7,
+            1.2,
+            1.3625
+          ],
+          [
+            7,
+            8,
+            1.3625,
+            1.7375
+          ]
+        ]
+      }
+    ]
+  },
+  "dictionary": {
+    "entries": {},
+    "placements": [
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      []
+    ]
+  },
+  "library": {
+    "slug": "dai-sei-sap-je-mui-jim-fong",
+    "title": "第四十夜",
+    "artist": "梅豔芳",
+    "year": 1989,
+    "cover": "covers/dai-sei-sap-je-mui-jim-fong.webp",
+    "mood": "life",
+    "difficulty": "medium",
+    "tags": [
+      "粵語流行"
+    ],
+    "added_at": "2026-11-16",
+    "search_key": "第四十夜 梅豔芳 dai6 sei3 sap6 je6"
+  },
+  "audio": {
+    "ready": true,
+    "voice": "WanLung",
+    "localSyllableRoot": "../../jyutping-audio/public/audio/",
+    "edgeRoot": "../../tts-samples/edge/wan-lung/"
+  },
+  "sources": [
+    {
+      "role": "lyrics",
+      "label": "LRCLIB",
+      "url": "https://lrclib.net/api/get/38072792"
+    },
+    {
+      "role": "album",
+      "label": "Apple Music",
+      "url": "https://music.apple.com/hk/album/%E7%AC%AC%E5%9B%9B%E5%8D%81%E5%A4%9C/892490635?i=892490681&uo=4"
+    }
+  ],
+  "render": {
+    "variant": "standard",
+    "cssVersion": "20261116-lrclib",
+    "libraryIndex": 3245,
+    "staticLinkHtml": "<a href=\"../song/dai-sei-sap-je-mui-jim-fong/index.html\" lang=\"zh-HK\">第四十夜 · 梅豔芳</a>",
+    "albumUrl": "https://music.apple.com/hk/album/%E7%AC%AC%E5%9B%9B%E5%8D%81%E5%A4%9C/892490635?i=892490681&uo=4",
+    "coverAlt": "梅豔芳《第四十夜》唱片封面",
+    "noticeHtml": "<p class=\"notice\">歌詞來源：<a href=\"https://lrclib.net/api/get/38072792\" target=\"_blank\" rel=\"noopener noreferrer\">LRCLIB</a>；唱片資料：<a href=\"https://music.apple.com/hk/album/%E7%AC%AC%E5%9B%9B%E5%8D%81%E5%A4%9C/892490635?i=892490681&amp;uo=4\" target=\"_blank\" rel=\"noopener noreferrer\">Apple Music</a>。</p>"
+  }
+}
