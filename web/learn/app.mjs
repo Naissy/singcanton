@@ -5,8 +5,9 @@ import {createSequence} from './sequence.mjs';
 import {createSceneProgress} from './scene-progress.mjs';
 import {createToneAnnotation} from './tone-annotation.mjs';
 import {initCourseFontControls} from './font-control.mjs';
+import {createJyutpingGuide} from './jyutping-guide.mjs';
 import {SCENE_IMAGES} from './scene-images.mjs';
-import {INITIAL_GROUPS,filterScenes,reviewSummary,matchesVocabulary,vocabularyGloss,previewLine,readVocabularyQuery,vocabularyURL} from './presentation.mjs';
+import {filterScenes,reviewSummary,matchesVocabulary,vocabularyGloss,previewLine,readVocabularyQuery,vocabularyURL} from './presentation.mjs';
 const $=id=>document.getElementById(id),host=$('content');
 let data,sources,progress,cleanupPractice=()=>{},pausePractice=()=>{},stopSequence=()=>{},cleanupView=()=>{};
 const status=message=>{$('global-status').textContent=message;};
@@ -321,10 +322,11 @@ function vocabulary(savedOnly=false){
   search.addEventListener('input',()=>{clearTimeout(timer);timer=setTimeout(()=>{openId=null;update();},150);});cleanupView=()=>clearTimeout(timer);update();
 }
 function svgElement(name,attrs={},text){const e=document.createElementNS('http://www.w3.org/2000/svg',name);for(const [k,v] of Object.entries(attrs))e.setAttribute(k,String(v));if(text!==undefined)e.textContent=text;return e;}
-function miniContour(tone){const y=n=>22-(n-1)*5;const svg=svgElement('svg',{viewBox:'0 0 40 24',width:40,height:24,'aria-hidden':'true'});svg.append(svgElement('path',{d:`M5 ${y(tone.contour[0])} L35 ${y(tone.contour[1])}`,class:'mini-curve'}));return svg;}
 function jyutping(){
-  title('粤拼与六声','粤拼 = 声母 + 韵母 + 声调数字。例如 si1 = s + i + 第 1 声。');
-  host.append(el('p','音高图为教学近似示意，非录音测量结果。','view-note'),reviewNotice(data.jyutping_syllables));
+  title('粤拼课堂','从音节结构到声母、韵母与六声，边查表，边听例字。');
+  const guide=createJyutpingGuide({document,syllables:data.jyutping_syllables,renderUnits:units,onPlay:playReference,onPractice:mountPractice});
+  host.append(guide.root);
+  guide.tones.append(reviewNotice(data.jyutping_syllables));
   const tones=data.jyutping_syllables.filter(x=>x.kind==='tone');let selected=tones[0];
   const selector=el('div',undefined,'tone-buttons'),panel=el('section',undefined,'tone-panel'),heading=el('h2'),caption=el('p','','muted'),chart=el('div'),actions=el('div',undefined,'actions'),examples=el('div',undefined,'tone-examples');
   const sequence=createSequence({play:tone=>speaker.speak(tone.text),stopAudio:()=>speaker.stop(),onSelect:show,onState:running=>{six.textContent=running?'■ 停止':'▶ 六声连听';six.setAttribute('aria-pressed',String(running));}});
@@ -339,14 +341,11 @@ function jyutping(){
     for(const other of tones.filter(x=>x!==tone)){const path=svgElement('path',{d:`M110 ${y(other.contour[0])} L530 ${y(other.contour[1])}`,class:'tone-background'});path.style.stroke=`var(--tone-${other.tone})`;svg.append(path);}
     svg.append(svgElement('path',{d:`M110 ${y(tone.contour[0])} L530 ${y(tone.contour[1])}`,class:'tone-selected',pathLength:1}),svgElement('circle',{cx:110,cy:y(tone.contour[0]),r:7,class:'tone-start'}),svgElement('circle',{cx:530,cy:y(tone.contour[1]),r:9,class:'tone-end'}));chart.replaceChildren(svg);
     const available=[tone,...data.jyutping_syllables,...data.vocabulary.filter(x=>x.units.length===1)];const seen=new Set(),samples=available.filter(x=>Number(x.jyutping.at(-1))===tone.tone&&!seen.has(x.jyutping)&&seen.add(x.jyutping)).slice(0,3);
-    examples.replaceChildren();for(const sample of samples){const b=button('',()=>playReference(sample.text),'example-button');b.append(el('span','▶','play-glyph'),el('span',sample.text),el('small',sample.jyutping));b.setAttribute('aria-label',`听${sample.text} ${sample.jyutping}`);examples.append(b);}
+    examples.replaceChildren();for(const sample of samples){const b=button('',()=>playReference(sample.text),'example-button');b.append(el('span','▶','play-glyph'),units(sample,{interactive:false,compact:true}));b.setAttribute('aria-label',`听${sample.text} ${sample.jyutping}`);examples.append(b);}
   }
-  for(const tone of tones){const b=button('',()=>{sequence.stop();show(tone);playReference(tone.text);});b.dataset.tone=tone.id;b.style.setProperty('--tone-color',`var(--tone-${tone.tone})`);b.append(miniContour(tone),el('strong',tone.text),el('span',`${tone.jyutping} · ${tone.tone_name}`));selector.append(b);}
-  host.append(selector,panel);show(selected);
-  host.append(el('p','入声以 -p、-t、-k 收尾，声调仍记为 1、3、6，不另外使用 7、8、9。实际说话的音高会因语境变化。','view-note'));
-  const initials=data.jyutping_syllables.filter(x=>x.kind==='initial');host.append(el('h2',`${initials.length} 个声母`,'section-title'));
-  for(const [name,letters] of INITIAL_GROUPS){const group=el('section',undefined,'initial-group');group.append(el('h3',name));const buttons=el('div',undefined,'syllable-grid');for(const letter of letters){const record=initials.find(x=>x.initial===letter);if(!record)continue;const b=button('',()=>playReference(record.text));b.append(el('strong',letter),el('span',record.text),el('small',record.jyutping));b.setAttribute('aria-label',`听声母 ${letter} 的示例字 ${record.text}`);buttons.append(b);}group.append(buttons);host.append(group);}
-  const finals=data.jyutping_syllables.filter(x=>x.kind==='final'),details=el('details',undefined,'finals-section');details.append(el('summary',`${finals.length} 个常用韵母与鼻音示例`));const grid=el('div',undefined,'syllable-grid');for(const item of finals){const b=button('',()=>mountPractice(item));b.append(el('strong',item.final),el('span',item.text),el('small',item.jyutping));grid.append(b);}details.append(grid);host.append(details,el('p','声母、韵母使用完整示例字，不将孤立字母的合成音作为标准发音。零声母不另写字母。','view-note'));
+  for(const tone of tones){const b=button('',()=>{sequence.stop();show(tone);playReference(tone.text);});b.dataset.tone=tone.id;b.style.setProperty('--tone-color',`var(--tone-${tone.tone})`);b.append(units(tone,{interactive:false}),el('small',tone.tone_name));selector.append(b);}
+  guide.tones.append(selector,panel);show(selected);
+  guide.tones.append(el('p','入声以 -p、-t、-k 收尾，仍用 1、3、6 标调。本页沿用歌词的六色音高示意：55、35、33、21、23、22；不同口音或资料中，第 4、5 声也可标作 11、13。数字标调一致，曲线是教学示意，并非录音测量。','view-note'));
 }
 function sourcePage(){
   title('来源与许可','内容来源、版本与授权记录。第三方音频未复制或重新托管。');
@@ -357,6 +356,7 @@ function route(){
   const params=new URL(location.href).searchParams,view=location.hash.slice(1)||({vocab:'vocabulary',saved:'saved'}[params.get('tab')]||'scenarios');
   document.body.classList.toggle('is-chat-view',view.startsWith('lesson/'));
   document.body.classList.toggle('is-scenarios-view',view==='scenarios');
+  document.body.classList.toggle('is-jyutping-view',view==='jyutping');
   const active=view.startsWith('lesson/')?'scenarios':view;
   for(const a of document.querySelectorAll('.learning-tabs a')){const selected=a.hash.slice(1)===active;a.setAttribute('aria-selected',String(selected));a.tabIndex=selected?0:-1;}
   const selectedTab=document.querySelector('.learning-tabs [aria-selected=true]');
