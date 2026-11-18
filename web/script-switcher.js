@@ -32,6 +32,7 @@
   document.documentElement.lang = mode === 'traditional' ? 'zh-Hant-HK' : 'zh-Hans';
 
   const library = document.createElement('script');
+  library.fetchPriority = 'low';
   library.src = new URL('opencc.full.js', base).href;
   library.onload = () => headerReady.then(initialize);
   document.head.append(library);

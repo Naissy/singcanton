@@ -56,14 +56,22 @@
     if (state.sort === 'diff_asc') result.sort((a,b) => difficultyOrder[a.difficulty] - difficultyOrder[b.difficulty]);
     return result;
   }
-  if (typeof module !== 'undefined' && module.exports) module.exports = {readParams,filterSongs,eraForYear};
+  const PAGE_SIZE = 60;
+  function resultPage(items, page = 0) {
+    const pages = Math.max(1, Math.ceil(items.length / PAGE_SIZE));
+    const index = Math.max(0, Math.min(page, pages - 1));
+    return {items:items.slice(index * PAGE_SIZE, (index + 1) * PAGE_SIZE), index, pages, start:index * PAGE_SIZE};
+  }
+  if (typeof module !== 'undefined' && module.exports) module.exports = {readParams,filterSongs,eraForYear,resultPage};
   if (typeof document === 'undefined') return;
 
-  const songs = JSON.parse(document.getElementById('library-data').textContent).map(song => ({...song,artist:ARTIST_NAMES[song.artist] || song.artist}));
+  const summaryNode = document.getElementById('library-summary');
+  const summary = summaryNode ? JSON.parse(summaryNode.textContent) : null;
+  let songs = JSON.parse(document.getElementById('library-data').textContent).map(song => ({...song,artist:ARTIST_NAMES[song.artist] || song.artist}));
   songs.filter(song => !MOODS[song.mood]).forEach(song => console.warn('Missing song mood:',song.slug));
   const collections = JSON.parse(document.getElementById('collections-data').textContent);
   const starterSlugs = collections.find(item => item.id === 'starter')?.slugs || [];
-  const bySlug = new Map(songs.map(song => [song.slug,song]));
+  let bySlug = new Map(songs.map(song => [song.slug,song]));
   const app = document.getElementById('library-app');
   const search = document.getElementById('library-search');
   const staticLinks = document.getElementById('static-song-links');
@@ -75,6 +83,21 @@
   } catch (_) {}
   state.starterSlugs = starterSlugs;
   let searchTimer;
+  let pageIndex = 0;
+  let catalogReady = !summary || songs.length === summary.count;
+  let catalogPending, catalogError;
+  function ensureCatalog() {
+    if (catalogReady || catalogPending) return;
+    catalogPending = fetch('songs.json').then(response => {
+      if (!response.ok) throw new Error('歌曲库暂时无法加载');
+      return response.json();
+    }).then(data => {
+      if (!Array.isArray(data) || !data.length || data.some(song => !song.slug || !song.title || !song.artist)) throw new Error('歌曲库数据无效');
+      songs = data.map(song => ({...song,artist:ARTIST_NAMES[song.artist] || song.artist}));
+      bySlug = new Map(songs.map(song => [song.slug,song]));
+      catalogReady = true;
+    }).catch(error => { catalogError = error; }).finally(() => { catalogPending = null; render(); });
+  }
   let drawerOpen = false;
   const progress = window.SingCantonProgress;
   const getProgress = () => progress?.getState() || {history:[],favorites:[],learned:[]};
@@ -91,6 +114,7 @@
     return node;
   };
   const setState = (patch, replace = false) => {
+    pageIndex = 0;
     state = {...state,...patch};
     state.results = patch.results ?? (Object.hasOwn(patch,'sort') || Object.hasOwn(patch,'view') || Boolean(state.mood || state.era || state.artist || state.q || state.collection || (SHOW_DIFFICULTY && state.diff)));
     try { localStorage.setItem('singcanton:v1:view',state.view); } catch (_) {}
@@ -105,6 +129,7 @@
     if (!replace) window.scrollTo(0,0);
   };
   const clearAll = () => {
+    pageIndex = 0;
     const savedView = state.view;
     state = {...readParams(''),view:savedView};
     state.starterSlugs = starterSlugs;
@@ -114,7 +139,7 @@
     render();
     window.scrollTo(0,0);
   };
-  window.addEventListener('popstate',() => { state = {...readParams(location.search),starterSlugs}; search.value = state.q; render(); });
+  window.addEventListener('popstate',() => { pageIndex = 0; state = {...readParams(location.search),starterSlugs}; search.value = state.q; render(); });
   document.addEventListener('keydown',event => {
     if (event.key === 'Escape' && drawerOpen) {
       drawerOpen = false;
@@ -132,11 +157,13 @@
     const wrap = el('span','library-cover');
     const image = document.createElement('img');
     const source = song.cover;
-    image.src = source.startsWith('covers/') ? source.replace(/^covers\//,'card-covers/') : source;
     image.alt = '';
     image.width = 240;
     image.height = 240;
     image.loading = eager ? 'eager' : 'lazy';
+    image.decoding = 'async';
+    image.fetchPriority = eager ? 'high' : 'auto';
+    image.src = source.startsWith('covers/') ? source.replace(/^covers\//,'card-covers/') : source;
     const hue = [...song.artist].reduce((sum,char) => (sum * 31 + char.codePointAt(0)) % 360,7);
     wrap.style.setProperty('--cover-hue',hue);
     wrap.append(el('span','cover-initial',fallback[0]),image);
@@ -249,20 +276,21 @@
     if (favorites.length) frame.append(section('我的收藏',favorites.map((song,i) => card(song,null,!recent.length && i < 4))));
     const artists = new Map();
     songs.forEach(song => { const row = artists.get(song.artist) || {count:0,latest:song}; row.count++; if (song.year > row.latest.year) row.latest = song; artists.set(song.artist,row); });
-    const topArtists = [...artists].sort((a,b) => b[1].count - a[1].count || b[1].latest.year - a[1].latest.year).slice(0,10);
+    const topArtists = summary ? summary.popular.map(artist => [artist.name,artist]) : [...artists].sort((a,b) => b[1].count - a[1].count || b[1].latest.year - a[1].latest.year).slice(0,10);
     frame.append(section('热门歌手',topArtists.map(([artist,info],index) => {
       const node = el('a','artist-tile');
       node.href = window.SingCantonDiscovery.artistURL(artist);
       node.dataset.artistName = artist;
       const sourceCover = artist === '吳雨霏' ? 'covers/fan-sau-jiu-han.webp' : info.latest.cover;
       const tileCover = {...info.latest,cover:ARTIST_TILE_COVERS[sourceCover] || sourceCover};
-      node.append(cover(tileCover,index < 4,artist),el('strong','',artist),el('span','',`${info.count} 首`));
+      const artwork = summary ? window.SingCantonDiscovery.artistPortrait(summary.discovery.find(profile => profile.name === artist),index < 2) : cover(tileCover,index < 4,artist);
+      node.append(artwork,el('strong','',artist),el('span','',`${info.count} 首`));
       return node;
     })));
     const discovery = el('div','discovery-home');
     window.SingCantonDiscovery.home(discovery);
     frame.append(discovery);
-    const all = section('全部歌曲',songs.slice(0,12).map((song,index) => card(song,null,index < 4)), 'grid');
+    const all = section('全部歌曲',songs.slice(0,12).map(song => card(song)), 'grid');
     const allLink = el('a','all-songs-link','全部歌曲');
     allLink.href = '?view=grid';
     all.querySelector('h2').replaceChildren(allLink);
@@ -307,6 +335,8 @@
     mobileToggle.setAttribute('aria-expanded',String(drawerOpen));
     mobileToggle.setAttribute('aria-controls','library-filters');
     const filtered = filterSongs(songs,state);
+    const page = resultPage(filtered,pageIndex);
+    pageIndex = page.index;
     const hasFilters = Boolean(state.mood || state.era || state.artist || state.q || state.collection || (SHOW_DIFFICULTY && state.diff));
     frame.append(el('h2','results-title',hasFilters ? '筛选结果' : '全部歌曲'),chosen,mobileToggle,filters);
     const toolbar = el('div','results-toolbar');
@@ -328,13 +358,13 @@
       empty.append(el('p','', '没有符合的歌曲，试试清除筛选。'),button('清除筛选','clear-all',clearAll));
       frame.append(empty);
     } else if (state.view === 'grid') {
-      const grid = el('div','results-grid'); filtered.forEach(song => grid.append(card(song))); frame.append(grid);
+      const grid = el('div','results-grid'); page.items.forEach(song => grid.append(card(song))); frame.append(grid);
     } else {
       const list = el('div','results-list');
-      filtered.forEach((song,i) => {
+      page.items.forEach((song,i) => {
         const row = el('article','result-row');
         const link = el('a','result-link'); link.href = `../song/${song.slug}/index.html`;
-        link.append(el('span','row-number',String(i+1)),cover(song));
+        link.append(el('span','row-number',String(page.start+i+1)),cover(song));
         const names = el('span','row-names');
         const title = el('strong','',song.title); title.lang = 'zh-HK';
         const artist = el('small','',song.artist); artist.lang = 'zh-HK';
@@ -343,6 +373,17 @@
       });
       frame.append(list);
     }
+    if (page.pages > 1) {
+      const pagination = el('nav','results-pagination');
+      pagination.setAttribute('aria-label','歌曲结果翻页');
+      const changePage = delta => { pageIndex += delta; render(); app.scrollIntoView({block:'start'}); };
+      const previous = button('上一页','filter-chip',() => changePage(-1));
+      const next = button('下一页','filter-chip',() => changePage(1));
+      previous.disabled = page.index === 0; next.disabled = page.index === page.pages - 1;
+      const status = el('span','',`第 ${page.index+1} / ${page.pages} 页 · 共 ${filtered.length} 首`);
+      status.setAttribute('role','status');
+      pagination.append(previous,status,next); frame.append(pagination);
+    }
     return frame;
   }
   function render() {
@@ -350,9 +391,21 @@
     for (const [value,label] of Object.entries(MOODS)) moodBar.append(chip(label,state.mood === value,() => setState({mood:state.mood === value ? '' : value}),value));
     intro.hidden = state.results;
     moodBar.hidden = !state.results;
-    app.replaceChildren(state.results ? results() : home());
+    const current = getProgress();
+    const needsCatalog = state.results || [...current.history,...current.favorites].some(item => !bySlug.has(item.slug));
+    if (needsCatalog && !catalogReady) {
+      const notice = el('p','catalog-status',catalogError ? '完整歌曲库暂时无法加载，请重试。' : '正在读取完整歌曲库…');
+      notice.setAttribute('role','status');
+      app.replaceChildren(...(state.results ? [] : [home()]),notice);
+      app.setAttribute('aria-busy',String(!catalogError));
+      if (catalogError) app.append(button('重新加载','filter-chip',() => { catalogError = null; render(); }));
+      else ensureCatalog();
+    } else {
+      app.setAttribute('aria-busy','false');
+      app.replaceChildren(state.results ? results() : home());
+    }
     staticLinks.hidden = true;
-    if (!state.results) window.SingCantonDiscovery.fillArtistPortraits(app);
+    if (!state.results && !summary) window.SingCantonDiscovery.fillArtistPortraits(app);
     window.applySongCardColors?.(app);
   }
   render();

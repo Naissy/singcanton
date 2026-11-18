@@ -1,5 +1,6 @@
 import fs from 'node:fs';
 import path from 'node:path';
+import {renderLibrary, renderCatalog} from './library-page.mjs';
 import {fileURLToPath} from 'node:url';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
@@ -106,12 +107,12 @@ const ordered = catalogSongs.sort((a, b) => a.render.libraryIndex - b.render.lib
 requireValue(ordered.every((item, index) => item.render.libraryIndex === index), 'Invalid library order');
 const template = fs.readFileSync(path.join(root, 'tools/templates/library.html'), 'utf8');
 const collections = JSON.parse(fs.readFileSync(path.join(root, 'data/collections.json'), 'utf8'));
-for (const token of ['{{STATIC_LINKS}}', '{{LIBRARY_DATA}}', '{{COLLECTIONS_DATA}}'])
+for (const token of ['{{STATIC_LINKS}}', '{{LIBRARY_DATA}}', '{{COLLECTIONS_DATA}}', '{{LIBRARY_SUMMARY}}'])
   requireValue(template.split(token).length === 2, `Invalid library template token: ${token}`);
-const libraryHtml = template
-  .replace('{{STATIC_LINKS}}', ordered.map(item => item.render.staticLinkHtml).join('\n'))
-  .replace('{{LIBRARY_DATA}}', JSON.stringify(ordered.map(item => item.library)))
-  .replace('{{COLLECTIONS_DATA}}', JSON.stringify(collections));
+const profiles = JSON.parse(fs.readFileSync(path.join(root, 'web/discover/artists.json'), 'utf8'));
+const links = ordered.map(item => item.render.staticLinkHtml);
+const libraryHtml = renderLibrary(template, ordered.map(item => item.library), links, collections, profiles);
+outputs.push([path.join(output, 'songs/catalog.html'), renderCatalog(links)]);
 outputs.push([path.join(output, 'songs/index.html'), libraryHtml]);
 outputs.push([path.join(output, 'songs/songs.json'), JSON.stringify(ordered.map(item => item.library), null, 2) + '\n']);
 

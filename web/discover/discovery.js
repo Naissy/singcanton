@@ -29,19 +29,23 @@
     return pending;
   }
   function failure(host,retry) { host.replaceChildren(node('p','','暫時無法載入內容，請重試。'),button('重新載入',retry)); }
-  function picture(src,alt,cls) {
+  function picture(src,alt,cls,eager = false) {
     const wrap=node('span',cls); const fallback=node('span','portrait-fallback',alt.slice(0,2));fallback.setAttribute('aria-hidden','true');wrap.append(fallback);
-    if(src){const img=node('img');img.src=url(src);img.alt=alt;img.loading='lazy';img.onload=()=>{fallback.hidden=true;};img.onerror=()=>{fallback.hidden=false;img.remove();};wrap.append(img);}
+    if(src){const img=node('img');img.alt=alt;img.loading=eager?'eager':'lazy';img.decoding='async';img.fetchPriority=eager?'high':'auto';img.src=url(src);img.onload=()=>{fallback.hidden=true;};img.onerror=()=>{fallback.hidden=false;img.remove();};wrap.append(img);}
     return wrap;
   }
-  function portrait(a) {
-    const wrap=picture(a.image?`songs/artists/${a.image}.${a.imageExtension || 'webp'}`:a.own[0]?`songs/${a.own[0].cover}`:null,a.name,'discovery-portrait');
+  function portrait(a,eager = false) {
+    const wrap=picture(a.image?`songs/artists/${a.image}.${a.imageExtension || 'webp'}`:a.own[0]?`songs/${a.own[0].cover}`:null,a.name,'discovery-portrait',eager);
     const img=wrap.querySelector('img');
     if(img){img.style.objectPosition=a.imagePosition || '50% 25%';img.style.objectFit=a.imageFit || 'cover';}
     return wrap;
   }
+  function homeData() {
+    const summary = document.getElementById('library-summary');
+    return summary ? Promise.resolve({artists:JSON.parse(summary.textContent).discovery}) : load();
+  }
   function fillArtistPortraits(host) {
-    load().then(data=>{
+    homeData().then(data=>{
       host.querySelectorAll('.artist-tile[data-artist-name]').forEach(tile=>{
         const artist=data.artists.find(a=>a.name===tile.dataset.artistName);
         if(artist && tile.firstElementChild)tile.firstElementChild.replaceWith(portrait(artist));
@@ -49,7 +53,7 @@
     }).catch(()=>{});
   }
   function artistCard(a) {
-    const card=link('',artistURL(a.name),'discovery-artist');card.append(portrait(a),node('h3','',a.name),node('p','',a.tagline || (a.own.length ? `${a.own.length} 首可學作品` : '認識歌手與代表作品')));return card;
+    const card=link('',artistURL(a.name),'discovery-artist');card.append(portrait(a),node('h3','',a.name),node('p','',a.tagline || (a.own.length ? `${a.songCount ?? a.own.length} 首可學作品` : '認識歌手與代表作品')));return card;
   }
   function heading(title,note) { const s=node('section','discovery-section'); s.append(node('h2','',title));if(note)s.append(node('p','discovery-note',note));return s; }
   function cards(items,render) { const grid=node('div','discovery-grid');items.forEach(x=>grid.append(render(x)));return grid; }
@@ -62,7 +66,7 @@
   }
   function home(host) {
     host.setAttribute('aria-label','探索歌手');host.append(node('p','discovery-note','正在載入歌手…'));
-    load().then(data=>{
+    homeData().then(data=>{
       host.replaceChildren(); const section=heading('新生代粵語歌手','從你喜歡的聲音開始，認識新一代港樂，學會真正的粵語發音。');
       section.prepend(node('p','discovery-kicker','SINGCANTON · DISCOVER'));
       section.append(cards(['MC 張天賦','Gareth.T','李昊'].map(n=>data.artists.find(a=>a.name===n)),artistCard));
@@ -112,6 +116,6 @@
       window.applySongCardColors?.(host);
     } catch(e){failure(host,page);} finally{host.setAttribute('aria-busy','false');}
   }
-  window.SingCantonDiscovery={home,artistURL,fillArtistPortraits};
+  window.SingCantonDiscovery={home,artistURL,fillArtistPortraits,artistPortrait:portrait};
   page();
 })();

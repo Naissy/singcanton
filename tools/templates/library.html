@@ -3,6 +3,7 @@
 <head>
   <script defer src="../vercel-observability.js"></script>
   <meta charset="utf-8">
+  <base href="/songs/">
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <title>歌曲库 · 粤唱粤识 SingCanton</title>
   <meta name="description" content="从312首粤语歌开始学习：按歌手、年代和情绪发现歌曲，查看逐字粤拼与发音。">
@@ -25,18 +26,18 @@
   <nav id="library-moods" class="mood-bar library-wrap" aria-label="按情绪筛选"></nav>
   <main class="library-wrap">
     <div id="library-app"></div>
-    <section id="static-song-links" class="static-song-links" aria-label="全部歌曲"><h2>全部歌曲</h2>{{STATIC_LINKS}}
-  </section>
+    <section id="static-song-links" class="static-song-links" aria-label="全部歌曲"><h2>全部歌曲</h2>{{STATIC_LINKS}}</section>
   </main>
   <p class="library-summary library-wrap">读准每个字，听懂整句，学会日常说法。</p>
   <footer class="library-footer library-wrap">学习记录仅保存在本设备 · 情绪分类仍在人工复核中 · <a href="../credits/index.html">来源与致谢 →</a></footer>
   <script id="collections-data" type="application/json">{{COLLECTIONS_DATA}}</script>
+  <script id="library-summary" type="application/json">{{LIBRARY_SUMMARY}}</script>
   <script id="library-data" type="application/json">{{LIBRARY_DATA}}</script>
 
   <script src="../progress.js" defer></script>
   <script src="../song-card-colors.js" defer></script>
-  <script src="../discover/discovery.js" defer></script>
-<script src="library.js?v=wordbook1" defer></script>
+  <script src="../discover/discovery.js?v=mobile-loading-1" defer></script>
+<script src="library.js?v=mobile-loading-1" defer></script>
   <script src="../script-switcher.js" defer></script>
 </body>
 </html>
