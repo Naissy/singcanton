@@ -104,8 +104,14 @@
     updateControls();
   }
   function setLine(index, scroll = false) {
-    stop(); current = Math.max(0, Math.min(song.lines.length-1, index));
-    if (mode === 'practice') renderContent();
+    const next = Math.max(0, Math.min(song.lines.length-1, index));
+    const changed = next !== current;
+    const focusedAction = $('.practice-navigation')?.contains(document.activeElement) ? document.activeElement.dataset.songAction : null;
+    stop(); current = next;
+    if (mode === 'practice' && changed) {
+      renderContent();
+      if (focusedAction) ($(`.practice-navigation [data-song-action="${focusedAction}"]:not(:disabled)`) || $('.practice-navigation button:not(:disabled)'))?.focus({preventScroll:true});
+    }
     else root.querySelectorAll('[data-lyric-line]').forEach(element => element.classList.toggle('is-current', Number(element.dataset.lyricLine)===current));
     updateInsight(); updateControls();
     if (scroll && mode === 'lyrics') $(`[data-lyric-line="${current}"]`)?.scrollIntoView({behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'instant':'smooth', block:'center'});
