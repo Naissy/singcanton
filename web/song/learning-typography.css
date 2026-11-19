@@ -1,8 +1,8 @@
 /* Shared lyric typography; the existing song layout and controls stay in place. */
 .learning-page {
   --lyric-song-font:"Songti TC","Songti SC","Noto Serif TC","Noto Serif SC","PMingLiU","SimSun",serif;
-  --lyric-kai-font:"Adobe Kaiti Std","Kaiti TC","Kaiti SC","KaiTi","STKaiti",serif;
-  --lyric-font:var(--lyric-song-font);
+  --lyric-sans-font:"PingFang SC","Noto Sans HK","Microsoft JhengHei",system-ui,sans-serif;
+  --lyric-font:var(--site-font,var(--lyric-sans-font));
   --lyric-tone-1:#b93713;
   --lyric-tone-2:#865800;
   --lyric-tone-3:#347019;
@@ -10,7 +10,7 @@
   --lyric-tone-5:#6843b5;
   --lyric-tone-6:#b42e64;
 }
-.learning-page[data-lyric-font="kai"] { --lyric-font:var(--lyric-kai-font); }
+.learning-page[data-lyric-font="song"] { --lyric-font:var(--site-font,var(--lyric-song-font)); }
 .learning-page[data-theme="night"] {
   --lyric-tone-1:#ffad91;
   --lyric-tone-2:#e9c164;
@@ -71,8 +71,8 @@ body.learning-page .learning-current .word-han { font-size:var(--lyric-han-size)
 body.learning-page .learning-current .jp { font-size:var(--lyric-jp-size)!important; }
 /* Both the complete lyrics and sentence practice use these colored readings. */
 body.learning-page .full-characters ruby.char .jp {
-  font-family:Georgia,"Times New Roman",serif;
-  font-style:italic;
+  font-family:var(--site-font,var(--lyric-sans-font));
+  font-style:normal;
   font-weight:400;
   font-size:var(--lyric-jp-size);
   color:var(--muted);
@@ -140,7 +140,7 @@ body.learning-page .daily-button::before { content:none; }
 .learning-page .lyric-font-control button[aria-pressed="true"] { background:var(--soft); border-color:var(--border); color:var(--accent); }
 .learning-page .lyric-font-control button:focus-visible { outline:2px solid var(--accent); outline-offset:2px; }
 .learning-page .lyric-font-control button[data-lyric-font-option="song"] { font-family:var(--lyric-song-font); }
-.learning-page .lyric-font-control button[data-lyric-font-option="kai"] { font-family:var(--lyric-kai-font); }
+.learning-page .lyric-font-control button[data-lyric-font-option="sans"] { font-family:var(--lyric-sans-font); }
 @media (max-width:900px) {
   body.learning-page .full-characters { --lyric-cell:min(38px,calc((100cqw - 4px) / var(--lyric-units,1))); }
   body.learning-page .learning-current .full-characters {

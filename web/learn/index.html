@@ -11,6 +11,8 @@
   <link rel="stylesheet" href="learning.css">
   <link rel="stylesheet" href="chat.css">
   <link rel="stylesheet" href="jyutping-guide.css">
+  <link rel="stylesheet" href="../site-typography.css" data-site-typography-style>
+  <script src="../site-typography.js" data-site-typography-script defer></script>
   <script src="../opencc.full.js" defer></script>
   <script type="module" src="app.mjs"></script>
 </head>
@@ -28,8 +30,8 @@
   <main class="course-container learning-main">
     <div class="course-font-control" role="group" aria-label="课堂字体">
       <span>字体</span>
-      <button type="button" data-course-font-option="song" aria-pressed="true">宋体</button>
-      <button type="button" data-course-font-option="kai" aria-pressed="false">楷体</button>
+      <button type="button" data-course-font-option="sans" aria-pressed="true">正常字体</button>
+      <button type="button" data-course-font-option="song" aria-pressed="false">宋体</button>
     </div>
     <p id="global-status" role="status" aria-live="polite"></p>
     <section id="content" role="tabpanel" aria-labelledby="tab-scenarios" tabindex="0"><p>正在读取课程…</p></section>

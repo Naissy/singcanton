@@ -6,11 +6,13 @@
   <base href="/songs/">
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <title>歌曲库 · 粤唱粤识 SingCanton</title>
-  <meta name="description" content="从312首粤语歌开始学习：按歌手、年代和情绪发现歌曲，查看逐字粤拼与发音。">
+  <meta name="description" content="从5000首粤语歌开始学习：按歌手、年代和情绪发现歌曲，查看逐字粤拼与发音。">
   <link rel="canonical" href="https://singcanton.com/songs/">
   <link rel="icon" type="image/png" href="../favicon.png">
   <link rel="stylesheet" href="library.css">
   <link rel="stylesheet" href="../discover/discovery.css">
+  <link rel="stylesheet" href="home-intro.css">
+  <script type="module" src="home-intro.mjs"></script>
 </head>
 <body>
   <header class="library-top"><div class="library-wrap library-nav">
@@ -19,9 +21,13 @@
     <input id="library-search" class="library-search" type="search" placeholder="搜索歌名、歌手…" aria-label="搜索歌名、歌手">
   </div></header>
   <section class="library-intro library-wrap" aria-label="歌曲库介绍">
+    <div class="intro-copy">
     <p class="intro-eyebrow">SINGCANTON <span aria-hidden="true">/</span> 粵語音樂學習</p>
     <h1>用音樂，<br><span>遇見更地道的粵語。</span></h1>
-    <p class="intro-note">從喜歡的歌開始，聽懂每一句粵語。</p>
+    <p class="intro-note"><strong>5000 首粵語歌</strong>，從喜歡的歌開始，聽懂每一句粵語。</p>
+      <a class="home-library-link" href="?view=grid">瀏覽全部歌曲 →</a>
+    </div>
+    <section id="home-pronunciation" class="home-pronunciation" aria-label="試一句粵語發音" hidden></section>
   </section>
   <nav id="library-moods" class="mood-bar library-wrap" aria-label="按情绪筛选"></nav>
   <main class="library-wrap">

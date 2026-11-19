@@ -3,8 +3,9 @@ const fontKey = 'singcanton-lyric-font';
 export function initCourseFontControls(document, storage) {
   const buttons = [...document.querySelectorAll('[data-course-font-option]')];
   function select(font) {
-    const selected = font === 'kai' ? 'kai' : 'song';
+    const selected = font === 'song' ? 'song' : 'sans';
     document.body.dataset.lyricFont = selected;
+    document.defaultView?.SingCantonTypography?.select(selected, false);
     for (const button of buttons) {
       button.setAttribute('aria-pressed', String(button.dataset.courseFontOption === selected));
     }

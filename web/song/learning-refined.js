@@ -30,10 +30,10 @@
   const fontLabel = document.createElement('span');
   fontLabel.textContent = '字体';
   fontControl.append(fontLabel);
-  const fontButtons = ['song', 'kai'].map((font, index) => {
+  const fontButtons = ['sans', 'song'].map((font, index) => {
     const button = document.createElement('button');
     button.type = 'button';
-    button.textContent = ['宋体', '楷体'][index];
+    button.textContent = ['正常字体', '宋体'][index];
     button.dataset.lyricFontOption = font;
     button.addEventListener('click', () => {
       setLyricFont(font);
@@ -43,12 +43,13 @@
     return button;
   });
   function setLyricFont(font) {
-    const selectedFont = font === 'kai' ? 'kai' : 'song';
+    const selectedFont = font === 'song' ? 'song' : 'sans';
     document.body.dataset.lyricFont = selectedFont;
+    window.SingCantonTypography?.select(selectedFont, false);
     fontButtons.forEach(button => button.setAttribute('aria-pressed', String(button.dataset.lyricFontOption === selectedFont)));
   }
-  let savedFont = 'song';
-  try { savedFont = localStorage.getItem(fontKey); } catch { /* Use Songti when storage is unavailable. */ }
+  let savedFont = 'sans';
+  try { savedFont = localStorage.getItem(fontKey); } catch { /* Use sans-serif when storage is unavailable. */ }
   setLyricFont(savedFont);
   const songTags = hero.querySelector('.tags');
   if (songTags) songTags.after(fontControl);

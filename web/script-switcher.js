@@ -4,6 +4,15 @@
   window.__singcantonScriptSwitcher = true;
 
   const base = new URL('.', document.currentScript.src);
+  if (!document.querySelector('[data-site-typography-style]')) {
+    const style = document.createElement('link'); style.rel = 'stylesheet';
+    style.href = new URL('site-typography.css', base).href; style.dataset.siteTypographyStyle = '';
+    document.head.append(style);
+  }
+  if (!window.SingCantonTypography && !document.querySelector('[data-site-typography-script]')) {
+    const script = document.createElement('script'); script.src = new URL('site-typography.js', base).href;
+    script.dataset.siteTypographyScript = ''; document.head.append(script);
+  }
   const stylesheet = document.createElement('link');
   stylesheet.rel = 'stylesheet';
   stylesheet.href = new URL('script-switcher.css', base).href;

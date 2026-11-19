@@ -23,6 +23,7 @@ export function libraryPayload(catalog, profiles = {}) {
 export function renderLibrary(template, catalog, links, collections, profiles) {
   const payload = libraryPayload(catalog, profiles);
   return template
+    .replaceAll('{{SONG_COUNT}}', String(catalog.length))
     .replace('{{STATIC_LINKS}}', links.slice(0,12).join('\n') + '\n<p><a href="catalog.html">浏览完整歌曲目录 →</a></p>')
     .replace('{{LIBRARY_DATA}}', json(payload.songs))
     .replace('{{LIBRARY_SUMMARY}}', json(payload.summary))

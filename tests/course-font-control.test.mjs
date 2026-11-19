@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import {initCourseFontControls} from '../web/learn/font-control.mjs';
 
 function fixture(storage) {
-  const buttons=['song','kai'].map(font=>({
+  const buttons=['sans','song'].map(font=>({
     dataset:{courseFontOption:font},attributes:{},events:{},
     setAttribute(name,value){this.attributes[name]=value;},
     addEventListener(name,handler){this.events[name]=handler;}
@@ -16,9 +16,9 @@ function fixture(storage) {
 
 test('classroom restores the font selected on song pages',()=>{
   const calls=[];
-  const {document,buttons}=fixture({getItem:key=>{calls.push(key);return 'kai';}});
+  const {document,buttons}=fixture({getItem:key=>{calls.push(key);return 'song';}});
   assert.deepEqual(calls,['singcanton-lyric-font']);
-  assert.equal(document.body.dataset.lyricFont,'kai');
+  assert.equal(document.body.dataset.lyricFont,'song');
   assert.deepEqual(buttons.map(button=>button.attributes['aria-pressed']),['false','true']);
 });
 
@@ -38,16 +38,23 @@ test('both controls update the shared page selection and persist it without touc
 test('invalid or unavailable storage keeps font switching usable',()=>{
   for(const storage of [undefined,{getItem:()=>'<invalid>'},{getItem:()=>{throw Error('blocked');},setItem:()=>{throw Error('blocked');}}]){
     const {document,buttons}=fixture(storage);
-    assert.equal(document.body.dataset.lyricFont,'song');
-    buttons[1].events.click();assert.equal(document.body.dataset.lyricFont,'kai');
-    buttons[0].events.click();assert.equal(document.body.dataset.lyricFont,'song');
+    assert.equal(document.body.dataset.lyricFont,'sans');
+    buttons[1].events.click();assert.equal(document.body.dataset.lyricFont,'song');
+    buttons[0].events.click();assert.equal(document.body.dataset.lyricFont,'sans');
   }
 });
 
 test('font changes in another song or classroom tab update all classroom text via the shared state',()=>{
   const {document,buttons,events}=fixture();
-  events.storage({key:'singcanton-lyric-font',newValue:'kai'});
-  assert.equal(document.body.dataset.lyricFont,'kai');assert.equal(buttons[1].attributes['aria-pressed'],'true');
-  events.storage({key:'unrelated',newValue:'song'});assert.equal(document.body.dataset.lyricFont,'kai');
-  events.storage({key:'singcanton-lyric-font',newValue:null});assert.equal(document.body.dataset.lyricFont,'song');
+  events.storage({key:'singcanton-lyric-font',newValue:'song'});
+  assert.equal(document.body.dataset.lyricFont,'song');assert.equal(buttons[1].attributes['aria-pressed'],'true');
+  events.storage({key:'unrelated',newValue:'sans'});assert.equal(document.body.dataset.lyricFont,'song');
+  events.storage({key:'singcanton-lyric-font',newValue:null});assert.equal(document.body.dataset.lyricFont,'sans');
+});
+
+
+test('legacy Kai selection migrates to the normal sans-serif font',()=>{
+  const {document,buttons}=fixture({getItem:()=> 'kai'});
+  assert.equal(document.body.dataset.lyricFont,'sans');
+  assert.equal(buttons[0].attributes['aria-pressed'],'true');
 });
