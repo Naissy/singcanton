@@ -32,7 +32,7 @@ html[data-site-theme] .site-header .script-switcher button:hover:not([aria-press
 html[data-site-theme] .music-theme-toggle { display:grid; place-items:center; flex:none; width:38px; min-height:40px; border:1px solid var(--music-line); border-radius:10px; background:var(--music-surface); color:var(--music-accent); font-size:21px; cursor:pointer; }
 html[data-site-theme="dark"] .site-header .site-header-brand img { mix-blend-mode:normal; border-radius:8px; background:#f7faf2; }
 html[data-site-theme] body.learning-page .full-item.is-playing,html[data-site-theme] body.learning-page .full-item.is-selected { background:var(--music-soft); }
-html[data-site-theme] body.learning-page :is(.daily-panel,.panel,.mode-secondary,.mode-chip,.mode-learned,.word-listening-panel) { background:var(--music-surface); color:var(--music-ink); border-color:var(--music-line); }
+html[data-site-theme] body.learning-page :is(.daily-panel,.panel,.mode-secondary,.mode-chip,.mode-learned,.word-listening-panel,.reading-bar) { background:var(--music-surface); color:var(--music-ink); border-color:var(--music-line); }
 html[data-site-theme] body.learning-page :is(dialog,dialog.word-card,.dict-sticky-head) { background:var(--music-surface); color:var(--music-ink); }
 html[data-site-theme] body.learning-page :is(.dialog-close,.dict-reading:hover,.word-book-toggle) { background:var(--music-soft); color:var(--music-accent); }
 html[data-site-theme] body.learning-page :is(.credits-footer,.credits-heading,.credits-footer strong,.credits-footer a,.dialog-context,.dialog-tone) { color:var(--music-muted); }
@@ -47,3 +47,13 @@ html[data-site-theme="dark"] body.learning-page .full-lyrics .is-reading:is(.han
   html[data-site-theme] .site-header .script-switcher { margin-left:auto; }
 }
 @media(prefers-reduced-motion:reduce) { html[data-site-theme] { scroll-behavior:auto; } }
+/* Keep the new theme control in the existing two-row mobile header. */
+html[data-site-theme] .music-theme-toggle { width:44px; min-height:44px; }
+@media(max-width:900px) {
+ html[data-site-theme][data-site-font] .site-header .site-header-inner { grid-template-columns:auto 44px minmax(0,1fr) auto; }
+ html[data-site-theme][data-site-font] .site-header .music-theme-toggle { grid-column:2; grid-row:1; }
+ html[data-site-theme][data-site-font] .site-header .site-font-select { grid-column:3; grid-row:1; }
+ html[data-site-theme][data-site-font] .site-header .script-switcher { grid-column:4; grid-row:1; }
+ html[data-site-theme][data-site-font] .site-header .site-header-links { grid-column:1 / 3; grid-row:2; }
+ html[data-site-theme][data-site-font] .site-header .site-header-search-form { grid-column:3 / -1; grid-row:2; }
+}
