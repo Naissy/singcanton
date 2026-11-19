@@ -11,7 +11,7 @@
     script.dataset.siteTypographyScript = ''; document.head.append(script);
   }
 
-  const musicPage = location.pathname.startsWith(new URL('songs/', base).pathname) || location.pathname.startsWith(new URL('song/', base).pathname);
+  const musicPage = ['songs/', 'song/', 'learn/'].some(path => location.pathname.startsWith(new URL(path, base).pathname));
   function setMusicTheme(theme, persist = true) {
     const selected = theme === 'light' ? 'light' : 'dark';
     document.documentElement.dataset.siteTheme = selected;
