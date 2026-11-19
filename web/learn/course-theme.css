@@ -1,0 +1,49 @@
+/* Carry the approved music palette through the existing classroom views. */
+html[data-site-theme] body.learning-page.course-page {
+  --cream:var(--music-soft); --g-soft:var(--music-soft); --g:var(--music-accent);
+  --grid:var(--music-line); --course-review:#80501e;
+  --chat-bg:color-mix(in srgb,var(--music-page) 92%,var(--music-surface));
+  --chat-ink:var(--music-ink); --chat-muted:var(--music-muted);
+  --chat-outgoing:var(--music-soft); --chat-border:var(--music-line); --chat-surface:var(--music-surface);
+}
+html[data-site-theme="dark"] body.learning-page.course-page { --course-review:#e9c389; --red:#ff8fab; }
+
+/* The classroom tabs remain sticky while the shared site header scrolls away. */
+html[data-site-theme] .course-page .site-header { position:relative; }
+html[data-site-theme] .course-page .skip-link { z-index:100; }
+html[data-site-theme] .course-page .course-header {
+  background:color-mix(in srgb,var(--music-page) 94%,transparent);
+  border-color:var(--music-line); backdrop-filter:blur(18px);
+}
+html[data-site-theme] .course-page .course-nav { grid-template-columns:minmax(0,1fr) auto; gap:12px; }
+html[data-site-theme] .course-page .learning-tabs a[aria-selected="true"] { color:var(--music-accent); border-bottom-color:var(--music-accent); }
+html[data-site-theme] .course-page .saved-link { color:var(--music-ink); }
+
+html[data-site-theme] .course-page :is(.catalog-kicker,.group-heading>span) { background:var(--music-soft); }
+html[data-site-theme] .course-page :is(.featured-scene,.scene-row,.scene-placeholder) { background:var(--music-surface); border-color:var(--music-line); }
+html[data-site-theme] .course-page .featured-scene { background:var(--music-soft); }
+html[data-site-theme] .course-page .featured-preview { border-color:var(--music-line); }
+html[data-site-theme] .course-page .scene-row:hover { background:var(--music-soft); border-color:var(--music-line); }
+html[data-site-theme] .course-page :is(.scene-art--thumbnail,.scene-row .play-button) { background:var(--music-soft); }
+html[data-site-theme] .course-page :is(.placeholder-title,.scene-placeholder) { color:var(--music-muted); }
+
+html[data-site-theme] .course-page .scene-category-card {
+  --course-category-ink:var(--category-accent);
+  background:color-mix(in srgb,var(--category-accent) 8%,var(--music-surface));
+  border-color:var(--music-line);
+}
+html[data-site-theme="dark"] .course-page .scene-category-card { --course-category-ink:color-mix(in srgb,var(--category-accent) 24%,var(--music-ink)); }
+html[data-site-theme] .course-page .scene-category-card:hover { background:color-mix(in srgb,var(--category-accent) 12%,var(--music-soft)); border-color:var(--course-category-ink); }
+html[data-site-theme] .course-page .scene-category-card[aria-pressed="true"] { border-color:var(--course-category-ink); }
+html[data-site-theme] .course-page :is(.category-card-top,.category-card-count) { color:var(--course-category-ink); }
+html[data-site-theme] .course-page :is(.category-card-top svg,.category-card-arrow) { background:color-mix(in srgb,var(--category-accent) 12%,var(--music-page)); color:var(--course-category-ink); }
+html[data-site-theme] .course-page .scene-category-card[aria-pressed="true"] .category-card-arrow { background:var(--course-category-ink); color:var(--music-page); }
+
+html[data-site-theme] .course-page :is(.chat-shell,.chat-sidebar,.chat-bubble,.chat-settings,.chat-date span,.chat-bubble .translation) { border-color:var(--music-line); }
+html[data-site-theme] .course-page .chat-settings { background:var(--music-surface); }
+html[data-site-theme] .course-page :is(.chat-date span,.character-avatar,.avatar-placeholder) { background:var(--music-soft); color:var(--music-muted); }
+html[data-site-theme] .course-page :is(.scene-nav-link:hover,.scene-nav-link[aria-current="page"],.chat-text button.unit:hover) { background:var(--music-soft); }
+html[data-site-theme] .course-page .chat-text rt { color:var(--music-accent); }
+html[data-site-theme] .course-page .jp-final-table .jp-empty { background:var(--music-soft); color:var(--music-muted); }
+html[data-site-theme] .course-page .annotation-notice { color:var(--course-review); }
+html[data-site-theme] .course-page .reading-review rt { color:var(--course-review)!important; }
