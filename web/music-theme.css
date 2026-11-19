@@ -13,7 +13,7 @@ html[data-site-theme] body:is(.music-home,.learning-page) {
   --bg:var(--music-page); --surface:var(--music-surface); --ink:var(--music-ink); --muted:var(--music-muted); --sub:var(--music-muted);
   --accent:var(--music-accent); --on-accent:var(--music-page); --soft:var(--music-soft); --border:var(--music-line); --line:var(--music-line);
   --g:#237a57; --g-hover:#185f43; --g-text:var(--music-accent); --hov:var(--music-soft); --white:var(--music-surface);
-  --mint:var(--music-surface); --mint-soft:var(--music-soft); --mint-border:var(--music-line); --jyutping-action:var(--music-accent);
+  --sky-soft:var(--music-soft); --sky-hover:var(--music-surface); --mint:var(--music-surface); --mint-soft:var(--music-soft); --mint-border:var(--music-line); --jyutping-action:var(--music-accent);
   --tone-1:#a33e21; --tone-2:#806016; --tone-3:#3c702f; --tone-4:#286e94; --tone-5:#73549a; --tone-6:#9d4066;
   --lyric-tone-1:var(--tone-1); --lyric-tone-2:var(--tone-2); --lyric-tone-3:var(--tone-3); --lyric-tone-4:var(--tone-4); --lyric-tone-5:var(--tone-5); --lyric-tone-6:var(--tone-6);
   color:var(--music-ink); background:radial-gradient(ellipse at 80% 8%,#22745926,transparent 32%),radial-gradient(ellipse at 1% 52%,#36664b13,transparent 38%),var(--music-page); min-height:100dvh;
