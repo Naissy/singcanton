@@ -47,3 +47,13 @@ html[data-site-theme="dark"] body.learning-page .full-lyrics .is-reading:is(.han
   html[data-site-theme] .site-header .script-switcher { margin-left:auto; }
 }
 @media(prefers-reduced-motion:reduce) { html[data-site-theme] { scroll-behavior:auto; } }
+/* Keep the new theme control in the existing two-row mobile header. */
+html[data-site-theme] .music-theme-toggle { width:44px; min-height:44px; }
+@media(max-width:900px) {
+ html[data-site-theme][data-site-font] .site-header .site-header-inner { grid-template-columns:auto 44px minmax(0,1fr) auto; }
+ html[data-site-theme][data-site-font] .site-header .music-theme-toggle { grid-column:2; grid-row:1; }
+ html[data-site-theme][data-site-font] .site-header .site-font-select { grid-column:3; grid-row:1; }
+ html[data-site-theme][data-site-font] .site-header .script-switcher { grid-column:4; grid-row:1; }
+ html[data-site-theme][data-site-font] .site-header .site-header-links { grid-column:1 / 3; grid-row:2; }
+ html[data-site-theme][data-site-font] .site-header .site-header-search-form { grid-column:3 / -1; grid-row:2; }
+}

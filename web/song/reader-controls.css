@@ -1,5 +1,5 @@
 /* Requested reading controls, shared by every existing song and learning mode. */
-body.learning-page { --reader-cell:50px; --reader-han:32px; --reader-jp:14px; }
+body.learning-page { --reader-cell:46px; --reader-han:32px; --reader-jp:14px; }
 body.learning-page[data-reader-size="small"] { --reader-cell:44px; --reader-han:27px; --reader-jp:13px; }
 body.learning-page[data-reader-size="large"] { --reader-cell:59px; --reader-han:40px; --reader-jp:15px; }
 body.learning-page .reader-controls { display:flex; flex-wrap:wrap; align-items:center; gap:8px 14px; padding:12px 0; margin:0 0 8px; border-bottom:1px solid var(--border); color:var(--muted); font-size:12px; }
