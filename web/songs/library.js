@@ -296,7 +296,9 @@
     const scene = el('section','home-scene');
     scene.setAttribute('aria-label','粤语生活场景');
     const sceneImage = el('img');
-    sceneImage.src = '../learn/images/scenes/cha-chaan-teng-960.webp';
+    sceneImage.src = '../learn/images/scenes/clear-blocks-v1/480/cha-chaan-teng.webp';
+    sceneImage.srcset = '../learn/images/scenes/clear-blocks-v1/480/cha-chaan-teng.webp 480w, ../learn/images/scenes/clear-blocks-v1/960/cha-chaan-teng.webp 960w';
+    sceneImage.sizes = '(max-width:360px) calc(100vw - 32px), (max-width:760px) 120px, 220px';
     sceneImage.alt = '香港茶餐厅点餐场景';
     sceneImage.width = 960; sceneImage.height = 640; sceneImage.loading = 'lazy';
     const sceneCopy = el('div','home-scene-copy');
