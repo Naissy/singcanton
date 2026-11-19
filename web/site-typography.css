@@ -6,19 +6,19 @@
 html[data-site-font="song"] { --site-font: var(--site-font-song); }
 /* This choice deliberately covers navigation, content, lyrics and controls. */
 html[data-site-font] body, html[data-site-font] body * { font-family: var(--site-font) !important; }
-.site-header .site-font-select { flex: none; width: 82px; min-height: 44px; padding: 5px; border: 1px solid #cfeadf; border-radius: 8px; color: #0a7a5a; background: #f8faf7; font-size: 12px; }
+html[data-site-font] .site-header .site-font-select { flex: none; width: 82px; min-height: 44px; padding: 5px; border: 1px solid #cfeadf; border-radius: 8px; color: #0a7a5a; background: #f8faf7; font-size: 12px; }
 
-.site-header .site-header-links { gap:18px; }
+html[data-site-font] .site-header .site-header-links { gap:18px; }
 @media (max-width:900px) {
-  .site-header .site-header-inner { display:grid; grid-template-columns:auto minmax(0,1fr) auto; gap:8px 12px; padding-block:8px 12px; }
-  .site-header .site-header-brand { grid-column:1; grid-row:1; }
-  .site-header .site-font-select { grid-column:2; grid-row:1; justify-self:end; width:70px; }
-  .site-header .script-switcher { grid-column:3; grid-row:1; }
-  .site-header .site-header-links { grid-column:1; grid-row:2; margin-left:0; gap:12px; }
-  .site-header .site-header-search-form { grid-column:2 / -1; grid-row:2; width:100%; max-width:none; margin:0; }
+  html[data-site-font] .site-header .site-header-inner { display:grid; grid-template-columns:auto minmax(0,1fr) auto; gap:8px 12px; padding-block:8px 12px; }
+  html[data-site-font] .site-header .site-header-brand { grid-column:1; grid-row:1; }
+  html[data-site-font] .site-header .site-font-select { grid-column:2; grid-row:1; justify-self:end; width:70px; }
+  html[data-site-font] .site-header .script-switcher { grid-column:3; grid-row:1; }
+  html[data-site-font] .site-header .site-header-links { grid-column:1; grid-row:2; margin-left:0; gap:12px; }
+  html[data-site-font] .site-header .site-header-search-form { grid-column:2 / -1; grid-row:2; width:100%; max-width:none; margin:0; }
 }
 @media (max-width:700px) {
-  .site-header .site-header-inner { column-gap:8px; padding-inline:12px; }
-  .site-header .site-font-select { width:64px; padding-inline:2px; font-size:11px; }
-  .site-header .site-header-search { padding-inline:10px; font-size:12px; }
+  html[data-site-font] .site-header .site-header-inner { column-gap:8px; padding-inline:12px; }
+  html[data-site-font] .site-header .site-font-select { width:64px; padding-inline:2px; font-size:11px; }
+  html[data-site-font] .site-header .site-header-search { padding-inline:10px; font-size:12px; }
 }
