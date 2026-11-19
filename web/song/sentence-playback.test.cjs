@@ -12,7 +12,7 @@ test('音节索引加载期间连续点读，只播放最后一次选择', async
   let ready;
   const played = [];
   const context = {
-    window: {}, edgeVoice: 'WanLung', edgeDirectory: new URL('https://example.test/audio/'), URL,
+    window: {songPlaybackSpeed:1}, playbackKind:'syllable', rate() { return context.window.songPlaybackSpeed; }, edgeVoice: 'WanLung', edgeDirectory: new URL('https://example.test/audio/'), URL,
     playId: 0, clearWordReading: null, clip: null, status() {},
     microsoftSyllablesReady: new Promise(resolve => { ready = resolve; }),
     stop() { context.playId++; context.clearWordReading?.(); context.clearWordReading = null; },
@@ -85,7 +85,7 @@ test('播放速度变化时按录音时间高亮，暂停或停止时清理回�
     pause() { this.paused = true; this.onpause?.(); },
   };
   const context = {
-    window: {}, cueAt, clip: audio, getClip: () => audio, playId: 0, currentLine: null,
+    window: {songPlaybackSpeed:1}, playbackKind:'line', cueAt, clip: audio, getClip: () => audio, playId: 0, currentLine: null,
     clearWordReading: null, cueCache: new Map(), recordedAudioUrl: () => '/line.mp3',
     status() {}, matchMedia: () => ({matches: true}),
     requestAnimationFrame(fn) { frames.set(++frameId, fn); return frameId; },
@@ -106,9 +106,9 @@ test('播放速度变化时按录音时间高亮，暂停或停止时清理回�
   assert.equal(audio.playbackRate, .8);
   frame(.2);
   assert.equal(nodes[0].classList.has('is-reading'), true);
-  context.window.songSlowMode = true;
+  context.window.songPlaybackSpeed = .75;
   audio.playbackRate = run.rate();
-  assert.equal(audio.playbackRate, .4);
+  assert.ok(Math.abs(audio.playbackRate - .6) < .0001);
   frame(.55);
   assert.equal(nodes[0].classList.has('is-reading'), false);
   assert.equal(nodes[1].classList.has('is-reading'), true);
