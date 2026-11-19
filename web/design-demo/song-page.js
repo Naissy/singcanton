@@ -7,7 +7,9 @@
   let saved = {};
   try { saved = JSON.parse(localStorage.getItem(storageKey) || '{}') || {}; } catch (_) {}
   const settings = { readings: saved.readings !== false, tones: saved.tones !== false, size: saved.size === 'large' ? 'large' : 'normal', speed: [0.75, 1, 1.25].includes(saved.speed) ? saved.speed : 1 };
-  let song = null, current = 0, mode = 'lyrics', repeat = false, word = null;
+  let song = null, current = 0, mode = 'lyrics', repeat = false, word = null, wordQuery = '';
+  const simplify = window.OpenCC ? OpenCC.Converter({from:'hk',to:'cn'}) : value => value;
+  const normalize = value => simplify(String(value)).toLowerCase().trim();
   const player = { token: 0, clip: null, cancel: null, frame: 0, running: false, kind: 'line' };
   const tones = ['高平', '中升', '中平', '低降', '低升', '低平'];
   const pitches = [[5,5], [3,5], [3,3], [2,1], [2,3], [2,2]];
@@ -42,7 +44,7 @@
   function render(id) {
     const next = D.byId.get(id);
     if (!next?.lines?.length) return;
-    if (song?.id !== id) { current = 0; mode = 'lyrics'; repeat = false; }
+    if (song?.id !== id) { current = 0; mode = 'lyrics'; repeat = false; wordQuery = ''; }
     song = next;
     root.innerHTML = `<div class="song-breadcrumb"><a href="#songs">${icon('arrow-left')}${text('返回歌曲库')}</a><span>${text('完整歌词与点读练习')}</span></div>
       <div class="song-workspace"><aside class="song-sidebar"><div class="song-artwork"><img src="${escape(song.cover)}" alt="${text(song.title + '专辑封面')}" width="480" height="480"><span class="artwork-shadow" aria-hidden="true"></span></div><div class="song-identity"><h1>${text(song.title)}</h1><p>${text(song.artist)}<span>${song.year}</span></p><button class="button song-save" data-save="${song.id}" aria-pressed="${D.state.saved.includes(song.id)}">${text(D.state.saved.includes(song.id) ? '已收藏' : '收藏这首歌')}</button></div><div id="line-insight" class="line-insight"></div></aside>
@@ -54,16 +56,25 @@
     const content = $('#reader-content');
     if (!content) return;
     content.setAttribute('aria-labelledby', 'tab-' + mode);
-    root.querySelectorAll('[data-reader-mode]').forEach(button => button.setAttribute('aria-selected', String(button.dataset.readerMode === mode)));
+    root.querySelectorAll('[data-reader-mode]').forEach(button => { button.setAttribute('aria-selected', String(button.dataset.readerMode === mode)); button.tabIndex = button.dataset.readerMode === mode ? 0 : -1; });
+    $('.reader-settings').hidden = mode === 'vocabulary';
     if (mode === 'lyrics') {
       content.innerHTML = `<div class="lyrics-intro"><p>${text('点粤拼听发音，点汉字看释义。')}</p><span>${song.lines.length} ${text('句歌词')}</span></div><div class="song-lyric-list">${song.lines.map((item,index) => `<article class="lyric-line ${index===current?'is-current':''}" data-lyric-line="${index}"><span class="lyric-number" aria-hidden="true">${String(index+1).padStart(2,'0')}</span><div class="song-line-units">${syllables(item,index)}</div><button class="line-listen" data-line-play="${index}" aria-label="${text('听第 '+(index+1)+' 句')}">${icon('play-fill')}</button><div class="line-mobile-note">${text(item.meaning || '')}${item.spoken ? `<details><summary>${text('换成日常说法')}</summary><p>${text(item.spoken)}</p></details>` : ''}</div></article>`).join('')}</div>`;
     } else if (mode === 'practice') {
       content.innerHTML = `<div class="practice-heading"><span>${text('逐句学')}</span><label><span class="visually-hidden">${text('跳到歌词')}</span><select id="line-select">${song.lines.map((item,index) => `<option value="${index}" ${index===current?'selected':''}>${index+1}. ${text(item.text)}</option>`).join('')}</select></label></div><div class="practice-lesson"><p class="practice-count">${String(current+1).padStart(2,'0')}<span> / ${String(song.lines.length).padStart(2,'0')}</span></p><div class="song-line-units">${syllables(line(),current)}</div><p class="practice-meaning">${text(line().meaning || '点粤拼听发音，点汉字查释义。')}</p><button class="button primary" data-line-play="${current}">${icon('speaker-high')}${text('听这一句')}</button></div>${line().spoken ? `<div class="practice-spoken"><span>${text('在日常里，可以这样说')}</span><h2>${text(line().spoken)}</h2>${line().note ? `<p>${text(line().note)}</p>`:''}</div>`:''}<div class="practice-navigation"><button data-song-action="previous" ${current===0?'disabled':''}>${icon('arrow-left')}${text('上一句')}</button><button data-song-action="next" ${current===song.lines.length-1?'disabled':''}>${text('下一句')}${icon('arrow-up-right')}</button></div>`;
     } else {
       const entries = Object.entries(song.dictionary || {});
-      content.innerHTML = `<div class="lyrics-intro"><p>${text('从这首歌里，认识更多字词。')}</p><span>${entries.length} ${text('个词条')}</span></div><div class="vocabulary-grid">${entries.map(([key, entry]) => { const [han, reading] = key.split('|'); return `<button class="vocabulary-word" data-word-key="${escape(key)}"><span lang="yue-Latn">${escape(reading || '')}</span><strong>${text(han)}</strong><small>${escape(entry.definitions?.[0]?.text || '')}</small>${icon('book-open-text')}</button>`; }).join('')}</div>`;
+      content.innerHTML = `<div class="lyrics-intro"><p>${text('从这首歌里，认识更多字词。')}</p><span id="word-count">${entries.length} ${text('个词条')}</span></div><label class="vocabulary-search">${icon('magnifying-glass')}<span class="visually-hidden">${text('搜索本曲词汇')}</span><input id="vocabulary-search" type="search" value="${escape(wordQuery)}" placeholder="${text('搜索字词、粤拼或释义')}" autocomplete="off"></label><div class="vocabulary-grid">${entries.map(([key, entry]) => { const [han, reading] = key.split('|'); return `<button class="vocabulary-word" data-word-key="${escape(key)}" data-word-search="${escape(normalize(key + ' ' + (entry.definitions || []).map(def => def.text).join(' ')))}"><span lang="yue-Latn">${escape(reading || '')}</span><strong>${text(han)}</strong><small>${escape(entry.definitions?.[0]?.text || '')}</small>${icon('book-open-text')}</button>`; }).join('')}</div><p id="vocabulary-empty" class="vocabulary-empty" role="status" hidden>${text('没有找到这个词，试试其他字词或粤拼。')}</p>`;
+      filterWords();
     }
     applySettings();
+  }
+  function filterWords() {
+    let count = 0;
+    const query = normalize(wordQuery);
+    root.querySelectorAll('[data-word-search]').forEach(button => { button.hidden = !button.dataset.wordSearch.includes(query); if (!button.hidden) count++; });
+    if ($('#word-count')) $('#word-count').innerHTML = count + ' ' + text('个词条');
+    if ($('#vocabulary-empty')) $('#vocabulary-empty').hidden = count !== 0;
   }
   function updateInsight() {
     if (!$('#line-insight')) return;
@@ -160,6 +171,7 @@
     else if (button.dataset.songAction==='play') { if(player.running) stop(); else play(); }
     else if (button.dataset.songAction==='repeat') { repeat=!repeat;updateControls(); }
   });
+  root.addEventListener('input',event=>{if(event.target.id==='vocabulary-search'){wordQuery=event.target.value;filterWords();}});
   root.addEventListener('change',event=>{
     if(event.target.id==='reader-speed'){settings.speed=Number(event.target.value);persist();if(player.clip)player.clip.playbackRate=settings.speed;}
     if(event.target.id==='line-select')setLine(Number(event.target.value));
