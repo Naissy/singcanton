@@ -178,6 +178,7 @@
       if (shared) shared.click(); else window.songSlowMode = !window.songSlowMode;
       slow.setAttribute('aria-pressed', String(Boolean(window.songSlowMode)));
     });
+    slow.dataset.songSlow = '';
     slow.setAttribute('aria-pressed', String(Boolean(window.songSlowMode)));
     const options = node('div', 'learning-options'); options.append(slow, learned);
     panel.append(actions, options);

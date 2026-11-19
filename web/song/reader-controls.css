@@ -1,0 +1,23 @@
+/* Requested reading controls, shared by every existing song and learning mode. */
+body.learning-page { --reader-cell:50px; --reader-han:32px; --reader-jp:14px; }
+body.learning-page[data-reader-size="small"] { --reader-cell:44px; --reader-han:27px; --reader-jp:13px; }
+body.learning-page[data-reader-size="large"] { --reader-cell:59px; --reader-han:40px; --reader-jp:15px; }
+body.learning-page .reader-controls { display:flex; flex-wrap:wrap; align-items:center; gap:8px 14px; padding:12px 0; margin:0 0 8px; border-bottom:1px solid var(--border); color:var(--muted); font-size:12px; }
+body.learning-page .reader-controls label { display:inline-flex; align-items:center; gap:7px; }
+body.learning-page .reader-controls select,body.learning-page .reader-controls button { min-height:40px; padding:7px 9px; border:1px solid var(--border); border-radius:8px; background:var(--surface); color:var(--ink); font-family:inherit; font-size:12px; cursor:pointer; }
+body.learning-page .reader-controls button[aria-pressed="true"] { color:var(--accent); background:var(--soft); }
+body.learning-page .reader-controls :focus-visible { outline:2px solid var(--accent); outline-offset:3px; }
+body.learning-page .full-characters,body.learning-page .learning-current .full-characters {
+  --lyric-cell:var(--reader-cell); --lyric-han-size:var(--reader-han); --lyric-jp-size:var(--reader-jp);
+  flex-wrap:wrap; gap:6px 0; container-type:normal;
+}
+body.learning-page .full-characters .word-group { max-width:100%; flex-wrap:wrap; row-gap:6px; }
+body.learning-page .full-characters .latin-line,body.learning-page .full-characters .lyric-inline-text { max-width:100%; white-space:pre-wrap; overflow-wrap:anywhere; }
+body.learning-page[data-reader-tones="false"] .full-characters .lyric-tone { display:none; }
+body.learning-page[data-reader-tones="false"] .full-row .full-actions { margin-top:20px; }
+body.learning-page[data-reader-tones="false"] .full-row .daily-button { margin-top:16px; }
+@media(max-width:600px) {
+  body.learning-page .reader-controls { gap:8px; font-size:11px; }
+  body.learning-page .reader-controls label { gap:4px; }
+  body.learning-page .reader-controls select,body.learning-page .reader-controls button { min-height:44px; padding-inline:7px; }
+}

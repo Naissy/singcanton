@@ -55,6 +55,36 @@
   if (songTags) songTags.after(fontControl);
   else hero.append(fontControl);
   window.addEventListener('storage', event => { if (event.key === fontKey) setLyricFont(event.newValue); });
+  const readerKey = 'singcanton:reader-preferences';
+  let savedReader = {};
+  try { savedReader = JSON.parse(localStorage.getItem(readerKey) || '{}') || {}; } catch (_) {}
+  const readerState = {
+    size:['small','normal','large'].includes(savedReader.size) ? savedReader.size : 'normal',
+    tones:savedReader.tones !== false,
+    speed:[.75,1,1.25].includes(savedReader.speed) ? savedReader.speed : 1
+  };
+  const readerControls = document.createElement('div');
+  readerControls.className = 'reader-controls'; readerControls.setAttribute('role','group');
+  readerControls.setAttribute('aria-label','歌词显示与播放设置');
+  readerControls.innerHTML = '<label for="reader-size">字号 <select id="reader-size"><option value="small">小</option><option value="normal">标准</option><option value="large">大</option></select></label><button id="reader-tones" type="button">六声线</button><label for="reader-speed">速度 <select id="reader-speed"><option value="0.75">0.75×</option><option value="1">1×</option><option value="1.25">1.25×</option></select></label>';
+  $('audio-content').prepend(readerControls);
+  const sizeControl = $('reader-size'), toneControl = $('reader-tones'), speedControl = $('reader-speed');
+  function saveReader() { try { localStorage.setItem(readerKey, JSON.stringify(readerState)); } catch (_) {} }
+  function applyReader() {
+    document.body.dataset.readerSize = readerState.size;
+    document.body.dataset.readerTones = String(readerState.tones);
+    sizeControl.value = readerState.size;
+    toneControl.setAttribute('aria-pressed', String(readerState.tones));
+    speedControl.value = String(readerState.speed);
+  }
+  sizeControl.addEventListener('change', () => { readerState.size = sizeControl.value; applyReader(); saveReader(); });
+  toneControl.addEventListener('click', () => { readerState.tones = !readerState.tones; applyReader(); saveReader(); });
+  speedControl.addEventListener('change', () => window.songPlayer.setSpeed(speedControl.value));
+  window.addEventListener('song:ratechange', event => {
+    readerState.speed = event.detail; applyReader(); saveReader();
+    document.querySelectorAll('[data-control="slow"], [data-song-slow]').forEach(button => button.setAttribute('aria-pressed', String(event.detail < 1)));
+  });
+  window.songPlayer.setSpeed(readerState.speed); applyReader();
   const {song, playLine, playReadings} = window.songLearningApi;
   let activeDictionary = null;
   const simplifiedTags = new Map([['動詞','动词'],['語素','语素'],['名詞','名词'],['形容詞','形容词'],['詞綴','词缀'],['量詞','量词'],['副詞','副词'],['介詞','介词'],['代詞','代词'],['連詞','连词'],['助詞','助词'],['數詞','数词'],['區別詞','区别词'],['語句','语句'],['書面語','书面语']]);
@@ -324,7 +354,6 @@
   bar.setAttribute('aria-label', '歌词播放控制');
   const make = (text, name, action) => { const button = document.createElement('button'); button.type = 'button'; button.textContent = text; button.dataset.control = name; button.addEventListener('click', action); bar.append(button); return button; };
   let queue = null;
-  let slow = false;
   const all = make('▶ 整首', 'all', () => {
     if (!queue) startQueue();
     else if (all.textContent === '▶ 继续') {
@@ -332,13 +361,10 @@
     } else stopQueue();
   });
   const slowButton = make('慢速', 'slow', () => {
-    slow = !slow;
-    window.songSlowMode = slow;
-    slowButton.setAttribute('aria-pressed', String(slow));
-    window.songPlayer.setRate();
+    window.songPlayer.setSpeed(window.songPlaybackSpeed < 1 ? 1 : .75);
   });
   document.body.append(bar);
-  slowButton.setAttribute('aria-pressed', 'false');
+  slowButton.setAttribute('aria-pressed', String(window.songSlowMode));
   function stopQueue(stopPlayback = true) {
     if (!queue) return;
     queue = null;
@@ -369,7 +395,7 @@
   document.addEventListener('keydown', event => {
     const activeMode = document.querySelector('.learning-mode-tab[aria-selected="true"]');
     if (activeMode && activeMode.dataset.mode !== 'read') return;
-    if (event.altKey || event.ctrlKey || event.metaKey || /INPUT|TEXTAREA|SELECT/.test(event.target.tagName) || event.target.isContentEditable || $('word-dialog')?.open) return;
+    if (event.altKey || event.ctrlKey || event.metaKey || /INPUT|TEXTAREA|SELECT|BUTTON|A/.test(event.target.tagName) || event.target.isContentEditable || $('word-dialog')?.open) return;
     if (event.key === 'ArrowDown') { event.preventDefault(); select(selected + 1); }
     if (event.key === 'ArrowUp') { event.preventDefault(); select(selected - 1); }
     if (event.code === 'Space') {

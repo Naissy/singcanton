@@ -7,10 +7,15 @@
   typographyStyle.rel = 'stylesheet';
   typographyStyle.href = new URL('learning-typography.css', document.currentScript.src).href;
   document.head.append(typographyStyle);
+  const readerStyle = document.createElement('link'); readerStyle.rel = 'stylesheet';
+  readerStyle.href = new URL('reader-controls.css', document.currentScript.src).href;
+  document.head.append(readerStyle);
   const song = JSON.parse(document.getElementById('song-data').textContent);
   const dictionary = JSON.parse(document.getElementById('dictionary-data').textContent);
   const $ = id => document.getElementById(id);
   let clip = new Audio();
+  let playbackKind = 'line';
+  window.songPlaybackSpeed = 1;
   const audioCache = new Map();
   function getClip(url) {
     if (audioCache.has(url)) {
@@ -66,8 +71,8 @@
     currentLine.item?.classList.remove('is-playing');
     currentLine = null;
   }
-  function rate() {
-    return window.songSlowMode ? .4 : .8;
+  function rate(kind = playbackKind) {
+    return (kind === 'syllable' ? 1 : .8) * window.songPlaybackSpeed;
   }
   function timing() {
     return timingModule ||= import(new URL('recorded-timing.mjs', learningScript).href);
@@ -100,6 +105,7 @@
   }
   function playEdgeLine(number, line, chars, {onStart, onEnd, onError, onCancel} = {}) {
     stop();
+    playbackKind = 'line';
     const url = recordedAudioUrl(number);
     const audio = clip = getClip(url);
     audio.playbackRate = rate();
@@ -146,6 +152,7 @@
   }
   function playEdgeSpoken(number) {
     stop();
+    playbackKind = 'spoken';
     clip = getClip(recordedAudioUrl(number, 'spoken'));
     clip.currentTime = 0;
     clip.playbackRate = rate();
@@ -178,12 +185,13 @@
     };
     const paths = readings.map(syllablePath);
     if (!paths.length || paths.some(path => !path)) { failed(); return; }
+    playbackKind = 'syllable';
     const audio = clip = new Audio();
     const next = index => {
       if (request !== playId) return;
       if (index === paths.length) { finish(); return; }
       audio.src = new URL(paths[index], edgeDirectory).href;
-      audio.playbackRate = window.songSlowMode ? .75 : 1;
+      audio.playbackRate = rate('syllable');
       audio.onplaying = () => { if (request === playId) onUnit?.(index); };
       audio.onended = () => next(index + 1);
       audio.onerror = failed;
@@ -337,7 +345,15 @@
   render();
   window.songPlayer = {
     stop,
-    setRate() { if (currentLine || clip.src.includes('/spoken/')) clip.playbackRate = rate(); },
+    setRate() { clip.playbackRate = rate(); },
+    setSpeed(value) {
+      const speed = Number(value);
+      if (![.75, 1, 1.25].includes(speed)) return;
+      window.songPlaybackSpeed = speed;
+      window.songSlowMode = speed < 1;
+      clip.playbackRate = rate();
+      window.dispatchEvent(new CustomEvent('song:ratechange', {detail:speed}));
+    },
     togglePause() {
       if (!clip.paused) { clip.pause(); return false; }
       if (clip.currentTime > 0 && !clip.ended) { clip.play().catch(() => {}); return true; }

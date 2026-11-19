@@ -258,6 +258,11 @@
     const current = getProgress();
     const recent = current.history.map(item => bySlug.get(item.slug)).filter(Boolean).slice(0,6);
     if (recent.length) frame.append(section('继续学习',recent.map(recentItem),'recent'));
+    const picks = ['hei-fun-nei','fu-si-saan-haa','ngo-ho-nang-si-wui-bei-jing','lou-paai-joek-wui-zi-bit-jiu'].map(slug => bySlug.get(slug)).filter(Boolean);
+    const featured = section('找到想反复听的那一首。', picks.map(song => card(song)), 'grid');
+    featured.classList.add('home-featured');
+    const catalogLink = el('a','text-link','查看歌曲库 ↗'); catalogLink.href = '?view=grid';
+    featured.querySelector('.section-heading').append(catalogLink); frame.append(featured);
     let savedWords = [];
     try {
       const value = JSON.parse(localStorage.getItem('singcanton:v1:vocabulary-book') || '[]');
@@ -271,13 +276,13 @@
     wordLink.href = '../words/';
     wordLink.append(el('span','word-book-symbol','☆'),el('span','',savedWords.length ? `已收藏 ${savedWords.length} 个词汇` : '收藏歌词里的词汇，从这里开始'),el('strong','', '查看单词卡 →'));
     wordSection.append(wordHeading,wordLink);
-    frame.append(wordSection);
+
     const favorites = current.favorites.map(item => bySlug.get(item.slug)).filter(Boolean);
     if (favorites.length) frame.append(section('我的收藏',favorites.map((song,i) => card(song,null,!recent.length && i < 4))));
     const artists = new Map();
     songs.forEach(song => { const row = artists.get(song.artist) || {count:0,latest:song}; row.count++; if (song.year > row.latest.year) row.latest = song; artists.set(song.artist,row); });
     const topArtists = summary ? summary.popular.map(artist => [artist.name,artist]) : [...artists].sort((a,b) => b[1].count - a[1].count || b[1].latest.year - a[1].latest.year).slice(0,10);
-    frame.append(section('热门歌手',topArtists.map(([artist,info],index) => {
+    const popularArtists = section('热门歌手',topArtists.map(([artist,info],index) => {
       const node = el('a','artist-tile');
       node.href = window.SingCantonDiscovery.artistURL(artist);
       node.dataset.artistName = artist;
@@ -286,7 +291,7 @@
       const artwork = summary ? window.SingCantonDiscovery.artistPortrait(summary.discovery.find(profile => profile.name === artist),index < 2) : cover(tileCover,index < 4,artist);
       node.append(artwork,el('strong','',artist),el('span','',`${info.count} 首`));
       return node;
-    })));
+    }));
     const discovery = el('div','discovery-home');
     window.SingCantonDiscovery.home(discovery);
     const voices = el('section','library-section familiar-voices');
@@ -305,7 +310,7 @@
     sceneCopy.append(el('h2','','把歌里的粤语，用进日常。'),el('p','','从一句「唔该，一杯冻奶茶」开始。'));
     const sceneLink = el('a','text-link','去茶餐厅练一句 →');
     sceneLink.href = '../learn/#lesson/cha-chaan-teng';
-    sceneCopy.append(sceneLink); scene.append(sceneImage,sceneCopy); frame.append(scene);
+    sceneCopy.append(sceneLink); scene.append(sceneImage,sceneCopy); frame.append(scene,wordSection,popularArtists);
     const all = section('全部歌曲',songs.slice(0,12).map(song => card(song)), 'grid');
     const allLink = el('a','all-songs-link','全部歌曲');
     allLink.href = '?view=grid';
@@ -406,6 +411,7 @@
     moodBar.replaceChildren(chip('全部',!state.mood,() => setState({mood:''})));
     for (const [value,label] of Object.entries(MOODS)) moodBar.append(chip(label,state.mood === value,() => setState({mood:state.mood === value ? '' : value}),value));
     intro.hidden = state.results;
+    document.body.classList.toggle('music-home-view', !state.results);
     moodBar.hidden = !state.results;
     const current = getProgress();
     const needsCatalog = state.results || [...current.history,...current.favorites].some(item => !bySlug.has(item.slug));

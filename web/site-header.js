@@ -11,6 +11,28 @@
     script.dataset.siteTypographyScript = ''; document.head.append(script);
   }
 
+  const musicPage = location.pathname.startsWith(new URL('songs/', base).pathname) || location.pathname.startsWith(new URL('song/', base).pathname);
+  function setMusicTheme(theme, persist = true) {
+    const selected = theme === 'light' ? 'light' : 'dark';
+    document.documentElement.dataset.siteTheme = selected;
+    if (persist) try { localStorage.setItem('singcanton:music-theme', selected); } catch (_) {}
+    const button = document.querySelector('[data-music-theme]');
+    if (button) {
+      button.textContent = selected === 'dark' ? '☀' : '☾';
+      button.setAttribute('aria-label', selected === 'dark' ? '切换到浅色模式' : '切换到深色模式');
+      button.setAttribute('title', button.getAttribute('aria-label'));
+      button.setAttribute('aria-pressed', String(selected === 'dark'));
+    }
+  }
+  if (musicPage) {
+    let saved = 'dark';
+    try { saved = localStorage.getItem('singcanton:music-theme') || saved; } catch (_) {}
+    setMusicTheme(saved, false);
+    const sheet = document.createElement('link'); sheet.rel = 'stylesheet';
+    sheet.href = new URL('music-theme.css', base).href; document.head.append(sheet);
+    window.addEventListener('storage', event => { if (event.key === 'singcanton:music-theme') setMusicTheme(event.newValue, false); });
+  }
+
   function mount() {
     if (document.querySelector('[data-site-header]')) return;
     const previous = document.querySelector('header.library-top, header.top');
@@ -54,6 +76,13 @@
       previous.after(breadcrumb);
     }
     previous.replaceWith(header);
+    if (musicPage) {
+      const theme = document.createElement('button'); theme.type = 'button';
+      theme.className = 'music-theme-toggle'; theme.dataset.musicTheme = '';
+      theme.addEventListener('click', () => setMusicTheme(document.documentElement.dataset.siteTheme === 'dark' ? 'light' : 'dark'));
+      header.querySelector('.site-header-inner').append(theme);
+      setMusicTheme(document.documentElement.dataset.siteTheme, false);
+    }
     window.SingCantonTypography?.select(document.documentElement.dataset.siteFont, false);
   }
 

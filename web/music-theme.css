@@ -1,0 +1,49 @@
+/* The approved music palette applies only to the homepage/catalog and lyric pages. */
+html[data-site-theme] {
+  --music-page:#edf2e9; --music-surface:#f7faf2; --music-ink:#123c32; --music-muted:#526e64;
+  --music-accent:#195c45; --music-soft:#dce9d8; --music-line:#215a3629;
+  color-scheme:light; background:var(--music-page);
+}
+html[data-site-theme="dark"] {
+  --music-page:#0b211b; --music-surface:#15372c; --music-ink:#f0f4eb; --music-muted:#a4b7aa;
+  --music-accent:#d0e8b2; --music-soft:#1d4034; --music-line:#a2d7c32b;
+  color-scheme:dark;
+}
+html[data-site-theme] body:is(.music-home,.learning-page) {
+  --bg:var(--music-page); --surface:var(--music-surface); --ink:var(--music-ink); --muted:var(--music-muted); --sub:var(--music-muted);
+  --accent:var(--music-accent); --on-accent:var(--music-page); --soft:var(--music-soft); --border:var(--music-line); --line:var(--music-line);
+  --g:#237a57; --g-hover:#185f43; --g-text:var(--music-accent); --hov:var(--music-soft); --white:var(--music-surface);
+  --mint:var(--music-surface); --mint-soft:var(--music-soft); --mint-border:var(--music-line); --jyutping-action:var(--music-accent);
+  --tone-1:#a33e21; --tone-2:#806016; --tone-3:#3c702f; --tone-4:#286e94; --tone-5:#73549a; --tone-6:#9d4066;
+  --lyric-tone-1:var(--tone-1); --lyric-tone-2:var(--tone-2); --lyric-tone-3:var(--tone-3); --lyric-tone-4:var(--tone-4); --lyric-tone-5:var(--tone-5); --lyric-tone-6:var(--tone-6);
+  color:var(--music-ink); background:radial-gradient(ellipse at 80% 8%,#22745926,transparent 32%),radial-gradient(ellipse at 1% 52%,#36664b13,transparent 38%),var(--music-page); min-height:100dvh;
+}
+html[data-site-theme="dark"] body:is(.music-home,.learning-page) {
+  --tone-1:#f6bda0; --tone-2:#e4cf87; --tone-3:#afdaa3; --tone-4:#a2d7e9; --tone-5:#d1bdea; --tone-6:#ecb7cb;
+}
+html[data-site-theme] .site-header { background:color-mix(in srgb,var(--music-page),transparent 7%); color:var(--music-ink); border-color:var(--music-line); backdrop-filter:blur(18px); }
+html[data-site-theme] .site-header .site-header-search { background:var(--music-soft); color:var(--music-ink); }
+html[data-site-theme] .site-header .site-header-search::placeholder { color:var(--music-muted); }
+html[data-site-theme] .site-header .site-header-search:focus { background:var(--music-surface); }
+html[data-site-theme] .site-header .site-header-links a:hover,html[data-site-theme] .site-header .site-header-links a[aria-current],html[data-site-theme] .site-song-breadcrumb .back { color:var(--music-accent); }
+html[data-site-theme] .site-header .script-switcher,html[data-site-theme] .site-header .site-font-select { color:var(--music-accent); background:var(--music-surface); border-color:var(--music-line); }
+html[data-site-theme] .site-header .script-switcher button[aria-pressed="true"] { background:var(--music-accent); color:var(--music-page); }
+html[data-site-theme] .site-header .script-switcher button:hover:not([aria-pressed="true"]) { background:var(--music-soft); }
+html[data-site-theme] .music-theme-toggle { display:grid; place-items:center; flex:none; width:38px; min-height:40px; border:1px solid var(--music-line); border-radius:10px; background:var(--music-surface); color:var(--music-accent); font-size:21px; cursor:pointer; }
+html[data-site-theme="dark"] .site-header .site-header-brand img { mix-blend-mode:normal; border-radius:8px; background:#f7faf2; }
+html[data-site-theme] body.learning-page .full-item.is-playing,html[data-site-theme] body.learning-page .full-item.is-selected { background:var(--music-soft); }
+html[data-site-theme] body.learning-page :is(.daily-panel,.panel,.mode-secondary,.mode-chip,.mode-learned,.word-listening-panel) { background:var(--music-surface); color:var(--music-ink); border-color:var(--music-line); }
+html[data-site-theme] body.learning-page :is(dialog,dialog.word-card,.dict-sticky-head) { background:var(--music-surface); color:var(--music-ink); }
+html[data-site-theme] body.learning-page :is(.dialog-close,.dict-reading:hover,.word-book-toggle) { background:var(--music-soft); color:var(--music-accent); }
+html[data-site-theme] body.learning-page :is(.credits-footer,.credits-heading,.credits-footer strong,.credits-footer a,.dialog-context,.dialog-tone) { color:var(--music-muted); }
+html[data-site-theme] body.learning-page .learning-mode-tab[aria-selected="true"] { color:var(--music-page); }
+html[data-site-theme] body.learning-page :is(.hero .meta,.daily-panel small) { color:var(--music-muted); }
+html[data-site-theme="dark"] body.learning-page .hero .tag { background:var(--music-soft); color:var(--music-accent); }
+html[data-site-theme="dark"] body.learning-page .full-lyrics .is-reading:is(.han,.word-han,.latin-line) { color:var(--music-page); background:var(--music-accent); }
+@media(max-width:700px) {
+  html[data-site-theme] .site-header .site-header-inner { column-gap:9px; }
+  html[data-site-theme] .site-header .site-header-links { gap:8px; font-size:12px; }
+  html[data-site-theme] .site-header .site-font-select { min-width:0; width:73px; padding-inline:5px; font-size:11px; }
+  html[data-site-theme] .site-header .script-switcher { margin-left:auto; }
+}
+@media(prefers-reduced-motion:reduce) { html[data-site-theme] { scroll-behavior:auto; } }
