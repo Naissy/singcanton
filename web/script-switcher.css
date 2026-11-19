@@ -1,0 +1,47 @@
+html, body, button, input, select, textarea {
+  font-family: "Noto Sans CJK HK", "Noto Sans HK", "PingFang HK", "Microsoft JhengHei", sans-serif !important;
+}
+.script-switcher {
+  display: inline-flex;
+  flex: none;
+  gap: 2px;
+  margin-left: auto;
+  padding: 3px;
+  border: 1px solid currentColor;
+  border-radius: 9px;
+  font-size: 12px;
+  line-height: 1;
+}
+.script-switcher button {
+  min-width: 42px;
+  min-height: 30px;
+  padding: 5px 7px;
+  border: 0;
+  border-radius: 6px;
+  background: transparent;
+  color: inherit;
+  cursor: pointer;
+  font-size: inherit;
+  font-weight: 700;
+}
+.script-switcher button[aria-pressed="true"] {
+  background: #176fbe;
+  color: #fff;
+}
+.script-switcher button:focus-visible { outline: 2px solid #176fbe; outline-offset: 2px; }
+@media (max-width: 600px) {
+  .script-switcher { margin-left: auto; }
+  .script-switcher button { min-width: 36px; padding: 5px; }
+}
+@media (max-width: 420px) {
+  .learning-page .nav { height: auto; min-height: 60px; flex-wrap: wrap; padding-top: 8px; padding-bottom: 8px; }
+}
+.library-nav .script-switcher,.learning-page .top .script-switcher { padding:3px; border:1px solid var(--mint-border,#cfeadf); border-radius:22px; background:var(--mint,#f8faf7); color:var(--g-text,#0a7a5a); font-size:14px; }
+.library-nav .script-switcher { margin-left:0; }
+.learning-page .top .script-switcher { margin-left:auto; }
+.library-nav .script-switcher button,.learning-page .top .script-switcher button { min-width:52px; min-height:38px; padding:6px 10px; border-radius:18px; font-weight:650; transition:background .18s ease,color .18s ease; }
+.library-nav .script-switcher button:hover:not([aria-pressed="true"]),.learning-page .top .script-switcher button:hover:not([aria-pressed="true"]) { background:var(--mint-soft,#f1faf6); }
+.library-nav .script-switcher button[aria-pressed="true"],.learning-page .top .script-switcher button[aria-pressed="true"] { background:var(--g-text,#0a7a5a); color:var(--white,#fff); }
+.library-nav .script-switcher button:focus-visible,.learning-page .top .script-switcher button:focus-visible { outline:2px solid var(--g,#0f9d73); outline-offset:2px; }
+@media (max-width:600px) { .library-nav .script-switcher button,.learning-page .top .script-switcher button { min-width:42px; min-height:40px; padding:5px 7px; font-size:12px; } }
+@media (hover:none) { .library-nav .script-switcher button,.learning-page .top .script-switcher button { min-height:44px; } }

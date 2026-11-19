@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>逐字朗读效果对比 · 粤唱粤识 SingCanton</title>
+  <style>
+    :root{font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Noto Sans CJK SC",sans-serif;color:#27332e;background:#f6f5ef}
+    *{box-sizing:border-box}body{margin:0}button,input{font:inherit}button{cursor:pointer}
+    .page{max-width:1000px;margin:auto;padding:28px 28px 70px}
+    .back{color:#477164;text-decoration:none;font-size:13px;font-weight:700}
+    header{padding:72px 0 44px;border-bottom:1px solid #d9ddd5}
+    .eyebrow{font-size:11px;font-weight:800;letter-spacing:.19em;color:#7b887d}
+    h1{font-size:clamp(36px,6vw,64px);line-height:1.09;letter-spacing:-.055em;margin:18px 0 16px;font-weight:650}
+    .intro{font-size:16px;line-height:1.75;color:#68766c;max-width:660px;margin:0}
+    .topline{display:flex;align-items:end;justify-content:space-between;gap:20px;flex-wrap:wrap;margin:45px 0 14px}
+    h2{font-size:16px;letter-spacing:.02em;margin:0}.small{font-size:12px;color:#829087}
+    .styles{display:flex;gap:6px;flex-wrap:wrap;padding:5px;background:#e9ece6;border-radius:13px;width:max-content;max-width:100%}
+    .styles button{border:0;background:transparent;color:#607268;border-radius:9px;padding:10px 15px;font-size:13px;font-weight:700;min-height:42px}
+    .styles button[aria-pressed=true]{background:#fff;color:#2e5146;box-shadow:0 1px 5px #203d2c16}
+    .styles button:focus-visible,.play:focus-visible,.stop:focus-visible{outline:2px solid #327b64;outline-offset:2px}
+    .stage{margin-top:22px;min-height:280px;border:1px solid #dce2d8;border-radius:18px;background:#fffdf9;box-shadow:0 16px 50px #5064520a;padding:42px 44px;display:flex;flex-direction:column;justify-content:center}
+    .song-label{font-size:11px;color:#8b978d;letter-spacing:.16em;font-weight:750;margin-bottom:34px}
+    .lyric{display:flex;flex-wrap:wrap;gap:10px 2px;align-items:end}
+    .unit{position:relative;isolation:isolate;min-width:46px;text-align:center;padding:4px 3px 7px;border-radius:7px}
+    .unit .jp{display:block;font-size:11px;color:#899d91;line-height:1.3;min-height:16px;transition:color .18s ease}
+    .unit .han{display:block;font-size:32px;line-height:1.25;font-weight:430;transition:color .18s ease}
+    .unit:hover .han{text-decoration:underline;text-decoration-style:dotted;text-decoration-color:#9ab1a2;text-underline-offset:5px}
+    .style-underline .unit .han::after{content:"";display:block;height:2px;border-radius:2px;margin:1px 7px 0;background:#537d6b;transform:scaleX(0);transition:transform .18s ease}
+    .style-underline .unit.is-active .han::after{transform:scaleX(1)}
+    .style-underline .unit.is-active .jp{color:#537d6b}
+    .style-wash .unit::before{content:"";position:absolute;z-index:-1;inset:14px 0 3px;border-radius:7px;background:#eee8d3;opacity:0;transition:opacity .2s ease}
+    .style-wash .unit.is-active::before{opacity:1}
+    .style-wash .unit.is-active .jp{color:#8e7b54}
+    .style-ink .unit.is-active .han{color:#ad6455}
+    .style-ink .unit.is-active .jp{color:#ad6455}
+    .player{display:flex;align-items:center;flex-wrap:wrap;gap:14px;margin-top:30px}
+    .play,.stop{border-radius:10px;min-height:44px;padding:10px 18px;font-size:13px;font-weight:760}
+    .play{border:1px solid #315e4e;background:#315e4e;color:white}.stop{border:1px solid #d8dfd6;background:#fffdf9;color:#4f6659}
+    .speed{display:flex;align-items:center;gap:10px;margin-left:auto;color:#65766a;font-size:13px;font-weight:650}
+    .speed input{accent-color:#467763;width:135px}.speed output{min-width:38px;color:#2f5949;font-variant-numeric:tabular-nums}
+    .status{min-height:20px;font-size:12px;color:#708277;margin:14px 0 0}
+    .options{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px;margin-top:42px}
+    .option{border-top:1px solid #d9ddd5;padding-top:17px}.option b{font-size:14px;color:#31493c}.option p{font-size:13px;line-height:1.65;color:#738277;margin:8px 0}
+    .note{border-top:1px solid #d9ddd5;margin-top:38px;padding-top:18px;font-size:12px;color:#869188;line-height:1.7}
+    @media(max-width:700px){.page{padding:20px 17px 48px}header{padding:52px 0 30px}.stage{padding:28px 16px;min-height:255px}.song-label{margin-bottom:24px}.unit{min-width:36px;padding:3px 1px 6px}.unit .han{font-size:27px}.unit .jp{font-size:10px}.speed{width:100%;margin:2px 0 0}.speed input{flex:1}.options{grid-template-columns:1fr;gap:12px;margin-top:30px}}
+    @media(prefers-reduced-motion:reduce){.unit .jp,.unit .han,.unit::before,.unit .han::after{transition:none!important}}
+  </style>
+</head>
+<body>
+  <main class="page">
+    <a class="back" href="song/hei-fun-nei/">← 返回《喜欢你》</a>
+    <header>
+      <div class="eyebrow">READING EFFECT STUDY / 01</div>
+      <h1>让高亮安静一点。</h1>
+      <p class="intro">同一句歌词、同一段声音，比较三种不放大、不发光的逐字提示。选择一种样式再点击播放。</p>
+    </header>
+    <section aria-label="逐字朗读样式演示">
+      <div class="topline"><h2>高亮样式</h2><span class="small">默认试听速度 0.55×</span></div>
+      <div class="styles" role="group" aria-label="选择高亮样式">
+        <button type="button" data-style="underline" aria-pressed="false">01 · 细下划线</button>
+        <button type="button" data-style="wash" aria-pressed="false">02 · 柔和底色</button>
+        <button type="button" data-style="ink" aria-pressed="true">03 · 轻微变色</button>
+      </div>
+      <div class="stage style-ink" id="stage">
+        <div class="song-label">《喜欢你》 · 第一句</div>
+        <div class="lyric" id="lyric" aria-label="细雨带风湿透黄昏的街道"></div>
+      </div>
+      <div class="player">
+        <button type="button" class="play" id="play">▶ 播放这一句</button>
+        <button type="button" class="stop" id="stop">停止</button>
+        <label class="speed" for="speed">试听速度 <input id="speed" type="range" min="0.55" max="0.8" step="0.05" value="0.55"><output id="speed-value" for="speed">0.55×</output></label>
+      </div>
+      <p class="status" id="status" role="status">选择样式，点击播放。</p>
+    </section>
+    <div class="options">
+      <div class="option"><b>01 · 细下划线</b><p>字形保持原样，只在字下划一道细线。阅读干扰最小。</p></div>
+      <div class="option"><b>02 · 柔和底色</b><p>用接近纸张的浅色标出当前字，扫读时更容易定位。</p></div>
+      <div class="option"><b>03 · 轻微变色</b><p>接近现有红字方案，但颜色更柔和，去掉缩放和光晕。</p></div>
+    </div>
+    <p class="note">这是视觉样式演示。当前示例仍按音频播放进度估算字的位置，不能据此判断是否精准对齐；正式逐字同步需要发音时间标记。</p>
+  </main>
+  <script>
+    (() => {
+      const units = [['细','sai3'],['雨','jyu5'],['带','daai3'],['风','fung1'],['湿','sap1'],['透','tau3'],['黄','wong4'],['昏','fan1'],['的','dik1'],['街','gaai1'],['道','dou6']];
+      const lyric = document.getElementById('lyric');
+      const stage = document.getElementById('stage');
+      const speed = document.getElementById('speed');
+      const speedValue = document.getElementById('speed-value');
+      const status = document.getElementById('status');
+      const audio = new Audio('tts-samples/edge/lines/01.mp3');
+      let frame = null;
+      let active = -1;
+      units.forEach(([han,jp]) => {
+        const unit = document.createElement('span'); unit.className = 'unit';
+        const reading = document.createElement('span'); reading.className = 'jp'; reading.textContent = jp;
+        const character = document.createElement('span'); character.className = 'han'; character.textContent = han;
+        unit.append(reading, character); lyric.append(unit);
+      });
+      const cells = [...lyric.children];
+      function mark(index) {
+        if (index === active) return;
+        if (cells[active]) cells[active].classList.remove('is-active');
+        active = index;
+        if (cells[active]) cells[active].classList.add('is-active');
+      }
+      function stop() {
+        if (frame) cancelAnimationFrame(frame);
+        frame = null; audio.pause(); audio.currentTime = 0; mark(-1);
+        status.textContent = '已停止。';
+      }
+      function tick() {
+        if (Number.isFinite(audio.duration) && audio.duration > 0) mark(Math.min(cells.length - 1, Math.floor(audio.currentTime / audio.duration * cells.length)));
+        if (!audio.paused && !audio.ended) frame = requestAnimationFrame(tick);
+      }
+      document.querySelectorAll('[data-style]').forEach(button => button.addEventListener('click', () => {
+        document.querySelectorAll('[data-style]').forEach(item => item.setAttribute('aria-pressed', String(item === button)));
+        stage.className = 'stage style-' + button.dataset.style;
+      }));
+      speed.addEventListener('input', () => { audio.playbackRate = Number(speed.value); speedValue.textContent = Number(speed.value).toFixed(2) + '×'; });
+      document.getElementById('play').addEventListener('click', () => {
+        stop(); audio.playbackRate = Number(speed.value);
+        audio.play().then(() => { status.textContent = '正在播放 · ' + speedValue.textContent; tick(); }).catch(() => { status.textContent = '音频无法播放，请检查页面和音频是否在同一个网站目录。'; });
+      });
+      document.getElementById('stop').addEventListener('click', stop);
+      audio.addEventListener('ended', () => { if (frame) cancelAnimationFrame(frame); frame = null; mark(-1); status.textContent = '播放结束。'; });
+    })();
+  </script>
+</body>
+</html>

@@ -1,0 +1,49 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "headers": [
+    {
+      "source": "/learn/images/scenes/clear-blocks-v1/(.*)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=31536000, immutable"
+        }
+      ]
+    },
+    {
+      "source": "/jyutping-audio/public/audio/(.*)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=86400"
+        }
+      ]
+    },
+    {
+      "source": "/tts-samples/edge/(.*)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=86400"
+        }
+      ]
+    }
+  ],
+  "redirects": [
+    {
+      "source": "/song/jan-ngo-siu",
+      "destination": "/song/yan-ngo-siu/index.html",
+      "permanent": true
+    },
+    {
+      "source": "/song/jan-ngo-siu/",
+      "destination": "/song/yan-ngo-siu/index.html",
+      "permanent": true
+    },
+    {
+      "source": "/song/jan-ngo-siu/index.html",
+      "destination": "/song/yan-ngo-siu/index.html",
+      "permanent": true
+    }
+  ]
+}

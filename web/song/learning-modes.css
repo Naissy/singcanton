@@ -1,0 +1,60 @@
+.learning-page .learning-mode-tabs{display:flex;gap:4px;position:sticky;top:64px;z-index:12;width:max-content;max-width:100%;margin:9px 0;padding:3px;overflow-x:auto;white-space:nowrap;border:1px solid var(--mint-border,#cfeadf);border-radius:25px;background:var(--mint,#f8faf7)}
+.learning-page .learning-mode-tab{flex:none;min-height:40px;padding:0 18px;border:0;border-radius:20px;background:transparent;color:var(--g-text,#0a7a5a);font-size:14px;font-weight:700;transition:background .18s ease,color .18s ease}
+.learning-page .learning-mode-tab:hover:not([aria-selected="true"]){background:var(--mint-soft,#e8f6ef)}
+.learning-page .learning-mode-tab[aria-selected="true"]{background:var(--g-text,#0a7a5a);color:#fff}
+.learning-page .learning-mode-tab:focus-visible,.learning-page .learning-mode-panel button:focus-visible,.learning-page .learning-vocab button:focus-visible{outline:2px solid var(--g,#0f9d73);outline-offset:2px}
+.learning-page .learning-mode-panel{max-width:720px;min-width:0;padding:26px 15px 50px;background:transparent;box-shadow:none}
+.learning-page .learning-mode-panel[hidden],.learning-page #lyrics-view[hidden]{display:none!important}
+.learning-page .learning-mode-panel h2{margin:10px 0 5px;color:var(--ink,#0d3550);font-size:23px}
+.learning-page .learning-count{margin:0 0 15px;color:var(--g-text,#0a7a5a);font-size:14px;font-weight:700}
+.learning-page .learning-track{height:5px;margin-bottom:25px;overflow:hidden;border-radius:10px;background:var(--line,#d9e9e4)}
+.learning-page .learning-track span{display:block;height:100%;border-radius:inherit;background:var(--g,#0f9d73)}
+.learning-page .learning-current{min-height:160px;padding:25px 0!important}
+.learning-page .learning-current .full-characters{--lyric-cell:58px;justify-content:center;row-gap:12px}
+.learning-page .learning-current .han,.learning-page .learning-current .word-han{font-size:36px!important}
+.learning-page .learning-current .jp{font-size:15px!important}
+.learning-page .learning-spoken{margin:8px 0 24px;padding:12px 18px;border-left:3px solid var(--g,#0f9d73);background:var(--soft,#e8f6ef)}
+.learning-page .learning-spoken strong,.learning-page .learning-related strong{color:var(--g-text,#0a7a5a);font-size:13px}
+.learning-page .learning-spoken p{margin:8px 0 10px;color:var(--ink,#0d3550);font-size:20px;line-height:1.6}
+.learning-page .learning-related{display:flex;align-items:center;flex-wrap:wrap;gap:7px;margin:12px 0 20px}
+.learning-page .learning-actions{display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:9px;margin:23px 0 12px}
+.learning-page .learning-options{display:flex;justify-content:center;flex-wrap:wrap;gap:8px}
+.learning-page .mode-primary,.learning-page .mode-secondary,.learning-page .mode-chip,.learning-page .mode-learned{min-height:44px;border-radius:22px;font-size:14px;font-weight:700;cursor:pointer}
+.learning-page .mode-primary{padding:0 21px;border:1px solid var(--g,#0f9d73);background:var(--g,#0f9d73);color:#fff}
+.learning-page .mode-primary:hover{background:var(--g-hover,#0c8a65)}
+.learning-page .mode-secondary,.learning-page .mode-chip,.learning-page .mode-learned{padding:0 15px;border:1px solid var(--border,#d9e9e4);background:#fff;color:var(--g-text,#0a7a5a)}
+.learning-page .mode-secondary:hover,.learning-page .mode-chip:hover,.learning-page .mode-learned:hover{background:var(--soft,#e8f6ef)}
+.learning-page .mode-secondary:disabled{opacity:.4;cursor:default}
+.learning-page .mode-learned[aria-pressed="true"]{background:var(--soft,#e8f6ef);border-color:var(--soft,#e8f6ef)}
+.learning-page .vocab-row{display:grid;grid-template-columns:minmax(88px,auto) minmax(0,1fr) auto;gap:6px 18px;align-items:start;padding:15px 8px;border-bottom:1px solid var(--border,#d9e9e4);border-radius:10px}
+.learning-page .vocab-row:hover,.learning-page .learning-jump{background:var(--soft,#e8f6ef)}
+.learning-page .vocab-term{display:flex;flex-direction:column;align-items:flex-start}
+.learning-page .vocab-headword{min-height:44px;padding:0;border:0;background:transparent;color:var(--ink,#0d3550);font-size:28px;font-weight:750;text-align:left}
+.learning-page .vocab-reading{display:block;color:var(--g-text,#0a7a5a);font-size:13px;font-weight:750}
+.learning-page .vocab-reading.is-playing{background:var(--soft,#e8f6ef)}
+.learning-page .vocab-types{display:flex;flex-wrap:wrap;gap:5px;margin:1px 0 7px}
+.learning-page .vocab-type{padding:2px 7px;border-radius:8px;background:var(--part-bg,#e8f6ef);color:var(--part-ink,#0a7a5a);font-size:12px;font-weight:700}
+.learning-page .vocab-type[data-part="noun"]{--part-bg:#eaf1fa;--part-ink:#234c7b}
+.learning-page .vocab-type[data-part="verb"]{--part-bg:#fceef1;--part-ink:#91334d}
+.learning-page .vocab-type[data-part="adjective"]{--part-bg:#fbf1da;--part-ink:#775414}
+.learning-page .vocab-type[data-part="adverb"]{--part-bg:#f1edfa;--part-ink:#634384}
+.learning-page .vocab-type[data-part="classifier"]{--part-bg:#eaf5eb;--part-ink:#286447}
+.learning-page .vocab-type[data-part="pronoun"]{--part-bg:#f7eee4;--part-ink:#76532e}
+.learning-page .vocab-type[data-part="preposition"]{--part-bg:#e8f4f7;--part-ink:#216574}
+.learning-page .vocab-type[data-part="conjunction"]{--part-bg:#f6ebf3;--part-ink:#81436c}
+.learning-page .vocab-type[data-part="affix"]{--part-bg:#edf2e4;--part-ink:#54682a}
+.learning-page .vocab-type[data-part="morpheme"]{--part-bg:#eef0f5;--part-ink:#4a5871}
+.learning-page .vocab-gloss{margin:4px 0;color:var(--muted,#58717a);font-size:14px;line-height:1.55}
+.learning-page .vocab-gloss-label{display:inline-block;min-width:28px;margin-right:8px;color:var(--g-text,#0a7a5a);font-weight:700}
+.learning-page .vocab-actions{display:flex;gap:3px}
+.learning-page .vocab-icon{display:grid;place-items:center;width:44px;height:44px;padding:0;border:0;border-radius:8px;background:transparent;font-size:23px;line-height:1;cursor:pointer}
+.learning-page .vocab-play{color:var(--g-text,#0a7a5a);font-size:20px}
+.learning-page .vocab-favorite{color:#a56a10;font-size:27px}
+.learning-page .vocab-icon:hover{opacity:.72}
+.learning-page .vocab-favorite[aria-pressed="true"]{color:#c07c13}
+.learning-page .status:empty{display:none}
+.learning-page .vocab-credit,.learning-page .learning-empty{margin:25px 0;color:var(--muted,#58717a);font-size:12px;line-height:1.6}
+.learning-page .vocab-credit a{color:var(--g-text,#0a7a5a);text-decoration:underline}
+@media(min-width:901px){.learning-page .learning-mode-tabs{margin-top:12px}}
+@media(max-width:650px){.learning-page .learning-mode-tabs{top:60px}.learning-page .learning-mode-panel{padding:20px 2px 90px}.learning-page .learning-current .full-characters{--lyric-cell:46px}.learning-page .learning-current .han,.learning-page .learning-current .word-han{font-size:30px!important}.learning-page .learning-current .jp{font-size:12px!important}.learning-page .vocab-row{grid-template-columns:minmax(0,1fr) auto;gap:3px 8px}.learning-page .vocab-term{grid-column:1}.learning-page .vocab-body{grid-column:1;grid-row:2}.learning-page .vocab-actions{grid-column:2;grid-row:1 / 3;flex-wrap:wrap;justify-content:flex-end;max-width:96px}}
+@media(prefers-reduced-motion:reduce){.learning-page .learning-mode-panel *{scroll-behavior:auto!important;transition:none!important;animation:none!important}}

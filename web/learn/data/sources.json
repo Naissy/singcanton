@@ -1,0 +1,137 @@
+[
+  {
+    "id": "learner-v2",
+    "url": "https://github.com/lyhjeremy/cantonese-learner-v2",
+    "revision": "9d0dcbc071236ee79a7ccab736c3067b3c72c2c0",
+    "license": "MIT",
+    "licensePath": "licenses/cantonese-learner-v2.txt",
+    "files": [
+      "content/conversations-src.json",
+      "frontend/data/conversations.json"
+    ],
+    "permission": "text-only",
+    "attribution": "Jeremy Lee (2026)",
+    "conditions": "保留版权和 MIT 全文；导入全部 96 个场景、982 句文本，剔除所有第三方音频。",
+    "quality": "96 scenarios / 982 lines inspected. Automatic character readings require human review.",
+    "auditedAt": "2026-11-12",
+    "redistributeAudio": false
+  },
+  {
+    "id": "jyut-dojo",
+    "url": "https://github.com/cheeryaudio/jyut-dojo",
+    "revision": "5e6d719fc0f1b494b098e040c6cbecbb596ce53a",
+    "license": "MIT",
+    "permission": "audit-only",
+    "files": [
+      "src/data/words.json",
+      "src/data/sentences.json",
+      "src/data/tones.json",
+      "LICENSE"
+    ],
+    "conditions": "保留 MIT；音频服务授权需单独核查。",
+    "auditedAt": "2026-11-11",
+    "redistributeAudio": false
+  },
+  {
+    "id": "rime",
+    "url": "https://github.com/rime/rime-cantonese",
+    "revision": "259f0e48bba840c3a2e0d117539e96937f3d89bc",
+    "license": "CC-BY-4.0; ODbL-1.0 for maps",
+    "permission": "audit-only",
+    "files": [
+      "jyut6ping3.chars.dict.yaml",
+      "jyut6ping3.words.dict.yaml",
+      "jyut6ping3.phrase.dict.yaml",
+      "jyut6ping3.maps.dict.yaml",
+      "README-en.md"
+    ],
+    "conditions": "按文件分别署名与标明修改；maps 的数据库义务需单独评估。本轮不导入。",
+    "auditedAt": "2026-11-11",
+    "redistributeAudio": false
+  },
+  {
+    "id": "to-jyutping",
+    "url": "https://github.com/CanCLID/to-jyutping",
+    "revision": "d0e1df1eb2c4e0d9002c6d5e26e30fa4141d00b8",
+    "license": "BSD-2-Clause",
+    "permission": "audit-only",
+    "files": [
+      "src/index.ts",
+      "src/trie.txt",
+      "package.json",
+      "LICENSE"
+    ],
+    "conditions": "保留版权、条件与免责声明；工具和底层数据来源应分别追踪。",
+    "auditedAt": "2026-11-11",
+    "redistributeAudio": false
+  },
+  {
+    "id": "hkcancor",
+    "url": "https://github.com/fcbond/hkcancor",
+    "revision": "39aeadf920e0b5ca93d0ad7792c59e740e7bdd65",
+    "license": "CC-BY-4.0",
+    "permission": "audit-only",
+    "files": [
+      "data/README",
+      "data/LICENSE",
+      "data/hkcancor-utf8.zip",
+      "sample/d1_v.txt"
+    ],
+    "conditions": "署名、链接许可、标明修改；引用 Luke and Wong (2015)。全文包不含录音。",
+    "auditedAt": "2026-11-11",
+    "redistributeAudio": false
+  },
+  {
+    "id": "life-scenarios",
+    "url": "https://huggingface.co/datasets/leeduckgo/cantonese-life-scenarios-corpus",
+    "revision": null,
+    "license": "CC-BY-4.0 (dataset card)",
+    "permission": "blocked",
+    "files": [
+      "index.csv (declared, not retrieved)",
+      "data.zip (declared, not retrieved)"
+    ],
+    "conditions": "页面可读取；文件列表、CSV 和 commit 未能获取。禁止在版本未固定前导入。",
+    "quality": "Card target ~10000 / viewer ~2150; actual rows and audio rights not verified.",
+    "auditedAt": "2026-11-11",
+    "redistributeAudio": false
+  },
+  {
+    "id": "common-voice",
+    "url": "https://mozilladatacollective.com/datasets/cmu5x3i5w00d6o107yvwox9lg",
+    "revision": "cv-corpus-27.0-2026-09-11",
+    "license": "CC0-1.0 with platform restrictions",
+    "permission": "blocked",
+    "files": [
+      "common-voice-scripted-speech-27-0-canton-14840b6e.tar.gz (listed, not downloaded)"
+    ],
+    "conditions": "页面明确禁止重新托管/分享数据集及识别说话人；不作为网站音频来源。",
+    "auditedAt": "2026-11-11",
+    "redistributeAudio": false
+  },
+  {
+    "id": "singcanton-original",
+    "url": "local:SingCanton/learning",
+    "revision": "mvp-1",
+    "license": "Project-original; not relicensed",
+    "permission": "text-only",
+    "files": [
+      "scripts/learning/seed.mjs"
+    ],
+    "attribution": "SingCanton MVP authored learning material",
+    "conditions": "项目本轮原创编排；待粤语教师审校。",
+    "auditedAt": "2026-11-11",
+    "redistributeAudio": false
+  },
+  {
+    "id": "system-voice",
+    "url": "https://developer.mozilla.org/en-US/docs/Web/API/SpeechSynthesis",
+    "revision": "runtime",
+    "license": "Device/browser voice provider terms",
+    "permission": "runtime-only",
+    "files": [],
+    "conditions": "仅调用用户设备提供的粤语语音；不抓取、缓存或分发合成音频；不是经审核真人示范。",
+    "auditedAt": "2026-11-11",
+    "redistributeAudio": false
+  }
+]
