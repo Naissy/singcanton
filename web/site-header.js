@@ -1,6 +1,12 @@
 (function () {
   'use strict';
   const base = new URL('.', document.currentScript.src);
+  if (!document.querySelector('[data-support-script]')) {
+    const support = document.createElement('script');
+    support.src = new URL('support.js', base).href;
+    support.dataset.supportScript = '';
+    document.head.append(support);
+  }
   if (!document.querySelector('[data-site-typography-style]')) {
     const style = document.createElement('link'); style.rel = 'stylesheet';
     style.href = new URL('site-typography.css', base).href; style.dataset.siteTypographyStyle = '';
