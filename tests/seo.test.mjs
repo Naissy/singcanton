@@ -76,10 +76,12 @@ test('deployment build normalizes current and newly added pages and is repeatabl
   assert.equal(run().status,0);
   assert.equal(run('--check').status,0);
   assert.ok(!fs.readFileSync(path.join(dir,'sitemap.xml'),'utf8').includes('/words/'));
-  for (const route of ['about', 'contact']) {
+  for (const route of ['about']) {
     assert.ok(fs.readFileSync(path.join(dir,'sitemap.xml'),'utf8').includes(`https://singcanton.com/${route}/`));
     assert.ok(fs.readFileSync(path.join(dir,route,'index.html'),'utf8').includes(`<title>${BRAND} · `));
   }
+  assert.ok(!fs.readFileSync(path.join(dir,'sitemap.xml'),'utf8').includes('/contact/'));
+  assert.match(fs.readFileSync(path.join(dir,'contact/index.html'),'utf8'), /rel="canonical" href="https:\/\/singcanton\.com\/about\/"/);
   assert.match(fs.readFileSync(path.join(dir,'robots.txt'),'utf8'),/Disallow: \/private\//);
   write('song/new-song/index.html',songPage({...song,title:'新歌'}));
   assert.notEqual(run('--check').status,0);

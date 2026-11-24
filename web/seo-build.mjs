@@ -34,7 +34,7 @@ for (const relative of [...new Set(files)].sort()) {
   const updated = applySeo(html, relative);
   scanned++;
   write(relative, updated);
-  if (!metadata.privatePage && !/<meta\b[^>]*name=["']robots["'][^>]*content=["'][^"']*noindex/i.test(updated)) publicPaths.push(relative);
+  if (!metadata.privatePage && !metadata.redirect && !/<meta\b[^>]*name=["']robots["'][^>]*content=["'][^"']*noindex/i.test(updated)) publicPaths.push(relative);
 }
 write('sitemap.xml', sitemap(publicPaths));
 const robotsPath = path.join(root, 'robots.txt');

@@ -51,7 +51,7 @@
     header.dataset.siteHeader = '';
     header.innerHTML = `<div class="site-header-inner">
       <a class="site-header-brand" aria-label="粤唱粤识，返回首页"><img width="165" height="49" alt="粤唱粤识 SingCanton"></a>
-      <nav class="site-header-links" aria-label="网站导航"><a data-header-artists>歌手档案</a><a data-header-learn>粤语课堂</a><a data-header-about>关于</a><a data-header-contact>联系我</a></nav>
+      <nav class="site-header-links" aria-label="网站导航"><a data-header-artists>歌手档案</a><a data-header-learn>粤语课堂</a><a data-header-about>关于与联系</a></nav>
       <form class="site-header-search-form" role="search" method="get"><input class="site-header-search" type="search" name="q" placeholder="搜索歌名、歌手…" aria-label="搜索歌名、歌手"></form>
       <select class="site-font-select" data-site-font-select aria-label="全站字体"><option value="sans">正常字体</option><option value="song">宋体</option></select>
       <a class="site-header-github" href="https://github.com/Naissy" target="_blank" rel="noopener noreferrer" aria-label="我的 GitHub（新窗口打开）" title="我的 GitHub"><svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden="true" focusable="false"><path d="M12 .75a11.25 11.25 0 0 0-3.56 21.92c.56.1.77-.24.77-.54v-2.1c-3.13.68-3.79-1.33-3.79-1.33-.51-1.3-1.25-1.65-1.25-1.65-1.02-.7.08-.69.08-.69 1.13.08 1.72 1.16 1.72 1.16 1 1.72 2.63 1.22 3.27.93.1-.73.39-1.22.71-1.5-2.5-.28-5.13-1.25-5.13-5.57 0-1.23.44-2.23 1.16-3.02-.12-.28-.5-1.43.11-2.98 0 0 .95-.3 3.1 1.15a10.83 10.83 0 0 1 5.64 0c2.15-1.45 3.1-1.15 3.1-1.15.61 1.55.23 2.7.11 2.98.72.79 1.16 1.79 1.16 3.02 0 4.33-2.64 5.28-5.15 5.56.4.35.76 1.03.76 2.08v3.11c0 .3.2.65.78.54A11.25 11.25 0 0 0 12 .75Z"/></svg></a>
@@ -64,7 +64,7 @@
     const learn = header.querySelector('[data-header-learn]');
     learn.href = new URL('learn/', base).href;
     if (location.pathname.startsWith(new URL('learn/', base).pathname)) learn.setAttribute('aria-current', 'page');
-    for (const section of ['about', 'contact']) {
+    for (const section of ['about']) {
       const link = header.querySelector(`[data-header-${section}]`);
       link.href = new URL(`${section}/`, base).href;
       if (location.pathname.startsWith(new URL(`${section}/`, base).pathname)) link.setAttribute('aria-current', 'page');

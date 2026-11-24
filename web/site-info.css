@@ -12,7 +12,7 @@
   -webkit-font-smoothing: antialiased;
 }
 .site-info-page *, .site-info-page *::before, .site-info-page *::after { box-sizing: border-box; }
-.site-contact-page { --info-paper: #102d26; --info-ink: #f4f0e5; --info-muted: #c0cdc3; --info-rule: #39574a; }
+.info-contact { --info-paper: #102d26; --info-ink: #f4f0e5; --info-muted: #c0cdc3; --info-rule: #39574a; }
 .info-main { width: min(100%, 900px); margin: 0 auto; padding: clamp(48px, 8vw, 108px) 32px 48px; }
 .info-eyebrow { margin: 0 0 24px; font-size: 14px; font-weight: 600; }
 .info-eyebrow span { margin-left: 12px; font-weight: 400; color: var(--info-muted); }
@@ -47,3 +47,10 @@
   .info-fallback-nav img { width: 130px; height: auto; }
 }
 @media (prefers-reduced-motion: reduce) { .info-button { transition: none; } }
+
+/* Keep the introduction and contact details on one page. */
+.info-contact { margin-top: 52px; padding: 32px; border-radius: 20px; background: var(--info-paper); color: var(--info-ink); scroll-margin-top: 88px; }
+.info-contact h2 { margin: 0 0 24px; font-size: clamp(28px, 4vw, 38px); font-weight: 650; line-height: 1.3; letter-spacing: -.03em; }
+.info-contact .info-signoff { margin-bottom: 0; }
+@media (max-width: 1100px) { .info-contact { scroll-margin-top: 140px; } }
+@media (max-width: 700px) { .info-contact { margin-top: 36px; padding: 24px 18px; border-radius: 16px; scroll-margin-top: 190px; } }

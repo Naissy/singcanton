@@ -2,8 +2,8 @@ export const BRAND = '粤唱粤识 SingCanton';
 export const ORIGIN = 'https://singcanton.com';
 const HOME_DESCRIPTION = '粤唱粤识 SingCanton，跟着喜欢的粤语歌学粤语。搜索歌曲与歌手，查看歌词、逐字粤拼和词义，从读懂一句歌词开始。';
 const sections = {
-  'about/index.html': ['关于', '从喜欢的歌开始，慢慢听懂粤语。认识粤唱粤识 SingCanton，用歌词、粤拼和词义，把一首歌学得更明白。'],
-  'contact/index.html': ['联系我', '有想说的，就来找我。联系粤唱粤识 SingCanton，分享使用建议、反馈读音与释义问题，或聊聊合作。'],
+  'about/index.html': ['关于与联系', '从喜欢的歌开始，慢慢听懂粤语。了解粤唱粤识 SingCanton，也欢迎联系我，分享建议、反馈读音与释义问题，或聊聊合作。'],
+  'contact/index.html': ['关于与联系', '从喜欢的歌开始，慢慢听懂粤语。了解粤唱粤识 SingCanton，也欢迎联系我，分享建议、反馈读音与释义问题，或聊聊合作。'],
   'songs/catalog.html': ['完整歌曲目录', '浏览粤唱粤识 SingCanton 的完整粤语歌曲目录，按歌名找到歌词、粤拼与学习页面。'],
   'learn/index.html': ['粤语课堂', '在粤唱粤识 SingCanton 练习日常粤语情景对话、常用词汇与粤拼六声，支持逐句点读和录音练习。'],
   'artists/index.html': ['歌手档案', '在粤唱粤识 SingCanton 认识粤语歌手的音乐风格与代表作品，从喜欢的歌手开始探索粤语歌曲。'],
@@ -38,9 +38,10 @@ export function pageMetadata(html, relative) {
     title = `${BRAND} · ${label}`;
     description = `在${BRAND}认识${label}，探索代表歌曲与粤语歌词学习内容。`;
   } else return null;
-  const url = ORIGIN + (home ? '/songs/' : canonicalPath(relative));
+  const redirect = relative === 'contact/index.html';
+  const url = ORIGIN + (home ? '/songs/' : redirect ? '/about/' : canonicalPath(relative));
   const privatePage = ['account/index.html', 'words/index.html'].includes(relative);
-  return {title, description, url, home, privatePage};
+  return {title, description, url, home, privatePage, redirect};
 }
 
 export function applySeo(html, relative) {
@@ -83,7 +84,7 @@ export function applySeo(html, relative) {
 }
 
 export function sitemap(paths) {
-  const urls = [...new Set(paths.filter(p => p !== 'index.html').map(p => ORIGIN + canonicalPath(p)))].sort();
+  const urls = [...new Set(paths.filter(p => !['index.html', 'contact/index.html'].includes(p)).map(p => ORIGIN + canonicalPath(p)))].sort();
   if (urls.length > 50000) throw new Error('Split the sitemap before publishing more than 50,000 URLs.');
   return '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + urls.map(url => `  <url><loc>${escape(url)}</loc></url>`).join('\n') + '\n</urlset>\n';
 }

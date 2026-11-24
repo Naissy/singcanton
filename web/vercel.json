@@ -44,6 +44,21 @@
       "source": "/song/jan-ngo-siu/index.html",
       "destination": "/song/yan-ngo-siu/index.html",
       "permanent": true
+    },
+    {
+      "source": "/contact",
+      "destination": "/about/#contact",
+      "permanent": true
+    },
+    {
+      "source": "/contact/",
+      "destination": "/about/#contact",
+      "permanent": true
+    },
+    {
+      "source": "/contact/index.html",
+      "destination": "/about/#contact",
+      "permanent": true
     }
   ],
   "buildCommand": "node seo-build.mjs",
