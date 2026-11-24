@@ -1,4 +1,4 @@
-/* The approved music palette applies only to the homepage/catalog and lyric pages. */
+/* Shared light and dark palette for the catalog, learning, and about pages. */
 html[data-site-theme] {
   --music-page:#edf2e9; --music-surface:#f7faf2; --music-ink:#123c32; --music-muted:#526e64;
   --music-accent:#195c45; --music-soft:#dce9d8; --music-line:#215a3629;
@@ -9,7 +9,7 @@ html[data-site-theme="dark"] {
   --music-accent:#d0e8b2; --music-soft:#1d4034; --music-line:#a2d7c32b;
   color-scheme:dark;
 }
-html[data-site-theme] body:is(.music-home,.learning-page) {
+html[data-site-theme] body:is(.music-home,.learning-page,.site-info-page) {
   --bg:var(--music-page); --surface:var(--music-surface); --ink:var(--music-ink); --muted:var(--music-muted); --sub:var(--music-muted);
   --accent:var(--music-accent); --on-accent:var(--music-page); --soft:var(--music-soft); --border:var(--music-line); --line:var(--music-line);
   --g:#237a57; --g-hover:#185f43; --g-text:var(--music-accent); --hov:var(--music-soft); --white:var(--music-surface);

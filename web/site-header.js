@@ -17,7 +17,7 @@
     script.dataset.siteTypographyScript = ''; document.head.append(script);
   }
 
-  const musicPage = ['songs/', 'song/', 'learn/'].some(path => location.pathname.startsWith(new URL(path, base).pathname));
+  const musicPage = ['songs/', 'song/', 'learn/', 'about/'].some(path => location.pathname.startsWith(new URL(path, base).pathname));
   function setMusicTheme(theme, persist = true) {
     const selected = theme === 'light' ? 'light' : 'dark';
     document.documentElement.dataset.siteTheme = selected;
@@ -34,8 +34,11 @@
     let saved = 'dark';
     try { saved = localStorage.getItem('singcanton:music-theme') || saved; } catch (_) {}
     setMusicTheme(saved, false);
-    const sheet = document.createElement('link'); sheet.rel = 'stylesheet';
-    sheet.href = new URL('music-theme.css', base).href; document.head.append(sheet);
+    if (!document.querySelector('[data-music-theme-style]')) {
+      const sheet = document.createElement('link'); sheet.rel = 'stylesheet';
+      sheet.href = new URL('music-theme.css', base).href; sheet.dataset.musicThemeStyle = '';
+      document.head.append(sheet);
+    }
     window.addEventListener('storage', event => { if (event.key === 'singcanton:music-theme') setMusicTheme(event.newValue, false); });
   }
 
