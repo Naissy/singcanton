@@ -13,7 +13,7 @@
 
 `web/seo-meta.mjs` 提供共享规则。`web/seo-build.mjs` 只处理正式页面的 head 元信息，保留正文、歌词数据和播放逻辑。已有隐式 head 的完整歌曲目录会补全 head/body 标签。
 
-`web/vercel.json` 增加 `buildCommand: node seo-build.mjs`，部署根目录仍是 `web/`。该步骤遍历部署中实际存在的歌曲页，生成 `sitemap.xml` 和 `robots.txt`。无须依赖手工更新歌曲列表或固定数量，也不会使用截断的 GitHub 文件清单生成站点地图。
+`web/vercel.json` 增加 `buildCommand: node seo-build.mjs` 和 `outputDirectory: .`，部署根目录仍是 `web/`。该步骤遍历部署中实际存在的歌曲页，生成 `sitemap.xml` 和 `robots.txt`。无须依赖手工更新歌曲列表或固定数量，也不会使用截断的 GitHub 文件清单生成站点地图。
 
 网站维护分支的 `tools/build.mjs` 在输出 HTML 前使用同一规则，覆盖标准模板及旧版 shell。模板中的基础标题同时改为新品牌。生成器修改保存在针对最新正式分支的候选补丁中；当前工作区不包含该维护分支的完整生成器，不能把不同分支的源码混合后直接发布。
 
@@ -43,7 +43,7 @@ node web/seo-build.mjs --check
 - 本地 321 个页面完成处理，第二次运行无差异。原有 319 页正文保持一致；新增关于与联系页面。
 - 最新正式分支的代表页面完成同样检查；生成器用标准页、旧 shell、歌曲库及完整目录的最小数据验证了构建、`--check` 和 `--only`。
 - 未下载并重建正式库全部 5,000 首歌曲；部署构建会对完整源文件执行同一处理。
-- Vercel 团队连接已恢复。尚未发布本次 Preview 或 Production；浏览器验收待匹配版本的 Preview。
+- Vercel 团队连接已恢复，完整部署源码的 5,010 个页面完成 SEO 处理。首次 Preview 因默认输出目录为 public 而停止；已明确配置当前目录为输出位置。浏览器验收以匹配最终版本且 Ready 的 Preview 为准。
 
 ## Release notes
 
