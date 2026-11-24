@@ -1,4 +1,5 @@
 import fs from 'node:fs';
+import {applySeo} from '../web/seo-meta.mjs';
 import path from 'node:path';
 import {renderLibrary, renderCatalog} from './library-page.mjs';
 import {fileURLToPath} from 'node:url';
@@ -117,7 +118,8 @@ outputs.push([path.join(output, 'songs/index.html'), libraryHtml]);
 outputs.push([path.join(output, 'songs/songs.json'), JSON.stringify(ordered.map(item => item.library), null, 2) + '\n']);
 
 let mismatches = 0;
-for (const [filename, html] of outputs) {
+for (const [filename, original] of outputs) {
+  const html = filename.endsWith('.html') ? applySeo(original, path.relative(output, filename).split(path.sep).join('/')) : original;
   if (check) {
     if (!fs.existsSync(filename) || !fs.readFileSync(filename).equals(Buffer.from(html))) {
       console.error(`Mismatch: ${path.relative(root, filename)}`);

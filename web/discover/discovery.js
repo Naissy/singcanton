@@ -81,7 +81,7 @@
   function artistPage(host,data,name) {
     const a=data.artists.find(a=>a.name===normalize(name));
     if(!a){host.append(node('h1','','找不到這位歌手'),link('查看全部歌手',url('artists/'),'text-link'));return;}
-    document.title=`${a.name} · 歌手檔案 · SingCanton`;
+    document.title=`粤唱粤识 SingCanton · ${a.name} · 歌手档案`;
     const hero=node('section','profile-hero');hero.append(portrait(a));const intro=node('div');intro.append(node('p','discovery-kicker','ARTIST PROFILE'),node('h1','',a.name),node('p','',a.bio),node('p','style-tags',a.styles.join(' / ')),node('p','discovery-note',`${a.own.length} 首本站收錄`));hero.append(intro);host.append(hero);
     const reps=heading('代表作品');
     const titles=a.representatives || a.own.slice(0,3).map(song=>({title:song.title,slug:song.slug}));

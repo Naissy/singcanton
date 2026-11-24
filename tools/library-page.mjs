@@ -31,5 +31,5 @@ export function renderLibrary(template, catalog, links, collections, profiles) {
 }
 
 export function renderCatalog(links) {
-  return '<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>完整歌曲目录 · SingCanton</title><link rel="stylesheet" href="library.css"><main class="library-wrap"><a href="./">返回歌曲库</a><h1>完整歌曲目录</h1><section class="static-song-links">' + links.join('\n') + '</section></main></html>\n';
+  return '<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>粤唱粤识 SingCanton · 完整歌曲目录</title><link rel="stylesheet" href="library.css"><link rel="stylesheet" href="../site-header.css"></head><body><header class="library-top"><div class="library-wrap library-nav"><a class="library-brand" href="./"><img src="../logo.png" width="165" height="49" alt="粤唱粤识 SingCanton"></a></div></header><main class="library-wrap"><a href="./">返回歌曲库</a><h1>完整歌曲目录</h1><section class="static-song-links">' + links.join('\n') + '</section></main><script src="../script-switcher.js" defer></script></body></html>\n';
 }

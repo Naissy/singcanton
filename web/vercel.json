@@ -45,5 +45,6 @@
       "destination": "/song/yan-ngo-siu/index.html",
       "permanent": true
     }
-  ]
+  ],
+  "buildCommand": "node seo-build.mjs"
 }

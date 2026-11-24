@@ -69,3 +69,31 @@
   .site-header .site-header-inner { column-gap: 8px; padding-inline: 12px; }
 }
 @media (hover: none) { .site-header .script-switcher button { min-height: 44px; } }
+
+/* Expanded navigation keeps contact and GitHub available at every width. */
+:root .site-header.site-header-expanded[data-site-header] .site-header-inner { max-width: 1280px; gap: 16px; }
+:root .site-header.site-header-expanded[data-site-header] .site-header-links { gap: 16px; }
+.site-header .site-header-github { display: inline-flex; flex: none; align-items: center; justify-content: center; width: 44px; min-height: 44px; border-radius: 10px; }
+.site-header .site-header-github:hover { background: rgba(127, 127, 127, .12); }
+.site-header .site-header-github svg { display: block; }
+@media (max-width: 1100px) {
+  :root .site-header.site-header-expanded[data-site-header] .site-header-inner { display: grid; grid-template-columns: auto minmax(0, 1fr) auto auto auto auto; gap: 8px 12px; padding-block: 8px 12px; }
+  :root .site-header.site-header-expanded[data-site-header] .site-header-brand { grid-column: 1 / 3; grid-row: 1; }
+  :root .site-header.site-header-expanded[data-site-header] .site-font-select { grid-column: 3; grid-row: 1; justify-self: end; }
+  :root .site-header.site-header-expanded[data-site-header] .script-switcher { grid-column: 4; grid-row: 1; margin: 0; }
+  :root .site-header.site-header-expanded[data-site-header] .music-theme-toggle { grid-column: 5; grid-row: 1; }
+  :root .site-header.site-header-expanded[data-site-header] .site-header-github { grid-column: 6; grid-row: 1; }
+  :root .site-header.site-header-expanded[data-site-header] .site-header-links { grid-column: 1 / 3; grid-row: 2; margin: 0; }
+  :root .site-header.site-header-expanded[data-site-header] .site-header-search-form { grid-column: 3 / -1; grid-row: 2; width: 100%; max-width: none; margin: 0; }
+}
+@media (max-width: 700px) {
+  :root .site-header.site-header-expanded[data-site-header] .site-header-inner { grid-template-columns: minmax(0, 1fr) auto auto auto; gap: 6px 8px; padding-inline: 12px; }
+  :root .site-header.site-header-expanded[data-site-header] .site-header-brand { grid-column: 1; grid-row: 1; }
+  :root .site-header.site-header-expanded[data-site-header] .site-header-brand img { width: 42px; height: 42px; object-fit: cover; object-position: left; }
+  :root .site-header.site-header-expanded[data-site-header] .script-switcher { grid-column: 2; grid-row: 1; }
+  :root .site-header.site-header-expanded[data-site-header] .music-theme-toggle { grid-column: 3; grid-row: 1; }
+  :root .site-header.site-header-expanded[data-site-header] .site-header-github { grid-column: 4; grid-row: 1; justify-self: end; }
+  :root .site-header.site-header-expanded[data-site-header] .site-header-links { grid-column: 1 / -1; grid-row: 2; flex-wrap: wrap; gap: 4px 24px; font-size: 14px; }
+  :root .site-header.site-header-expanded[data-site-header] .site-header-search-form { grid-column: 1 / 4; grid-row: 3; }
+  :root .site-header.site-header-expanded[data-site-header] .site-font-select { grid-column: 4; grid-row: 3; width: 70px; min-width: 0; padding-inline: 4px; }
+}
