@@ -13,25 +13,20 @@
     const script = document.createElement('script'); script.src = new URL('site-typography.js', base).href;
     script.dataset.siteTypographyScript = ''; document.head.append(script);
   }
-  const stylesheet = document.createElement('link');
-  stylesheet.rel = 'stylesheet';
-  stylesheet.href = new URL('script-switcher.css', base).href;
-  document.head.append(stylesheet);
-
-  const headerStyle = document.createElement('link');
-  headerStyle.rel = 'stylesheet';
-  headerStyle.href = new URL('site-header.css', base).href;
-  document.head.append(headerStyle);
-  const headerReady = new Promise(resolve => {
-    const headerScript = document.createElement('script');
-    headerScript.src = new URL('site-header.js', base).href;
-    headerScript.onload = () => {
-      if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', resolve, { once: true });
+  function ensureStyle(marker, file) {
+    if (document.querySelector(`[${marker}]`)) return;
+    const style = document.createElement('link'); style.rel = 'stylesheet';
+    style.href = new URL(file, base).href; style.setAttribute(marker, ''); document.head.append(style);
+  }
+  ensureStyle('data-script-switcher-style', 'script-switcher.css');
+  ensureStyle('data-site-header-style', 'site-header.css');
+  const headerReady = document.querySelector('[data-site-header]') ? Promise.resolve() : new Promise(resolve => {
+    const script = document.createElement('script'); script.src = new URL('site-header.js', base).href;
+    script.onload = () => {
+      if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', resolve, {once:true});
       else resolve();
     };
-    // Keep the original navigation and script switcher usable on load failure.
-    headerScript.onerror = resolve;
-    document.head.append(headerScript);
+    script.onerror = resolve; document.head.append(script);
   });
 
   const key = 'singcanton-script';
@@ -93,13 +88,13 @@
     const nav = document.querySelector('.site-header-inner, .library-nav, .top .nav');
     let buttons = [];
     if (nav) {
-      const group = document.createElement('div');
+      const group = nav.querySelector('[data-script-switcher]') || document.createElement('div');
       group.className = 'script-switcher';
       group.dataset.scriptSwitcher = '';
       group.setAttribute('role', 'group');
       group.setAttribute('aria-label', '简繁文字切换');
       for (const [value, label] of [['simplified', '简体'], ['traditional', '繁體']]) {
-        const button = document.createElement('button');
+        const button = group.querySelector(`[data-mode="${value}"]`) || document.createElement('button');
         button.type = 'button';
         button.textContent = label;
         button.dataset.mode = value;

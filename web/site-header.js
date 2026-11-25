@@ -17,7 +17,7 @@
     script.dataset.siteTypographyScript = ''; document.head.append(script);
   }
 
-  const musicPage = ['songs/', 'song/', 'learn/', 'about/'].some(path => location.pathname.startsWith(new URL(path, base).pathname));
+  const musicPage = document.body?.classList.contains('music-home') || ['songs/', 'song/', 'learn/', 'about/'].some(path => location.pathname.startsWith(new URL(path, base).pathname));
   function setMusicTheme(theme, persist = true) {
     const selected = theme === 'light' ? 'light' : 'dark';
     document.documentElement.dataset.siteTheme = selected;
@@ -43,7 +43,17 @@
   }
 
   function mount() {
-    if (document.querySelector('[data-site-header]')) return;
+    const existing = document.querySelector('[data-site-header]');
+    if (existing) {
+      if (existing.dataset.headerBound) return;
+      existing.dataset.headerBound = 'true';
+      const theme = existing.querySelector('[data-music-theme]');
+      if (theme) theme.addEventListener('click', () => setMusicTheme(document.documentElement.dataset.siteTheme === 'dark' ? 'light' : 'dark'));
+      if (musicPage) setMusicTheme(document.documentElement.dataset.siteTheme, false);
+      if (existing.querySelector('#library-search')) existing.querySelector('form').addEventListener('submit', event => event.preventDefault());
+      window.SingCantonTypography?.select(document.documentElement.dataset.siteFont, false);
+      return;
+    }
     const previous = document.querySelector('header.library-top, header.top');
     if (!previous) return;
     const librarySearch = previous.querySelector('#library-search');

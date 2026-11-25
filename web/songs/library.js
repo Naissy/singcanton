@@ -410,6 +410,7 @@
   function render() {
     moodBar.replaceChildren(chip('全部',!state.mood,() => setState({mood:''})));
     for (const [value,label] of Object.entries(MOODS)) moodBar.append(chip(label,state.mood === value,() => setState({mood:state.mood === value ? '' : value}),value));
+    document.documentElement.dataset.libraryView = state.results ? 'results' : 'home';
     intro.hidden = state.results;
     document.body.classList.toggle('music-home-view', !state.results);
     moodBar.hidden = !state.results;

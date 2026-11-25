@@ -1,6 +1,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import {fileURLToPath} from 'node:url';
+import {createHomeShell} from './home-shell.mjs';
 import {applySeo, pageMetadata, sitemap, ORIGIN} from './seo-meta.mjs';
 
 const args = process.argv.slice(2);
@@ -16,6 +17,7 @@ for (const dir of ['song', 'artists']) {
     if (entry.isDirectory() && /^[a-z0-9-]+$/.test(entry.name)) files.push(`${dir}/${entry.name}/index.html`);
   }
 }
+const homeShell = createHomeShell(root);
 let changes = 0, scanned = 0;
 const publicPaths = [];
 function write(relative, content) {
@@ -31,7 +33,7 @@ for (const relative of [...new Set(files)].sort()) {
   const html = fs.readFileSync(filename, 'utf8');
   const metadata = pageMetadata(html, relative);
   if (!metadata) continue;
-  const updated = applySeo(html, relative);
+  const updated = applySeo(relative === 'songs/index.html' ? homeShell(html) : html, relative);
   scanned++;
   write(relative, updated);
   if (!metadata.privatePage && !metadata.redirect && !/<meta\b[^>]*name=["']robots["'][^>]*content=["'][^"']*noindex/i.test(updated)) publicPaths.push(relative);
