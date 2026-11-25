@@ -17,7 +17,7 @@ for (const dir of ['song', 'artists']) {
     if (entry.isDirectory() && /^[a-z0-9-]+$/.test(entry.name)) files.push(`${dir}/${entry.name}/index.html`);
   }
 }
-const homeShell = createHomeShell(root);
+let homeShell;
 let changes = 0, scanned = 0;
 const publicPaths = [];
 function write(relative, content) {
@@ -33,7 +33,8 @@ for (const relative of [...new Set(files)].sort()) {
   const html = fs.readFileSync(filename, 'utf8');
   const metadata = pageMetadata(html, relative);
   if (!metadata) continue;
-  const updated = applySeo(relative === 'songs/index.html' ? homeShell(html) : html, relative);
+  const isHome = relative === 'songs/index.html' && /<body[^>]*class=["'][^"']*\bmusic-home\b/.test(html);
+  const updated = applySeo(isHome ? (homeShell ||= createHomeShell(root))(html) : html, relative);
   scanned++;
   write(relative, updated);
   if (!metadata.privatePage && !metadata.redirect && !/<meta\b[^>]*name=["']robots["'][^>]*content=["'][^"']*noindex/i.test(updated)) publicPaths.push(relative);
