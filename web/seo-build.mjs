@@ -37,6 +37,8 @@ for (const relative of [...new Set(files)].sort()) {
   const updated = applySeo(isHome ? (homeShell ||= createHomeShell(root))(html) : html, relative);
   scanned++;
   write(relative, updated);
+  // Serve the finished homepage directly; filesystem routes precede Vercel rewrites.
+  if (isHome) write('index.html', updated);
   if (!metadata.privatePage && !metadata.redirect && !/<meta\b[^>]*name=["']robots["'][^>]*content=["'][^"']*noindex/i.test(updated)) publicPaths.push(relative);
 }
 write('sitemap.xml', sitemap(publicPaths));

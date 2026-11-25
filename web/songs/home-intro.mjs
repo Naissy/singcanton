@@ -12,7 +12,7 @@ if (host) {
     const button = host.querySelector('.record-switcher').children[index] || document.createElement('button'); button.type = 'button';
     button.setAttribute('aria-label', `试听《${song.title}》`); button.setAttribute('title', song.title);
     const img = document.createElement('img'); img.src = song.cover; img.alt = ''; img.width = 40; img.height = 40;
-    if (!button.firstElementChild) button.append(img); button.addEventListener('click', () => select(index)); host.querySelector('.record-switcher').append(button); return button;
+    if (!button.firstElementChild) button.append(img); button.addEventListener('click', () => select(index)); if (button.parentNode !== host.querySelector('.record-switcher')) host.querySelector('.record-switcher').append(button); return button;
   });
   function focus(unit) {
     const digit = Number(unit.jyutping.slice(-1)), [from, to] = pitches[digit - 1];

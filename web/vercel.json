@@ -62,15 +62,5 @@
     }
   ],
   "buildCommand": "node seo-build.mjs",
-  "outputDirectory": ".",
-  "rewrites": [
-    {
-      "source": "/",
-      "destination": "/songs/index.html"
-    },
-    {
-      "source": "/index.html",
-      "destination": "/songs/index.html"
-    }
-  ]
+  "outputDirectory": "."
 }

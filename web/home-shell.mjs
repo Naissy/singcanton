@@ -36,9 +36,13 @@ export function createHomeShell(root) {
   const scripts = ['site-typography.js','site-header.js','script-switcher.js'].map(file => `<script defer src="${asset(file)}"${file==='site-typography.js'?' data-site-typography-script':''}></script>`).join('\n');
   const head = `<!-- home-shell:start -->\n${init}\n${styles}\n${scripts}\n<style>
     html[data-library-view] #static-song-links{display:none}
+    html[data-library-view="home"] #library-app{min-height:100vh}
     html[data-library-view="home"] #library-moods,html[data-library-view="results"] .library-intro{display:none}
     html[data-script="traditional"] .site-header .script-switcher [data-mode="traditional"],html[data-script="simplified"] .site-header .script-switcher [data-mode="simplified"]{background:var(--music-accent);color:var(--music-page)}
     html[data-script="traditional"] .site-header .script-switcher [data-mode="simplified"],html[data-script="simplified"] .site-header .script-switcher [data-mode="traditional"]{background:transparent;color:inherit}
+    @media(min-width:1101px){.music-home .home-pronunciation{min-height:480px}}
+    @media(min-width:851px) and (max-width:1100px){.music-home .home-pronunciation{min-height:440px}}
+    @media(max-width:700px){.music-home .site-header .site-header-inner{grid-template-rows:48px 44px 44px}}
   </style>\n<!-- home-shell:end -->`;
   return html => {
     let result = html.replace(/<!-- home-shell:start -->[\s\S]*?<!-- home-shell:end -->\s*/g,'')

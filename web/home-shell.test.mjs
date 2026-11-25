@@ -3,6 +3,9 @@ import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import {fileURLToPath} from 'node:url';
 import vm from 'node:vm';
+import path from 'node:path';
+import os from 'node:os';
+import {spawnSync} from 'node:child_process';
 import {createHomeShell} from './home-shell.mjs';
 
 const root = fileURLToPath(new URL('.', import.meta.url));
@@ -27,4 +30,17 @@ test('preferences and query view are known before the body is parsed', () => {
     assert.equal(document.documentElement.dataset.siteFont, unavailable?'sans':'song');
     assert.equal(document.documentElement.dataset.libraryView, 'results');
   }
+});
+
+test('deployment serves the built homepage at the root without a redirect', t => {
+  const dir=fs.mkdtempSync(path.join(os.tmpdir(),'singcanton-home-'));
+  t.after(()=>fs.rmSync(dir,{recursive:true,force:true}));
+  fs.mkdirSync(path.join(dir,'songs'));
+  for(const file of ['songs/index.html','site-header.js','site-typography.js','script-switcher.js','site-header.css','site-typography.css','script-switcher.css','music-theme.css']) fs.copyFileSync(path.join(root,file),path.join(dir,file));
+  fs.writeFileSync(path.join(dir,'index.html'),'<html><head><title>Old</title></head><body><script>location.replace("songs/")</script></body></html>');
+  const run=spawnSync(process.execPath,[path.join(root,'seo-build.mjs'),'--root',dir],{encoding:'utf8'});
+  assert.equal(run.status,0,run.stderr);
+  const home=fs.readFileSync(path.join(dir,'index.html'),'utf8');
+  assert.equal(home,fs.readFileSync(path.join(dir,'songs/index.html'),'utf8'));
+  assert.doesNotMatch(home,/location\.replace|http-equiv="refresh"/);
 });
