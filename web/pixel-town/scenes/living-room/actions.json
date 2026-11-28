@@ -1,0 +1,218 @@
+{
+  "version": 1,
+  "masterSha256": "6a063af33a8dd2a104d3eab7b08137e341df60d8bf175d07d02dc56242ccf005",
+  "actions": [
+    {
+      "id": "curtains",
+      "objectIds": [
+        "curtain_left",
+        "curtain_right",
+        "window"
+      ],
+      "markerObjectId": "curtain_right",
+      "label": "窗簾",
+      "jyutping": "coeng1 lim4",
+      "point": {
+        "x": 985,
+        "y": 225
+      },
+      "initial": "open",
+      "changed": "closed",
+      "transitions": [
+        {
+          "id": "close-curtains",
+          "from": "open",
+          "to": "closed",
+          "phrase": "拉埋窗簾",
+          "jyutping": "laai1 maai4 coeng1 lim4",
+          "meaning": "拉上窗帘"
+        },
+        {
+          "id": "open-curtains",
+          "from": "closed",
+          "to": "open",
+          "phrase": "拉開窗簾",
+          "jyutping": "laai1 hoi1 coeng1 lim4",
+          "meaning": "拉开窗帘"
+        }
+      ],
+      "patch": {
+        "asset": "action-states/curtains-closed.png",
+        "mask": "action-states/curtains-closed-mask.png",
+        "bbox": {
+          "x": 556,
+          "y": 108,
+          "width": 381,
+          "height": 290
+        },
+        "quality": "generated-needs-review"
+      }
+    },
+    {
+      "id": "lamp",
+      "objectIds": [
+        "lamp_side"
+      ],
+      "label": "枱燈",
+      "jyutping": "toi2 dang1",
+      "point": {
+        "x": 173,
+        "y": 364
+      },
+      "initial": "on",
+      "changed": "off",
+      "transitions": [
+        {
+          "id": "lamp-off",
+          "from": "on",
+          "to": "off",
+          "phrase": "熄燈",
+          "jyutping": "sik1 dang1",
+          "meaning": "关灯"
+        },
+        {
+          "id": "lamp-on",
+          "from": "off",
+          "to": "on",
+          "phrase": "開燈",
+          "jyutping": "hoi1 dang1",
+          "meaning": "开灯"
+        }
+      ],
+      "patch": {
+        "asset": "action-states/lamp-off.png",
+        "mask": "action-states/lamp-off-mask.png",
+        "bbox": {
+          "x": 121,
+          "y": 359,
+          "width": 111,
+          "height": 131
+        },
+        "quality": "generated-needs-review"
+      }
+    },
+    {
+      "id": "television",
+      "objectIds": [
+        "tv_screen"
+      ],
+      "label": "電視",
+      "jyutping": "din6 si6",
+      "point": {
+        "x": 1538,
+        "y": 310
+      },
+      "initial": "on",
+      "changed": "off",
+      "transitions": [
+        {
+          "id": "tv-off",
+          "from": "on",
+          "to": "off",
+          "phrase": "閂電視",
+          "jyutping": "saan1 din6 si6",
+          "meaning": "关电视"
+        },
+        {
+          "id": "tv-on",
+          "from": "off",
+          "to": "on",
+          "phrase": "開電視",
+          "jyutping": "hoi1 din6 si6",
+          "meaning": "开电视"
+        }
+      ],
+      "patch": {
+        "asset": "action-states/television-off.png",
+        "mask": "action-states/television-off-mask.png",
+        "bbox": {
+          "x": 1422,
+          "y": 237,
+          "width": 251,
+          "height": 180
+        },
+        "quality": "generated-needs-review"
+      }
+    },
+    {
+      "id": "door",
+      "objectIds": [
+        "door"
+      ],
+      "label": "門",
+      "jyutping": "mun4",
+      "point": {
+        "x": 49,
+        "y": 515
+      },
+      "initial": "closed",
+      "changed": "open",
+      "transitions": [
+        {
+          "id": "door-open",
+          "from": "closed",
+          "to": "open",
+          "phrase": "開門",
+          "jyutping": "hoi1 mun4",
+          "meaning": "开门"
+        },
+        {
+          "id": "door-close",
+          "from": "open",
+          "to": "closed",
+          "phrase": "閂門",
+          "jyutping": "saan1 mun4",
+          "meaning": "关门"
+        }
+      ],
+      "patch": {
+        "asset": "action-states/door-open.png",
+        "mask": "action-states/door-open-mask.png",
+        "bbox": {
+          "x": 0,
+          "y": 6,
+          "width": 94,
+          "height": 880
+        },
+        "quality": "generated-needs-review"
+      }
+    },
+    {
+      "id": "diffuser",
+      "objectIds": [
+        "diffuser_left"
+      ],
+      "label": "香薰",
+      "jyutping": "hoeng1 fan1",
+      "point": {
+        "x": 218,
+        "y": 470
+      },
+      "initial": "idle",
+      "changed": "smelling",
+      "durationMs": 2600,
+      "transitions": [
+        {
+          "id": "smell-fragrance",
+          "from": "idle",
+          "to": "smelling",
+          "phrase": "聞香薰",
+          "jyutping": "man4 hoeng1 fan1",
+          "meaning": "闻一闻香薰"
+        }
+      ],
+      "note": "Aroma lines are a visual learning cue, not steam or a powered diffuser.",
+      "patch": {
+        "asset": "action-states/diffuser-aroma.png",
+        "mask": "action-states/diffuser-aroma-mask.png",
+        "bbox": {
+          "x": 214,
+          "y": 415,
+          "width": 13,
+          "height": 11
+        },
+        "quality": "generated-needs-review"
+      }
+    }
+  ]
+}

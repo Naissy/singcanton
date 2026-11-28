@@ -1,0 +1,14 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="description" content="走进粤语像素客厅，和妈妈聊天，点物件学粤语。每句附中文、粤拼、声调与发音。"><link rel="canonical" href="https://singcanton.com/pixel-town/"><meta name="theme-color" content="#ead5ad"><title>粤语像素小镇 · SingCanton 粤唱粤识</title><link rel="stylesheet" href="/pixel-town/style.css"><script type="module" src="/pixel-town/scenes/engine/asset-debug.js"></script></head>
+<body>
+<main id="asset-viewport"><p class="loading">正在打开客厅…</p></main>
+<header class="game-header"><a class="back-button" href="/learn/" aria-label="返回场景课程">‹</a><div class="room-sign"><span>SINGCANTON</span><h1>家 · 客廳</h1></div><button id="reset-scene" class="round-button" aria-label="恢复客厅原样">↺</button></header>
+<div class="discovery-hud"><span>小发现</span><div class="discovery-meter"><i id="discovery-fill"></i></div><b id="discovery-count">0 / 47</b></div>
+<button id="chat-with-mom" class="mom-shortcut"><span aria-hidden="true">···</span> 找妈妈</button>
+<div class="scene-hint" id="scene-hint">左右拖动探索 · 点圆点，发现粤语</div>
+<div class="repair-warning" id="repair-warning" hidden>补底草稿 · 移开物件后会露出待人工修补区域</div>
+<nav class="game-tabs" aria-label="客厅探索"><button id="toggle-markers" aria-pressed="true"><span>◎</span>探索</button><button data-panel="actions"><span>☞</span>小任务</button><button data-panel="objects"><span>⌕</span>寻物簿</button><button data-panel="journal"><span>▤<i id="journal-count">0</i></span>手账</button><button data-panel="settings"><span>☷</span>设置</button></nav>
+<dialog id="asset-panel" aria-labelledby="panel-title"><div class="panel-top"><span class="binding-dot" aria-hidden="true"></span><h2 id="panel-title">客厅小发现</h2><button id="close-panel" aria-label="合上手账">合</button></div><div id="panel-content"></div></dialog>
+<p id="asset-status" role="status" aria-live="polite"></p>
+</body></html>

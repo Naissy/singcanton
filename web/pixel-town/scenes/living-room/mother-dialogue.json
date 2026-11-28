@@ -1,0 +1,594 @@
+{
+  "version": 1,
+  "npc": {
+    "id": "mother",
+    "name": "媽媽",
+    "jyutping": "maa4 maa1",
+    "image": "npcs/mother.png",
+    "bbox": {
+      "x": 1090,
+      "y": 272,
+      "width": 220,
+      "height": 520
+    },
+    "anchor": {
+      "x": 110,
+      "y": 520
+    },
+    "zIndex": 55,
+    "initialFocusX": 1175
+  },
+  "openingPhraseId": "home",
+  "dialogue": {
+    "id": "mother-homecoming",
+    "npcId": "mother",
+    "startNodeId": "welcome",
+    "nodes": [
+      {
+        "id": "welcome",
+        "phraseId": "welcome",
+        "choices": [
+          {
+            "id": "good",
+            "phraseId": "reply-good",
+            "nextNodeId": "good"
+          },
+          {
+            "id": "tired",
+            "phraseId": "reply-tired",
+            "nextNodeId": "tired"
+          },
+          {
+            "id": "unhappy",
+            "phraseId": "reply-unhappy",
+            "nextNodeId": "unhappy"
+          }
+        ],
+        "end": false
+      },
+      {
+        "id": "good",
+        "phraseId": "good-ask",
+        "choices": [
+          {
+            "id": "watch",
+            "phraseId": "good-tv",
+            "nextNodeId": "good-tv"
+          },
+          {
+            "id": "chat",
+            "phraseId": "good-talk",
+            "nextNodeId": "good-chat"
+          }
+        ],
+        "end": false
+      },
+      {
+        "id": "good-tv",
+        "phraseId": "good-end-tv",
+        "choices": [
+          {
+            "id": "news",
+            "phraseId": "good-program",
+            "nextNodeId": "good-end"
+          }
+        ],
+        "end": false
+      },
+      {
+        "id": "good-chat",
+        "phraseId": "good-share",
+        "choices": [
+          {
+            "id": "story",
+            "phraseId": "good-story",
+            "nextNodeId": "good-share-end"
+          }
+        ],
+        "end": false
+      },
+      {
+        "id": "good-end",
+        "phraseId": "good-end",
+        "choices": [],
+        "end": true
+      },
+      {
+        "id": "good-share-end",
+        "phraseId": "good-share-end",
+        "choices": [],
+        "end": true
+      },
+      {
+        "id": "tired",
+        "phraseId": "tired-ask",
+        "choices": [
+          {
+            "id": "water",
+            "phraseId": "tired-water",
+            "nextNodeId": "water"
+          },
+          {
+            "id": "blanket",
+            "phraseId": "tired-blanket",
+            "nextNodeId": "blanket"
+          }
+        ],
+        "end": false
+      },
+      {
+        "id": "water",
+        "phraseId": "water-reply",
+        "choices": [
+          {
+            "id": "thanks",
+            "phraseId": "thanks",
+            "nextNodeId": "tired-end"
+          }
+        ],
+        "end": false
+      },
+      {
+        "id": "blanket",
+        "phraseId": "blanket-reply",
+        "choices": [
+          {
+            "id": "thanks",
+            "phraseId": "thanks",
+            "nextNodeId": "tired-end"
+          }
+        ],
+        "end": false
+      },
+      {
+        "id": "tired-end",
+        "phraseId": "tired-end",
+        "choices": [],
+        "end": true
+      },
+      {
+        "id": "unhappy",
+        "phraseId": "unhappy-ask",
+        "choices": [
+          {
+            "id": "share",
+            "phraseId": "unhappy-share",
+            "nextNodeId": "comfort"
+          },
+          {
+            "id": "rest",
+            "phraseId": "unhappy-rest",
+            "nextNodeId": "space"
+          }
+        ],
+        "end": false
+      },
+      {
+        "id": "comfort",
+        "phraseId": "comfort",
+        "choices": [
+          {
+            "id": "better",
+            "phraseId": "feel-better",
+            "nextNodeId": "unhappy-end"
+          }
+        ],
+        "end": false
+      },
+      {
+        "id": "space",
+        "phraseId": "space",
+        "choices": [
+          {
+            "id": "thanks",
+            "phraseId": "rest-thanks",
+            "nextNodeId": "unhappy-end"
+          }
+        ],
+        "end": false
+      },
+      {
+        "id": "unhappy-end",
+        "phraseId": "unhappy-end",
+        "choices": [],
+        "end": true
+      }
+    ]
+  },
+  "phrases": [
+    {
+      "id": "home",
+      "cantonese": "媽，我返嚟喇。",
+      "jyutping": "maa1 ngo5 faan1 lai4 laa3",
+      "translation": "妈，我回来了。",
+      "wordIds": [],
+      "audio": {
+        "kind": "syllables",
+        "locale": "yue-HK",
+        "jyutping": "maa1 ngo5 faan1 lai4 laa3"
+      },
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "welcome",
+      "cantonese": "返嚟喇？今日返工點呀？",
+      "jyutping": "faan1 lai4 laa3 gam1 jat6 faan1 gung1 dim2 aa3",
+      "translation": "回来啦？今天上班怎么样？",
+      "wordIds": [],
+      "audio": {
+        "kind": "syllables",
+        "locale": "yue-HK",
+        "jyutping": "faan1 lai4 laa3 gam1 jat6 faan1 gung1 dim2 aa3"
+      },
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "reply-good",
+      "cantonese": "幾順利呀，做完晒啲嘢。",
+      "jyutping": "gei2 seon6 lei6 aa3 zou6 jyun4 saai3 di1 je5",
+      "translation": "挺顺利的，把事情都做完了。",
+      "wordIds": [],
+      "audio": {
+        "kind": "syllables",
+        "locale": "yue-HK",
+        "jyutping": "gei2 seon6 lei6 aa3 zou6 jyun4 saai3 di1 je5"
+      },
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "reply-tired",
+      "cantonese": "今日好多嘢做，有啲攰。",
+      "jyutping": "gam1 jat6 hou2 do1 je5 zou6 jau5 di1 gui6",
+      "translation": "今天事情很多，有点累。",
+      "wordIds": [],
+      "audio": {
+        "kind": "syllables",
+        "locale": "yue-HK",
+        "jyutping": "gam1 jat6 hou2 do1 je5 zou6 jau5 di1 gui6"
+      },
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "reply-unhappy",
+      "cantonese": "今日有啲唔開心。",
+      "jyutping": "gam1 jat6 jau5 di1 m4 hoi1 sam1",
+      "translation": "今天有点不开心。",
+      "wordIds": [],
+      "audio": {
+        "kind": "syllables",
+        "locale": "yue-HK",
+        "jyutping": "gam1 jat6 jau5 di1 m4 hoi1 sam1"
+      },
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "good-ask",
+      "cantonese": "咁就好喇！想唔想一齊睇電視？",
+      "jyutping": "gam2 zau6 hou2 laa3 soeng2 m4 soeng2 jat1 cai4 tai2 din6 si6",
+      "translation": "那就好！想不想一起看电视？",
+      "wordIds": [],
+      "audio": {
+        "kind": "syllables",
+        "locale": "yue-HK",
+        "jyutping": "gam2 zau6 hou2 laa3 soeng2 m4 soeng2 jat1 cai4 tai2 din6 si6"
+      },
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "good-tv",
+      "cantonese": "好呀，我陪你睇一陣。",
+      "jyutping": "hou2 aa3 ngo5 pui4 nei5 tai2 jat1 zan6",
+      "translation": "好呀，我陪你看一会儿。",
+      "wordIds": [],
+      "audio": {
+        "kind": "syllables",
+        "locale": "yue-HK",
+        "jyutping": "hou2 aa3 ngo5 pui4 nei5 tai2 jat1 zan6"
+      },
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "good-talk",
+      "cantonese": "我想同你傾吓偈先。",
+      "jyutping": "ngo5 soeng2 tung4 nei5 king1 haa5 gai2 sin1",
+      "translation": "我想先和你聊聊天。",
+      "wordIds": [],
+      "audio": {
+        "kind": "syllables",
+        "locale": "yue-HK",
+        "jyutping": "ngo5 soeng2 tung4 nei5 king1 haa5 gai2 sin1"
+      },
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "good-end-tv",
+      "cantonese": "好呀，坐埋嚟啦。你想睇咩呀？",
+      "jyutping": "hou2 aa3 co5 maai4 lai4 laa1 nei5 soeng2 tai2 me1 aa3",
+      "translation": "好呀，坐过来吧。你想看什么？",
+      "wordIds": [],
+      "audio": {
+        "kind": "syllables",
+        "locale": "yue-HK",
+        "jyutping": "hou2 aa3 co5 maai4 lai4 laa1 nei5 soeng2 tai2 me1 aa3"
+      },
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "good-program",
+      "cantonese": "睇新聞啦。",
+      "jyutping": "tai2 san1 man4 laa1",
+      "translation": "看新闻吧。",
+      "wordIds": [],
+      "audio": {
+        "kind": "syllables",
+        "locale": "yue-HK",
+        "jyutping": "tai2 san1 man4 laa1"
+      },
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "good-end",
+      "cantonese": "好，我開電視，你坐低先啦。",
+      "jyutping": "hou2 ngo5 hoi1 din6 si6 nei5 co5 dai1 sin1 laa1",
+      "translation": "好，我开电视，你先坐下吧。",
+      "wordIds": [],
+      "audio": {
+        "kind": "syllables",
+        "locale": "yue-HK",
+        "jyutping": "hou2 ngo5 hoi1 din6 si6 nei5 co5 dai1 sin1 laa1"
+      },
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "good-share",
+      "cantonese": "好呀，今日有咩開心事呀？",
+      "jyutping": "hou2 aa3 gam1 jat6 jau5 me1 hoi1 sam1 si6 aa3",
+      "translation": "好呀，今天有什么开心的事？",
+      "wordIds": [],
+      "audio": {
+        "kind": "syllables",
+        "locale": "yue-HK",
+        "jyutping": "hou2 aa3 gam1 jat6 jau5 me1 hoi1 sam1 si6 aa3"
+      },
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "good-story",
+      "cantonese": "同事幫咗我好多。",
+      "jyutping": "tung4 si6 bong1 zo2 ngo5 hou2 do1",
+      "translation": "同事帮了我很多。",
+      "wordIds": [],
+      "audio": {
+        "kind": "syllables",
+        "locale": "yue-HK",
+        "jyutping": "tung4 si6 bong1 zo2 ngo5 hou2 do1"
+      },
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "good-share-end",
+      "cantonese": "有人幫手真係好，記得多謝人哋呀。",
+      "jyutping": "jau5 jan4 bong1 sau2 zan1 hai6 hou2 gei3 dak1 do1 ze6 jan4 dei6 aa3",
+      "translation": "有人帮忙真好，记得谢谢别人呀。",
+      "wordIds": [],
+      "audio": {
+        "kind": "syllables",
+        "locale": "yue-HK",
+        "jyutping": "jau5 jan4 bong1 sau2 zan1 hai6 hou2 gei3 dak1 do1 ze6 jan4 dei6 aa3"
+      },
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "tired-ask",
+      "cantonese": "辛苦晒喇，坐低抖吓先啦。",
+      "jyutping": "san1 fu2 saai3 laa3 co5 dai1 tau2 haa5 sin1 laa1",
+      "translation": "辛苦了，先坐下来休息一下吧。",
+      "wordIds": [],
+      "audio": {
+        "kind": "syllables",
+        "locale": "yue-HK",
+        "jyutping": "san1 fu2 saai3 laa3 co5 dai1 tau2 haa5 sin1 laa1"
+      },
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "tired-water",
+      "cantonese": "媽，我想飲杯水。",
+      "jyutping": "maa1 ngo5 soeng2 jam2 bui1 seoi2",
+      "translation": "妈，我想喝杯水。",
+      "wordIds": [],
+      "audio": {
+        "kind": "syllables",
+        "locale": "yue-HK",
+        "jyutping": "maa1 ngo5 soeng2 jam2 bui1 seoi2"
+      },
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "tired-blanket",
+      "cantonese": "有啲凍，幫我攞張毛氈呀。",
+      "jyutping": "jau5 di1 dung3 bong1 ngo5 lo2 zoeng1 mou4 zin1 aa3",
+      "translation": "有点冷，帮我拿一条毯子吧。",
+      "wordIds": [],
+      "audio": {
+        "kind": "syllables",
+        "locale": "yue-HK",
+        "jyutping": "jau5 di1 dung3 bong1 ngo5 lo2 zoeng1 mou4 zin1 aa3"
+      },
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "water-reply",
+      "cantonese": "好，我斟杯暖水畀你。",
+      "jyutping": "hou2 ngo5 zam1 bui1 nyun5 seoi2 bei2 nei5",
+      "translation": "好，我给你倒杯温水。",
+      "wordIds": [],
+      "audio": {
+        "kind": "syllables",
+        "locale": "yue-HK",
+        "jyutping": "hou2 ngo5 zam1 bui1 nyun5 seoi2 bei2 nei5"
+      },
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "blanket-reply",
+      "cantonese": "好，冚住張毛氈，唔好凍親呀。",
+      "jyutping": "hou2 kam2 zyu6 zoeng1 mou4 zin1 m4 hou2 dung3 can1 aa3",
+      "translation": "好，盖上毯子，别着凉了。",
+      "wordIds": [],
+      "audio": {
+        "kind": "syllables",
+        "locale": "yue-HK",
+        "jyutping": "hou2 kam2 zyu6 zoeng1 mou4 zin1 m4 hou2 dung3 can1 aa3"
+      },
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "thanks",
+      "cantonese": "唔該晒，媽。",
+      "jyutping": "m4 goi1 saai3 maa1",
+      "translation": "谢谢你，妈。",
+      "wordIds": [],
+      "audio": {
+        "kind": "syllables",
+        "locale": "yue-HK",
+        "jyutping": "m4 goi1 saai3 maa1"
+      },
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "tired-end",
+      "cantonese": "唔使客氣，抖夠先再做嘢啦。",
+      "jyutping": "m4 sai2 haak3 hei3 tau2 gau3 sin1 zoi3 zou6 je5 laa1",
+      "translation": "不用客气，休息够了再做事吧。",
+      "wordIds": [],
+      "audio": {
+        "kind": "syllables",
+        "locale": "yue-HK",
+        "jyutping": "m4 sai2 haak3 hei3 tau2 gau3 sin1 zoi3 zou6 je5 laa1"
+      },
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "unhappy-ask",
+      "cantonese": "想唔想講吓？我聽你講。",
+      "jyutping": "soeng2 m4 soeng2 gong2 haa5 ngo5 teng1 nei5 gong2",
+      "translation": "想不想说说？我听你说。",
+      "wordIds": [],
+      "audio": {
+        "kind": "syllables",
+        "locale": "yue-HK",
+        "jyutping": "soeng2 m4 soeng2 gong2 haa5 ngo5 teng1 nei5 gong2"
+      },
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "unhappy-share",
+      "cantonese": "今日做錯咗嘢，有啲唔開心。",
+      "jyutping": "gam1 jat6 zou6 co3 zo2 je5 jau5 di1 m4 hoi1 sam1",
+      "translation": "今天做错了事，有点不开心。",
+      "wordIds": [],
+      "audio": {
+        "kind": "syllables",
+        "locale": "yue-HK",
+        "jyutping": "gam1 jat6 zou6 co3 zo2 je5 jau5 di1 m4 hoi1 sam1"
+      },
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "unhappy-rest",
+      "cantonese": "我想靜一陣，遲啲再講。",
+      "jyutping": "ngo5 soeng2 zing6 jat1 zan6 ci4 di1 zoi3 gong2",
+      "translation": "我想安静一会儿，晚一点再说。",
+      "wordIds": [],
+      "audio": {
+        "kind": "syllables",
+        "locale": "yue-HK",
+        "jyutping": "ngo5 soeng2 zing6 jat1 zan6 ci4 di1 zoi3 gong2"
+      },
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "comfort",
+      "cantonese": "唔緊要，慢慢嚟，我陪住你。",
+      "jyutping": "m4 gan2 jiu3 maan6 maan6 lai4 ngo5 pui4 zyu6 nei5",
+      "translation": "没关系，慢慢来，我陪着你。",
+      "wordIds": [],
+      "audio": {
+        "kind": "syllables",
+        "locale": "yue-HK",
+        "jyutping": "m4 gan2 jiu3 maan6 maan6 lai4 ngo5 pui4 zyu6 nei5"
+      },
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "space",
+      "cantonese": "好呀，你抖吓先，想講就叫我。",
+      "jyutping": "hou2 aa3 nei5 tau2 haa5 sin1 soeng2 gong2 zau6 giu3 ngo5",
+      "translation": "好呀，你先休息，想说的时候就叫我。",
+      "wordIds": [],
+      "audio": {
+        "kind": "syllables",
+        "locale": "yue-HK",
+        "jyutping": "hou2 aa3 nei5 tau2 haa5 sin1 soeng2 gong2 zau6 giu3 ngo5"
+      },
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "feel-better",
+      "cantonese": "多謝你聽我講，我舒服啲喇。",
+      "jyutping": "do1 ze6 nei5 teng1 ngo5 gong2 ngo5 syu1 fuk6 di1 laa3",
+      "translation": "谢谢你听我说，我舒服一点了。",
+      "wordIds": [],
+      "audio": {
+        "kind": "syllables",
+        "locale": "yue-HK",
+        "jyutping": "do1 ze6 nei5 teng1 ngo5 gong2 ngo5 syu1 fuk6 di1 laa3"
+      },
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "rest-thanks",
+      "cantonese": "好呀，唔該晒，媽。",
+      "jyutping": "hou2 aa3 m4 goi1 saai3 maa1",
+      "translation": "好呀，谢谢你，妈。",
+      "wordIds": [],
+      "audio": {
+        "kind": "syllables",
+        "locale": "yue-HK",
+        "jyutping": "hou2 aa3 m4 goi1 saai3 maa1"
+      },
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "unhappy-end",
+      "cantonese": "我喺度㗎，有咩事都可以同我講。",
+      "jyutping": "ngo5 hai2 dou6 gaa3 jau5 me1 si6 dou1 ho2 ji5 tung4 ngo5 gong2",
+      "translation": "我在这里，有什么事都可以跟我说。",
+      "wordIds": [],
+      "audio": {
+        "kind": "syllables",
+        "locale": "yue-HK",
+        "jyutping": "ngo5 hai2 dou6 gaa3 jau5 me1 si6 dou1 ho2 ji5 tung4 ngo5 gong2"
+      },
+      "reviewStatus": "draft"
+    }
+  ],
+  "branches": [
+    {
+      "id": "good",
+      "label": "今天很顺利",
+      "objectId": "tv_screen"
+    },
+    {
+      "id": "tired",
+      "label": "有点累了",
+      "objectId": "throw"
+    },
+    {
+      "id": "unhappy",
+      "label": "有点不开心",
+      "objectId": "sofa"
+    }
+  ]
+}

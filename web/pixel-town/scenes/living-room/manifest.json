@@ -1,0 +1,3874 @@
+{
+  "schemaVersion": 1,
+  "sceneId": "living-room-master",
+  "version": 2,
+  "canvas": {
+    "width": 1774,
+    "height": 887
+  },
+  "coordinateSystem": "source-pixels-top-left",
+  "master": {
+    "asset": "reference.png",
+    "source": "assets/source/living-room-master.png",
+    "sha256": "6a063af33a8dd2a104d3eab7b08137e341df60d8bf175d07d02dc56242ccf005"
+  },
+  "base": "layers/base.png",
+  "unfilledBase": "layers/base-unfilled.png",
+  "removalMask": "masks/removal-union.png",
+  "baseQuality": "needs-review",
+  "initialFocus": {
+    "x": 835,
+    "y": 444
+  },
+  "layerSlots": [
+    {
+      "id": "base",
+      "zIndex": 10
+    },
+    {
+      "id": "screen",
+      "zIndex": 20
+    },
+    {
+      "id": "sprites",
+      "zIndex": 30
+    },
+    {
+      "id": "future-character",
+      "zIndex": 35,
+      "enabled": false,
+      "assets": [],
+      "requires": "approved character assets and foreground occlusion masks"
+    },
+    {
+      "id": "foreground",
+      "zIndex": 40,
+      "enabled": false,
+      "assets": []
+    },
+    {
+      "id": "effects",
+      "zIndex": 50,
+      "enabled": false,
+      "assets": []
+    },
+    {
+      "id": "hotspots",
+      "zIndex": 60
+    }
+  ],
+  "futureOcclusion": {
+    "foregroundObjectIds": [
+      "coffee_table",
+      "ottoman"
+    ],
+    "note": "Static art remains baked. No character rendering or NPC behaviour is implemented; create visible-pixel foreground mattes before enabling the reserved character slot."
+  },
+  "objects": [
+    {
+      "id": "tv_screen",
+      "number": 1,
+      "vocabularyId": "television",
+      "label": "電視",
+      "category": "dynamic",
+      "mode": "sprite",
+      "asset": "states/tv-original.png",
+      "mask": "masks/tv-original.png",
+      "bbox": {
+        "x": 1422,
+        "y": 237,
+        "width": 251,
+        "height": 180
+      },
+      "anchor": {
+        "x": 0,
+        "y": 170
+      },
+      "zIndex": 20,
+      "hotspot": {
+        "type": "polygon",
+        "points": [
+          [
+            1422,
+            252
+          ],
+          [
+            1673,
+            237
+          ],
+          [
+            1673,
+            335
+          ],
+          [
+            1664,
+            335
+          ],
+          [
+            1662,
+            340
+          ],
+          [
+            1662,
+            351
+          ],
+          [
+            1665,
+            355
+          ],
+          [
+            1657,
+            355
+          ],
+          [
+            1651,
+            354
+          ],
+          [
+            1645,
+            354
+          ],
+          [
+            1643,
+            357
+          ],
+          [
+            1645,
+            362
+          ],
+          [
+            1651,
+            366
+          ],
+          [
+            1651,
+            368
+          ],
+          [
+            1646,
+            370
+          ],
+          [
+            1641,
+            372
+          ],
+          [
+            1637,
+            376
+          ],
+          [
+            1633,
+            378
+          ],
+          [
+            1633,
+            382
+          ],
+          [
+            1638,
+            384
+          ],
+          [
+            1645,
+            382
+          ],
+          [
+            1650,
+            383
+          ],
+          [
+            1654,
+            386
+          ],
+          [
+            1656,
+            390
+          ],
+          [
+            1651,
+            390
+          ],
+          [
+            1645,
+            391
+          ],
+          [
+            1640,
+            392
+          ],
+          [
+            1636,
+            396
+          ],
+          [
+            1634,
+            400
+          ],
+          [
+            1634,
+            406
+          ],
+          [
+            1637,
+            408
+          ],
+          [
+            1641,
+            404
+          ],
+          [
+            1646,
+            401
+          ],
+          [
+            1650,
+            401
+          ],
+          [
+            1657,
+            398
+          ],
+          [
+            1658,
+            399
+          ],
+          [
+            1656,
+            403
+          ],
+          [
+            1655,
+            408
+          ],
+          [
+            1655,
+            413
+          ],
+          [
+            1650,
+            414
+          ],
+          [
+            1647,
+            416
+          ],
+          [
+            1645,
+            417
+          ],
+          [
+            1422,
+            407
+          ]
+        ]
+      },
+      "states": {
+        "original": "states/tv-original.png"
+      },
+      "defaultState": "original",
+      "quality": "needs-review",
+      "sourcePixels": "unmodified",
+      "maskMethod": "manual-polygon-pixel-centres-no-feather",
+      "visiblePixelCount": 40234,
+      "movementReady": false,
+      "debugMovable": false,
+      "screenQuad": [
+        [
+          1422,
+          252
+        ],
+        [
+          1673,
+          237
+        ],
+        [
+          1673,
+          419
+        ],
+        [
+          1422,
+          407
+        ]
+      ],
+      "repair": {
+        "type": "solid",
+        "color": [
+          34,
+          43,
+          55
+        ],
+        "note": "Screen interior only; neutral opaque backing, not a recovered reflection or a finished off-state.",
+        "status": "draft-needs-review",
+        "removalMask": "removal-masks/tv-original.png"
+      },
+      "notes": "Visible screen patch only. Flower overlap is retained in the base. Conservative boundary excludes the foreground flowers; narrow occluded screen slivers remain in base and need manual review; original TV presenters remain embedded programme pixels, not NPCs."
+    },
+    {
+      "id": "soundbar",
+      "number": 2,
+      "vocabularyId": "soundbar",
+      "label": "音響",
+      "category": "dynamic",
+      "mode": "sprite",
+      "asset": "sprites/soundbar.png",
+      "mask": "masks/soundbar.png",
+      "bbox": {
+        "x": 1470,
+        "y": 451,
+        "width": 126,
+        "height": 36
+      },
+      "anchor": {
+        "x": 64,
+        "y": 35
+      },
+      "zIndex": 30,
+      "hotspot": {
+        "type": "polygon",
+        "points": [
+          [
+            1470,
+            458
+          ],
+          [
+            1473,
+            453
+          ],
+          [
+            1480,
+            451
+          ],
+          [
+            1588,
+            460
+          ],
+          [
+            1595,
+            464
+          ],
+          [
+            1596,
+            480
+          ],
+          [
+            1591,
+            484
+          ],
+          [
+            1576,
+            487
+          ],
+          [
+            1471,
+            475
+          ]
+        ]
+      },
+      "states": {
+        "original": "sprites/soundbar.png"
+      },
+      "defaultState": "original",
+      "quality": "reconstructed",
+      "sourcePixels": "unmodified",
+      "maskMethod": "manual-polygon-pixel-centres-no-feather",
+      "visiblePixelCount": 3233,
+      "movementReady": false,
+      "debugMovable": false,
+      "repair": {
+        "type": "clone",
+        "dx": 0,
+        "dy": -19,
+        "note": "Copies adjacent cabinet-top pixels. The original wood surface behind the soundbar is unknown.",
+        "status": "draft-needs-review",
+        "removalMask": "removal-masks/soundbar.png"
+      },
+      "notes": "Single original soundbar, including its visible contact edge. No invented paired speakers."
+    },
+    {
+      "id": "laptop",
+      "number": 3,
+      "vocabularyId": "laptop",
+      "label": "手提電腦",
+      "category": "dynamic",
+      "mode": "sprite",
+      "asset": "sprites/laptop.png",
+      "mask": "masks/laptop.png",
+      "bbox": {
+        "x": 1063,
+        "y": 437,
+        "width": 92,
+        "height": 56
+      },
+      "anchor": {
+        "x": 48,
+        "y": 55
+      },
+      "zIndex": 30,
+      "hotspot": {
+        "type": "polygon",
+        "points": [
+          [
+            1097,
+            441
+          ],
+          [
+            1101,
+            438
+          ],
+          [
+            1152,
+            437
+          ],
+          [
+            1155,
+            441
+          ],
+          [
+            1146,
+            480
+          ],
+          [
+            1148,
+            483
+          ],
+          [
+            1142,
+            488
+          ],
+          [
+            1117,
+            493
+          ],
+          [
+            1098,
+            491
+          ],
+          [
+            1064,
+            484
+          ],
+          [
+            1063,
+            481
+          ],
+          [
+            1067,
+            478
+          ],
+          [
+            1091,
+            475
+          ]
+        ]
+      },
+      "states": {
+        "original": "sprites/laptop.png"
+      },
+      "defaultState": "original",
+      "quality": "needs-review",
+      "sourcePixels": "unmodified",
+      "maskMethod": "manual-polygon-pixel-centres-no-feather",
+      "visiblePixelCount": 3271,
+      "movementReady": false,
+      "debugMovable": false,
+      "repair": {
+        "type": "clone",
+        "dx": 85,
+        "dy": 24,
+        "note": "Draft patch from adjacent chaise fabric. Upper hidden background crosses furniture edges and cannot be recovered reliably.",
+        "status": "draft-needs-review",
+        "removalMask": "removal-masks/laptop.png"
+      },
+      "notes": "Visible open laptop only; hidden upholstery and side-table geometry require hand repair. No closed-laptop state."
+    },
+    {
+      "id": "pet_dog",
+      "number": 4,
+      "vocabularyId": "dog",
+      "label": "狗仔",
+      "category": "pet",
+      "mode": "sprite",
+      "asset": "sprites/pet-dog.png",
+      "mask": "masks/pet-dog.png",
+      "bbox": {
+        "x": 610,
+        "y": 548,
+        "width": 163,
+        "height": 138
+      },
+      "anchor": {
+        "x": 85,
+        "y": 134
+      },
+      "zIndex": 32,
+      "hotspot": {
+        "type": "polygon",
+        "points": [
+          [
+            614,
+            635
+          ],
+          [
+            617,
+            631
+          ],
+          [
+            620,
+            630
+          ],
+          [
+            622,
+            624
+          ],
+          [
+            625,
+            627
+          ],
+          [
+            627,
+            623
+          ],
+          [
+            631,
+            624
+          ],
+          [
+            635,
+            628
+          ],
+          [
+            640,
+            616
+          ],
+          [
+            646,
+            610
+          ],
+          [
+            651,
+            605
+          ],
+          [
+            657,
+            600
+          ],
+          [
+            668,
+            595
+          ],
+          [
+            678,
+            594
+          ],
+          [
+            678,
+            583
+          ],
+          [
+            682,
+            578
+          ],
+          [
+            683,
+            571
+          ],
+          [
+            686,
+            570
+          ],
+          [
+            687,
+            562
+          ],
+          [
+            690,
+            553
+          ],
+          [
+            695,
+            550
+          ],
+          [
+            701,
+            552
+          ],
+          [
+            711,
+            559
+          ],
+          [
+            718,
+            556
+          ],
+          [
+            729,
+            556
+          ],
+          [
+            740,
+            549
+          ],
+          [
+            745,
+            548
+          ],
+          [
+            750,
+            552
+          ],
+          [
+            753,
+            560
+          ],
+          [
+            756,
+            568
+          ],
+          [
+            761,
+            575
+          ],
+          [
+            760,
+            580
+          ],
+          [
+            765,
+            585
+          ],
+          [
+            764,
+            591
+          ],
+          [
+            769,
+            599
+          ],
+          [
+            768,
+            606
+          ],
+          [
+            772,
+            610
+          ],
+          [
+            770,
+            617
+          ],
+          [
+            771,
+            624
+          ],
+          [
+            767,
+            629
+          ],
+          [
+            768,
+            637
+          ],
+          [
+            763,
+            643
+          ],
+          [
+            764,
+            649
+          ],
+          [
+            761,
+            653
+          ],
+          [
+            767,
+            667
+          ],
+          [
+            773,
+            672
+          ],
+          [
+            773,
+            677
+          ],
+          [
+            770,
+            680
+          ],
+          [
+            762,
+            681
+          ],
+          [
+            752,
+            679
+          ],
+          [
+            746,
+            677
+          ],
+          [
+            745,
+            684
+          ],
+          [
+            738,
+            686
+          ],
+          [
+            728,
+            684
+          ],
+          [
+            721,
+            682
+          ],
+          [
+            710,
+            680
+          ],
+          [
+            701,
+            676
+          ],
+          [
+            689,
+            674
+          ],
+          [
+            679,
+            672
+          ],
+          [
+            669,
+            674
+          ],
+          [
+            660,
+            674
+          ],
+          [
+            651,
+            672
+          ],
+          [
+            641,
+            670
+          ],
+          [
+            634,
+            667
+          ],
+          [
+            625,
+            667
+          ],
+          [
+            617,
+            664
+          ],
+          [
+            612,
+            659
+          ],
+          [
+            610,
+            651
+          ],
+          [
+            611,
+            641
+          ]
+        ]
+      },
+      "states": {
+        "original": "sprites/pet-dog.png"
+      },
+      "defaultState": "original",
+      "quality": "needs-review",
+      "sourcePixels": "unmodified",
+      "maskMethod": "manual-polygon-pixel-centres-no-feather",
+      "visiblePixelCount": 14569,
+      "movementReady": false,
+      "debugMovable": true,
+      "repair": {
+        "type": "clone",
+        "dx": 4,
+        "dy": 64,
+        "note": "Draft neighbouring rug copy; grid alignment and sofa contact shadow require manual reconstruction.",
+        "status": "draft-needs-review",
+        "removalMask": "removal-masks/pet-dog.png"
+      },
+      "notes": "Original pose and visible fur only. Contact shadows are baked into edge pixels; movement is diagnostic, not production-ready animation."
+    },
+    {
+      "id": "pet_ball",
+      "number": 5,
+      "vocabularyId": "ball",
+      "label": "波",
+      "category": "dynamic",
+      "mode": "sprite",
+      "asset": "sprites/pet-ball.png",
+      "mask": "masks/pet-ball.png",
+      "bbox": {
+        "x": 773,
+        "y": 657,
+        "width": 27,
+        "height": 28
+      },
+      "anchor": {
+        "x": 14,
+        "y": 27
+      },
+      "zIndex": 33,
+      "hotspot": {
+        "type": "polygon",
+        "points": [
+          [
+            776,
+            666
+          ],
+          [
+            779,
+            660
+          ],
+          [
+            785,
+            657
+          ],
+          [
+            790,
+            658
+          ],
+          [
+            796,
+            662
+          ],
+          [
+            800,
+            669
+          ],
+          [
+            799,
+            676
+          ],
+          [
+            795,
+            682
+          ],
+          [
+            789,
+            685
+          ],
+          [
+            781,
+            684
+          ],
+          [
+            775,
+            680
+          ],
+          [
+            773,
+            673
+          ]
+        ]
+      },
+      "states": {
+        "original": "sprites/pet-ball.png"
+      },
+      "defaultState": "original",
+      "quality": "reconstructed",
+      "sourcePixels": "unmodified",
+      "maskMethod": "manual-polygon-pixel-centres-no-feather",
+      "visiblePixelCount": 552,
+      "movementReady": false,
+      "debugMovable": false,
+      "repair": {
+        "type": "clone",
+        "dx": 35,
+        "dy": 8,
+        "note": "Small neighbouring rug patch; check the local grid seam before movement.",
+        "status": "draft-needs-review",
+        "removalMask": "removal-masks/pet-ball.png"
+      },
+      "notes": "Ball is separate from the dog, with the original contact edge."
+    },
+    {
+      "id": "robot_vacuum",
+      "number": 6,
+      "vocabularyId": "robot-vacuum",
+      "label": "掃地機械人",
+      "category": "dynamic",
+      "mode": "sprite",
+      "asset": "sprites/robot-vacuum.png",
+      "mask": "masks/robot-vacuum.png",
+      "bbox": {
+        "x": 1381,
+        "y": 612,
+        "width": 126,
+        "height": 56
+      },
+      "anchor": {
+        "x": 65,
+        "y": 54
+      },
+      "zIndex": 34,
+      "hotspot": {
+        "type": "polygon",
+        "points": [
+          [
+            1384,
+            626
+          ],
+          [
+            1388,
+            621
+          ],
+          [
+            1400,
+            617
+          ],
+          [
+            1416,
+            614
+          ],
+          [
+            1433,
+            612
+          ],
+          [
+            1455,
+            613
+          ],
+          [
+            1473,
+            615
+          ],
+          [
+            1490,
+            619
+          ],
+          [
+            1502,
+            624
+          ],
+          [
+            1507,
+            629
+          ],
+          [
+            1507,
+            650
+          ],
+          [
+            1503,
+            656
+          ],
+          [
+            1495,
+            660
+          ],
+          [
+            1480,
+            664
+          ],
+          [
+            1457,
+            668
+          ],
+          [
+            1428,
+            667
+          ],
+          [
+            1408,
+            665
+          ],
+          [
+            1393,
+            661
+          ],
+          [
+            1383,
+            654
+          ],
+          [
+            1381,
+            648
+          ],
+          [
+            1382,
+            631
+          ]
+        ]
+      },
+      "states": {
+        "original": "sprites/robot-vacuum.png"
+      },
+      "defaultState": "original",
+      "quality": "reconstructed",
+      "sourcePixels": "unmodified",
+      "maskMethod": "manual-polygon-pixel-centres-no-feather",
+      "visiblePixelCount": 5930,
+      "movementReady": false,
+      "debugMovable": true,
+      "repair": {
+        "type": "clone",
+        "dx": -132,
+        "dy": 55,
+        "note": "Copies adjacent wood floor. Perspective, plank seams and the baked floor reflection need manual checking.",
+        "status": "draft-needs-review",
+        "removalMask": "removal-masks/robot-vacuum.png"
+      },
+      "notes": "Includes the visible lower blue contact edge. Broad floor reflection remains baked in the static base and is identified as an unresolved shadow region."
+    },
+    {
+      "id": "door",
+      "number": 7,
+      "vocabularyId": "door",
+      "label": "門",
+      "category": "architecture",
+      "mode": "hotspot-only",
+      "bbox": {
+        "x": 0,
+        "y": 5,
+        "width": 94,
+        "height": 881
+      },
+      "anchor": null,
+      "zIndex": 60,
+      "hotspot": {
+        "type": "polygon",
+        "points": [
+          [
+            0,
+            5
+          ],
+          [
+            94,
+            53
+          ],
+          [
+            91,
+            782
+          ],
+          [
+            18,
+            886
+          ],
+          [
+            0,
+            886
+          ]
+        ]
+      },
+      "quality": "verified",
+      "notes": "Original static pixels retained in base; identification is a draft content binding."
+    },
+    {
+      "id": "door_lock",
+      "number": 8,
+      "vocabularyId": "door-lock",
+      "label": "門鎖",
+      "category": "decor",
+      "mode": "hotspot-only",
+      "bbox": {
+        "x": 29,
+        "y": 467,
+        "width": 55,
+        "height": 141
+      },
+      "anchor": null,
+      "zIndex": 60,
+      "hotspot": {
+        "type": "polygon",
+        "points": [
+          [
+            29,
+            467
+          ],
+          [
+            84,
+            467
+          ],
+          [
+            84,
+            608
+          ],
+          [
+            29,
+            608
+          ]
+        ]
+      },
+      "quality": "verified",
+      "notes": "Original static pixels retained in base; identification is a draft content binding."
+    },
+    {
+      "id": "door_knot",
+      "number": 9,
+      "vocabularyId": "chinese-knot",
+      "label": "中國結",
+      "category": "decor",
+      "mode": "hotspot-only",
+      "bbox": {
+        "x": 8,
+        "y": 143,
+        "width": 61,
+        "height": 224
+      },
+      "anchor": null,
+      "zIndex": 60,
+      "hotspot": {
+        "type": "polygon",
+        "points": [
+          [
+            8,
+            143
+          ],
+          [
+            69,
+            143
+          ],
+          [
+            69,
+            367
+          ],
+          [
+            8,
+            367
+          ]
+        ]
+      },
+      "quality": "verified",
+      "notes": "Original static pixels retained in base; identification is a draft content binding."
+    },
+    {
+      "id": "keys",
+      "number": 10,
+      "vocabularyId": "keys",
+      "label": "鎖匙",
+      "category": "decor",
+      "mode": "hotspot-only",
+      "bbox": {
+        "x": 203,
+        "y": 251,
+        "width": 49,
+        "height": 88
+      },
+      "anchor": null,
+      "zIndex": 60,
+      "hotspot": {
+        "type": "polygon",
+        "points": [
+          [
+            203,
+            251
+          ],
+          [
+            252,
+            251
+          ],
+          [
+            252,
+            339
+          ],
+          [
+            203,
+            339
+          ]
+        ]
+      },
+      "quality": "verified",
+      "notes": "Original static pixels retained in base; identification is a draft content binding."
+    },
+    {
+      "id": "tote",
+      "number": 11,
+      "vocabularyId": "bag",
+      "label": "袋",
+      "category": "decor",
+      "mode": "hotspot-only",
+      "bbox": {
+        "x": 314,
+        "y": 250,
+        "width": 94,
+        "height": 159
+      },
+      "anchor": null,
+      "zIndex": 60,
+      "hotspot": {
+        "type": "polygon",
+        "points": [
+          [
+            314,
+            250
+          ],
+          [
+            408,
+            250
+          ],
+          [
+            408,
+            409
+          ],
+          [
+            314,
+            409
+          ]
+        ]
+      },
+      "quality": "verified",
+      "notes": "Original static pixels retained in base; identification is a draft content binding."
+    },
+    {
+      "id": "shelf_left",
+      "number": 12,
+      "vocabularyId": "wall-shelf",
+      "label": "層架",
+      "category": "furniture",
+      "mode": "hotspot-only",
+      "bbox": {
+        "x": 128,
+        "y": 202,
+        "width": 281,
+        "height": 30
+      },
+      "anchor": null,
+      "zIndex": 60,
+      "hotspot": {
+        "type": "polygon",
+        "points": [
+          [
+            128,
+            202
+          ],
+          [
+            409,
+            202
+          ],
+          [
+            409,
+            232
+          ],
+          [
+            128,
+            232
+          ]
+        ]
+      },
+      "quality": "verified",
+      "notes": "Original static pixels retained in base; identification is a draft content binding."
+    },
+    {
+      "id": "shelf_right_photos",
+      "number": 13,
+      "vocabularyId": "wall-shelf",
+      "label": "層架",
+      "category": "furniture",
+      "mode": "hotspot-only",
+      "bbox": {
+        "x": 1373,
+        "y": 176,
+        "width": 188,
+        "height": 30
+      },
+      "anchor": null,
+      "zIndex": 60,
+      "hotspot": {
+        "type": "polygon",
+        "points": [
+          [
+            1373,
+            176
+          ],
+          [
+            1561,
+            176
+          ],
+          [
+            1561,
+            206
+          ],
+          [
+            1373,
+            206
+          ]
+        ]
+      },
+      "quality": "verified",
+      "notes": "Original static pixels retained in base; identification is a draft content binding."
+    },
+    {
+      "id": "shelf_right_plant",
+      "number": 14,
+      "vocabularyId": "wall-shelf",
+      "label": "層架",
+      "category": "furniture",
+      "mode": "hotspot-only",
+      "bbox": {
+        "x": 1565,
+        "y": 134,
+        "width": 209,
+        "height": 38
+      },
+      "anchor": null,
+      "zIndex": 60,
+      "hotspot": {
+        "type": "polygon",
+        "points": [
+          [
+            1565,
+            134
+          ],
+          [
+            1774,
+            134
+          ],
+          [
+            1774,
+            172
+          ],
+          [
+            1565,
+            172
+          ]
+        ]
+      },
+      "quality": "verified",
+      "notes": "Original static pixels retained in base; identification is a draft content binding."
+    },
+    {
+      "id": "books_left",
+      "number": 15,
+      "vocabularyId": "book",
+      "label": "書",
+      "category": "decor",
+      "mode": "hotspot-only",
+      "bbox": {
+        "x": 140,
+        "y": 128,
+        "width": 168,
+        "height": 79
+      },
+      "anchor": null,
+      "zIndex": 60,
+      "hotspot": {
+        "type": "polygon",
+        "points": [
+          [
+            140,
+            128
+          ],
+          [
+            308,
+            128
+          ],
+          [
+            308,
+            207
+          ],
+          [
+            140,
+            207
+          ]
+        ]
+      },
+      "quality": "verified",
+      "notes": "Original static pixels retained in base; identification is a draft content binding."
+    },
+    {
+      "id": "radio",
+      "number": 16,
+      "vocabularyId": "radio",
+      "label": "收音機",
+      "category": "decor",
+      "mode": "hotspot-only",
+      "bbox": {
+        "x": 308,
+        "y": 146,
+        "width": 87,
+        "height": 60
+      },
+      "anchor": null,
+      "zIndex": 60,
+      "hotspot": {
+        "type": "polygon",
+        "points": [
+          [
+            308,
+            146
+          ],
+          [
+            395,
+            146
+          ],
+          [
+            395,
+            206
+          ],
+          [
+            308,
+            206
+          ]
+        ]
+      },
+      "quality": "verified",
+      "notes": "Original static pixels retained in base; identification is a draft content binding."
+    },
+    {
+      "id": "lamp_side",
+      "number": 17,
+      "vocabularyId": "table-lamp",
+      "label": "枱燈",
+      "category": "light",
+      "mode": "hotspot-only",
+      "bbox": {
+        "x": 121,
+        "y": 359,
+        "width": 110,
+        "height": 136
+      },
+      "anchor": null,
+      "zIndex": 60,
+      "hotspot": {
+        "type": "polygon",
+        "points": [
+          [
+            121,
+            359
+          ],
+          [
+            231,
+            359
+          ],
+          [
+            231,
+            495
+          ],
+          [
+            121,
+            495
+          ]
+        ]
+      },
+      "quality": "needs-review",
+      "notes": "Light and glow are baked in; no authentic off-state."
+    },
+    {
+      "id": "lamp_arc",
+      "number": 18,
+      "vocabularyId": "floor-lamp",
+      "label": "落地燈",
+      "category": "light",
+      "mode": "hotspot-only",
+      "bbox": {
+        "x": 433,
+        "y": 187,
+        "width": 202,
+        "height": 293
+      },
+      "anchor": null,
+      "zIndex": 60,
+      "hotspot": {
+        "type": "polygon",
+        "points": [
+          [
+            433,
+            480
+          ],
+          [
+            438,
+            315
+          ],
+          [
+            461,
+            250
+          ],
+          [
+            504,
+            208
+          ],
+          [
+            550,
+            187
+          ],
+          [
+            593,
+            187
+          ],
+          [
+            596,
+            210
+          ],
+          [
+            620,
+            221
+          ],
+          [
+            635,
+            250
+          ],
+          [
+            632,
+            275
+          ],
+          [
+            548,
+            279
+          ],
+          [
+            538,
+            260
+          ],
+          [
+            542,
+            234
+          ],
+          [
+            569,
+            213
+          ],
+          [
+            585,
+            208
+          ],
+          [
+            584,
+            195
+          ],
+          [
+            550,
+            196
+          ],
+          [
+            510,
+            214
+          ],
+          [
+            467,
+            258
+          ],
+          [
+            446,
+            320
+          ],
+          [
+            442,
+            480
+          ]
+        ]
+      },
+      "quality": "needs-review",
+      "notes": "Thin stem, translucent glow and flowers overlap; hotspot-only."
+    },
+    {
+      "id": "camera",
+      "number": 19,
+      "vocabularyId": "camera",
+      "label": "相機",
+      "category": "decor",
+      "mode": "hotspot-only",
+      "bbox": {
+        "x": 302,
+        "y": 429,
+        "width": 66,
+        "height": 48
+      },
+      "anchor": null,
+      "zIndex": 60,
+      "hotspot": {
+        "type": "polygon",
+        "points": [
+          [
+            302,
+            429
+          ],
+          [
+            368,
+            429
+          ],
+          [
+            368,
+            477
+          ],
+          [
+            302,
+            477
+          ]
+        ]
+      },
+      "quality": "verified",
+      "notes": "Original static pixels retained in base; identification is a draft content binding."
+    },
+    {
+      "id": "cat_ornament",
+      "number": 20,
+      "vocabularyId": "ornament",
+      "label": "招財貓",
+      "category": "decor",
+      "mode": "hotspot-only",
+      "bbox": {
+        "x": 367,
+        "y": 415,
+        "width": 56,
+        "height": 68
+      },
+      "anchor": null,
+      "zIndex": 60,
+      "hotspot": {
+        "type": "polygon",
+        "points": [
+          [
+            367,
+            415
+          ],
+          [
+            423,
+            415
+          ],
+          [
+            423,
+            483
+          ],
+          [
+            367,
+            483
+          ]
+        ]
+      },
+      "quality": "verified",
+      "notes": "Original static pixels retained in base; identification is a draft content binding."
+    },
+    {
+      "id": "diffuser_left",
+      "number": 21,
+      "vocabularyId": "diffuser",
+      "label": "香薰",
+      "category": "decor",
+      "mode": "hotspot-only",
+      "bbox": {
+        "x": 198,
+        "y": 412,
+        "width": 37,
+        "height": 81
+      },
+      "anchor": null,
+      "zIndex": 60,
+      "hotspot": {
+        "type": "polygon",
+        "points": [
+          [
+            198,
+            412
+          ],
+          [
+            235,
+            412
+          ],
+          [
+            235,
+            493
+          ],
+          [
+            198,
+            493
+          ]
+        ]
+      },
+      "quality": "needs-review",
+      "notes": "Small rods and glass detail need editorial review."
+    },
+    {
+      "id": "vase_left",
+      "number": 22,
+      "vocabularyId": "vase",
+      "label": "花樽",
+      "category": "decor",
+      "mode": "hotspot-only",
+      "bbox": {
+        "x": 246,
+        "y": 426,
+        "width": 48,
+        "height": 60
+      },
+      "anchor": null,
+      "zIndex": 60,
+      "hotspot": {
+        "type": "polygon",
+        "points": [
+          [
+            246,
+            426
+          ],
+          [
+            294,
+            426
+          ],
+          [
+            294,
+            486
+          ],
+          [
+            246,
+            486
+          ]
+        ]
+      },
+      "quality": "verified",
+      "notes": "Original static pixels retained in base; identification is a draft content binding."
+    },
+    {
+      "id": "flowers_left",
+      "number": 23,
+      "vocabularyId": "flower",
+      "label": "花",
+      "category": "decor",
+      "mode": "hotspot-only",
+      "bbox": {
+        "x": 227,
+        "y": 356,
+        "width": 82,
+        "height": 83
+      },
+      "anchor": null,
+      "zIndex": 60,
+      "hotspot": {
+        "type": "polygon",
+        "points": [
+          [
+            227,
+            356
+          ],
+          [
+            309,
+            356
+          ],
+          [
+            309,
+            439
+          ],
+          [
+            227,
+            439
+          ]
+        ]
+      },
+      "quality": "verified",
+      "notes": "Original static pixels retained in base; identification is a draft content binding."
+    },
+    {
+      "id": "side_cabinet",
+      "number": 24,
+      "vocabularyId": "cabinet",
+      "label": "櫃",
+      "category": "furniture",
+      "mode": "hotspot-only",
+      "bbox": {
+        "x": 109,
+        "y": 480,
+        "width": 348,
+        "height": 300
+      },
+      "anchor": null,
+      "zIndex": 60,
+      "hotspot": {
+        "type": "polygon",
+        "points": [
+          [
+            114,
+            480
+          ],
+          [
+            451,
+            482
+          ],
+          [
+            457,
+            718
+          ],
+          [
+            436,
+            741
+          ],
+          [
+            141,
+            762
+          ],
+          [
+            134,
+            780
+          ],
+          [
+            109,
+            771
+          ]
+        ]
+      },
+      "quality": "verified",
+      "notes": "Original static pixels retained in base; identification is a draft content binding."
+    },
+    {
+      "id": "flowers_entry",
+      "number": 25,
+      "vocabularyId": "flower",
+      "label": "花",
+      "category": "decor",
+      "mode": "hotspot-only",
+      "bbox": {
+        "x": 417,
+        "y": 329,
+        "width": 118,
+        "height": 130
+      },
+      "anchor": null,
+      "zIndex": 60,
+      "hotspot": {
+        "type": "polygon",
+        "points": [
+          [
+            417,
+            329
+          ],
+          [
+            535,
+            329
+          ],
+          [
+            535,
+            459
+          ],
+          [
+            417,
+            459
+          ]
+        ]
+      },
+      "quality": "verified",
+      "notes": "Original static pixels retained in base; identification is a draft content binding."
+    },
+    {
+      "id": "vase_entry",
+      "number": 26,
+      "vocabularyId": "vase",
+      "label": "花樽",
+      "category": "decor",
+      "mode": "hotspot-only",
+      "bbox": {
+        "x": 426,
+        "y": 429,
+        "width": 57,
+        "height": 127
+      },
+      "anchor": null,
+      "zIndex": 60,
+      "hotspot": {
+        "type": "polygon",
+        "points": [
+          [
+            426,
+            429
+          ],
+          [
+            483,
+            429
+          ],
+          [
+            483,
+            556
+          ],
+          [
+            426,
+            556
+          ]
+        ]
+      },
+      "quality": "verified",
+      "notes": "Original static pixels retained in base; identification is a draft content binding."
+    },
+    {
+      "id": "slippers_pink",
+      "number": 27,
+      "vocabularyId": "slippers",
+      "label": "拖鞋",
+      "category": "prop",
+      "mode": "hotspot-only",
+      "bbox": {
+        "x": 187,
+        "y": 763,
+        "width": 118,
+        "height": 72
+      },
+      "anchor": null,
+      "zIndex": 60,
+      "hotspot": {
+        "type": "polygon",
+        "points": [
+          [
+            187,
+            782
+          ],
+          [
+            200,
+            766
+          ],
+          [
+            223,
+            763
+          ],
+          [
+            242,
+            781
+          ],
+          [
+            249,
+            767
+          ],
+          [
+            270,
+            765
+          ],
+          [
+            287,
+            782
+          ],
+          [
+            305,
+            814
+          ],
+          [
+            292,
+            824
+          ],
+          [
+            255,
+            826
+          ],
+          [
+            233,
+            835
+          ],
+          [
+            209,
+            830
+          ],
+          [
+            194,
+            812
+          ]
+        ]
+      },
+      "quality": "verified",
+      "notes": "Original static pixels retained in base; identification is a draft content binding."
+    },
+    {
+      "id": "slippers_cream",
+      "number": 28,
+      "vocabularyId": "slippers",
+      "label": "拖鞋",
+      "category": "prop",
+      "mode": "hotspot-only",
+      "bbox": {
+        "x": 291,
+        "y": 751,
+        "width": 123,
+        "height": 69
+      },
+      "anchor": null,
+      "zIndex": 60,
+      "hotspot": {
+        "type": "polygon",
+        "points": [
+          [
+            291,
+            772
+          ],
+          [
+            306,
+            758
+          ],
+          [
+            331,
+            755
+          ],
+          [
+            346,
+            770
+          ],
+          [
+            352,
+            754
+          ],
+          [
+            371,
+            751
+          ],
+          [
+            391,
+            768
+          ],
+          [
+            414,
+            797
+          ],
+          [
+            409,
+            808
+          ],
+          [
+            372,
+            815
+          ],
+          [
+            340,
+            820
+          ],
+          [
+            311,
+            814
+          ]
+        ]
+      },
+      "quality": "verified",
+      "notes": "Original static pixels retained in base; identification is a draft content binding."
+    },
+    {
+      "id": "doormat",
+      "number": 29,
+      "vocabularyId": "doormat",
+      "label": "地墊",
+      "category": "furniture",
+      "mode": "hotspot-only",
+      "bbox": {
+        "x": 51,
+        "y": 769,
+        "width": 450,
+        "height": 113
+      },
+      "anchor": null,
+      "zIndex": 60,
+      "hotspot": {
+        "type": "polygon",
+        "points": [
+          [
+            100,
+            794
+          ],
+          [
+            414,
+            769
+          ],
+          [
+            501,
+            848
+          ],
+          [
+            51,
+            882
+          ]
+        ]
+      },
+      "quality": "verified",
+      "notes": "Original static pixels retained in base; identification is a draft content binding."
+    },
+    {
+      "id": "ceiling_lamp_left",
+      "number": 30,
+      "vocabularyId": "ceiling-lamp",
+      "label": "吊燈",
+      "category": "light",
+      "mode": "hotspot-only",
+      "bbox": {
+        "x": 112,
+        "y": 8,
+        "width": 164,
+        "height": 89
+      },
+      "anchor": null,
+      "zIndex": 60,
+      "hotspot": {
+        "type": "polygon",
+        "points": [
+          [
+            112,
+            8
+          ],
+          [
+            276,
+            8
+          ],
+          [
+            276,
+            97
+          ],
+          [
+            112,
+            97
+          ]
+        ]
+      },
+      "quality": "verified",
+      "notes": "Original static pixels retained in base; identification is a draft content binding."
+    },
+    {
+      "id": "ceiling_lamp_center",
+      "number": 31,
+      "vocabularyId": "ceiling-lamp",
+      "label": "吊燈",
+      "category": "light",
+      "mode": "hotspot-only",
+      "bbox": {
+        "x": 741,
+        "y": 16,
+        "width": 283,
+        "height": 80
+      },
+      "anchor": null,
+      "zIndex": 60,
+      "hotspot": {
+        "type": "polygon",
+        "points": [
+          [
+            741,
+            16
+          ],
+          [
+            1024,
+            16
+          ],
+          [
+            1024,
+            96
+          ],
+          [
+            741,
+            96
+          ]
+        ]
+      },
+      "quality": "needs-review",
+      "notes": "Retain original fixture; no new fan animation or invented blades."
+    },
+    {
+      "id": "curtain_left",
+      "number": 32,
+      "vocabularyId": "curtain",
+      "label": "窗簾",
+      "category": "architecture",
+      "mode": "hotspot-only",
+      "bbox": {
+        "x": 422,
+        "y": 76,
+        "width": 137,
+        "height": 338
+      },
+      "anchor": null,
+      "zIndex": 60,
+      "hotspot": {
+        "type": "polygon",
+        "points": [
+          [
+            422,
+            76
+          ],
+          [
+            559,
+            76
+          ],
+          [
+            559,
+            414
+          ],
+          [
+            422,
+            414
+          ]
+        ]
+      },
+      "quality": "needs-review",
+      "notes": "Translucent fabric and skyline are flattened together."
+    },
+    {
+      "id": "curtain_right",
+      "number": 33,
+      "vocabularyId": "curtain",
+      "label": "窗簾",
+      "category": "architecture",
+      "mode": "hotspot-only",
+      "bbox": {
+        "x": 935,
+        "y": 109,
+        "width": 160,
+        "height": 315
+      },
+      "anchor": null,
+      "zIndex": 60,
+      "hotspot": {
+        "type": "polygon",
+        "points": [
+          [
+            935,
+            109
+          ],
+          [
+            1095,
+            109
+          ],
+          [
+            1095,
+            424
+          ],
+          [
+            935,
+            424
+          ]
+        ]
+      },
+      "quality": "needs-review",
+      "notes": "Translucent fabric and skyline are flattened together."
+    },
+    {
+      "id": "window",
+      "number": 34,
+      "vocabularyId": "window",
+      "label": "窗",
+      "category": "architecture",
+      "mode": "hotspot-only",
+      "bbox": {
+        "x": 557,
+        "y": 103,
+        "width": 381,
+        "height": 303
+      },
+      "anchor": null,
+      "zIndex": 60,
+      "hotspot": {
+        "type": "polygon",
+        "points": [
+          [
+            558,
+            103
+          ],
+          [
+            937,
+            122
+          ],
+          [
+            938,
+            406
+          ],
+          [
+            557,
+            406
+          ]
+        ]
+      },
+      "quality": "verified",
+      "notes": "Original static pixels retained in base; identification is a draft content binding."
+    },
+    {
+      "id": "sofa",
+      "number": 35,
+      "vocabularyId": "sofa",
+      "label": "梳化",
+      "category": "furniture",
+      "mode": "hotspot-only",
+      "bbox": {
+        "x": 482,
+        "y": 396,
+        "width": 783,
+        "height": 244
+      },
+      "anchor": null,
+      "zIndex": 60,
+      "hotspot": {
+        "type": "polygon",
+        "points": [
+          [
+            482,
+            449
+          ],
+          [
+            520,
+            414
+          ],
+          [
+            606,
+            414
+          ],
+          [
+            661,
+            396
+          ],
+          [
+            879,
+            398
+          ],
+          [
+            1037,
+            405
+          ],
+          [
+            1067,
+            458
+          ],
+          [
+            1241,
+            492
+          ],
+          [
+            1265,
+            518
+          ],
+          [
+            1260,
+            583
+          ],
+          [
+            1238,
+            601
+          ],
+          [
+            1208,
+            604
+          ],
+          [
+            1188,
+            598
+          ],
+          [
+            608,
+            622
+          ],
+          [
+            589,
+            640
+          ],
+          [
+            574,
+            632
+          ],
+          [
+            574,
+            612
+          ],
+          [
+            487,
+            588
+          ]
+        ]
+      },
+      "quality": "verified",
+      "notes": "Original static pixels retained in base; identification is a draft content binding."
+    },
+    {
+      "id": "cushion_flower",
+      "number": 36,
+      "vocabularyId": "cushion",
+      "label": "咕𠱸",
+      "category": "decor",
+      "mode": "hotspot-only",
+      "bbox": {
+        "x": 578,
+        "y": 402,
+        "width": 151,
+        "height": 108
+      },
+      "anchor": null,
+      "zIndex": 60,
+      "hotspot": {
+        "type": "polygon",
+        "points": [
+          [
+            578,
+            402
+          ],
+          [
+            729,
+            402
+          ],
+          [
+            729,
+            510
+          ],
+          [
+            578,
+            510
+          ]
+        ]
+      },
+      "quality": "verified",
+      "notes": "Original static pixels retained in base; identification is a draft content binding."
+    },
+    {
+      "id": "cushion_green",
+      "number": 37,
+      "vocabularyId": "cushion",
+      "label": "咕𠱸",
+      "category": "decor",
+      "mode": "hotspot-only",
+      "bbox": {
+        "x": 691,
+        "y": 410,
+        "width": 113,
+        "height": 86
+      },
+      "anchor": null,
+      "zIndex": 60,
+      "hotspot": {
+        "type": "polygon",
+        "points": [
+          [
+            691,
+            410
+          ],
+          [
+            804,
+            410
+          ],
+          [
+            804,
+            496
+          ],
+          [
+            691,
+            496
+          ]
+        ]
+      },
+      "quality": "verified",
+      "notes": "Original static pixels retained in base; identification is a draft content binding."
+    },
+    {
+      "id": "cushion_check",
+      "number": 38,
+      "vocabularyId": "cushion",
+      "label": "咕𠱸",
+      "category": "decor",
+      "mode": "hotspot-only",
+      "bbox": {
+        "x": 783,
+        "y": 395,
+        "width": 118,
+        "height": 95
+      },
+      "anchor": null,
+      "zIndex": 60,
+      "hotspot": {
+        "type": "polygon",
+        "points": [
+          [
+            783,
+            395
+          ],
+          [
+            901,
+            395
+          ],
+          [
+            901,
+            490
+          ],
+          [
+            783,
+            490
+          ]
+        ]
+      },
+      "quality": "verified",
+      "notes": "Original static pixels retained in base; identification is a draft content binding."
+    },
+    {
+      "id": "throw",
+      "number": 39,
+      "vocabularyId": "blanket",
+      "label": "毛氈",
+      "category": "prop",
+      "mode": "hotspot-only",
+      "bbox": {
+        "x": 507,
+        "y": 447,
+        "width": 101,
+        "height": 179
+      },
+      "anchor": null,
+      "zIndex": 60,
+      "hotspot": {
+        "type": "polygon",
+        "points": [
+          [
+            511,
+            461
+          ],
+          [
+            555,
+            447
+          ],
+          [
+            608,
+            462
+          ],
+          [
+            603,
+            526
+          ],
+          [
+            569,
+            626
+          ],
+          [
+            507,
+            612
+          ]
+        ]
+      },
+      "quality": "verified",
+      "notes": "Original static pixels retained in base; identification is a draft content binding."
+    },
+    {
+      "id": "lamp_back",
+      "number": 40,
+      "vocabularyId": "table-lamp",
+      "label": "枱燈",
+      "category": "light",
+      "mode": "hotspot-only",
+      "bbox": {
+        "x": 1053,
+        "y": 307,
+        "width": 61,
+        "height": 116
+      },
+      "anchor": null,
+      "zIndex": 60,
+      "hotspot": {
+        "type": "polygon",
+        "points": [
+          [
+            1053,
+            307
+          ],
+          [
+            1114,
+            307
+          ],
+          [
+            1114,
+            423
+          ],
+          [
+            1053,
+            423
+          ]
+        ]
+      },
+      "quality": "verified",
+      "notes": "Original static pixels retained in base; identification is a draft content binding."
+    },
+    {
+      "id": "side_table",
+      "number": 41,
+      "vocabularyId": "side-table",
+      "label": "角几",
+      "category": "furniture",
+      "mode": "hotspot-only",
+      "bbox": {
+        "x": 1041,
+        "y": 413,
+        "width": 153,
+        "height": 76
+      },
+      "anchor": null,
+      "zIndex": 60,
+      "hotspot": {
+        "type": "polygon",
+        "points": [
+          [
+            1041,
+            413
+          ],
+          [
+            1194,
+            413
+          ],
+          [
+            1194,
+            489
+          ],
+          [
+            1041,
+            489
+          ]
+        ]
+      },
+      "quality": "verified",
+      "notes": "Original static pixels retained in base; identification is a draft content binding."
+    },
+    {
+      "id": "flowers_back",
+      "number": 42,
+      "vocabularyId": "flower",
+      "label": "花",
+      "category": "decor",
+      "mode": "hotspot-only",
+      "bbox": {
+        "x": 1086,
+        "y": 344,
+        "width": 109,
+        "height": 65
+      },
+      "anchor": null,
+      "zIndex": 60,
+      "hotspot": {
+        "type": "polygon",
+        "points": [
+          [
+            1086,
+            344
+          ],
+          [
+            1195,
+            344
+          ],
+          [
+            1195,
+            409
+          ],
+          [
+            1086,
+            409
+          ]
+        ]
+      },
+      "quality": "verified",
+      "notes": "Original static pixels retained in base; identification is a draft content binding."
+    },
+    {
+      "id": "vase_back",
+      "number": 43,
+      "vocabularyId": "vase",
+      "label": "花樽",
+      "category": "decor",
+      "mode": "hotspot-only",
+      "bbox": {
+        "x": 1105,
+        "y": 394,
+        "width": 80,
+        "height": 40
+      },
+      "anchor": null,
+      "zIndex": 60,
+      "hotspot": {
+        "type": "polygon",
+        "points": [
+          [
+            1105,
+            394
+          ],
+          [
+            1185,
+            394
+          ],
+          [
+            1185,
+            434
+          ],
+          [
+            1105,
+            434
+          ]
+        ]
+      },
+      "quality": "verified",
+      "notes": "Original static pixels retained in base; identification is a draft content binding."
+    },
+    {
+      "id": "wall_art",
+      "number": 44,
+      "vocabularyId": "picture",
+      "label": "掛畫",
+      "category": "decor",
+      "mode": "hotspot-only",
+      "bbox": {
+        "x": 1115,
+        "y": 175,
+        "width": 88,
+        "height": 146
+      },
+      "anchor": null,
+      "zIndex": 60,
+      "hotspot": {
+        "type": "polygon",
+        "points": [
+          [
+            1115,
+            175
+          ],
+          [
+            1203,
+            175
+          ],
+          [
+            1203,
+            321
+          ],
+          [
+            1115,
+            321
+          ]
+        ]
+      },
+      "quality": "verified",
+      "notes": "Original static pixels retained in base; identification is a draft content binding."
+    },
+    {
+      "id": "bookshelf",
+      "number": 45,
+      "vocabularyId": "bookshelf",
+      "label": "書架",
+      "category": "furniture",
+      "mode": "hotspot-only",
+      "bbox": {
+        "x": 1212,
+        "y": 155,
+        "width": 160,
+        "height": 429
+      },
+      "anchor": null,
+      "zIndex": 60,
+      "hotspot": {
+        "type": "polygon",
+        "points": [
+          [
+            1212,
+            155
+          ],
+          [
+            1359,
+            176
+          ],
+          [
+            1372,
+            575
+          ],
+          [
+            1272,
+            584
+          ],
+          [
+            1264,
+            496
+          ],
+          [
+            1217,
+            489
+          ]
+        ]
+      },
+      "quality": "verified",
+      "notes": "Original static pixels retained in base; identification is a draft content binding."
+    },
+    {
+      "id": "books_top",
+      "number": 46,
+      "vocabularyId": "book",
+      "label": "書",
+      "category": "decor",
+      "mode": "hotspot-only",
+      "bbox": {
+        "x": 1224,
+        "y": 212,
+        "width": 126,
+        "height": 62
+      },
+      "anchor": null,
+      "zIndex": 60,
+      "hotspot": {
+        "type": "polygon",
+        "points": [
+          [
+            1224,
+            212
+          ],
+          [
+            1350,
+            212
+          ],
+          [
+            1350,
+            274
+          ],
+          [
+            1224,
+            274
+          ]
+        ]
+      },
+      "quality": "verified",
+      "notes": "Original static pixels retained in base; identification is a draft content binding."
+    },
+    {
+      "id": "books_middle",
+      "number": 47,
+      "vocabularyId": "book",
+      "label": "書",
+      "category": "decor",
+      "mode": "hotspot-only",
+      "bbox": {
+        "x": 1226,
+        "y": 295,
+        "width": 125,
+        "height": 58
+      },
+      "anchor": null,
+      "zIndex": 60,
+      "hotspot": {
+        "type": "polygon",
+        "points": [
+          [
+            1226,
+            295
+          ],
+          [
+            1351,
+            295
+          ],
+          [
+            1351,
+            353
+          ],
+          [
+            1226,
+            353
+          ]
+        ]
+      },
+      "quality": "verified",
+      "notes": "Original static pixels retained in base; identification is a draft content binding."
+    },
+    {
+      "id": "books_bottom",
+      "number": 48,
+      "vocabularyId": "book",
+      "label": "書",
+      "category": "decor",
+      "mode": "hotspot-only",
+      "bbox": {
+        "x": 1305,
+        "y": 376,
+        "width": 42,
+        "height": 58
+      },
+      "anchor": null,
+      "zIndex": 60,
+      "hotspot": {
+        "type": "polygon",
+        "points": [
+          [
+            1305,
+            376
+          ],
+          [
+            1347,
+            376
+          ],
+          [
+            1347,
+            434
+          ],
+          [
+            1305,
+            434
+          ]
+        ]
+      },
+      "quality": "verified",
+      "notes": "Original static pixels retained in base; identification is a draft content binding."
+    },
+    {
+      "id": "plant_bookcase",
+      "number": 49,
+      "vocabularyId": "plant",
+      "label": "盆栽",
+      "category": "decor",
+      "mode": "hotspot-only",
+      "bbox": {
+        "x": 1253,
+        "y": 114,
+        "width": 107,
+        "height": 125
+      },
+      "anchor": null,
+      "zIndex": 60,
+      "hotspot": {
+        "type": "polygon",
+        "points": [
+          [
+            1253,
+            114
+          ],
+          [
+            1360,
+            114
+          ],
+          [
+            1360,
+            239
+          ],
+          [
+            1253,
+            239
+          ]
+        ]
+      },
+      "quality": "verified",
+      "notes": "Original static pixels retained in base; identification is a draft content binding."
+    },
+    {
+      "id": "rabbit_light",
+      "number": 50,
+      "vocabularyId": "ornament",
+      "label": "兔仔燈",
+      "category": "decor",
+      "mode": "hotspot-only",
+      "bbox": {
+        "x": 1286,
+        "y": 289,
+        "width": 46,
+        "height": 64
+      },
+      "anchor": null,
+      "zIndex": 60,
+      "hotspot": {
+        "type": "polygon",
+        "points": [
+          [
+            1286,
+            289
+          ],
+          [
+            1332,
+            289
+          ],
+          [
+            1332,
+            353
+          ],
+          [
+            1286,
+            353
+          ]
+        ]
+      },
+      "quality": "verified",
+      "notes": "Original static pixels retained in base; identification is a draft content binding."
+    },
+    {
+      "id": "bookshelf_ornaments",
+      "number": 51,
+      "vocabularyId": "ornament",
+      "label": "擺設",
+      "category": "decor",
+      "mode": "hotspot-only",
+      "bbox": {
+        "x": 1228,
+        "y": 371,
+        "width": 70,
+        "height": 66
+      },
+      "anchor": null,
+      "zIndex": 60,
+      "hotspot": {
+        "type": "polygon",
+        "points": [
+          [
+            1228,
+            371
+          ],
+          [
+            1298,
+            371
+          ],
+          [
+            1298,
+            437
+          ],
+          [
+            1228,
+            437
+          ]
+        ]
+      },
+      "quality": "verified",
+      "notes": "Original static pixels retained in base; identification is a draft content binding."
+    },
+    {
+      "id": "clock",
+      "number": 52,
+      "vocabularyId": "clock",
+      "label": "時鐘",
+      "category": "decor",
+      "mode": "hotspot-only",
+      "bbox": {
+        "x": 1521,
+        "y": 59,
+        "width": 77,
+        "height": 74
+      },
+      "anchor": null,
+      "zIndex": 60,
+      "hotspot": {
+        "type": "polygon",
+        "points": [
+          [
+            1521,
+            59
+          ],
+          [
+            1598,
+            59
+          ],
+          [
+            1598,
+            133
+          ],
+          [
+            1521,
+            133
+          ]
+        ]
+      },
+      "quality": "verified",
+      "notes": "Original static pixels retained in base; identification is a draft content binding."
+    },
+    {
+      "id": "picture_large",
+      "number": 53,
+      "vocabularyId": "picture-frame",
+      "label": "相架",
+      "category": "decor",
+      "mode": "hotspot-only",
+      "bbox": {
+        "x": 1405,
+        "y": 89,
+        "width": 94,
+        "height": 97
+      },
+      "anchor": null,
+      "zIndex": 60,
+      "hotspot": {
+        "type": "polygon",
+        "points": [
+          [
+            1405,
+            89
+          ],
+          [
+            1499,
+            89
+          ],
+          [
+            1499,
+            186
+          ],
+          [
+            1405,
+            186
+          ]
+        ]
+      },
+      "quality": "verified",
+      "notes": "Original static pixels retained in base; identification is a draft content binding."
+    },
+    {
+      "id": "picture_small",
+      "number": 54,
+      "vocabularyId": "picture-frame",
+      "label": "相架",
+      "category": "decor",
+      "mode": "hotspot-only",
+      "bbox": {
+        "x": 1472,
+        "y": 128,
+        "width": 62,
+        "height": 55
+      },
+      "anchor": null,
+      "zIndex": 60,
+      "hotspot": {
+        "type": "polygon",
+        "points": [
+          [
+            1472,
+            128
+          ],
+          [
+            1534,
+            128
+          ],
+          [
+            1534,
+            183
+          ],
+          [
+            1472,
+            183
+          ]
+        ]
+      },
+      "quality": "verified",
+      "notes": "Original static pixels retained in base; identification is a draft content binding."
+    },
+    {
+      "id": "plant_wall",
+      "number": 55,
+      "vocabularyId": "plant",
+      "label": "盆栽",
+      "category": "decor",
+      "mode": "hotspot-only",
+      "bbox": {
+        "x": 1614,
+        "y": 26,
+        "width": 160,
+        "height": 174
+      },
+      "anchor": null,
+      "zIndex": 60,
+      "hotspot": {
+        "type": "polygon",
+        "points": [
+          [
+            1614,
+            26
+          ],
+          [
+            1774,
+            26
+          ],
+          [
+            1774,
+            200
+          ],
+          [
+            1614,
+            200
+          ]
+        ]
+      },
+      "quality": "verified",
+      "notes": "Original static pixels retained in base; identification is a draft content binding."
+    },
+    {
+      "id": "media_console",
+      "number": 56,
+      "vocabularyId": "media-console",
+      "label": "電視櫃",
+      "category": "furniture",
+      "mode": "hotspot-only",
+      "bbox": {
+        "x": 1344,
+        "y": 466,
+        "width": 411,
+        "height": 185
+      },
+      "anchor": null,
+      "zIndex": 60,
+      "hotspot": {
+        "type": "polygon",
+        "points": [
+          [
+            1344,
+            466
+          ],
+          [
+            1752,
+            495
+          ],
+          [
+            1755,
+            605
+          ],
+          [
+            1728,
+            626
+          ],
+          [
+            1706,
+            651
+          ],
+          [
+            1687,
+            646
+          ],
+          [
+            1684,
+            624
+          ],
+          [
+            1372,
+            582
+          ],
+          [
+            1368,
+            596
+          ],
+          [
+            1351,
+            592
+          ]
+        ]
+      },
+      "quality": "verified",
+      "notes": "Original static pixels retained in base; identification is a draft content binding."
+    },
+    {
+      "id": "lamp_tv",
+      "number": 57,
+      "vocabularyId": "table-lamp",
+      "label": "枱燈",
+      "category": "light",
+      "mode": "hotspot-only",
+      "bbox": {
+        "x": 1357,
+        "y": 400,
+        "width": 72,
+        "height": 77
+      },
+      "anchor": null,
+      "zIndex": 60,
+      "hotspot": {
+        "type": "polygon",
+        "points": [
+          [
+            1357,
+            400
+          ],
+          [
+            1429,
+            400
+          ],
+          [
+            1429,
+            477
+          ],
+          [
+            1357,
+            477
+          ]
+        ]
+      },
+      "quality": "verified",
+      "notes": "Original static pixels retained in base; identification is a draft content binding."
+    },
+    {
+      "id": "diffuser_tv",
+      "number": 58,
+      "vocabularyId": "diffuser",
+      "label": "香薰",
+      "category": "decor",
+      "mode": "hotspot-only",
+      "bbox": {
+        "x": 1625,
+        "y": 428,
+        "width": 32,
+        "height": 72
+      },
+      "anchor": null,
+      "zIndex": 60,
+      "hotspot": {
+        "type": "polygon",
+        "points": [
+          [
+            1625,
+            428
+          ],
+          [
+            1657,
+            428
+          ],
+          [
+            1657,
+            500
+          ],
+          [
+            1625,
+            500
+          ]
+        ]
+      },
+      "quality": "needs-review",
+      "notes": "Thin reeds share baked lighting with the background."
+    },
+    {
+      "id": "flowers_tv",
+      "number": 59,
+      "vocabularyId": "flower",
+      "label": "花",
+      "category": "decor",
+      "mode": "hotspot-only",
+      "bbox": {
+        "x": 1639,
+        "y": 327,
+        "width": 132,
+        "height": 118
+      },
+      "anchor": null,
+      "zIndex": 60,
+      "hotspot": {
+        "type": "polygon",
+        "points": [
+          [
+            1639,
+            327
+          ],
+          [
+            1771,
+            327
+          ],
+          [
+            1771,
+            445
+          ],
+          [
+            1639,
+            445
+          ]
+        ]
+      },
+      "quality": "verified",
+      "notes": "Original static pixels retained in base; identification is a draft content binding."
+    },
+    {
+      "id": "vase_tv",
+      "number": 60,
+      "vocabularyId": "vase",
+      "label": "花樽",
+      "category": "decor",
+      "mode": "hotspot-only",
+      "bbox": {
+        "x": 1672,
+        "y": 424,
+        "width": 49,
+        "height": 78
+      },
+      "anchor": null,
+      "zIndex": 60,
+      "hotspot": {
+        "type": "polygon",
+        "points": [
+          [
+            1672,
+            424
+          ],
+          [
+            1721,
+            424
+          ],
+          [
+            1721,
+            502
+          ],
+          [
+            1672,
+            502
+          ]
+        ]
+      },
+      "quality": "verified",
+      "notes": "Original static pixels retained in base; identification is a draft content binding."
+    },
+    {
+      "id": "air_purifier",
+      "number": 61,
+      "vocabularyId": "air-purifier",
+      "label": "空氣清新機",
+      "category": "appliance",
+      "mode": "hotspot-only",
+      "bbox": {
+        "x": 1694,
+        "y": 509,
+        "width": 77,
+        "height": 155
+      },
+      "anchor": null,
+      "zIndex": 60,
+      "hotspot": {
+        "type": "polygon",
+        "points": [
+          [
+            1694,
+            509
+          ],
+          [
+            1771,
+            509
+          ],
+          [
+            1771,
+            664
+          ],
+          [
+            1694,
+            664
+          ]
+        ]
+      },
+      "quality": "needs-review",
+      "notes": "Close to frame edge and dining flowers; leave static."
+    },
+    {
+      "id": "rug",
+      "number": 62,
+      "vocabularyId": "rug",
+      "label": "地氈",
+      "category": "furniture",
+      "mode": "hotspot-only",
+      "bbox": {
+        "x": 457,
+        "y": 582,
+        "width": 977,
+        "height": 194
+      },
+      "anchor": null,
+      "zIndex": 60,
+      "hotspot": {
+        "type": "polygon",
+        "points": [
+          [
+            457,
+            635
+          ],
+          [
+            678,
+            582
+          ],
+          [
+            1289,
+            629
+          ],
+          [
+            1434,
+            681
+          ],
+          [
+            728,
+            776
+          ]
+        ]
+      },
+      "quality": "verified",
+      "notes": "Original static pixels retained in base; identification is a draft content binding."
+    },
+    {
+      "id": "coffee_table",
+      "number": 63,
+      "vocabularyId": "coffee-table",
+      "label": "茶几",
+      "category": "furniture",
+      "mode": "hotspot-only",
+      "bbox": {
+        "x": 807,
+        "y": 536,
+        "width": 291,
+        "height": 134
+      },
+      "anchor": null,
+      "zIndex": 60,
+      "hotspot": {
+        "type": "polygon",
+        "points": [
+          [
+            807,
+            557
+          ],
+          [
+            825,
+            547
+          ],
+          [
+            882,
+            536
+          ],
+          [
+            1019,
+            536
+          ],
+          [
+            1083,
+            549
+          ],
+          [
+            1098,
+            561
+          ],
+          [
+            1093,
+            579
+          ],
+          [
+            1026,
+            594
+          ],
+          [
+            1024,
+            646
+          ],
+          [
+            1000,
+            661
+          ],
+          [
+            917,
+            670
+          ],
+          [
+            883,
+            657
+          ],
+          [
+            874,
+            594
+          ],
+          [
+            826,
+            580
+          ],
+          [
+            809,
+            572
+          ]
+        ]
+      },
+      "quality": "verified",
+      "notes": "Original static pixels retained in base; identification is a draft content binding."
+    },
+    {
+      "id": "vase_table",
+      "number": 64,
+      "vocabularyId": "vase",
+      "label": "花樽",
+      "category": "decor",
+      "mode": "hotspot-only",
+      "bbox": {
+        "x": 943,
+        "y": 499,
+        "width": 47,
+        "height": 61
+      },
+      "anchor": null,
+      "zIndex": 60,
+      "hotspot": {
+        "type": "polygon",
+        "points": [
+          [
+            943,
+            499
+          ],
+          [
+            990,
+            499
+          ],
+          [
+            990,
+            560
+          ],
+          [
+            943,
+            560
+          ]
+        ]
+      },
+      "quality": "verified",
+      "notes": "Original static pixels retained in base; identification is a draft content binding."
+    },
+    {
+      "id": "flowers_table",
+      "number": 65,
+      "vocabularyId": "flower",
+      "label": "花",
+      "category": "decor",
+      "mode": "hotspot-only",
+      "bbox": {
+        "x": 904,
+        "y": 414,
+        "width": 121,
+        "height": 101
+      },
+      "anchor": null,
+      "zIndex": 60,
+      "hotspot": {
+        "type": "polygon",
+        "points": [
+          [
+            904,
+            414
+          ],
+          [
+            1025,
+            414
+          ],
+          [
+            1025,
+            515
+          ],
+          [
+            904,
+            515
+          ]
+        ]
+      },
+      "quality": "verified",
+      "notes": "Original static pixels retained in base; identification is a draft content binding."
+    },
+    {
+      "id": "mug_table",
+      "number": 66,
+      "vocabularyId": "cup",
+      "label": "杯",
+      "category": "decor",
+      "mode": "hotspot-only",
+      "bbox": {
+        "x": 1006,
+        "y": 525,
+        "width": 50,
+        "height": 41
+      },
+      "anchor": null,
+      "zIndex": 60,
+      "hotspot": {
+        "type": "polygon",
+        "points": [
+          [
+            1006,
+            525
+          ],
+          [
+            1056,
+            525
+          ],
+          [
+            1056,
+            566
+          ],
+          [
+            1006,
+            566
+          ]
+        ]
+      },
+      "quality": "verified",
+      "notes": "Original static pixels retained in base; identification is a draft content binding."
+    },
+    {
+      "id": "candle_table",
+      "number": 67,
+      "vocabularyId": "candle",
+      "label": "蠟燭",
+      "category": "decor",
+      "mode": "hotspot-only",
+      "bbox": {
+        "x": 887,
+        "y": 515,
+        "width": 42,
+        "height": 50
+      },
+      "anchor": null,
+      "zIndex": 60,
+      "hotspot": {
+        "type": "polygon",
+        "points": [
+          [
+            887,
+            515
+          ],
+          [
+            929,
+            515
+          ],
+          [
+            929,
+            565
+          ],
+          [
+            887,
+            565
+          ]
+        ]
+      },
+      "quality": "verified",
+      "notes": "Original static pixels retained in base; identification is a draft content binding."
+    },
+    {
+      "id": "tray_table",
+      "number": 68,
+      "vocabularyId": "tray",
+      "label": "托盤",
+      "category": "decor",
+      "mode": "hotspot-only",
+      "bbox": {
+        "x": 870,
+        "y": 549,
+        "width": 77,
+        "height": 25
+      },
+      "anchor": null,
+      "zIndex": 60,
+      "hotspot": {
+        "type": "polygon",
+        "points": [
+          [
+            870,
+            549
+          ],
+          [
+            947,
+            549
+          ],
+          [
+            947,
+            574
+          ],
+          [
+            870,
+            574
+          ]
+        ]
+      },
+      "quality": "verified",
+      "notes": "Original static pixels retained in base; identification is a draft content binding."
+    },
+    {
+      "id": "ottoman",
+      "number": 69,
+      "vocabularyId": "ottoman",
+      "label": "腳凳",
+      "category": "furniture",
+      "mode": "hotspot-only",
+      "bbox": {
+        "x": 1005,
+        "y": 606,
+        "width": 193,
+        "height": 124
+      },
+      "anchor": null,
+      "zIndex": 60,
+      "hotspot": {
+        "type": "polygon",
+        "points": [
+          [
+            1008,
+            638
+          ],
+          [
+            1027,
+            621
+          ],
+          [
+            1081,
+            606
+          ],
+          [
+            1133,
+            611
+          ],
+          [
+            1178,
+            632
+          ],
+          [
+            1195,
+            651
+          ],
+          [
+            1198,
+            690
+          ],
+          [
+            1184,
+            708
+          ],
+          [
+            1150,
+            724
+          ],
+          [
+            1081,
+            730
+          ],
+          [
+            1024,
+            713
+          ],
+          [
+            1005,
+            695
+          ]
+        ]
+      },
+      "quality": "verified",
+      "notes": "Original static pixels retained in base; identification is a draft content binding."
+    },
+    {
+      "id": "door_picture",
+      "number": 77,
+      "vocabularyId": "picture",
+      "label": "相片",
+      "category": "decor",
+      "mode": "hotspot-only",
+      "bbox": {
+        "x": 9,
+        "y": 396,
+        "width": 65,
+        "height": 69
+      },
+      "anchor": null,
+      "zIndex": 60,
+      "hotspot": {
+        "type": "polygon",
+        "points": [
+          [
+            9,
+            396
+          ],
+          [
+            74,
+            396
+          ],
+          [
+            74,
+            465
+          ],
+          [
+            9,
+            465
+          ]
+        ]
+      },
+      "quality": "verified",
+      "notes": "Original static pixels retained in base; identification is a draft content binding."
+    }
+  ],
+  "sceneEdit": {
+    "id": "remove-foreground-dining",
+    "asset": "scene-edits/dining-removed.png",
+    "mask": "scene-edits/dining-removed-mask.png",
+    "bbox": {
+      "x": 1293,
+      "y": 646,
+      "width": 481,
+      "height": 241
+    },
+    "removedObjectIds": [
+      "dining_chair",
+      "dining_table",
+      "mug_dining",
+      "fruit",
+      "fruit_plate",
+      "flowers_dining",
+      "vase_dining"
+    ],
+    "quality": "generated-needs-review",
+    "sourceSha256": "6a063af33a8dd2a104d3eab7b08137e341df60d8bf175d07d02dc56242ccf005"
+  }
+}
