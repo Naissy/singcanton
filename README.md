@@ -7,10 +7,15 @@
 <p align="center">
   从喜欢的歌开始，慢慢听懂粤语。<br>
   <a href="https://singcanton.com/songs/"><strong>选一首歌</strong></a> ·
-  <a href="https://singcanton.com/learn/#scenarios">练情景对话</a> ·
-  <a href="https://singcanton.com/learn/#jyutping">学粤拼</a> ·
+  <a href="https://singcanton.com/learn/listening/">练粤语听力</a> ·
+  <a href="https://singcanton.com/learn/conversations/">练情景对话</a> ·
+  <a href="https://singcanton.com/learn/jyutping/">学粤拼</a> ·
   <a href="https://singcanton.com/about/#contact">反馈与联系</a>
 </p>
+
+**Learn Cantonese with Cantopop.** Tap a Jyutping syllable to hear it, read a line of lyrics, then try the same expression in a Hong Kong conversation. [Start in English](https://singcanton.com/learn/english/) or [practise ordering breakfast](https://singcanton.com/learn/conversations/cha-chaan-teng/) with English translations.
+
+**粵唱粵識**陪你用廣東歌學廣東話。想練聽力，可以先聽一句，再看粵拼，最後跟讀。
 
 「喜欢你」这三个字怎么唱，又怎么说？
 
@@ -39,6 +44,15 @@
 - [粤拼课堂](https://singcanton.com/learn/#jyutping)可以查声母和韵母、听六声例字，练习拼写和标调。
 
 歌曲单词卡与[课堂收藏](https://singcanton.com/learn/#saved)分开保存。收藏和学习进度保存在当前浏览器里，换设备不会自动同步。
+
+## 按学习目标找练习
+
+| 想学什么 | 从哪里开始 |
+| --- | --- |
+| 听得懂歌，跟不上聊天 | [三遍听力练习](https://singcanton.com/learn/listening/) |
+| 看不懂粤拼数字 | [用六个例字比较粤语声调](https://singcanton.com/learn/jyutping/) |
+| 去香港问路 | [搭港铁问路 · 粤语、粤拼与翻译](https://singcanton.com/learn/conversations/mtr/) |
+| 学会用「唔該」和「多謝」 | [常用粤语词汇](https://singcanton.com/learn/vocabulary/) |
 
 ## 本地预览
 
@@ -72,7 +86,7 @@ node tools/build.mjs --check
 node --test tests/jyutping-guide.test.mjs tests/seo.test.mjs
 ```
 
-Vercel 以 `web/` 为根目录，部署时运行 `node seo-build.mjs`，更新页面元数据、站点地图和抓取规则。自动化浏览器验收只在已确认项目、提交和就绪状态的 Vercel Preview 独立网址上进行。
+Vercel 以 `web/` 为根目录，部署时运行 `node seo-build.mjs`，从课堂数据生成可独立阅读的对话、听力与粤拼指南，并更新页面元数据和[站点地图](https://singcanton.com/sitemap.xml)。在全新副本中执行 `node web/seo-build.mjs` 可生成相同页面，随后用 `node web/seo-build.mjs --check` 检查一致性。自动化浏览器验收只在已确认项目、提交和就绪状态的 Vercel Preview 独立网址上进行。
 
 ## 反馈与授权
 
