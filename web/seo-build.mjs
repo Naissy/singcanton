@@ -2,6 +2,8 @@ import fs from 'node:fs';
 import path from 'node:path';
 import {fileURLToPath} from 'node:url';
 import {applySeo, pageMetadata, sitemap, ORIGIN} from './seo-meta.mjs';
+import {connect, forSearch, removeExtras, songIndex} from './seo-discovery.mjs';
+import {publishGuides} from './seo-guides.mjs';
 
 const args = process.argv.slice(2);
 const check = args.includes('--check');
@@ -16,6 +18,11 @@ for (const dir of ['song', 'artists']) {
     if (entry.isDirectory() && /^[a-z0-9-]+$/.test(entry.name)) files.push(`${dir}/${entry.name}/index.html`);
   }
 }
+const exists = file => fs.existsSync(path.join(root,file));
+const data = file => JSON.parse(fs.readFileSync(path.join(root,file),'utf8'));
+const hasGuides = exists('learn/index.html') && exists('learn/data/content.json');
+const catalog = exists('songs/songs.json') ? data('songs/songs.json') : [];
+const index = songIndex(catalog, new Set(files.filter(exists)));
 let changes = 0, scanned = 0;
 const publicPaths = [];
 function write(relative, content) {
@@ -23,18 +30,27 @@ function write(relative, content) {
   if (fs.existsSync(target) && fs.readFileSync(target, 'utf8') === content) return;
   changes++;
   if (check) console.error(`SEO mismatch: ${relative}`);
-  else fs.writeFileSync(target, content);
+  else {
+    fs.mkdirSync(path.dirname(target),{recursive:true});
+    fs.writeFileSync(target, content);
+  }
 }
 for (const relative of [...new Set(files)].sort()) {
   const filename = path.join(root, relative);
   if (!fs.existsSync(filename)) continue;
-  const html = fs.readFileSync(filename, 'utf8');
+  const html = removeExtras(fs.readFileSync(filename, 'utf8'));
   const metadata = pageMetadata(html, relative);
   if (!metadata) continue;
-  const updated = applySeo(html, relative);
+  const rich = forSearch(metadata, relative, html);
+  const updated = connect(applySeo(html, relative, rich),relative,rich,index,hasGuides);
   scanned++;
   write(relative, updated);
   if (!metadata.privatePage && !metadata.redirect && !/<meta\b[^>]*name=["']robots["'][^>]*content=["'][^"']*noindex/i.test(updated)) publicPaths.push(relative);
+}
+if (hasGuides) {
+  const generated = publishGuides(data('learn/data/content.json'), exists, write);
+  publicPaths.push(...generated);
+  scanned += generated.length;
 }
 write('sitemap.xml', sitemap(publicPaths));
 const robotsPath = path.join(root, 'robots.txt');
