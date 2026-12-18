@@ -13,9 +13,9 @@ const sections = {
   'support/index.html': ['支持我们', '了解如何支持粤唱粤识 SingCanton 的粤语歌曲学习项目。'],
 };
 const attr = (tag, name) => new RegExp(`\\b${name}\\s*=\\s*(["'])(.*?)\\1`, 'is').exec(tag)?.[2];
-const escape = value => String(value).replaceAll('&', '&amp;').replaceAll('"', '&quot;').replaceAll('<', '&lt;').replaceAll('>', '&gt;');
+export const escape = value => String(value).replaceAll('&', '&amp;').replaceAll('"', '&quot;').replaceAll('<', '&lt;').replaceAll('>', '&gt;');
 const decode = value => value.replaceAll('&amp;', '&').replaceAll('&quot;', '"').replaceAll('&#39;', "'").replaceAll('&lt;', '<').replaceAll('&gt;', '>');
-const json = value => JSON.stringify(value).replaceAll('<', '\\u003c');
+export const json = value => JSON.stringify(value).replaceAll('<', '\\u003c');
 const canonicalPath = relative => '/' + (relative.startsWith('song/') ? relative : relative.replace(/index\.html$/, ''));
 
 export function pageMetadata(html, relative) {
@@ -44,8 +44,9 @@ export function pageMetadata(html, relative) {
   return {title, description, url, home, privatePage, redirect};
 }
 
-export function applySeo(html, relative) {
-  const meta = pageMetadata(html, relative);
+// The song source generator uses the original metadata. Deployment passes
+// richer metadata computed with the full catalog and classroom available.
+export function applySeo(html, relative, meta = pageMetadata(html, relative)) {
   if (!meta) return html;
   // The historical complete catalog used an implicit head/body.
   if (!/<head\b/i.test(html) && relative === 'songs/catalog.html') {
@@ -57,7 +58,7 @@ export function applySeo(html, relative) {
     head = head.replace(/<title\b[^>]*>[\s\S]*?<\/title>\s*/gi, '');
     head = head.replace(/<meta\b[^>]*>\s*/gi, tag => {
       const name = (attr(tag, 'name') || attr(tag, 'property') || '').toLowerCase();
-      return ['description', 'application-name', 'og:title', 'og:description', 'og:site_name', 'og:url', 'og:type', 'og:locale', 'twitter:title', 'twitter:description', 'twitter:card'].includes(name) || meta.privatePage && name === 'robots' ? '' : tag;
+      return ['description', 'application-name', 'og:title', 'og:description', 'og:site_name', 'og:url', 'og:type', 'og:locale', 'og:image', 'og:image:alt', 'twitter:image', 'twitter:image:alt', 'twitter:title', 'twitter:description', 'twitter:card'].includes(name) || meta.privatePage && name === 'robots' ? '' : tag;
     });
     head = head.replace(/<link\b[^>]*>\s*/gi, tag => attr(tag, 'rel')?.toLowerCase() === 'canonical' ? '' : tag);
     const tags = [
@@ -68,16 +69,23 @@ export function applySeo(html, relative) {
       `<link rel="canonical" href="${escape(meta.url)}">`,
       `<meta property="og:site_name" content="${BRAND}">`,
       '<meta property="og:type" content="website">',
-      '<meta property="og:locale" content="zh_CN">',
+      `<meta property="og:locale" content="${meta.language === 'en' ? 'en_US' : 'zh_CN'}">`,
       `<meta property="og:title" content="${escape(meta.title)}">`,
       `<meta property="og:description" content="${escape(meta.description)}">`,
       `<meta property="og:url" content="${escape(meta.url)}">`,
-      '<meta name="twitter:card" content="summary">',
+      `<meta name="twitter:card" content="${meta.wideImage ? 'summary_large_image' : 'summary'}">`,
       `<meta name="twitter:title" content="${escape(meta.title)}">`,
       `<meta name="twitter:description" content="${escape(meta.description)}">`,
     ];
     if (meta.privatePage) tags.push('<meta name="robots" content="noindex,follow">');
-    if (meta.home) tags.push(`<script type="application/ld+json">${json({'@context':'https://schema.org','@type':'WebSite',name:BRAND,alternateName:['粤唱粤识','SingCanton'],url:ORIGIN+'/'})}</script>`);
+    if (meta.image) {
+      tags.push(`<meta property="og:image" content="${escape(meta.image)}">`,
+        `<meta property="og:image:alt" content="${escape(meta.imageAlt)}">`,
+        `<meta name="twitter:image" content="${escape(meta.image)}">`,
+        `<meta name="twitter:image:alt" content="${escape(meta.imageAlt)}">`);
+    }
+    if (meta.graph) tags.push(`<script type="application/ld+json">${json({'@context':'https://schema.org','@graph':meta.graph})}</script>`);
+    else if (meta.home) tags.push(`<script type="application/ld+json">${json({'@context':'https://schema.org','@type':'WebSite',name:BRAND,alternateName:['粤唱粤识','SingCanton'],url:ORIGIN+'/'})}</script>`);
     tags.push('<!-- singcanton-seo:end -->');
     return open + head.trimEnd() + '\n  ' + tags.join('\n  ') + '\n' + close;
   });

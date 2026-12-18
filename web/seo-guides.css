@@ -1,0 +1,66 @@
+/* Keep the existing player and gallery styles isolated from the study guides. */
+.sc-more,.sc-guide {
+  --ink:#163935; --muted:#526963; --jade:#076d57; --rule:#d3e2da; --paper:#f8fbf8;
+  --panel:#fff; --tint:#e7f4ed;
+  color:var(--ink); font-family:system-ui,-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;
+  text-align:left; font-size:16px; line-height:1.75; overflow-wrap:anywhere;
+}
+.sc-more {
+  max-width:1080px; width:calc(100% - 40px); margin:28px auto;
+  padding:16px 0; border-top:1px solid currentColor; box-sizing:border-box;
+  color:inherit; font-size:14px; line-height:1.65;
+}
+.sc-more p {margin:0 0 10px}
+.sc-more h2 {font-size:18px; margin:0 0 .4em}
+.sc-more a {color:inherit; text-decoration:underline; text-underline-offset:.2em}
+.sc-paths {display:flex; flex-wrap:wrap; gap:4px 20px; align-items:center}
+.sc-paths a {display:inline-flex; align-items:center; min-height:40px}
+.sc-guide {margin:0; background:var(--paper); color-scheme:light dark}
+.sc-guide * {box-sizing:border-box}
+.sc-guide main,.sc-guide header,.sc-guide footer {max-width:980px; margin:auto; padding-inline:clamp(18px,4vw,48px)}
+.sc-guide header,.sc-guide .sc-next {display:flex; align-items:center; flex-wrap:wrap; justify-content:space-between; gap:10px}
+.sc-guide header {padding-block:22px; font-size:14px; border-bottom:1px solid var(--rule)}
+.sc-guide .sc-logo {display:inline-flex; align-items:center; gap:10px; font-weight:750; font-size:17px; color:var(--ink)}
+.sc-guide a {color:var(--jade); text-underline-offset:.21em; text-decoration-thickness:1px}
+.sc-guide header a,.sc-guide .sc-index a,.sc-guide .sc-listen {text-decoration:none}
+.sc-guide a:hover {text-decoration:underline}
+.sc-guide :focus-visible {outline:3px solid var(--jade); outline-offset:4px}
+.sc-guide .sc-breadcrumb,.sc-guide .sc-note,.sc-guide footer {color:var(--muted); font-size:14px}
+.sc-guide .sc-breadcrumb {margin:22px 0 36px}
+.sc-guide h1,.sc-guide h2 {text-wrap:balance; letter-spacing:-.03em; line-height:1.28}
+.sc-guide h1 {font-size:clamp(30px,5vw,47px); margin:.28em 0 .45em}
+.sc-guide h2 {font-size:clamp(21px,3vw,27px); margin:1.8em 0 .65em}
+.sc-guide p {max-width:70ch; margin:.6em 0 1em}
+.sc-guide .sc-label,.sc-guide .sc-speaker {font-size:14px; color:var(--jade); font-weight:650; letter-spacing:.04em}
+.sc-guide .sc-hero {display:grid; grid-template-columns:1.25fr 1fr; gap:32px; align-items:center}
+.sc-guide .sc-hero img {width:100%; height:auto; border-radius:16px}
+.sc-guide .sc-action {display:inline-flex; align-items:center; gap:20px; background:var(--jade); color:var(--panel); font-weight:650; padding:11px 20px; margin:.5em 0 1em; border-radius:99px; text-decoration:none}
+.sc-guide .sc-lines,.sc-guide .sc-index {padding:0; list-style:none; margin:0}
+.sc-guide .sc-lines li {display:flex; justify-content:space-between; align-items:flex-start; gap:14px; padding:22px 0; border-top:1px solid var(--rule); scroll-margin-top:16px}
+.sc-guide .sc-lines li>div {min-width:0}
+.sc-guide .sc-speech {font-size:clamp(20px,3vw,25px); line-height:1.5; margin:.25em 0; font-weight:650}
+.sc-guide .sc-reading {font-size:16px; color:var(--jade); margin:0 0 .5em; letter-spacing:.025em; font-weight:500; line-height:1.6}
+.sc-guide details {color:var(--muted)}
+.sc-guide summary {padding-block:7px; cursor:pointer; font-size:15px}
+.sc-guide details p {margin:4px 0}
+.sc-guide .sc-listen {flex:none; padding:10px 12px; font-size:14px; background:var(--tint); border-radius:12px}
+.sc-guide .sc-index,.sc-guide .sc-terms {display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:0 32px}
+.sc-guide .sc-index a,.sc-guide .sc-terms>div {display:flex; align-items:baseline; gap:8px; justify-content:space-between; border-bottom:1px solid var(--rule); padding:14px 0}
+.sc-guide .sc-index span,.sc-guide dd {font-size:14px; color:var(--muted); margin:0; text-align:right}
+.sc-guide .sc-index span {white-space:nowrap}
+.sc-guide dt {font-size:18px; font-weight:650}
+.sc-guide dt span {display:block}
+.sc-guide .sc-next {padding:22px 0; border-block:1px solid var(--rule)}
+.sc-guide .sc-note {margin:28px 0}
+.sc-guide footer {margin:44px auto 0; padding-block:22px 44px; border-top:1px solid var(--rule)}
+@media(max-width:680px){
+  .sc-guide .sc-index,.sc-guide .sc-terms,.sc-guide .sc-hero {grid-template-columns:1fr}
+  .sc-guide .sc-hero {gap:8px}
+  .sc-guide .sc-breadcrumb {margin:16px 0 24px}
+  .sc-guide .sc-logo {font-size:15px; gap:6px}
+  .sc-guide header {padding-block:14px; font-size:13px}
+  .sc-guide .sc-listen {padding:10px 8px}
+}
+@media(prefers-color-scheme:dark){
+  .sc-guide {--ink:#eef7f1; --muted:#b3cbc0; --jade:#80e1bd; --rule:#304c43; --paper:#101f1b; --panel:#10231f; --tint:#18372d}
+}
