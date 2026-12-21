@@ -150,7 +150,11 @@
   search.value = state.q;
   search.addEventListener('input',() => {
     clearTimeout(searchTimer);
-    searchTimer = setTimeout(() => setState({q:search.value.trim()},true),200);
+    searchTimer = setTimeout(() => {
+      const q = search.value.trim();
+      setState({q},true);
+      if (q) window.scMetric?.('search');
+    },200);
   });
 
   function cover(song,eager = false,fallback = song.title) {
