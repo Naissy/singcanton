@@ -10,7 +10,7 @@
       } catch { return []; }
     }
     function write(key,value) {
-      try { storage.setItem(prefix + key,JSON.stringify(value)); } catch { /* Browsing still works without storage. */ }
+      try { storage.setItem(prefix + key,JSON.stringify(value)); return true; } catch { /* Browsing still works without storage. */ }
     }
     function getState() {
       return {history:read('history'),favorites:read('favorites'),learned:read('learned')};
@@ -22,7 +22,9 @@
     }
     function toggleFavorite(slug) {
       const current = read('favorites').filter(item => item && typeof item.slug === 'string');
-      write('favorites',current.some(item => item.slug === slug) ? current.filter(item => item.slug !== slug) : [{slug,ts:Date.now()},...current]);
+      const adding = !current.some(item => item.slug === slug);
+      const ok = write('favorites',!adding ? current.filter(item => item.slug !== slug) : [{slug,ts:Date.now()},...current]);
+      if (ok && adding && typeof window !== 'undefined') window.scMetric?.('favorite');
     }
     function toggleLearned(slug) {
       const current = read('learned').filter(item => typeof item === 'string');

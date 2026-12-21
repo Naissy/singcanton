@@ -128,6 +128,7 @@
       if (currentLine !== state) return;
       if (!state.started) {
         state.started = true;
+        window.scMetric?.('line');
         state.item?.classList.add('is-playing');
         state.item?.scrollIntoView({behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'instant' : 'smooth', block: 'start'});
         onStart?.();
@@ -158,6 +159,7 @@
     clip.playbackRate = rate();
     const request = playId;
     clip.play().then(() => {
+      if (request === playId) window.scMetric?.('spoken');
       if (request === playId) status('正在播放第 ' + number + ' 句的粤语口语说法。');
     }).catch(() => {
       if (request === playId) status('无法播放这句粤语口语说法。');
@@ -192,7 +194,10 @@
       if (index === paths.length) { finish(); return; }
       audio.src = new URL(paths[index], edgeDirectory).href;
       audio.playbackRate = rate('syllable');
-      audio.onplaying = () => { if (request === playId) onUnit?.(index); };
+      audio.onplaying = () => { if (request === playId) {
+        if (index === 0) window.scMetric?.('tap');
+        onUnit?.(index);
+      } };
       audio.onended = () => next(index + 1);
       audio.onerror = failed;
       audio.play().catch(failed);
