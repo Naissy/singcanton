@@ -17,7 +17,7 @@ export function createSpeaker(page,onStatus){
         finish(false);
       };
       utterance.onstart=()=>{if(request===generation)onStatus('正在播放设备粤语参考音。');};
-      utterance.onend=()=>{if(request===generation){onStatus('播放结束。');finish(true);}};
+      utterance.onend=()=>{if(request===generation){onStatus('播放结束。');finish(true);page.scMetric?.('listen');}};
       onStatus('正在准备设备粤语参考音…');
       // Browsers sometimes omit end/error events. Do not leave sequential playback stuck.
       watchdog=(page.setTimeout||setTimeout)(()=>{if(request===generation){finish(false);generation++;synth.cancel();onStatus('设备语音没有完成播放，请重试。');}},Math.max(15000,Array.from(text).length*1500));
