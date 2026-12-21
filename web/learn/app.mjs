@@ -36,7 +36,7 @@ function units(record,{interactive=true,compact=false}={}){
   const row=el('span',undefined,`units${compact?' compact-units':''}`);row.lang='yue';
   for(const [index,unit] of record.units.entries()){
     if(!unit.jyutping){row.append(el('span',unit.character,'punctuation'));continue;}
-    const cell=interactive?button('',()=>{if(record.lesson_id)progress.visit(record.lesson_id,record.id);playReference(unit.character);},'unit'):el('span',undefined,'unit');
+    const cell=interactive?button('',()=>{if(record.lesson_id)progress.visit(record.lesson_id,record.id);playReference(unit.character).then(ok=>{if(ok)window.scMetric?.("tap");});},'unit'):el('span',undefined,'unit');
     if(interactive)cell.setAttribute('aria-label',`${unit.character}，${unit.jyutping}，播放设备粤语`);
     const flagged=record.review.issues?.some(issue=>issue.index===index);if(flagged){cell.classList.add('reading-review');cell.title='上游入声标注，待人工确认';}const ruby=el('ruby');ruby.append(el('span',unit.character,'course-han'),createToneAnnotation(document,unit.jyutping,{flagged}));cell.append(ruby);row.append(cell);
   }
@@ -45,7 +45,7 @@ function units(record,{interactive=true,compact=false}={}){
 function saveButton(record){
   let saved=false;try{saved=favorites?.read().has(record.id)||false;}catch{}
   const b=button('',()=>{
-    try{if(!favorites)throw Error();saved=favorites.toggle(record.id);update();status(saved?'已加入我的收藏，仅保存在本机。':'已取消收藏。');}
+    try{if(!favorites)throw Error();saved=favorites.toggle(record.id);if(saved)window.scMetric?.("favorite");update();status(saved?'已加入我的收藏，仅保存在本机。':'已取消收藏。');}
     catch{status('收藏保存失败，原有数据未被覆盖。请检查浏览器存储设置。');}
   },'favorite-button');
   function update(){b.textContent=saved?'♥':'♡';b.setAttribute('aria-pressed',String(saved));b.setAttribute('aria-label',`${saved?'取消收藏':'收藏'}${record.text}`);}
@@ -55,6 +55,7 @@ function sceneSaveButton(lesson,{compact=false,onChange=()=>{}}={}){
   const saved=()=>{try{return sceneFavorites?.read().has(lesson.id)||false;}catch{return false;}};
   const b=button('',()=>{
     try{if(!sceneFavorites)throw Error();const selected=sceneFavorites.toggle(lesson.id);
+      if(selected)window.scMetric?.("favorite");
       for(const other of document.querySelectorAll('[data-scene-save]'))if(other.dataset.sceneSave===lesson.id)update(other,selected);
       status(selected?'已收藏整个场景，仅保存在本机。':'已取消场景收藏。');onChange();
     }catch{status('场景收藏保存失败，原有数据未覆盖。请检查浏览器存储设置。');}
@@ -126,7 +127,7 @@ function mountPractice(record,{parent=host,compact=false,onBusy=()=>{}}={}){
   let url=null;
   const controller=createRecorder({mediaDevices:navigator.mediaDevices,MediaRecorder:window.MediaRecorder,Recognition,
     onState:({phase,message})=>{const busy=['requesting','recording','stopping'].includes(phase);start.disabled=busy;stop.disabled=!['requesting','recording'].includes(phase);reference.disabled=busy;consent.disabled=busy||!Recognition;recordingStatus.textContent=message||(phase==='idle'?'已取消录音。':'正在结束录音…');onBusy(busy);},
-    onAudio:blob=>{if(url)URL.revokeObjectURL(url);url=URL.createObjectURL(blob);playback.src=url;playback.hidden=false;},
+    onAudio:blob=>{if(blob.size)window.scMetric?.(record.lesson_id?"repeat":"vocab_repeat");if(url)URL.revokeObjectURL(url);url=URL.createObjectURL(blob);playback.src=url;playback.hidden=false;},
     onTranscript:(text,error)=>{if(error){asrStatus.textContent=error;return;}transcript.value=text.slice(0,500);transcriptLabel.textContent='浏览器识别文字（可编辑）';asrStatus.textContent='仅识别内容，不判断发音。';diff.replaceChildren();}
   });
   pausePractice=()=>{controller.stop();playback.pause();};
